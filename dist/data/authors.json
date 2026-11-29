@@ -233,7 +233,7 @@
     "name": "OsakaAlpina’s diary",
     "url": "https://osakaalpina.hatenablog.com",
     "platform": "はてなブログ",
-    "count": 25,
+    "count": 26,
     "themes": [
       "メンバー考察・人物論",
       "グループ運営・アイドル論",
@@ -614,7 +614,7 @@
     "name": "ka2の語り場",
     "url": "https://note.com/kn_ykh_1985",
     "platform": "note",
-    "count": 15,
+    "count": 16,
     "themes": [
       "グループ運営・アイドル論",
       "ライブ・コンサート",
@@ -870,6 +870,18 @@
     "count": 1,
     "themes": [
       "その他の感想・批評"
+    ]
+  },
+  {
+    "id": "toshixxx",
+    "name": "toshixxxのブログ",
+    "url": "https://toshixxx.hatenadiary.jp",
+    "platform": "はてなブログ",
+    "count": 7,
+    "themes": [
+      "グループ運営・アイドル論",
+      "その他の感想・批評",
+      "制作者・クリエイター論"
     ]
   },
   {
@@ -2791,7 +2803,7 @@
     "name": "ジャン・アレチボルトの冒険",
     "url": "https://sabakunonezumi.hatenablog.jp",
     "platform": "はてなブログ",
-    "count": 2036,
+    "count": 2042,
     "themes": [
       "楽曲・歌詞考察",
       "グループ運営・アイドル論",
@@ -2947,7 +2959,7 @@
     "name": "トミロウ",
     "url": "https://note.com/harukiruha",
     "platform": "note",
-    "count": 26,
+    "count": 27,
     "themes": [
       "グループ運営・アイドル論",
       "ライブ・コンサート",
@@ -4243,7 +4255,7 @@
     "name": "道草",
     "url": "https://gold270001.hatenablog.com",
     "platform": "はてなブログ",
-    "count": 9,
+    "count": 11,
     "themes": [
       "メンバー考察・人物論",
       "グループ運営・アイドル論",

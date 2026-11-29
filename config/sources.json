@@ -5503,5 +5503,15 @@
     "archive_url": "https://hitbit2009.blog.fc2.com/blog-category-14.html",
     "verified_at": "2026-11-29T02:30:33.841639+00:00",
     "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "toshixxx",
+    "url": "https://toshixxx.hatenadiary.jp",
+    "feed": "https://toshixxx.hatenadiary.jp/rss",
+    "platform": "はてなブログ",
+    "name": "toshixxxのブログ",
+    "enabled": true,
+    "verified_at": "2026-11-29T19:00:02.029568+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
   }
 ]
