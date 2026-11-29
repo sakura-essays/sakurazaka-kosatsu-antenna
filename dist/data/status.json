@@ -2731,10 +2731,10 @@
     }
   ],
   "counts": {
-    "published": 7625,
+    "published": 8311,
     "pending": 3,
-    "excluded": 3408,
+    "excluded": 3403,
     "retry": 217,
-    "unresolved": 780
+    "unresolved": 779
   }
 }
