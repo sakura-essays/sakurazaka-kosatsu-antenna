@@ -251,6 +251,12 @@ def run(root, records, sources, rules, overrides, now, collected, get, *, baseli
             continue
         records[url] = row
         collected.add(url)
+    for correction in checkpoint.pop('titles_to_correct', []):
+        url = correction['url']
+        current = records.get(url)
+        if (current and current['title'] == correction['from'] and current['status'] == 'published'
+                and current['author_id'] in active and url not in blocked_urls and url not in editorials):
+            current['title'] = correction['to']
     prior_by_writer = defaultdict(list)
     for row in records.values():
         prior_by_writer[row['author_id']].append(row)

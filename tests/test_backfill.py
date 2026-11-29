@@ -5,7 +5,7 @@ import tempfile
 import unittest
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / 'scripts'))
-from archive_pages import article_url, hatena_listing, sitemap_locations
+from archive_pages import article_url, hatena_listing, note_article, sitemap_locations
 from backfill import BudgetExhausted, qualification, run, writer_report
 from collect import ROOT, read, write
 
@@ -74,6 +74,16 @@ class ArchiveTests(unittest.TestCase):
         dates = ['2024-01-31', '2024-02-29', '2024-04-30']
         self.assertEqual(qualification(dates)[0], ['mid_term'])
         self.assertEqual(qualification([dates[0], '2026-04-30'])[0], [])
+
+    def test_note_title_excludes_social_preview_author_suffix(self):
+        url = 'https://note.com/example/n/n0123456789ab'
+        document = f'''<link rel="canonical" href="{url}"><meta property="og:type" content="article">
+            <meta property="og:title" content="表現を聴く｜歌の記憶｜筆者">
+            <main><h1>表現を聴く<span>｜歌の記憶</span></h1>
+            <time datetime="2024-02-21T22:07:01+09:00"></time></main>'''.encode()
+        row = note_article(document, url)
+        self.assertEqual(row['title'], '表現を聴く｜歌の記憶')
+        self.assertEqual(row['published_at'], '2024-02-21T13:07:01+00:00')
 
     def test_rejects_unexpected_sitemap_formats(self):
         with self.assertRaises(ValueError):

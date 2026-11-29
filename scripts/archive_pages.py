@@ -171,6 +171,8 @@ class NoteArticle(HTMLParser):
         self.url = None
         self.date = None
         self.structured = []
+        self.headings = []
+        self.in_heading = False
         self.script = False
 
     def handle_starttag(self, tag, attrs):
@@ -181,14 +183,21 @@ class NoteArticle(HTMLParser):
             self.meta[attrs.get('property') or attrs.get('name')] = attrs.get('content', '')
         if tag == 'time' and not self.date:
             self.date = date(attrs.get('datetime'))
+        if tag == 'h1':
+            self.headings.append([])
+            self.in_heading = True
         if tag == 'script' and attrs.get('type') == 'application/ld+json':
             self.script = True
 
     def handle_endtag(self, tag):
+        if tag == 'h1':
+            self.in_heading = False
         if tag == 'script':
             self.script = False
 
     def handle_data(self, data):
+        if self.in_heading:
+            self.headings[-1].append(data)
         if self.script:
             try:
                 self.structured.append(json.loads(data))
@@ -202,7 +211,8 @@ def note_article(data, url):
     if not page.url or canonical(page.url) != url or page.meta.get('og:type') != 'article':
         raise ValueError('元記事と同じ公開URLを確認できない')
     structured = next((x for x in page.structured if isinstance(x, dict) and x.get('headline')), {})
-    title = structured.get('headline') or page.meta.get('og:title', '')
+    title = structured.get('headline') or next((''.join(heading).strip() for heading in page.headings
+                                                if ''.join(heading).strip()), '')
     if not title:
         raise ValueError('元記事の見出しを確認できない')
     return {'url': url, 'title': html.unescape(title),

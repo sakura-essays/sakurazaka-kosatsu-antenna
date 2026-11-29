@@ -59,12 +59,21 @@ jobs:
           CURRENT_SHA: ${{ github.sha }}
         run: |
           collect=true
+          archive=false
           if [ "$EVENT_NAME" = push ] && git cat-file -e "$PREVIOUS_SHA^{commit}" 2>/dev/null; then
-            if ! git diff --name-only "$PREVIOUS_SHA" "$CURRENT_SHA" | grep -Eq '^(config/|scripts/(collect|admin|eligibility|review|review_articles)\.py$)'; then
+            changed=$(git diff --name-only "$PREVIOUS_SHA" "$CURRENT_SHA")
+            if ! grep -v '^config/archive_sources\.json$' <<< "$changed" | grep -Eq '^(config/|scripts/(collect|admin|eligibility|review|review_articles)\.py$)'; then
               collect=false
+              if grep -Eq '^(config/archive_sources\.json|scripts/(backfill|archive_pages)\.py)$' <<< "$changed"; then
+                archive=true
+              fi
             fi
           fi
           echo "collect=$collect" >> "$GITHUB_OUTPUT"
+          echo "archive=$archive" >> "$GITHUB_OUTPUT"
+      - name: Apply archive updates
+        if: steps.changes.outputs.archive == 'true'
+        run: python scripts/backfill.py
       - name: Collect feeds and check collection health
         if: steps.changes.outputs.collect == 'true'
         run: |
