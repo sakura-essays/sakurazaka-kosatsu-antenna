@@ -581,6 +581,12 @@ def run(cache_dir=None, source_ids=None):
         if (CREATOR_CATEGORY in a['categories'] and not detect_groups(a['title'],'',rules)
                 and not (editor_title_matches and 'groups' in o)):
             a['groups']=[]
+    if cache_dir is None and not source_ids and (ROOT/'config/archive_sources.json').exists():
+        from backfill import FetchBudget, run as backfill
+        source_count = len(sources)
+        backfill(ROOT, records, sources, rules, overrides, now, collected, FetchBudget(28, 75))
+        if len(sources) != source_count:
+            write(ROOT/'config/sources.json', sources)
     articles=sorted(records.values(),key=lambda a:(a.get('published_at') or '',a['url']),reverse=True)
     write(ROOT/'state/articles.json',articles);write(ROOT/'state/feeds.json',state)
     write(ROOT/'state/review.json',[a for a in articles if a['status']!='published'])

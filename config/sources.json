@@ -5122,5 +5122,386 @@
         "published_at": "2025-07-22T00:19:00+00:00"
       }
     ]
+  },
+  {
+    "id": "b115058",
+    "url": "https://b115058.hatenablog.com",
+    "feed": "https://b115058.hatenablog.com/rss",
+    "platform": "はてなブログ",
+    "name": "楽曲評論家クソDDのアイドル三十七房",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "buridaikon",
+    "url": "https://buridaikon.hatenablog.com",
+    "feed": "https://buridaikon.hatenablog.com/rss",
+    "platform": "はてなブログ",
+    "name": "ぶりだいこんブログ",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "drashidnata",
+    "url": "https://drashidnata.hatenablog.com",
+    "feed": "https://drashidnata.hatenablog.com/rss",
+    "platform": "はてなブログ",
+    "name": "エンタメな現実逃避",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "emma-33",
+    "url": "https://emma-33.hatenablog.com",
+    "feed": "https://emma-33.hatenablog.com/rss",
+    "platform": "はてなブログ",
+    "name": "Emma-33のブログ",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "gold270001",
+    "url": "https://gold270001.hatenablog.com",
+    "feed": "https://gold270001.hatenablog.com/rss",
+    "platform": "はてなブログ",
+    "name": "道草",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "haru46g",
+    "url": "https://haru46g.hatenablog.com",
+    "feed": "https://haru46g.hatenablog.com/rss",
+    "platform": "はてなブログ",
+    "name": "何年目の坂道か",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "hide-b247",
+    "url": "https://hide-b247.hatenablog.com",
+    "feed": "https://hide-b247.hatenablog.com/rss",
+    "platform": "はてなブログ",
+    "name": "タイトロープ",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "hinatazaka46pr",
+    "url": "https://hinatazaka46pr.hatenablog.com",
+    "feed": "https://hinatazaka46pr.hatenablog.com/rss",
+    "platform": "はてなブログ",
+    "name": "ひなたのぶろぐ",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "idolkowai",
+    "url": "https://idolkowai.hatenablog.com",
+    "feed": "https://idolkowai.hatenablog.com/rss",
+    "platform": "はてなブログ",
+    "name": "アイドルこわい",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "inzaregoto",
+    "url": "https://inzaregoto.hatenablog.com",
+    "feed": "https://inzaregoto.hatenablog.com/rss",
+    "platform": "はてなブログ",
+    "name": "電池メンタル社会人日記",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "keroppy",
+    "url": "https://keroppy.hatenablog.com",
+    "feed": "https://keroppy.hatenablog.com/rss",
+    "platform": "はてなブログ",
+    "name": "keroppyのブログ",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "kompeito-factory",
+    "url": "https://kompeito-factory.hatenablog.com",
+    "feed": "https://kompeito-factory.hatenablog.com/rss",
+    "platform": "はてなブログ",
+    "name": "アイドル所感保管所",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "leoc",
+    "url": "https://leoc.hatenablog.com",
+    "feed": "https://leoc.hatenablog.com/rss",
+    "platform": "はてなブログ",
+    "name": "the end of an era",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "lightningrod46",
+    "url": "https://lightningrod46.hatenablog.com",
+    "feed": "https://lightningrod46.hatenablog.com/rss",
+    "platform": "はてなブログ",
+    "name": "ひらがなでかきとめたい。",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "mineharu",
+    "url": "https://mineharu.hatenablog.jp",
+    "feed": "https://mineharu.hatenablog.jp/rss",
+    "platform": "はてなブログ",
+    "name": "八ヶ岳通信所",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "nananero",
+    "url": "https://nananero.hatenablog.com",
+    "feed": "https://nananero.hatenablog.com/rss",
+    "platform": "はてなブログ",
+    "name": "どこかのおひさまの何か",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "nishimaal",
+    "url": "https://nishimaal.hatenablog.jp",
+    "feed": "https://nishimaal.hatenablog.jp/rss",
+    "platform": "はてなブログ",
+    "name": "今日も坂道の話がしたい",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "nmmmmmm",
+    "url": "https://nmmmmmm.hatenablog.com",
+    "feed": "https://nmmmmmm.hatenablog.com/rss",
+    "platform": "はてなブログ",
+    "name": "ディズニーランド",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "nogidake46",
+    "url": "https://nogidake46.hatenablog.com",
+    "feed": "https://nogidake46.hatenablog.com/rss",
+    "platform": "はてなブログ",
+    "name": "乃木坂だけで生きていく。　のぎだけ46",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "nogikeyaki46area",
+    "url": "https://nogikeyaki46area.hatenablog.com",
+    "feed": "https://nogikeyaki46area.hatenablog.com/rss",
+    "platform": "はてなブログ",
+    "name": "乃木坂46＆欅坂46応援ブログ「乃木欅ライフ」",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "noidolnolife",
+    "url": "https://noidolnolife.hatenablog.jp",
+    "feed": "https://noidolnolife.hatenablog.jp/rss",
+    "platform": "はてなブログ",
+    "name": "今、推したい誰かがいる",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "osakaalpina",
+    "url": "https://osakaalpina.hatenablog.com",
+    "feed": "https://osakaalpina.hatenablog.com/rss",
+    "platform": "はてなブログ",
+    "name": "OsakaAlpina’s diary",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "pastabolognese",
+    "url": "https://pastabolognese.hatenablog.com",
+    "feed": "https://pastabolognese.hatenablog.com/rss",
+    "platform": "はてなブログ",
+    "name": "君がいる世界",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "pata-gent46",
+    "url": "https://pata-gent46.hatenablog.com",
+    "feed": "https://pata-gent46.hatenablog.com/rss",
+    "platform": "はてなブログ",
+    "name": "パタブログ",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "platanus0524",
+    "url": "https://platanus0524.hatenablog.com",
+    "feed": "https://platanus0524.hatenablog.com/rss",
+    "platform": "はてなブログ",
+    "name": "櫻坂日向坂の上り方",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "ryo-kng",
+    "url": "https://ryo-kng.hatenablog.com",
+    "feed": "https://ryo-kng.hatenablog.com/rss",
+    "platform": "はてなブログ",
+    "name": "ryo-kng's blog",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "sabakunonezumi",
+    "url": "https://sabakunonezumi.hatenablog.jp",
+    "feed": "https://sabakunonezumi.hatenablog.jp/rss",
+    "platform": "はてなブログ",
+    "name": "ジャン・アレチボルトの冒険",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "sailunet",
+    "url": "https://sailunet.hatenablog.com",
+    "feed": "https://sailunet.hatenablog.com/rss",
+    "platform": "はてなブログ",
+    "name": "うちらは乃木坂、欅坂、46！はい！",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "takenogi",
+    "url": "https://takenogi.hatenablog.com",
+    "feed": "https://takenogi.hatenablog.com/rss",
+    "platform": "はてなブログ",
+    "name": "たけ 坂道",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "tamatetsu",
+    "url": "https://tamatetsu.hatenablog.jp",
+    "feed": "https://tamatetsu.hatenablog.jp/rss",
+    "platform": "はてなブログ",
+    "name": "乃木坂46　データの部屋",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "tyunenhiroyuki",
+    "url": "https://tyunenhiroyuki.hatenablog.com",
+    "feed": "https://tyunenhiroyuki.hatenablog.com/rss",
+    "platform": "はてなブログ",
+    "name": "中年ひろゆきのブログ",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "weatheredwithyou",
+    "url": "https://weatheredwithyou.hatenablog.com",
+    "feed": "https://weatheredwithyou.hatenablog.com/rss",
+    "platform": "はてなブログ",
+    "name": "たぬきのためふんば",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "yume-miru",
+    "url": "https://yume-miru.hatenablog.com",
+    "feed": "https://yume-miru.hatenablog.com/rss",
+    "platform": "はてなブログ",
+    "name": "青色っぽい春の夢を見ている",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "zanzowdays",
+    "url": "https://zanzowdays.hatenablog.jp",
+    "feed": "https://zanzowdays.hatenablog.jp/rss",
+    "platform": "はてなブログ",
+    "name": "日々の残像VI〜音楽と暮らし〜",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "7ia7rmgjw46a",
+    "url": "https://note.com/7ia7rmgjw46a",
+    "feed": "https://note.com/7ia7rmgjw46a/rss",
+    "platform": "note",
+    "name": "たけ🌈",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "hinatakeshi0123",
+    "url": "https://note.com/hinatakeshi0123",
+    "feed": "https://note.com/hinatakeshi0123/rss",
+    "platform": "note",
+    "name": "ひなたけし",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "_ng_",
+    "url": "https://note.com/_ng_",
+    "feed": "https://note.com/_ng_/rss",
+    "platform": "note",
+    "name": "某NG",
+    "enabled": true,
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "hitbit2009",
+    "url": "https://hitbit2009.blog.fc2.com",
+    "feed": "https://hitbit2009.blog.fc2.com/?xml",
+    "platform": "FC2ブログ",
+    "name": "とあるmajifanの日記",
+    "enabled": true,
+    "archive_url": "https://hitbit2009.blog.fc2.com/blog-category-14.html",
+    "verified_at": "2026-11-29T02:30:33.841639+00:00",
+    "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
   }
 ]
