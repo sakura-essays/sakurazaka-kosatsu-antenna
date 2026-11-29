@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-29T10:52:43.163813+00:00",
-  "collected_unique": 7745,
-  "new_auto_published": 138,
-  "new_auto_excluded": 7,
+  "updated_at": "2026-11-29T13:07:48.392619+00:00",
+  "collected_unique": 7774,
+  "new_auto_published": 167,
+  "new_auto_excluded": 5,
   "rechecked_and_published": 0,
-  "retry_count": 218,
+  "retry_count": 219,
   "unresolved_count": 780,
   "manual_exceptions": 3,
   "overdue_in_retry": 0,
@@ -12,35 +12,35 @@
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 138,
+    "count": 167,
     "p50": 0.0,
     "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 3405,
-    "new -> excluded": 7,
-    "new -> published": 138,
+    "excluded -> excluded": 3412,
+    "new -> excluded": 5,
+    "new -> published": 167,
+    "new -> retry": 1,
     "pending -> pending": 3,
-    "published -> published": 8599,
+    "published -> published": 8737,
     "retry -> retry": 218,
-    "retry -> unresolved": 1,
-    "unresolved -> unresolved": 779
+    "unresolved -> unresolved": 780
   },
   "decision_reasons": {
     "excluded: feed": 10,
     "excluded: fiction": 14,
     "excluded: notice": 5,
-    "excluded: other_topic": 2907,
+    "excluded: other_topic": 2912,
     "published: alias": 3,
     "published: author_context": 11,
-    "published: creator": 12,
+    "published: creator": 14,
     "published: editorial": 1854,
     "published: feed": 892,
     "published: tag": 231,
-    "published: title": 3938,
-    "published: work": 149,
+    "published: title": 4101,
+    "published: work": 151,
     "retry: fiction": 6,
-    "retry: insufficient": 212,
+    "retry: insufficient": 213,
     "unresolved: fiction": 3,
     "unresolved: insufficient": 776,
     "unresolved: notice": 1
@@ -538,11 +538,11 @@
       "retry_rate_percent": 0.0
     },
     "gold270001": {
-      "collected": 30,
+      "collected": 32,
       "collected_retry": 2,
       "retry": 2,
       "tier": "B",
-      "retry_rate_percent": 6.67
+      "retry_rate_percent": 6.25
     },
     "gordon0519": {
       "collected": 6,
@@ -1505,11 +1505,11 @@
       "retry_rate_percent": 0.0
     },
     "osakaalpina": {
-      "collected": 33,
+      "collected": 32,
       "collected_retry": 1,
       "retry": 1,
       "tier": "B",
-      "retry_rate_percent": 3.03
+      "retry_rate_percent": 3.12
     },
     "oseti_46": {
       "collected": 13,
@@ -1664,11 +1664,11 @@
       "retry_rate_percent": 0.0
     },
     "sabakunonezumi": {
-      "collected": 165,
+      "collected": 192,
       "collected_retry": 4,
       "retry": 4,
       "tier": "B",
-      "retry_rate_percent": 2.42
+      "retry_rate_percent": 2.08
     },
     "sailunet": {
       "collected": 20,
@@ -1852,10 +1852,12 @@
       "retry_rate_percent": 0.0
     },
     "sonkami": {
-      "collected": 48,
+      "collected": 49,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 1,
       "tier": "A",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 2.04
     },
     "soupcurryhorse": {
       "collected": 24,
