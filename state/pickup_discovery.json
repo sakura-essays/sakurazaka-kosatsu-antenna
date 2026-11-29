@@ -547,6 +547,134 @@
       "full_text_read": true,
       "recheck_needed": false,
       "evidence": "note_public_api_v3_body_read_from_start_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://note.com/8823film/n/nec1455c97eab",
+      "checked_on": "2026-11-29",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_or_hatena_entry_content_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://note.com/hinatazaka_write/n/n1dc36fc744ac",
+      "checked_on": "2026-11-29",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_or_hatena_entry_content_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://note.com/shirokuma1112/n/n23e4fbc894fd",
+      "checked_on": "2026-11-29",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_or_hatena_entry_content_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://note.com/sola4959/n/nc620a20a8df1",
+      "checked_on": "2026-11-29",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_or_hatena_entry_content_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://note.com/lively_fennel526/n/n634f503fe8f3",
+      "checked_on": "2026-11-29",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_or_hatena_entry_content_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://note.com/nogi_thinker/n/n7054fb439072",
+      "checked_on": "2026-11-29",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_or_hatena_entry_content_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://note.com/kn_ykh_1985/n/nfea972d67da6",
+      "checked_on": "2026-11-29",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_or_hatena_entry_content_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://leoc.hatenablog.com/entry/2026/10/25/232851",
+      "checked_on": "2026-11-29",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_or_hatena_entry_content_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://note.com/keiichi_kaneko/n/nf37fe79d60b7",
+      "checked_on": "2026-11-29",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_or_hatena_entry_content_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://note.com/kotechi20010625/n/n23de4688412f",
+      "checked_on": "2026-11-29",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_or_hatena_entry_content_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://note.com/sonkami/n/n000a1773fe8b",
+      "checked_on": "2026-11-29",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_or_hatena_entry_content_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://note.com/tsukagirei/n/nd6dad1708264",
+      "checked_on": "2026-11-29",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_or_hatena_entry_content_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://rush283.hatenablog.com/entry/2019/09/20/154424",
+      "checked_on": "2026-11-29",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_or_hatena_entry_content_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://sabakunonezumi.hatenablog.jp/entry/b196cc2479668d7bf51d9ffbf0f652e7",
+      "checked_on": "2026-11-29",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_or_hatena_entry_content_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://note.com/keiichi_kaneko/n/n0bceb073c144",
+      "checked_on": "2026-11-29",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_or_hatena_entry_content_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://note.com/yutantheta/n/n0769ebc1a304",
+      "checked_on": "2026-11-29",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_or_hatena_entry_content_read_through_end; linked_media_not_exhaustively_viewed"
     }
   ],
   "runs": [
@@ -942,6 +1070,222 @@
           "url": "https://note.com/tag/%E6%97%A5%E5%90%91%E5%9D%8246?mode=new",
           "first_page": true,
           "article_link_count": 49
+        },
+        {
+          "group": "青葉坂46",
+          "mode": "hot",
+          "url": "https://note.com/tag/%E9%9D%92%E8%91%89%E5%9D%8246?mode=hot",
+          "first_page": true,
+          "article_link_count": 51
+        },
+        {
+          "group": "青葉坂46",
+          "mode": "new",
+          "url": "https://note.com/tag/%E9%9D%92%E8%91%89%E5%9D%8246?mode=new",
+          "first_page": true,
+          "article_link_count": 50
+        },
+        {
+          "group": "欅坂46",
+          "mode": "hot",
+          "url": "https://note.com/tag/%E6%AC%85%E5%9D%8246?mode=hot",
+          "first_page": true,
+          "article_link_count": 51
+        },
+        {
+          "group": "欅坂46",
+          "mode": "new",
+          "url": "https://note.com/tag/%E6%AC%85%E5%9D%8246?mode=new",
+          "first_page": true,
+          "article_link_count": 51
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "main_commit": "46231db0a881169a9fa3d1faa148618ed74abf01",
+      "state_metadata_count": 13005,
+      "public_metadata_count": 8599,
+      "eligible_count": 8496,
+      "unread_available_count": 8457,
+      "seed": "2026-11-29",
+      "candidate_count": 32,
+      "first_appearance_candidate_count": 22,
+      "candidates": [
+        {
+          "url": "https://note.com/kuniraxxx/n/n59f553eafc87",
+          "method": "random"
+        },
+        {
+          "url": "https://note.com/8823film/n/nec1455c97eab",
+          "method": "random"
+        },
+        {
+          "url": "https://note.com/hinatazaka_write/n/n1dc36fc744ac",
+          "method": "random"
+        },
+        {
+          "url": "https://note.com/shirokuma1112/n/n23e4fbc894fd",
+          "method": "random"
+        },
+        {
+          "url": "https://tkfuji.hatenablog.com/entry/2025/05/24/213000",
+          "method": "random"
+        },
+        {
+          "url": "https://note.com/sola4959/n/nc620a20a8df1",
+          "method": "random"
+        },
+        {
+          "url": "https://note.com/ddmaru_saku/n/n5ed27948f547",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/eagle131/n/n0ef6556a06e6",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/lively_fennel526/n/n634f503fe8f3",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/nogikeyaksh/n/nee5e9d561934",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/nogi_thinker/n/n7054fb439072",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/777incage/n/n936af06d06ab",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/kn_ykh_1985/n/nfea972d67da6",
+          "method": "coverage"
+        },
+        {
+          "url": "https://leoc.hatenablog.com/entry/2026/10/25/232851",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/keiichi_kaneko/n/nf37fe79d60b7",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/jellyfish_kaimii/n/n4f9214b6bf1f",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/suzukikenjiro/n/n90afd8c28a09",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/idle_kenkyu/n/na7280428a67e",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/hot_wolf3427/n/n9d02436b3ff5",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/rich_echium506/n/n23420a47a57f",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/kotechi20010625/n/n23de4688412f",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/firm_fennel8957/n/ne04ca2116201",
+          "method": "coverage"
+        },
+        {
+          "url": "https://tyunenhiroyuki.hatenablog.com/entry/2026/10/09/032632",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/qururi_46/n/n8d8c14bea275",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/fullinning/n/n27ba1f97c807",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/sonkami/n/n000a1773fe8b",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/shack_46/n/n87069a76f614",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/holy_oxalis1429/n/n815bf25d8c6a",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/taplus_skmc/n/n762bf386715c",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/tsukagirei/n/nd6dad1708264",
+          "method": "coverage"
+        },
+        {
+          "url": "https://rush283.hatenablog.com/entry/2019/09/20/154424",
+          "method": "supplemental_historical_title_search"
+        },
+        {
+          "url": "https://sabakunonezumi.hatenablog.jp/entry/b196cc2479668d7bf51d9ffbf0f652e7",
+          "method": "supplemental_historical_title_search"
+        }
+      ],
+      "new_full_text_obtained_count": 14,
+      "new_full_text_read_count": 14,
+      "previous_pickup_comparison_count": 2,
+      "tag_pages_checked": [
+        {
+          "group": "乃木坂46",
+          "mode": "hot",
+          "url": "https://note.com/tag/%E4%B9%83%E6%9C%A8%E5%9D%8246?mode=hot",
+          "first_page": true,
+          "article_link_count": 51
+        },
+        {
+          "group": "乃木坂46",
+          "mode": "new",
+          "url": "https://note.com/tag/%E4%B9%83%E6%9C%A8%E5%9D%8246?mode=new",
+          "first_page": true,
+          "article_link_count": 43
+        },
+        {
+          "group": "櫻坂46",
+          "mode": "hot",
+          "url": "https://note.com/tag/%E6%AB%BB%E5%9D%8246?mode=hot",
+          "first_page": true,
+          "article_link_count": 51
+        },
+        {
+          "group": "櫻坂46",
+          "mode": "new",
+          "url": "https://note.com/tag/%E6%AB%BB%E5%9D%8246?mode=new",
+          "first_page": true,
+          "article_link_count": 51
+        },
+        {
+          "group": "日向坂46",
+          "mode": "hot",
+          "url": "https://note.com/tag/%E6%97%A5%E5%90%91%E5%9D%8246?mode=hot",
+          "first_page": true,
+          "article_link_count": 51
+        },
+        {
+          "group": "日向坂46",
+          "mode": "new",
+          "url": "https://note.com/tag/%E6%97%A5%E5%90%91%E5%9D%8246?mode=new",
+          "first_page": true,
+          "article_link_count": 51
         },
         {
           "group": "青葉坂46",
