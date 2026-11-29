@@ -43,28 +43,45 @@
  // group/category overlap alone can never create a recommendation.
  const canonical=s=>{try{const u=new URL(s);return u.hostname==='note.com'&&/\/n\/(n[a-z0-9]+)/.test(u.pathname)?'note:'+u.pathname.match(/\/n\/(n[a-z0-9]+)/)[1]:u.origin+u.pathname.replace(/\/$/,'');}catch{return s;}};
  const genericQuotes=new Set(['乃木坂46','櫻坂46','日向坂46','欅坂46','考察','ライブ','アイドル','感想','歌詞','楽曲','選抜','アンダー','乃木坂工事中','そこ曲がったら、櫻坂？','日向坂で会いましょう','グループ運営','メンバー考察','楽曲・歌詞考察',...D.categories].map(normalize));
- const songNames=[...new Set(D.articles.flatMap(a=>a.songs||[]))];
- const memberNames=[...new Set(D.articles.flatMap(a=>a.members||[]))];
+ const namesWithKeys=names=>[...new Set(names)].map(name=>[name,normalize(name)]);
+ const songNames=namesWithKeys(D.articles.flatMap(a=>a.songs||[]));
+ const memberNames=namesWithKeys(D.articles.flatMap(a=>a.members||[]));
  const topicNames=['選抜制度','選抜発表','選抜とアンダー','ミーグリ','オンライン握手会','握手会','生歌','口パク','衣装デザイン','茅野しのぶ','秋元康の歌詞','卒業センター','センター交代','世代交代','合同オーディション','恋愛禁止','ファンのコール','コール問題','フォーメーション'];
+ const relationIndex={songs:new Map(),members:new Map(),phrases:new Map(),topics:new Map()};
+ const keyedTopics=namesWithKeys(topicNames);
  const relationFeatures=new Map(D.articles.map(a=>{
   const title=normalize(a.title);
   const quotes=[...a.title.matchAll(/[「『“\"]([^「」『』“”\"]+)[」』”\"]/g)].map(m=>m[1].trim());
   const quoted=new Set(quotes.map(normalize));
-  return [a.url,{
-   songs:songNames.filter(s=>{const n=normalize(s);return n.length>=3?title.includes(n):quoted.has(n);}),
-   members:memberNames.filter(m=>title.includes(normalize(m))),
-   phrases:quotes.filter(q=>normalize(q).length>=5&&!genericQuotes.has(normalize(q))),
-   topics:topicNames.filter(t=>title.includes(normalize(t)))
-  }];
+  const features={
+   songs:songNames.filter(([,key])=>key.length>=3?title.includes(key):quoted.has(key)),
+   members:memberNames.filter(([,key])=>title.includes(key)),
+   phrases:namesWithKeys(quotes).filter(([,key])=>key.length>=5&&!genericQuotes.has(key)),
+   topics:keyedTopics.filter(([,key])=>title.includes(key))
+  };
+  for(const [field,values] of Object.entries(features)){
+   for(const [,key] of values){
+    const matches=relationIndex[field].get(key)||new Set();
+    matches.add(a);
+    relationIndex[field].set(key,matches);
+   }
+  }
+  return [a.url,features];
  }));
  const relationCache=new Map();
  function relatedArticles(a){
   if(relationCache.has(a.url))return relationCache.get(a.url);
   const source=relationFeatures.get(a.url),seen=new Set([canonical(a.url)]),candidates=[];
-  for(const b of D.articles){
+  const matchingArticles=new Set();
+  for(const [field,values] of Object.entries(source)){
+   for(const [,key] of values){
+    for(const article of relationIndex[field].get(key)) matchingArticles.add(article);
+   }
+  }
+  for(const b of matchingArticles){
    if(seen.has(canonical(b.url))||!byId[b.author_id])continue;
    const target=relationFeatures.get(b.url);
-   const common=key=>source[key].filter(v=>target[key].some(t=>normalize(t)===normalize(v)));
+   const common=field=>source[field].filter(([,key])=>target[field].some(([,other])=>other===key)).map(([name])=>name);
    const songs=common('songs'),members=common('members'),phrases=common('phrases'),topics=common('topics');
    const group=articleGroups(a).some(g=>articleGroups(b).includes(g));
    const category=a.categories.some(c=>b.categories.includes(c));
@@ -166,6 +183,7 @@
  }
  function options(id,items){$(id).insertAdjacentHTML('beforeend',items.map(([v,l])=>`<option value="${esc(v)}">${esc(l)}</option>`).join(''));}
  options('author',D.authors.map(a=>[a.id,a.name]));
+ options('platform',[...new Set(D.authors.map(a=>a.platform))].sort((a,b)=>a.localeCompare(b,'ja')).map(x=>[x,x]));
  for(const [id,field] of [['member','members'],['song','songs']])options(id,[...new Set(D.articles.flatMap(a=>a[field]))].sort((a,b)=>a.localeCompare(b,'ja')).map(x=>[x,x]));
  function readState(){const p=new URLSearchParams(location.search);state={view:p.get('view')||'articles',group:allGroups.includes(p.get('group'))?p.get('group'):'',q:p.get('q')||'',cat:p.get('cat')||'',author:p.has('author')?p.get('author'):(window.PRESET_AUTHOR||''),member:p.get('member')||'',song:p.get('song')||'',platform:p.get('platform')||'',from:p.get('from')||'',to:p.get('to')||'',sort:p.get('sort')||'new'};if(!['articles','authors','about'].includes(state.view))state.view='articles';limit=30;sync();render();}
  function sync(){ $('query').value=state.q;controls.forEach(id=>$(id).value=state[id]);if(controls.some(k=>k!=='sort'&&state[k]))document.querySelector('.filters').open=true;}
