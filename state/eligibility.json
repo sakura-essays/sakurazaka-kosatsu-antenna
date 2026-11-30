@@ -1,48 +1,48 @@
 {
-  "updated_at": "2026-11-30T07:44:17.927625+00:00",
+  "updated_at": "2026-11-30T13:29:38.615438+00:00",
   "collected_unique": 7649,
-  "new_auto_published": 10,
-  "new_auto_excluded": 1,
+  "new_auto_published": 11,
+  "new_auto_excluded": 7,
   "rechecked_and_published": 0,
-  "retry_count": 239,
-  "unresolved_count": 787,
+  "retry_count": 236,
+  "unresolved_count": 790,
   "manual_exceptions": 3,
   "overdue_in_retry": 0,
   "fetch_failures": 0,
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 10,
+    "count": 11,
     "p50": 0.0,
     "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 3434,
-    "new -> excluded": 1,
-    "new -> published": 10,
+    "excluded -> excluded": 3435,
+    "new -> excluded": 7,
+    "new -> published": 11,
     "pending -> pending": 3,
-    "published -> published": 8929,
-    "retry -> retry": 239,
-    "retry -> unresolved": 1,
-    "unresolved -> unresolved": 786
+    "published -> published": 8939,
+    "retry -> retry": 236,
+    "retry -> unresolved": 3,
+    "unresolved -> unresolved": 787
   },
   "decision_reasons": {
     "excluded: feed": 10,
     "excluded: fiction": 14,
     "excluded: notice": 5,
-    "excluded: other_topic": 2930,
+    "excluded: other_topic": 2937,
     "published: alias": 3,
     "published: author_context": 11,
     "published: creator": 15,
     "published: editorial": 1854,
-    "published: feed": 898,
+    "published: feed": 903,
     "published: tag": 231,
-    "published: title": 4129,
+    "published: title": 4135,
     "published: work": 151,
     "retry: fiction": 28,
-    "retry: insufficient": 211,
+    "retry: insufficient": 208,
     "unresolved: fiction": 3,
-    "unresolved: insufficient": 783,
+    "unresolved: insufficient": 786,
     "unresolved: notice": 1
   },
   "authors": {
@@ -228,11 +228,9 @@
     },
     "babuchi": {
       "collected": 25,
-      "collected_retry": 1,
-      "retry": 1,
-      "unresolved": 2,
+      "unresolved": 3,
       "tier": "B",
-      "retry_rate_percent": 4.0
+      "retry_rate_percent": 0.0
     },
     "badterumaru": {
       "collected": 25,
@@ -282,8 +280,7 @@
     },
     "bunko_x": {
       "collected": 25,
-      "retry": 1,
-      "unresolved": 4,
+      "unresolved": 5,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
@@ -537,11 +534,11 @@
       "retry_rate_percent": 0.0
     },
     "gold270001": {
-      "collected": 33,
+      "collected": 34,
       "collected_retry": 2,
       "retry": 2,
       "tier": "B",
-      "retry_rate_percent": 6.06
+      "retry_rate_percent": 5.88
     },
     "gordon0519": {
       "collected": 6,
@@ -643,7 +640,7 @@
       "retry_rate_percent": 0.0
     },
     "hinata0514": {
-      "collected": 8,
+      "collected": 9,
       "unresolved": 1,
       "tier": "C",
       "retry_rate_percent": 0.0
@@ -1042,12 +1039,12 @@
       "retry_rate_percent": 0.0
     },
     "legit_hare5977": {
-      "collected": 23,
+      "collected": 24,
       "collected_retry": 3,
       "retry": 3,
       "unresolved": 4,
       "tier": "B",
-      "retry_rate_percent": 13.04
+      "retry_rate_percent": 12.5
     },
     "leoc": {
       "collected": 23,
@@ -1112,7 +1109,7 @@
       "retry_rate_percent": 0.0
     },
     "lofty_hyena7409": {
-      "collected": 24,
+      "collected": 25,
       "unresolved": 1,
       "tier": "A",
       "retry_rate_percent": 0.0
@@ -1499,11 +1496,11 @@
       "retry_rate_percent": 0.0
     },
     "osakaalpina": {
-      "collected": 35,
+      "collected": 30,
       "collected_retry": 1,
       "retry": 1,
       "tier": "B",
-      "retry_rate_percent": 2.86
+      "retry_rate_percent": 3.33
     },
     "oseti_46": {
       "collected": 13,
@@ -1765,11 +1762,9 @@
     },
     "shiho_yofukashi": {
       "collected": 25,
-      "collected_retry": 1,
-      "retry": 1,
-      "unresolved": 16,
+      "unresolved": 17,
       "tier": "B",
-      "retry_rate_percent": 4.0
+      "retry_rate_percent": 0.0
     },
     "shinigamidriver": {
       "collected": 8,
@@ -1848,12 +1843,12 @@
       "retry_rate_percent": 0.0
     },
     "sonkami": {
-      "collected": 49,
+      "collected": 50,
       "collected_retry": 1,
       "retry": 1,
       "unresolved": 1,
       "tier": "A",
-      "retry_rate_percent": 2.04
+      "retry_rate_percent": 2.0
     },
     "soupcurryhorse": {
       "collected": 24,
