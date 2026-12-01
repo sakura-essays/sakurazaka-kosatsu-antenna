@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T19:15:25.181346+00:00",
+  "checked_at": "2026-12-01T01:53:01.572035+00:00",
   "writers": {
     "124578": {
       "id": "124578",
@@ -472,7 +472,7 @@
       "confirmed_eligible": 507,
       "published": 507,
       "missing_confirmed": 0,
-      "excluded": 30,
+      "excluded": 31,
       "unresolved": 105,
       "unresolved_reasons": {
         "insufficient": 102,
@@ -486,7 +486,7 @@
       "first_observed_article": "2024-04-14T01:45:46+00:00",
       "observed_period": [
         "2024-04-14T01:45:46+00:00",
-        "2026-11-30T15:09:19+00:00"
+        "2026-12-01T00:32:20+00:00"
       ],
       "first_eligible_article": "2024-04-14T01:45:46+00:00",
       "last_eligible_article": "2026-11-29T04:08:11+00:00",
@@ -3527,15 +3527,16 @@
       "registered": true,
       "qualification": [
         "long_term",
-        "mid_term"
+        "mid_term",
+        "at_least_25"
       ],
-      "confirmed_eligible": 22,
-      "published": 22,
+      "confirmed_eligible": 30,
+      "published": 30,
       "missing_confirmed": 0,
-      "excluded": 3462,
-      "unresolved": 296,
+      "excluded": 3823,
+      "unresolved": 347,
       "unresolved_reasons": {
-        "insufficient": 275,
+        "insufficient": 326,
         "fiction": 21
       },
       "coverage_percent": null,
@@ -3543,23 +3544,23 @@
       "denominator_confirmed": false,
       "baseline_published": 0,
       "baseline_confirmed_subset_coverage_percent": 0.0,
-      "first_observed_article": "2023-07-27",
+      "first_observed_article": "2023-02-23",
       "observed_period": [
-        "2023-07-27",
-        "2026-11-29T21:17:50+00:00"
+        "2023-02-23",
+        "2026-11-30T22:52:07+00:00"
       ],
-      "first_eligible_article": "2023-08-01",
+      "first_eligible_article": "2023-03-13",
       "last_eligible_article": "2026-09-16",
-      "eligible_activity_days": 1142,
-      "listing_checked_at": "2026-11-30T19:15:25.181346+00:00",
-      "last_investigated_at": "2026-11-30T19:15:25.181346+00:00",
+      "eligible_activity_days": 1283,
+      "listing_checked_at": "2026-12-01T01:53:01.572035+00:00",
+      "last_investigated_at": "2026-12-01T01:53:01.572035+00:00",
       "archive_status": "more_pages",
       "incomplete_reasons": [
         "公開一覧の続き・未取得の過去期間あり",
         "元記事の情報不足・取得未完の候補あり"
       ],
-      "listing_pages": 126,
-      "next_page": "https://gold270001.hatenablog.com/archive?page=127"
+      "listing_pages": 140,
+      "next_page": "https://gold270001.hatenablog.com/archive?page=141"
     },
     "gordon0519": {
       "id": "gordon0519",
@@ -4792,8 +4793,8 @@
       "qualification": [
         "mid_term"
       ],
-      "confirmed_eligible": 13,
-      "published": 13,
+      "confirmed_eligible": 14,
+      "published": 14,
       "missing_confirmed": 0,
       "excluded": 18,
       "unresolved": 9,
@@ -4804,15 +4805,15 @@
       "confirmed_subset_coverage_percent": null,
       "denominator_confirmed": false,
       "baseline_published": 13,
-      "baseline_confirmed_subset_coverage_percent": null,
+      "baseline_confirmed_subset_coverage_percent": 92.86,
       "first_observed_article": "2026-04-22T03:53:38+00:00",
       "observed_period": [
         "2026-04-22T03:53:38+00:00",
-        "2026-11-24T15:23:37+00:00"
+        "2026-11-30T23:38:46+00:00"
       ],
       "first_eligible_article": "2026-04-22T03:53:38+00:00",
-      "last_eligible_article": "2026-11-23T13:37:49+00:00",
-      "eligible_activity_days": 215,
+      "last_eligible_article": "2026-11-30T23:38:46+00:00",
+      "eligible_activity_days": 223,
       "listing_checked_at": "2026-11-29T02:30:33.841639+00:00",
       "last_investigated_at": "2026-11-29T02:30:33.841639+00:00",
       "archive_status": "more_pages",
@@ -5915,8 +5916,8 @@
         "mid_term",
         "at_least_25"
       ],
-      "confirmed_eligible": 28,
-      "published": 28,
+      "confirmed_eligible": 29,
+      "published": 29,
       "missing_confirmed": 0,
       "excluded": 2,
       "unresolved": 3,
@@ -5927,14 +5928,14 @@
       "confirmed_subset_coverage_percent": null,
       "denominator_confirmed": false,
       "baseline_published": 26,
-      "baseline_confirmed_subset_coverage_percent": 92.86,
+      "baseline_confirmed_subset_coverage_percent": 89.66,
       "first_observed_article": "2025-12-19T21:10:40+00:00",
       "observed_period": [
         "2025-12-19T21:10:40+00:00",
-        "2026-11-30T18:01:57+00:00"
+        "2026-11-30T21:56:31+00:00"
       ],
       "first_eligible_article": "2025-12-19T21:10:40+00:00",
-      "last_eligible_article": "2026-11-30T18:01:57+00:00",
+      "last_eligible_article": "2026-11-30T21:56:31+00:00",
       "eligible_activity_days": 346,
       "listing_checked_at": "2026-11-29T02:30:33.841639+00:00",
       "last_investigated_at": "2026-11-29T02:30:33.841639+00:00",
@@ -6225,9 +6226,9 @@
       "published": 16,
       "missing_confirmed": 0,
       "excluded": 10,
-      "unresolved": 10,
+      "unresolved": 13,
       "unresolved_reasons": {
-        "insufficient": 9,
+        "insufficient": 12,
         "notice": 1
       },
       "coverage_percent": null,
@@ -6238,7 +6239,7 @@
       "first_observed_article": "2026-07-09T15:06:32+00:00",
       "observed_period": [
         "2026-07-09T15:06:32+00:00",
-        "2026-11-30T14:56:33+00:00"
+        "2026-12-01T00:06:49+00:00"
       ],
       "first_eligible_article": "2026-07-17T15:51:52+00:00",
       "last_eligible_article": "2026-11-29T14:07:50+00:00",
@@ -6999,8 +7000,8 @@
       "qualification": [
         "at_least_25"
       ],
-      "confirmed_eligible": 56,
-      "published": 56,
+      "confirmed_eligible": 57,
+      "published": 57,
       "missing_confirmed": 0,
       "excluded": 7,
       "unresolved": 8,
@@ -7011,15 +7012,15 @@
       "confirmed_subset_coverage_percent": null,
       "denominator_confirmed": false,
       "baseline_published": 55,
-      "baseline_confirmed_subset_coverage_percent": 98.21,
+      "baseline_confirmed_subset_coverage_percent": 96.49,
       "first_observed_article": "2026-10-25T16:40:17+00:00",
       "observed_period": [
         "2026-10-25T16:40:17+00:00",
-        "2026-11-30T12:57:45+00:00"
+        "2026-11-30T22:02:41+00:00"
       ],
       "first_eligible_article": "2026-10-25T16:40:17+00:00",
-      "last_eligible_article": "2026-11-30T12:57:45+00:00",
-      "eligible_activity_days": 35,
+      "last_eligible_article": "2026-11-30T22:02:41+00:00",
+      "eligible_activity_days": 36,
       "listing_checked_at": "2026-11-29T02:30:33.841639+00:00",
       "last_investigated_at": "2026-11-29T02:30:33.841639+00:00",
       "archive_status": "more_pages",
@@ -9205,9 +9206,11 @@
       "name": "にぶにぶしいティー",
       "archive_url": "https://note.com/nibunibutea2708/all",
       "registered": true,
-      "qualification": [],
-      "confirmed_eligible": 5,
-      "published": 5,
+      "qualification": [
+        "mid_term"
+      ],
+      "confirmed_eligible": 6,
+      "published": 6,
       "missing_confirmed": 0,
       "excluded": 20,
       "unresolved": 1,
@@ -9218,15 +9221,15 @@
       "confirmed_subset_coverage_percent": null,
       "denominator_confirmed": false,
       "baseline_published": 5,
-      "baseline_confirmed_subset_coverage_percent": null,
+      "baseline_confirmed_subset_coverage_percent": 83.33,
       "first_observed_article": "2025-03-16T12:01:52+00:00",
       "observed_period": [
         "2025-03-16T12:01:52+00:00",
-        "2026-11-01T08:45:50+00:00"
+        "2026-11-30T23:19:44+00:00"
       ],
       "first_eligible_article": "2026-02-09T10:01:55+00:00",
-      "last_eligible_article": "2026-06-26T13:40:19+00:00",
-      "eligible_activity_days": 137,
+      "last_eligible_article": "2026-11-30T23:19:44+00:00",
+      "eligible_activity_days": 295,
       "listing_checked_at": "2026-11-29T02:30:33.841639+00:00",
       "last_investigated_at": "2026-11-29T02:30:33.841639+00:00",
       "archive_status": "more_pages",
@@ -10205,34 +10208,34 @@
       "confirmed_eligible": 42,
       "published": 42,
       "missing_confirmed": 0,
-      "excluded": 4041,
-      "unresolved": 147,
+      "excluded": 4448,
+      "unresolved": 160,
       "unresolved_reasons": {
-        "insufficient": 144,
-        "fiction": 3
+        "insufficient": 156,
+        "fiction": 4
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
       "denominator_confirmed": false,
       "baseline_published": 0,
       "baseline_confirmed_subset_coverage_percent": 0.0,
-      "first_observed_article": "2022-06-10",
+      "first_observed_article": "2022-04-28",
       "observed_period": [
-        "2022-06-10",
+        "2022-04-28",
         "2026-09-21"
       ],
       "first_eligible_article": "2022-06-25",
       "last_eligible_article": "2025-04-04",
       "eligible_activity_days": 1014,
-      "listing_checked_at": "2026-11-30T19:15:25.181346+00:00",
-      "last_investigated_at": "2026-11-30T19:15:25.181346+00:00",
+      "listing_checked_at": "2026-12-01T01:53:01.572035+00:00",
+      "last_investigated_at": "2026-12-01T01:53:01.572035+00:00",
       "archive_status": "more_pages",
       "incomplete_reasons": [
         "公開一覧の続き・未取得の過去期間あり",
         "元記事の情報不足・取得未完の候補あり"
       ],
-      "listing_pages": 141,
-      "next_page": "https://osakaalpina.hatenablog.com/archive?page=142"
+      "listing_pages": 155,
+      "next_page": "https://osakaalpina.hatenablog.com/archive?page=156"
     },
     "oseti_46": {
       "id": "oseti_46",
@@ -12375,7 +12378,7 @@
       "confirmed_eligible": 11,
       "published": 11,
       "missing_confirmed": 0,
-      "excluded": 37,
+      "excluded": 38,
       "unresolved": 12,
       "unresolved_reasons": {
         "insufficient": 12
@@ -12388,7 +12391,7 @@
       "first_observed_article": "2025-01-31T21:22:46+00:00",
       "observed_period": [
         "2025-01-31T21:22:46+00:00",
-        "2026-11-29T21:03:20+00:00"
+        "2026-11-30T21:01:44+00:00"
       ],
       "first_eligible_article": "2026-09-17T00:19:04+00:00",
       "last_eligible_article": "2026-11-16T21:10:46+00:00",
