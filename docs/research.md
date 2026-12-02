@@ -19,7 +19,7 @@
 
 - GitHub Freeでも公開リポジトリでPagesを利用可能。公開サイト1GB、月100GBのソフト転送量上限等があります。[Pagesの制限](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits)
 - 公開リポジトリの標準GitHub-hosted runnerは無料。larger runnerは別であり採用しません。保存容量にも制限があるため、Pages用一時成果物の保持期間は1日にしています。[Actionsの課金条件](https://docs.github.com/en/billing/concepts/product-billing/github-actions)
-- 予定実行は遅延や欠落があり、既定ブランチでのみ動きます。公開リポジトリで60日間活動がない場合、定期実行が無効になる条件があります。毎時0分を避け、6時間おきの17分にしています。[scheduleの公式説明](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)
+- 予定実行は遅延や欠落があり、既定ブランチでのみ動きます。公開リポジトリで60日間活動がない場合、定期実行が無効になる条件があります。毎時0分を避け、2時間おきの17分にしています。[scheduleの公式説明](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)
 - 公開方法はSettings → PagesでGitHub Actionsを指定する方式です。[公開元の設定](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)、[カスタムワークフロー](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
 
 Pythonに追加パッケージを必要としないため、インストール失敗と依存関係の維持負担を抑えています。読者のブラウザから各RSSを直接取得せず、サーバー側の定期取得で作った静的データを配信します。

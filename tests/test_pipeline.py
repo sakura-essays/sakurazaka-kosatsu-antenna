@@ -194,6 +194,45 @@ class FeedAvailability(unittest.TestCase):
                 _, new, log = collect.probe_feed(url, state, {}, when, **kwargs)
         return new, log, requested
 
+    def test_rate_limit_defers_other_feeds_on_the_same_host(self):
+        cooldowns = {}
+        hour = dt.timedelta(hours=1)
+
+        def fetch(url, headers=None):
+            raise HTTPError(url, 429, 'test', {'Retry-After': '3600'}, None)
+
+        with patch.object(collect, 'fetch', side_effect=fetch) as requested:
+            with patch.object(collect.time, 'monotonic', return_value=0):
+                _, _, limited = collect.probe_feed(self.url, self.initial, {}, self.start,
+                                                   cooldowns=cooldowns)
+            _, health, deferred = collect.probe_feed('https://note.com/other/rss', self.initial,
+                                                     {}, self.start, cooldowns=cooldowns, force=True)
+        requested.assert_called_once()
+        self.assertEqual(limited['error'], 'HTTP 429')
+        self.assertEqual(deferred['status'], 'deferred')
+        self.assertEqual(deferred['retry_at'], (self.start + hour).isoformat())
+        self.assertEqual(health['last_success'], self.initial['last_success'])
+
+        _, recovered, requested = self.probe(self.start + hour, self.initial, 'ok',
+                                              cooldowns=cooldowns)
+        self.assertEqual(recovered['status'], 'ok')
+        self.assertFalse(cooldowns)
+        requested.assert_called()
+
+    def test_retry_after_http_date_and_fallback(self):
+        self.assertEqual(collect.retry_deadline('Wed, 25 Nov 2026 04:00:00 GMT', self.start),
+                         self.start + dt.timedelta(hours=4))
+        self.assertEqual(collect.retry_deadline('invalid', self.start),
+                         self.start + dt.timedelta(hours=6))
+
+    def test_regular_archive_waits_six_hours_after_last_batch(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = pathlib.Path(directory)
+            self.assertTrue(collect.archive_due(root, self.start))
+            collect.write(root/'state/archive_coverage.json', {'checked_at': self.start.isoformat()})
+            self.assertFalse(collect.archive_due(root, self.start + dt.timedelta(hours=5, minutes=59)))
+            self.assertTrue(collect.archive_due(root, self.start + dt.timedelta(hours=6)))
+
     def test_repeat_404_pauses_only_after_a_day_then_probes_weekly(self):
         state = self.initial
         for hours in (0, 6, 12, 24):

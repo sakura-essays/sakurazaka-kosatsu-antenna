@@ -28,14 +28,14 @@
 - 掲載停止URL・筆者のブロックと再収集防止。
 - GitHubの画面から候補追加・承認・停止できるActions設定。
 - 掲載取り下げ・訂正・推薦のGitHub Issueフォーム。
-- 6時間ごとの収集・蓄積・Pages公開ワークフロー。
+- 原則2時間ごとのRSS収集・蓄積・Pages公開ワークフロー。
 
 ## 公開設定と連絡窓口
 
 公開リポジトリは `sakura-essays/sakurazaka-kosatsu-antenna`、既定ブランチは `main` です。
 PagesのSourceはGitHub Actionsを使用します。未有効の場合はSettings → Pages → SourceでGitHub Actionsを選んでください。
 
-更新予定は日本時間03:17 / 09:17 / 15:17 / 21:17です。GitHub側の都合で遅延・欠落する場合があります。
+更新予定は日本時間の奇数時17分（01:17、03:17、…、23:17）です。GitHub側の都合で遅延・欠落する場合があります。[RSS更新の運用と復旧手順](docs/rss-operations.md)
 
 掲載取り下げは [専用Issueフォーム](https://github.com/sakura-essays/sakurazaka-kosatsu-antenna/issues/new?template=removal.yml) で受け付けます。GitHubアカウントが必要で、投稿は公開されます。個人情報を投稿しないようサイトとフォームに明記しています。個人メールアドレスは掲載していません。
 
@@ -132,7 +132,7 @@ python scripts/build.py --public
 
 `collect.py` は全フィード成功時0、一部・全部失敗時2を返します。部分的な取得障害では既存記事を保持して更新し、失敗したフィードをジョブ要約に記録します。全フィードの失敗や収集の異常終了はエラーとして報告します。画像・本文は `state` にも `dist` にも保存しません。RSS原本は通常運用ではメモリ内で処理して破棄します。
 
-HTTPS、URL検査、外部サイトへのリダイレクト検査、robots.txt確認、1秒以上の取得間隔、25秒タイムアウト、4MB上限を設けています。ETag/Last-Modifiedが返された場合は次回に条件付き取得します。429/5xxを無限再試行せず、次回の定期実行を待ちます。
+HTTPS、URL検査、外部サイトへのリダイレクト検査、robots.txt確認、1秒以上の取得間隔、25秒タイムアウト、4MB上限を設けています。ETag/Last-Modifiedが返された場合は次回に条件付き取得します。429またはRetry-After付きの503では、配信元への取得を指定時刻まで延期します。429に有効な指定がない場合は6時間待ちます。一部の5xxや通信切断では既存の1回だけの再試行を行います。
 
 ## ファイル構成
 

@@ -1,7 +1,7 @@
 name: Collect and publish
 on:
   schedule:
-    - cron: '17 */6 * * *'
+    - cron: '17 */2 * * *'
   push:
     branches: [main]
     paths: ['web/**', 'scripts/**', 'config/**', 'tests/**', '.github/workflows/update.yml']
@@ -93,9 +93,12 @@ jobs:
           successful = report["successful_feeds"]
           total = report["total_feeds"]
           failed = [feed for feed in report["feeds"] if feed["status"] == "error"]
+          deferred = sum(feed["status"] == "deferred" for feed in report["feeds"])
           missing = [feed for feed in report["feeds"] if feed["status"] in ("missing", "paused")]
           with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
               summary.write(f"### RSS collection\n\nSuccessful or unchanged: {successful}/{total}\n\n")
+              if deferred:
+                  summary.write(f"Deferred by publisher cooldown: {deferred}\n\n")
               summary.write("### Article eligibility\n\n")
               for key in ("collected_unique", "new_auto_published", "new_auto_excluded",
                           "rechecked_and_published", "retry_count", "unresolved_count",

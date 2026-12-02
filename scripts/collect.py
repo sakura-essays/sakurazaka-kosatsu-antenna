@@ -11,6 +11,8 @@ LIMIT=4_000_000
 MISSING_MIN_CHECKS = 3
 MISSING_MIN_AGE = dt.timedelta(days=1)
 PAUSED_FEED_RECHECK = dt.timedelta(days=7)
+ARCHIVE_INTERVAL = dt.timedelta(hours=6)
+RATE_LIMIT_RECHECK = dt.timedelta(hours=6)
 CREATOR_CATEGORY='制作者・クリエイター論'
 LEGACY_CREATOR_CATEGORY='秋元康・制作者論'
 # Relevant production contributors. A name match alone cannot publish an essay.
@@ -157,7 +159,20 @@ def fetch_feed(url, old, robots):
     return data, response_headers, None
 
 
-def probe_feed(url, old, robots, now, *, cached=None, force=False):
+def retry_deadline(value, now):
+    if value:
+        try:
+            if value.isascii() and value.isdecimal():
+                return now + dt.timedelta(seconds=int(value))
+            deadline = email.utils.parsedate_to_datetime(value)
+            if deadline.tzinfo and deadline > now:
+                return deadline.astimezone(UTC)
+        except (ValueError, OverflowError):
+            pass
+    return now + RATE_LIMIT_RECHECK
+
+
+def probe_feed(url, old, robots, now, *, cached=None, force=False, cooldowns=None):
     # A changed URL must be fetched immediately and without the old URL's validators.
     health = dict(old) if old.get('url', url) == url else {'last_success': old.get('last_success')}
     health['url'] = url
@@ -169,6 +184,14 @@ def probe_feed(url, old, robots, now, *, cached=None, force=False):
         log.update(status='paused', checked_at=missing['last_checked_at'],
                    http_status=missing['http_status'], next_probe_at=next_probe)
         return (), health, log
+    host = urllib.parse.urlsplit(url).hostname
+    if cached is None and cooldowns is not None and host in cooldowns:
+        deadline = cooldowns[host]
+        if now < dt.datetime.fromisoformat(deadline):
+            log.update(status='deferred', retry_at=deadline)
+            return (), health, log
+        del cooldowns[host]
+    requested_at = time.monotonic()
     try:
         if cached is None:
             data, headers, http_status = fetch_feed(url, health, robots)
@@ -202,6 +225,13 @@ def probe_feed(url, old, robots, now, *, cached=None, force=False):
             health.pop('missing', None)
         reason = f'HTTP {error.code}' if isinstance(error, urllib.error.HTTPError) else str(error)[:300]
         log.update(status='error', error=reason)
+        if cooldowns is not None and isinstance(error, urllib.error.HTTPError):
+            retry_after = error.headers.get('Retry-After')
+            if error.code == 429 or (error.code == 503 and retry_after):
+                received = now + dt.timedelta(seconds=time.monotonic() - requested_at)
+                deadline = retry_deadline(retry_after, received).isoformat()
+                cooldowns[host] = deadline
+                log['retry_at'] = deadline
         return (), health, log
     health = {'url': url, 'etag': headers.get('ETag'), 'modified': headers.get('Last-Modified'),
               'last_success': stamp}
@@ -426,6 +456,11 @@ def eligibility_report(prior, current, collected, statuses, eligibility, now):
     }
 
 
+def archive_due(root, now):
+    last_checked = read(root/'state/archive_coverage.json', {}).get('checked_at')
+    return not last_checked or now - dt.datetime.fromisoformat(last_checked) >= ARCHIVE_INTERVAL
+
+
 def run(cache_dir=None, source_ids=None):
     from eligibility import Eligibility, apply, retained_hold
 
@@ -460,11 +495,16 @@ def run(cache_dir=None, source_ids=None):
     state = read(ROOT/'state/feeds.json', {})
     statuses = []
     robots = {}
+    cooldown_file = ROOT/'state/rss_cooldowns.json'
+    cooldowns = {
+        host: deadline for host, deadline in read(cooldown_file, {}).items()
+        if now < dt.datetime.fromisoformat(deadline)
+    }
     def collect_feed(source, feed_id, url, *, magazine=None, cached=None):
         sid = source['id']
         old = state.get(feed_id, {})
-        items, health, log = probe_feed(url, old, robots, now, cached=cached,
-                                        force=bool(source_ids))
+        items, health, log = probe_feed(url, old, robots, dt.datetime.now(UTC), cached=cached,
+                                        force=bool(source_ids), cooldowns=cooldowns)
         if magazine is not None:
             log['feed_name'] = magazine.get('name', 'magazine RSS')
         if log['status'] == 'ok':
@@ -504,7 +544,7 @@ def run(cache_dir=None, source_ids=None):
         state[feed_id] = health
         statuses.append({'id': sid, **log})
         print(feed_id, log['status'], log.get('items', ''), log.get('error', ''),
-              log.get('http_status', ''), flush=True)
+              log.get('http_status', ''), log.get('retry_at', ''), flush=True)
 
     for source in sources:
         sid = source['id']
@@ -582,11 +622,21 @@ def run(cache_dir=None, source_ids=None):
                 and not (editor_title_matches and 'groups' in o)):
             a['groups']=[]
     if cache_dir is None and not source_ids and (ROOT/'config/archive_sources.json').exists():
-        from backfill import FetchBudget, run as backfill
-        source_count = len(sources)
-        backfill(ROOT, records, sources, rules, overrides, now, collected, FetchBudget(28, 75))
-        if len(sources) != source_count:
-            write(ROOT/'config/sources.json', sources)
+        if not cooldowns and archive_due(ROOT, now):
+            from backfill import FetchBudget, run as backfill
+            source_count = len(sources)
+            started = time.monotonic()
+            budget = FetchBudget(28, 75)
+            backfill(ROOT, records, sources, rules, overrides, now, collected, budget)
+            print(f'Archive backfill: {28 - budget.requests} fetch calls, '
+                  f'{time.monotonic() - started:.1f}s', flush=True)
+            if len(sources) != source_count:
+                write(ROOT/'config/sources.json', sources)
+        else:
+            print('Archive backfill skipped: publisher cooldown or less than 6 hours since last batch',
+                  flush=True)
+    if cache_dir is None and (cooldowns or cooldown_file.exists()):
+        write(cooldown_file, cooldowns)
     articles=sorted(records.values(),key=lambda a:(a.get('published_at') or '',a['url']),reverse=True)
     write(ROOT/'state/articles.json',articles);write(ROOT/'state/feeds.json',state)
     write(ROOT/'state/review.json',[a for a in articles if a['status']!='published'])
