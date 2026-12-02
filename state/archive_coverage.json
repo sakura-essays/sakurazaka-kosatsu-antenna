@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T02:17:12.575941+00:00",
+  "checked_at": "2026-12-02T08:32:56.656597+00:00",
   "writers": {
     "124578": {
       "id": "124578",
@@ -469,8 +469,8 @@
         "mid_term",
         "at_least_25"
       ],
-      "confirmed_eligible": 507,
-      "published": 507,
+      "confirmed_eligible": 508,
+      "published": 508,
       "missing_confirmed": 0,
       "excluded": 31,
       "unresolved": 105,
@@ -482,15 +482,15 @@
       "confirmed_subset_coverage_percent": null,
       "denominator_confirmed": false,
       "baseline_published": 29,
-      "baseline_confirmed_subset_coverage_percent": 5.72,
+      "baseline_confirmed_subset_coverage_percent": 5.71,
       "first_observed_article": "2024-04-14T01:45:46+00:00",
       "observed_period": [
         "2024-04-14T01:45:46+00:00",
-        "2026-12-01T00:32:20+00:00"
+        "2026-12-02T07:34:44+00:00"
       ],
       "first_eligible_article": "2024-04-14T01:45:46+00:00",
-      "last_eligible_article": "2026-11-29T04:08:11+00:00",
-      "eligible_activity_days": 959,
+      "last_eligible_article": "2026-12-02T07:34:44+00:00",
+      "eligible_activity_days": 962,
       "listing_checked_at": "2026-11-29T04:09:19.402053+00:00",
       "last_investigated_at": "2026-11-29T04:09:19.402053+00:00",
       "archive_status": "classification_incomplete",
@@ -1961,7 +1961,7 @@
       "confirmed_eligible": 4,
       "published": 4,
       "missing_confirmed": 0,
-      "excluded": 28,
+      "excluded": 29,
       "unresolved": 16,
       "unresolved_reasons": {
         "insufficient": 16
@@ -1974,7 +1974,7 @@
       "first_observed_article": "2026-10-08T10:41:27+00:00",
       "observed_period": [
         "2026-10-08T10:41:27+00:00",
-        "2026-11-30T15:29:00+00:00"
+        "2026-12-02T08:05:51+00:00"
       ],
       "first_eligible_article": "2026-10-27T09:49:06+00:00",
       "last_eligible_article": "2026-11-09T09:13:38+00:00",
@@ -2125,9 +2125,9 @@
       "published": 5,
       "missing_confirmed": 0,
       "excluded": 2,
-      "unresolved": 3,
+      "unresolved": 1,
       "unresolved_reasons": {
-        "insufficient": 3
+        "insufficient": 1
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
@@ -2143,7 +2143,7 @@
       "last_eligible_article": "2026-09-01T01:05:27+00:00",
       "eligible_activity_days": 645,
       "listing_checked_at": "2026-11-29T02:30:33.841639+00:00",
-      "last_investigated_at": "2026-11-29T02:30:33.841639+00:00",
+      "last_investigated_at": "2026-12-02T08:32:56.656597+00:00",
       "archive_status": "classification_incomplete",
       "incomplete_reasons": [
         "元記事の情報不足・取得未完の候補あり"
@@ -3066,8 +3066,8 @@
         "mid_term",
         "at_least_25"
       ],
-      "confirmed_eligible": 26,
-      "published": 26,
+      "confirmed_eligible": 27,
+      "published": 27,
       "missing_confirmed": 0,
       "excluded": 0,
       "unresolved": 3,
@@ -3078,15 +3078,15 @@
       "confirmed_subset_coverage_percent": null,
       "denominator_confirmed": false,
       "baseline_published": 26,
-      "baseline_confirmed_subset_coverage_percent": null,
+      "baseline_confirmed_subset_coverage_percent": 96.3,
       "first_observed_article": "2026-08-05T03:12:16+00:00",
       "observed_period": [
         "2026-08-05T03:12:16+00:00",
-        "2026-11-25T03:27:38+00:00"
+        "2026-12-02T03:48:55+00:00"
       ],
       "first_eligible_article": "2026-08-07T03:47:59+00:00",
-      "last_eligible_article": "2026-11-25T03:27:38+00:00",
-      "eligible_activity_days": 110,
+      "last_eligible_article": "2026-12-02T03:48:55+00:00",
+      "eligible_activity_days": 117,
       "listing_checked_at": "2026-11-29T02:30:33.841639+00:00",
       "last_investigated_at": "2026-11-29T02:30:33.841639+00:00",
       "archive_status": "more_pages",
@@ -3533,7 +3533,7 @@
       "confirmed_eligible": 31,
       "published": 31,
       "missing_confirmed": 0,
-      "excluded": 4238,
+      "excluded": 4239,
       "unresolved": 383,
       "unresolved_reasons": {
         "insufficient": 359,
@@ -3547,7 +3547,7 @@
       "first_observed_article": "2022-08-16",
       "observed_period": [
         "2022-08-16",
-        "2026-12-02T00:43:17+00:00"
+        "2026-12-02T02:41:52+00:00"
       ],
       "first_eligible_article": "2023-01-20",
       "last_eligible_article": "2026-09-16",
@@ -3737,7 +3737,7 @@
       "last_eligible_article": "2026-11-15T03:12:10+00:00",
       "eligible_activity_days": 320,
       "listing_checked_at": null,
-      "last_investigated_at": "2026-11-29T02:33:56.966743+00:00",
+      "last_investigated_at": "2026-12-02T08:32:56.656597+00:00",
       "archive_status": "fetch_incomplete",
       "incomplete_reasons": [
         "HTTP 404",
@@ -4552,7 +4552,7 @@
       "last_eligible_article": "2018-12-02T16:17:32+00:00",
       "eligible_activity_days": 1432,
       "listing_checked_at": "2026-11-29T02:33:56.966743+00:00",
-      "last_investigated_at": "2026-11-29T02:46:29.653251+00:00",
+      "last_investigated_at": "2026-12-02T08:32:56.656597+00:00",
       "archive_status": "fetch_incomplete",
       "incomplete_reasons": [
         "別のホストへの転送先は未確認",
@@ -5667,7 +5667,7 @@
       "last_eligible_article": null,
       "eligible_activity_days": null,
       "listing_checked_at": null,
-      "last_investigated_at": "2026-11-29T04:10:19.197410+00:00",
+      "last_investigated_at": "2026-12-02T08:32:56.656597+00:00",
       "archive_status": "fetch_incomplete",
       "incomplete_reasons": [
         "別のホストへの転送先は未確認"
@@ -7001,8 +7001,8 @@
       "qualification": [
         "at_least_25"
       ],
-      "confirmed_eligible": 58,
-      "published": 58,
+      "confirmed_eligible": 59,
+      "published": 59,
       "missing_confirmed": 0,
       "excluded": 10,
       "unresolved": 8,
@@ -7013,14 +7013,14 @@
       "confirmed_subset_coverage_percent": null,
       "denominator_confirmed": false,
       "baseline_published": 55,
-      "baseline_confirmed_subset_coverage_percent": 94.83,
+      "baseline_confirmed_subset_coverage_percent": 93.22,
       "first_observed_article": "2026-10-25T16:40:17+00:00",
       "observed_period": [
         "2026-10-25T16:40:17+00:00",
-        "2026-12-01T22:15:26+00:00"
+        "2026-12-02T03:52:09+00:00"
       ],
       "first_eligible_article": "2026-10-25T16:40:17+00:00",
-      "last_eligible_article": "2026-12-01T21:52:54+00:00",
+      "last_eligible_article": "2026-12-02T03:52:09+00:00",
       "eligible_activity_days": 37,
       "listing_checked_at": "2026-11-29T02:30:33.841639+00:00",
       "last_investigated_at": "2026-12-01T14:13:50.267146+00:00",
@@ -7144,7 +7144,7 @@
       "last_eligible_article": "2026-08-11T14:11:51+00:00",
       "eligible_activity_days": 617,
       "listing_checked_at": null,
-      "last_investigated_at": "2026-11-29T02:33:56.966743+00:00",
+      "last_investigated_at": "2026-12-02T08:32:56.656597+00:00",
       "archive_status": "fetch_incomplete",
       "incomplete_reasons": [
         "HTTP 404"
@@ -7439,10 +7439,8 @@
       "published": 91,
       "missing_confirmed": 0,
       "excluded": 8,
-      "unresolved": 1,
-      "unresolved_reasons": {
-        "insufficient": 1
-      },
+      "unresolved": 0,
+      "unresolved_reasons": {},
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
       "denominator_confirmed": false,
@@ -7457,11 +7455,10 @@
       "last_eligible_article": "2026-11-30T06:10:38+00:00",
       "eligible_activity_days": 118,
       "listing_checked_at": "2026-11-29T02:30:33.841639+00:00",
-      "last_investigated_at": "2026-12-02T02:17:12.575941+00:00",
+      "last_investigated_at": "2026-12-02T08:32:56.656597+00:00",
       "archive_status": "more_pages",
       "incomplete_reasons": [
-        "公開一覧の続き・未取得の過去期間あり",
-        "元記事の情報不足・取得未完の候補あり"
+        "公開一覧の続き・未取得の過去期間あり"
       ],
       "listing_pages": 1,
       "next_page": null
@@ -7718,7 +7715,7 @@
       "last_eligible_article": null,
       "eligible_activity_days": null,
       "listing_checked_at": null,
-      "last_investigated_at": "2026-11-29T04:10:19.197410+00:00",
+      "last_investigated_at": "2026-12-02T08:32:56.656597+00:00",
       "archive_status": "fetch_incomplete",
       "incomplete_reasons": [
         "別のホストへの転送先は未確認"
@@ -7750,7 +7747,7 @@
       "last_eligible_article": null,
       "eligible_activity_days": null,
       "listing_checked_at": null,
-      "last_investigated_at": "2026-11-29T04:10:19.197410+00:00",
+      "last_investigated_at": "2026-12-02T08:32:56.656597+00:00",
       "archive_status": "fetch_incomplete",
       "incomplete_reasons": [
         "HTTP 404"
@@ -8693,10 +8690,10 @@
       "confirmed_eligible": 26,
       "published": 26,
       "missing_confirmed": 0,
-      "excluded": 2,
-      "unresolved": 3,
+      "excluded": 3,
+      "unresolved": 1,
       "unresolved_reasons": {
-        "insufficient": 3
+        "insufficient": 1
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
@@ -8712,7 +8709,7 @@
       "last_eligible_article": "2026-11-27T02:26:57+00:00",
       "eligible_activity_days": 388,
       "listing_checked_at": "2026-11-29T02:30:33.841639+00:00",
-      "last_investigated_at": "2026-12-01T20:07:50.328918+00:00",
+      "last_investigated_at": "2026-12-02T08:32:56.656597+00:00",
       "archive_status": "more_pages",
       "incomplete_reasons": [
         "公開一覧の続き・未取得の過去期間あり",
@@ -9859,10 +9856,10 @@
       "confirmed_eligible": 22,
       "published": 22,
       "missing_confirmed": 0,
-      "excluded": 8,
-      "unresolved": 8,
+      "excluded": 9,
+      "unresolved": 1,
       "unresolved_reasons": {
-        "insufficient": 8
+        "insufficient": 1
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
@@ -9878,7 +9875,7 @@
       "last_eligible_article": "2026-11-28T13:38:14+00:00",
       "eligible_activity_days": 118,
       "listing_checked_at": "2026-11-29T02:30:33.841639+00:00",
-      "last_investigated_at": "2026-12-01T14:13:50.267146+00:00",
+      "last_investigated_at": "2026-12-02T08:32:56.656597+00:00",
       "archive_status": "more_pages",
       "incomplete_reasons": [
         "公開一覧の続き・未取得の過去期間あり",
@@ -12343,9 +12340,9 @@
       "published": 3,
       "missing_confirmed": 0,
       "excluded": 28,
-      "unresolved": 14,
+      "unresolved": 7,
       "unresolved_reasons": {
-        "insufficient": 14
+        "insufficient": 7
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
@@ -12361,7 +12358,7 @@
       "last_eligible_article": "2026-11-16T00:30:50+00:00",
       "eligible_activity_days": 42,
       "listing_checked_at": "2026-11-29T02:30:33.841639+00:00",
-      "last_investigated_at": "2026-12-01T20:07:50.328918+00:00",
+      "last_investigated_at": "2026-12-02T08:32:56.656597+00:00",
       "archive_status": "more_pages",
       "incomplete_reasons": [
         "公開一覧の続き・未取得の過去期間あり",
@@ -13073,7 +13070,7 @@
       "last_eligible_article": "2024-03-28T16:33:00+00:00",
       "eligible_activity_days": 0,
       "listing_checked_at": null,
-      "last_investigated_at": "2026-11-29T02:33:56.966743+00:00",
+      "last_investigated_at": "2026-12-02T08:32:56.656597+00:00",
       "archive_status": "fetch_incomplete",
       "incomplete_reasons": [
         "HTTP 404"
