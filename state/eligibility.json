@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-02T20:01:08.032248+00:00",
+  "updated_at": "2026-12-02T23:23:42.135736+00:00",
   "collected_unique": 7648,
   "new_auto_published": 1,
-  "new_auto_excluded": 2,
+  "new_auto_excluded": 1,
   "rechecked_and_published": 0,
-  "retry_count": 40,
+  "retry_count": 43,
   "unresolved_count": 1001,
   "manual_exceptions": 3,
   "overdue_in_retry": 0,
@@ -17,31 +17,30 @@
     "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 3470,
-    "new -> excluded": 2,
+    "excluded -> excluded": 3472,
+    "new -> excluded": 1,
     "new -> published": 1,
-    "new -> retry": 1,
+    "new -> retry": 3,
     "pending -> pending": 3,
-    "published -> published": 8999,
-    "retry -> retry": 39,
-    "retry -> unresolved": 6,
-    "unresolved -> unresolved": 995
+    "published -> published": 9000,
+    "retry -> retry": 40,
+    "unresolved -> unresolved": 1001
   },
   "decision_reasons": {
     "excluded: feed": 10,
     "excluded: fiction": 14,
     "excluded: notice": 5,
-    "excluded: other_topic": 2967,
+    "excluded: other_topic": 2968,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 15,
     "published: editorial": 1854,
     "published: feed": 915,
     "published: tag": 231,
-    "published: title": 4172,
+    "published: title": 4173,
     "published: work": 151,
     "retry: fiction": 21,
-    "retry: insufficient": 19,
+    "retry: insufficient": 22,
     "unresolved: fiction": 10,
     "unresolved: insufficient": 990,
     "unresolved: notice": 1
@@ -586,9 +585,11 @@
     },
     "hattori823": {
       "collected": 25,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 18,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 4.0
     },
     "hayashi10": {
       "collected": 25,
@@ -840,9 +841,11 @@
     },
     "kawaya333": {
       "collected": 25,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 1,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 4.0
     },
     "kayn_0424": {
       "collected": 2,
@@ -1025,11 +1028,11 @@
     },
     "legit_hare5977": {
       "collected": 25,
-      "collected_retry": 2,
-      "retry": 2,
+      "collected_retry": 3,
+      "retry": 3,
       "unresolved": 7,
       "tier": "B",
-      "retry_rate_percent": 8.0
+      "retry_rate_percent": 12.0
     },
     "leoc": {
       "collected": 23,
