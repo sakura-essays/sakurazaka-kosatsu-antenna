@@ -1,29 +1,27 @@
 {
-  "updated_at": "2026-12-03T14:43:41.461326+00:00",
-  "collected_unique": 7644,
-  "new_auto_published": 1,
-  "new_auto_excluded": 2,
+  "updated_at": "2026-12-03T18:18:03.052793+00:00",
+  "collected_unique": 7649,
+  "new_auto_published": 0,
+  "new_auto_excluded": 0,
   "rechecked_and_published": 0,
-  "retry_count": 31,
+  "retry_count": 33,
   "unresolved_count": 1021,
   "manual_exceptions": 3,
   "overdue_in_retry": 0,
-  "fetch_failures": 1,
+  "fetch_failures": 0,
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 1,
-    "p50": 0.0,
-    "max": 0.0
+    "count": 0,
+    "p50": null,
+    "max": null
   },
   "transitions": {
-    "excluded -> excluded": 3479,
-    "new -> excluded": 2,
-    "new -> published": 1,
-    "new -> retry": 4,
+    "excluded -> excluded": 3481,
+    "new -> retry": 2,
     "pending -> pending": 3,
-    "published -> published": 9007,
-    "retry -> retry": 27,
+    "published -> published": 9008,
+    "retry -> retry": 31,
     "unresolved -> unresolved": 1021
   },
   "decision_reasons": {
@@ -40,7 +38,7 @@
     "published: title": 4176,
     "published: work": 151,
     "retry: fiction": 3,
-    "retry: insufficient": 28,
+    "retry: insufficient": 30,
     "unresolved: fiction": 31,
     "unresolved: insufficient": 989,
     "unresolved: notice": 1
@@ -675,8 +673,9 @@
       "retry_rate_percent": 0.0
     },
     "hitbit2009": {
+      "collected": 5,
       "tier": "B",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "hiyo_parumi": {
       "collected": 9,
@@ -804,9 +803,11 @@
     },
     "jsapanexco": {
       "collected": 25,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 7,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 4.0
     },
     "jupemovie": {
       "collected": 25,
@@ -1033,11 +1034,11 @@
     },
     "legit_hare5977": {
       "collected": 25,
-      "collected_retry": 6,
-      "retry": 6,
+      "collected_retry": 7,
+      "retry": 7,
       "unresolved": 7,
       "tier": "B",
-      "retry_rate_percent": 24.0
+      "retry_rate_percent": 28.0
     },
     "leoc": {
       "collected": 23,
