@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-03T02:51:48.993573+00:00",
+  "updated_at": "2026-12-03T06:45:13.935020+00:00",
   "collected_unique": 7648,
   "new_auto_published": 0,
   "new_auto_excluded": 1,
   "rechecked_and_published": 0,
-  "retry_count": 22,
+  "retry_count": 23,
   "unresolved_count": 1022,
   "manual_exceptions": 3,
   "overdue_in_retry": 0,
@@ -17,19 +17,19 @@
     "max": null
   },
   "transitions": {
-    "excluded -> excluded": 3473,
+    "excluded -> excluded": 3474,
     "new -> excluded": 1,
+    "new -> retry": 1,
     "pending -> pending": 3,
     "published -> published": 9001,
     "retry -> retry": 22,
-    "retry -> unresolved": 21,
-    "unresolved -> unresolved": 1001
+    "unresolved -> unresolved": 1022
   },
   "decision_reasons": {
     "excluded: feed": 10,
     "excluded: fiction": 14,
     "excluded: notice": 5,
-    "excluded: other_topic": 2969,
+    "excluded: other_topic": 2970,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 15,
@@ -38,7 +38,7 @@
     "published: tag": 231,
     "published: title": 4173,
     "published: work": 151,
-    "retry: insufficient": 22,
+    "retry: insufficient": 23,
     "unresolved: fiction": 31,
     "unresolved: insufficient": 990,
     "unresolved: notice": 1
@@ -314,9 +314,11 @@
     },
     "clever_beetle339": {
       "collected": 25,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 7,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 4.0
     },
     "clever_ixia399": {
       "collected": 25,
