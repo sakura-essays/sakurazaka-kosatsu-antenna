@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-04T15:27:24.984130+00:00",
-  "collected_unique": 7650,
-  "new_auto_published": 0,
-  "new_auto_excluded": 0,
+  "updated_at": "2026-12-04T17:23:08.910151+00:00",
+  "collected_unique": 7658,
+  "new_auto_published": 8,
+  "new_auto_excluded": 1,
   "rechecked_and_published": 0,
-  "retry_count": 19,
+  "retry_count": 21,
   "unresolved_count": 996,
   "manual_exceptions": 3,
   "member_without_group_count": 70,
@@ -21,35 +21,36 @@
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 0,
-    "p50": null,
-    "max": null
+    "count": 8,
+    "p50": 0.0,
+    "max": 0.0
   },
   "transitions": {
     "excluded -> excluded": 3513,
+    "new -> excluded": 1,
+    "new -> published": 8,
     "new -> retry": 2,
     "pending -> pending": 3,
     "published -> published": 9081,
-    "retry -> retry": 17,
-    "retry -> unresolved": 1,
-    "unresolved -> unresolved": 995
+    "retry -> retry": 19,
+    "unresolved -> unresolved": 996
   },
   "decision_reasons": {
     "excluded: feed": 10,
     "excluded: fiction": 15,
     "excluded: notice": 5,
-    "excluded: other_topic": 3007,
+    "excluded: other_topic": 3008,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 15,
     "published: editorial": 1854,
     "published: feed": 926,
-    "published: member": 25,
+    "published: member": 32,
     "published: tag": 232,
-    "published: title": 4215,
+    "published: title": 4216,
     "published: work": 152,
     "retry: fiction": 3,
-    "retry: insufficient": 16,
+    "retry: insufficient": 18,
     "unresolved: fiction": 31,
     "unresolved: insufficient": 964,
     "unresolved: notice": 1
@@ -534,7 +535,7 @@
       "retry_rate_percent": 0.0
     },
     "gold270001": {
-      "collected": 30,
+      "collected": 37,
       "unresolved": 2,
       "tier": "B",
       "retry_rate_percent": 0.0
@@ -1272,9 +1273,11 @@
     },
     "modern_willet231": {
       "collected": 25,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 2,
       "tier": "A",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 4.0
     },
     "moni_gaoo": {
       "collected": 5,
@@ -1484,7 +1487,7 @@
       "retry_rate_percent": 0.0
     },
     "osakaalpina": {
-      "collected": 30,
+      "collected": 31,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
@@ -1548,8 +1551,10 @@
     },
     "quomoeer": {
       "collected": 25,
+      "collected_retry": 1,
+      "retry": 1,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 4.0
     },
     "qururi_46": {
       "collected": 25,

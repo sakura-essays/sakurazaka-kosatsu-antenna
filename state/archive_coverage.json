@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T09:35:24.136729+00:00",
+  "checked_at": "2026-12-04T17:23:08.910151+00:00",
   "writers": {
     "124578": {
       "id": "124578",
@@ -1019,7 +1019,7 @@
       "confirmed_eligible": 2,
       "published": 2,
       "missing_confirmed": 0,
-      "excluded": 50,
+      "excluded": 51,
       "unresolved": 14,
       "unresolved_reasons": {
         "insufficient": 14
@@ -1032,7 +1032,7 @@
       "first_observed_article": "2026-07-22T10:31:37+00:00",
       "observed_period": [
         "2026-07-22T10:31:37+00:00",
-        "2026-12-03T10:44:15+00:00"
+        "2026-12-04T10:47:49+00:00"
       ],
       "first_eligible_article": "2026-07-22T10:31:37+00:00",
       "last_eligible_article": "2026-09-24T12:45:23+00:00",
@@ -1955,7 +1955,7 @@
       "confirmed_eligible": 4,
       "published": 4,
       "missing_confirmed": 0,
-      "excluded": 34,
+      "excluded": 35,
       "unresolved": 4,
       "unresolved_reasons": {
         "insufficient": 4
@@ -1968,7 +1968,7 @@
       "first_observed_article": "2026-10-08T10:41:27+00:00",
       "observed_period": [
         "2026-10-08T10:41:27+00:00",
-        "2026-12-03T09:46:25+00:00"
+        "2026-12-04T09:38:36+00:00"
       ],
       "first_eligible_article": "2026-10-27T09:49:06+00:00",
       "last_eligible_article": "2026-11-09T09:13:38+00:00",
@@ -3514,37 +3514,37 @@
         "mid_term",
         "at_least_25"
       ],
-      "confirmed_eligible": 31,
-      "published": 31,
+      "confirmed_eligible": 38,
+      "published": 38,
       "missing_confirmed": 0,
-      "excluded": 4242,
-      "unresolved": 383,
+      "excluded": 4911,
+      "unresolved": 451,
       "unresolved_reasons": {
-        "insufficient": 359,
-        "fiction": 24
+        "insufficient": 426,
+        "fiction": 25
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
       "denominator_confirmed": false,
       "baseline_published": 0,
       "baseline_confirmed_subset_coverage_percent": 0.0,
-      "first_observed_article": "2022-08-16",
+      "first_observed_article": "2022-05-15",
       "observed_period": [
-        "2022-08-16",
+        "2022-05-15",
         "2026-12-04T02:46:05+00:00"
       ],
-      "first_eligible_article": "2023-01-20",
+      "first_eligible_article": "2022-05-27",
       "last_eligible_article": "2026-09-16",
-      "eligible_activity_days": 1335,
-      "listing_checked_at": "2026-12-01T14:13:50.267146+00:00",
-      "last_investigated_at": "2026-12-01T14:13:50.267146+00:00",
-      "archive_status": "fetch_incomplete",
+      "eligible_activity_days": 1573,
+      "listing_checked_at": "2026-12-04T17:23:08.910151+00:00",
+      "last_investigated_at": "2026-12-04T17:23:08.910151+00:00",
+      "archive_status": "more_pages",
       "incomplete_reasons": [
-        "The read operation timed out",
+        "公開一覧の続き・未取得の過去期間あり",
         "元記事の情報不足・取得未完の候補あり"
       ],
-      "listing_pages": 155,
-      "next_page": "https://gold270001.hatenablog.com/archive?page=156"
+      "listing_pages": 180,
+      "next_page": "https://gold270001.hatenablog.com/archive?page=181"
     },
     "gordon0519": {
       "id": "gordon0519",
@@ -4668,7 +4668,7 @@
       "confirmed_eligible": 12,
       "published": 12,
       "missing_confirmed": 0,
-      "excluded": 15,
+      "excluded": 16,
       "unresolved": 11,
       "unresolved_reasons": {
         "notice": 1,
@@ -4682,7 +4682,7 @@
       "first_observed_article": "2026-04-08T08:16:15+00:00",
       "observed_period": [
         "2026-04-08T08:16:15+00:00",
-        "2026-12-02T09:24:18+00:00"
+        "2026-12-04T10:40:10+00:00"
       ],
       "first_eligible_article": "2026-08-19T10:03:24+00:00",
       "last_eligible_article": "2026-11-30T09:57:34+00:00",
@@ -6483,8 +6483,8 @@
         "long_term",
         "mid_term"
       ],
-      "confirmed_eligible": 9,
-      "published": 9,
+      "confirmed_eligible": 10,
+      "published": 10,
       "missing_confirmed": 0,
       "excluded": 0,
       "unresolved": 0,
@@ -6493,15 +6493,15 @@
       "confirmed_subset_coverage_percent": 100.0,
       "denominator_confirmed": true,
       "baseline_published": 9,
-      "baseline_confirmed_subset_coverage_percent": 100.0,
+      "baseline_confirmed_subset_coverage_percent": 90.0,
       "first_observed_article": "2025-11-19T18:47:09+00:00",
       "observed_period": [
         "2025-11-19T18:47:09+00:00",
-        "2026-11-27T09:28:22+00:00"
+        "2026-12-04T13:00:44+00:00"
       ],
       "first_eligible_article": "2025-11-19T18:47:09+00:00",
-      "last_eligible_article": "2026-11-27T09:28:22+00:00",
-      "eligible_activity_days": 372,
+      "last_eligible_article": "2026-12-04T13:00:44+00:00",
+      "eligible_activity_days": 379,
       "listing_checked_at": "2026-11-29T02:30:33.841639+00:00",
       "last_investigated_at": "2026-11-29T02:30:33.841639+00:00",
       "archive_status": "complete",
@@ -6984,10 +6984,10 @@
       "qualification": [
         "at_least_25"
       ],
-      "confirmed_eligible": 64,
-      "published": 64,
+      "confirmed_eligible": 65,
+      "published": 65,
       "missing_confirmed": 0,
-      "excluded": 17,
+      "excluded": 18,
       "unresolved": 8,
       "unresolved_reasons": {
         "insufficient": 5,
@@ -6997,14 +6997,14 @@
       "confirmed_subset_coverage_percent": null,
       "denominator_confirmed": false,
       "baseline_published": 55,
-      "baseline_confirmed_subset_coverage_percent": 85.94,
+      "baseline_confirmed_subset_coverage_percent": 84.62,
       "first_observed_article": "2026-10-25T16:40:17+00:00",
       "observed_period": [
         "2026-10-25T16:40:17+00:00",
-        "2026-12-04T03:44:00+00:00"
+        "2026-12-04T12:44:35+00:00"
       ],
       "first_eligible_article": "2026-10-25T16:40:17+00:00",
-      "last_eligible_article": "2026-12-04T03:44:00+00:00",
+      "last_eligible_article": "2026-12-04T09:48:01+00:00",
       "eligible_activity_days": 39,
       "listing_checked_at": "2026-11-29T02:30:33.841639+00:00",
       "last_investigated_at": "2026-12-01T14:13:50.267146+00:00",
@@ -7605,8 +7605,8 @@
         "mid_term",
         "at_least_25"
       ],
-      "confirmed_eligible": 32,
-      "published": 32,
+      "confirmed_eligible": 33,
+      "published": 33,
       "missing_confirmed": 0,
       "excluded": 5,
       "unresolved": 0,
@@ -7615,15 +7615,15 @@
       "confirmed_subset_coverage_percent": null,
       "denominator_confirmed": false,
       "baseline_published": 31,
-      "baseline_confirmed_subset_coverage_percent": 96.88,
+      "baseline_confirmed_subset_coverage_percent": 93.94,
       "first_observed_article": "2026-01-18T15:01:41+00:00",
       "observed_period": [
         "2026-01-18T15:01:41+00:00",
-        "2026-12-01T13:30:03+00:00"
+        "2026-12-04T13:00:09+00:00"
       ],
       "first_eligible_article": "2026-05-10T23:19:56+00:00",
-      "last_eligible_article": "2026-12-01T13:30:03+00:00",
-      "eligible_activity_days": 204,
+      "last_eligible_article": "2026-12-04T13:00:09+00:00",
+      "eligible_activity_days": 207,
       "listing_checked_at": "2026-11-29T02:30:33.841639+00:00",
       "last_investigated_at": "2026-12-02T14:19:20.997054+00:00",
       "archive_status": "more_pages",
@@ -8279,7 +8279,7 @@
       "confirmed_eligible": 1,
       "published": 1,
       "missing_confirmed": 0,
-      "excluded": 20,
+      "excluded": 21,
       "unresolved": 22,
       "unresolved_reasons": {
         "notice": 1,
@@ -8293,7 +8293,7 @@
       "first_observed_article": "2023-01-21T02:46:00+00:00",
       "observed_period": [
         "2023-01-21T02:46:00+00:00",
-        "2026-11-30T11:07:26+00:00"
+        "2026-12-04T11:23:10+00:00"
       ],
       "first_eligible_article": "2023-01-21T02:46:00+00:00",
       "last_eligible_article": "2023-01-21T02:46:00+00:00",
@@ -8673,9 +8673,9 @@
       "published": 26,
       "missing_confirmed": 0,
       "excluded": 3,
-      "unresolved": 1,
+      "unresolved": 2,
       "unresolved_reasons": {
-        "insufficient": 1
+        "insufficient": 2
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
@@ -8685,7 +8685,7 @@
       "first_observed_article": "2025-11-04",
       "observed_period": [
         "2025-11-04",
-        "2026-11-27T02:26:57+00:00"
+        "2026-12-04T17:11:22+00:00"
       ],
       "first_eligible_article": "2025-11-04",
       "last_eligible_article": "2026-11-27T02:26:57+00:00",
@@ -10182,13 +10182,13 @@
         "mid_term",
         "at_least_25"
       ],
-      "confirmed_eligible": 51,
-      "published": 51,
+      "confirmed_eligible": 52,
+      "published": 52,
       "missing_confirmed": 0,
-      "excluded": 4844,
-      "unresolved": 175,
+      "excluded": 4900,
+      "unresolved": 178,
       "unresolved_reasons": {
-        "insufficient": 171,
+        "insufficient": 174,
         "fiction": 4
       },
       "coverage_percent": null,
@@ -10196,23 +10196,23 @@
       "denominator_confirmed": false,
       "baseline_published": 0,
       "baseline_confirmed_subset_coverage_percent": 0.0,
-      "first_observed_article": "2022-02-20",
+      "first_observed_article": "2022-02-11",
       "observed_period": [
-        "2022-02-20",
+        "2022-02-11",
         "2026-09-21"
       ],
-      "first_eligible_article": "2022-02-24",
+      "first_eligible_article": "2022-02-13",
       "last_eligible_article": "2026-07-13T10:18:14+00:00",
-      "eligible_activity_days": 1600,
-      "listing_checked_at": "2026-12-01T08:32:33.714259+00:00",
-      "last_investigated_at": "2026-12-01T14:13:50.267146+00:00",
+      "eligible_activity_days": 1611,
+      "listing_checked_at": "2026-12-04T17:23:08.910151+00:00",
+      "last_investigated_at": "2026-12-04T17:23:08.910151+00:00",
       "archive_status": "fetch_incomplete",
       "incomplete_reasons": [
         "The read operation timed out",
         "元記事の情報不足・取得未完の候補あり"
       ],
-      "listing_pages": 169,
-      "next_page": "https://osakaalpina.hatenablog.com/archive?page=170"
+      "listing_pages": 171,
+      "next_page": "https://osakaalpina.hatenablog.com/archive?page=172"
     },
     "oseti_46": {
       "id": "oseti_46",
@@ -10607,9 +10607,9 @@
       "published": 3,
       "missing_confirmed": 0,
       "excluded": 38,
-      "unresolved": 7,
+      "unresolved": 8,
       "unresolved_reasons": {
-        "insufficient": 7
+        "insufficient": 8
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
@@ -10619,7 +10619,7 @@
       "first_observed_article": "2021-10-12T16:54:25+00:00",
       "observed_period": [
         "2021-10-12T16:54:25+00:00",
-        "2026-12-02T10:19:48+00:00"
+        "2026-12-04T15:38:18+00:00"
       ],
       "first_eligible_article": "2021-10-12T16:54:25+00:00",
       "last_eligible_article": "2022-06-14T11:00:46+00:00",
@@ -12051,9 +12051,9 @@
       "published": 4,
       "missing_confirmed": 0,
       "excluded": 30,
-      "unresolved": 27,
+      "unresolved": 29,
       "unresolved_reasons": {
-        "insufficient": 27
+        "insufficient": 29
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
@@ -12063,7 +12063,7 @@
       "first_observed_article": "2025-06-17T16:52:49+00:00",
       "observed_period": [
         "2025-06-17T16:52:49+00:00",
-        "2026-12-03T12:08:51+00:00"
+        "2026-12-04T13:53:45+00:00"
       ],
       "first_eligible_article": "2025-06-17T16:52:49+00:00",
       "last_eligible_article": "2026-10-18T12:49:34+00:00",
@@ -14896,7 +14896,7 @@
       "confirmed_eligible": 22,
       "published": 22,
       "missing_confirmed": 0,
-      "excluded": 6,
+      "excluded": 7,
       "unresolved": 6,
       "unresolved_reasons": {
         "insufficient": 6
@@ -14909,7 +14909,7 @@
       "first_observed_article": "2026-06-23T15:17:06+00:00",
       "observed_period": [
         "2026-06-23T15:17:06+00:00",
-        "2026-12-04T08:57:19+00:00"
+        "2026-12-04T17:01:51+00:00"
       ],
       "first_eligible_article": "2026-06-23T15:17:06+00:00",
       "last_eligible_article": "2026-12-04T08:57:19+00:00",
