@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-04T13:43:14.182315+00:00",
-  "collected_unique": 7645,
-  "new_auto_published": 2,
-  "new_auto_excluded": 1,
+  "updated_at": "2026-12-04T15:27:24.984130+00:00",
+  "collected_unique": 7650,
+  "new_auto_published": 0,
+  "new_auto_excluded": 0,
   "rechecked_and_published": 0,
-  "retry_count": 18,
-  "unresolved_count": 995,
+  "retry_count": 19,
+  "unresolved_count": 996,
   "manual_exceptions": 3,
   "member_without_group_count": 70,
   "member_without_group_by_decision": {
@@ -17,21 +17,21 @@
     "unresolved: insufficient": 37
   },
   "overdue_in_retry": 0,
-  "fetch_failures": 1,
+  "fetch_failures": 0,
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 2,
-    "p50": 0.0,
-    "max": 0.0
+    "count": 0,
+    "p50": null,
+    "max": null
   },
   "transitions": {
-    "excluded -> excluded": 3512,
-    "new -> excluded": 1,
-    "new -> published": 2,
+    "excluded -> excluded": 3513,
+    "new -> retry": 2,
     "pending -> pending": 3,
-    "published -> published": 9079,
-    "retry -> retry": 18,
+    "published -> published": 9081,
+    "retry -> retry": 17,
+    "retry -> unresolved": 1,
     "unresolved -> unresolved": 995
   },
   "decision_reasons": {
@@ -49,9 +49,9 @@
     "published: title": 4215,
     "published: work": 152,
     "retry: fiction": 3,
-    "retry: insufficient": 15,
+    "retry: insufficient": 16,
     "unresolved: fiction": 31,
-    "unresolved: insufficient": 963,
+    "unresolved: insufficient": 964,
     "unresolved: notice": 1
   },
   "authors": {
@@ -131,11 +131,9 @@
     },
     "_pironpan": {
       "collected": 25,
-      "collected_retry": 1,
-      "retry": 1,
-      "unresolved": 7,
+      "unresolved": 8,
       "tier": "B",
-      "retry_rate_percent": 4.0
+      "retry_rate_percent": 0.0
     },
     "_yatu_hasyi": {
       "collected": 7,
@@ -682,8 +680,9 @@
       "retry_rate_percent": 0.0
     },
     "hitbit2009": {
+      "collected": 5,
       "tier": "B",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "hiyo_parumi": {
       "collected": 9,
@@ -965,7 +964,7 @@
     },
     "korokke_da_yo": {
       "collected": 10,
-      "tier": "C",
+      "tier": "B",
       "retry_rate_percent": 0.0
     },
     "korori_omusubi": {
@@ -1740,11 +1739,11 @@
     },
     "shiho_yofukashi": {
       "collected": 25,
-      "collected_retry": 3,
-      "retry": 3,
+      "collected_retry": 5,
+      "retry": 5,
       "unresolved": 18,
       "tier": "B",
-      "retry_rate_percent": 12.0
+      "retry_rate_percent": 20.0
     },
     "shinigamidriver": {
       "collected": 8,
