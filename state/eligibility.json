@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-04T19:30:03.609151+00:00",
+  "updated_at": "2026-12-04T21:10:46.911652+00:00",
   "collected_unique": 7650,
   "new_auto_published": 0,
   "new_auto_excluded": 0,
   "rechecked_and_published": 0,
-  "retry_count": 22,
-  "unresolved_count": 996,
+  "retry_count": 21,
+  "unresolved_count": 997,
   "manual_exceptions": 3,
   "member_without_group_count": 70,
   "member_without_group_by_decision": {
@@ -27,10 +27,10 @@
   },
   "transitions": {
     "excluded -> excluded": 3514,
-    "new -> retry": 1,
     "pending -> pending": 3,
     "published -> published": 9089,
     "retry -> retry": 21,
+    "retry -> unresolved": 1,
     "unresolved -> unresolved": 996
   },
   "decision_reasons": {
@@ -48,9 +48,9 @@
     "published: title": 4216,
     "published: work": 152,
     "retry: fiction": 3,
-    "retry: insufficient": 19,
+    "retry: insufficient": 18,
     "unresolved: fiction": 31,
-    "unresolved: insufficient": 964,
+    "unresolved: insufficient": 965,
     "unresolved: notice": 1
   },
   "authors": {
@@ -716,11 +716,9 @@
     },
     "hot_wolf3427": {
       "collected": 25,
-      "collected_retry": 1,
-      "retry": 1,
-      "unresolved": 1,
+      "unresolved": 2,
       "tier": "B",
-      "retry_rate_percent": 4.0
+      "retry_rate_percent": 0.0
     },
     "hsj231od": {
       "collected": 25,
