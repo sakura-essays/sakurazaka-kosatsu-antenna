@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-04T17:23:08.910151+00:00",
-  "collected_unique": 7658,
-  "new_auto_published": 8,
-  "new_auto_excluded": 1,
+  "updated_at": "2026-12-04T19:30:03.609151+00:00",
+  "collected_unique": 7650,
+  "new_auto_published": 0,
+  "new_auto_excluded": 0,
   "rechecked_and_published": 0,
-  "retry_count": 21,
+  "retry_count": 22,
   "unresolved_count": 996,
   "manual_exceptions": 3,
   "member_without_group_count": 70,
@@ -21,18 +21,16 @@
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 8,
-    "p50": 0.0,
-    "max": 0.0
+    "count": 0,
+    "p50": null,
+    "max": null
   },
   "transitions": {
-    "excluded -> excluded": 3513,
-    "new -> excluded": 1,
-    "new -> published": 8,
-    "new -> retry": 2,
+    "excluded -> excluded": 3514,
+    "new -> retry": 1,
     "pending -> pending": 3,
-    "published -> published": 9081,
-    "retry -> retry": 19,
+    "published -> published": 9089,
+    "retry -> retry": 21,
     "unresolved -> unresolved": 996
   },
   "decision_reasons": {
@@ -50,7 +48,7 @@
     "published: title": 4216,
     "published: work": 152,
     "retry: fiction": 3,
-    "retry: insufficient": 18,
+    "retry: insufficient": 19,
     "unresolved: fiction": 31,
     "unresolved: insufficient": 964,
     "unresolved: notice": 1
@@ -535,7 +533,7 @@
       "retry_rate_percent": 0.0
     },
     "gold270001": {
-      "collected": 37,
+      "collected": 30,
       "unresolved": 2,
       "tier": "B",
       "retry_rate_percent": 0.0
@@ -1276,7 +1274,7 @@
       "collected_retry": 1,
       "retry": 1,
       "unresolved": 2,
-      "tier": "A",
+      "tier": "B",
       "retry_rate_percent": 4.0
     },
     "moni_gaoo": {
@@ -1487,7 +1485,7 @@
       "retry_rate_percent": 0.0
     },
     "osakaalpina": {
-      "collected": 31,
+      "collected": 30,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
@@ -2135,11 +2133,11 @@
     },
     "witty_yarrow2667": {
       "collected": 25,
-      "collected_retry": 1,
-      "retry": 1,
+      "collected_retry": 2,
+      "retry": 2,
       "unresolved": 3,
       "tier": "B",
-      "retry_rate_percent": 4.0
+      "retry_rate_percent": 8.0
     },
     "witty_zuuki": {
       "collected": 23,
