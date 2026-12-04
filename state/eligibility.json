@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-04T11:19:25.897498+00:00",
-  "collected_unique": 7649,
-  "new_auto_published": 1,
-  "new_auto_excluded": 4,
+  "updated_at": "2026-12-04T13:43:14.182315+00:00",
+  "collected_unique": 7645,
+  "new_auto_published": 2,
+  "new_auto_excluded": 1,
   "rechecked_and_published": 0,
   "retry_count": 18,
   "unresolved_count": 995,
@@ -17,36 +17,36 @@
     "unresolved: insufficient": 37
   },
   "overdue_in_retry": 0,
-  "fetch_failures": 0,
+  "fetch_failures": 1,
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 1,
+    "count": 2,
     "p50": 0.0,
     "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 3508,
-    "new -> excluded": 4,
-    "new -> published": 1,
+    "excluded -> excluded": 3512,
+    "new -> excluded": 1,
+    "new -> published": 2,
     "pending -> pending": 3,
-    "published -> published": 9078,
+    "published -> published": 9079,
     "retry -> retry": 18,
     "unresolved -> unresolved": 995
   },
   "decision_reasons": {
     "excluded: feed": 10,
-    "excluded: fiction": 14,
+    "excluded: fiction": 15,
     "excluded: notice": 5,
     "excluded: other_topic": 3007,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 15,
     "published: editorial": 1854,
-    "published: feed": 925,
+    "published: feed": 926,
     "published: member": 25,
     "published: tag": 232,
-    "published: title": 4214,
+    "published: title": 4215,
     "published: work": 152,
     "retry: fiction": 3,
     "retry: insufficient": 15,
@@ -682,9 +682,8 @@
       "retry_rate_percent": 0.0
     },
     "hitbit2009": {
-      "collected": 5,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": null
     },
     "hiyo_parumi": {
       "collected": 9,
@@ -965,7 +964,7 @@
       "retry_rate_percent": 0.0
     },
     "korokke_da_yo": {
-      "collected": 9,
+      "collected": 10,
       "tier": "C",
       "retry_rate_percent": 0.0
     },
