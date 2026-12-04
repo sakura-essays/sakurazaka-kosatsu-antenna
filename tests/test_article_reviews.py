@@ -77,6 +77,85 @@ class Gate(unittest.TestCase):
   self.assertEqual(engine.decide('夏の映像を見た','',('乃木坂46',), 'unknown',{},None)[0],'retry')
   self.assertEqual(engine.decide('ステージの振付を見た','',('乃木坂46',), 'unknown',{},None)[0],'published')
 
+
+class MemberEligibility(unittest.TestCase):
+ def setUp(self):
+  self.now=collect.dt.datetime(2026,12,4,3,tzinfo=collect.UTC)
+  self.author={'id':'mixed'}
+  self.url='https://note.com/mixed/n/test'
+
+ def record(self,title,body='',*,tags=(),prior=None,editorial=None,history=(),rules=RULES):
+  engine=eligibility.Eligibility(rules,history,{})
+  item={'title':title,'text':body,'tags':tags,'published_at':'2026-12-03T22:05:46+00:00'}
+  return collect.feed_record(self.url,item,self.author,prior or {},editorial or {},
+                             collect.classify(title,body,rules),engine,self.now)
+
+ def test_real_fujiyoshi_regression_with_rss_and_title_only(self):
+  title='藤吉夏鈴の「作品」を美しい物語にしたのは誰なのか'
+  self.author={'id':'lively_fennel526'}
+  self.url='https://note.com/lively_fennel526/n/n819b547b3d3d'
+  prior={'title':title,'status':'retry','groups':[],'decision_code':'insufficient',
+         'members':['藤吉夏鈴'],'published_at':'2026-12-03T22:05:46+00:00'}
+  excerpt='日本レコード大賞の企画賞を受賞した櫻坂46。藤吉夏鈴は取材の中で、国立競技場を埋められたことが自信につながったと語り、こう続けた。'
+  for body in ('',excerpt):
+   with self.subTest(body=bool(body)):
+    row=self.record(title,body,prior=prior)
+    self.assertEqual((row['status'],row['decision_code'],row['groups']),('published','member',['櫻坂46']))
+    self.assertIn('メンバー考察・人物論',row['categories'])
+
+ def test_activity_names_and_multiple_memberships(self):
+  for title,groups,members in (
+   ('平手友梨奈の演技と卒業後のキャリア',['櫻坂46'],['平手友梨奈']),
+   ('youstiの歌唱に感じたこと',['櫻坂46'],['小林由依']),
+   ('長濱ねるのインタビューを読む',['櫻坂46','日向坂46'],['長濱ねる']),
+   ('けやき坂46時代の長濱ねるの表現',['日向坂46'],['長濱ねる']),
+   ('松井玲奈のキャリアと兼任を振り返る',['乃木坂46'],['松井玲奈']),
+   ('井上和と藤吉夏鈴の歌唱を比べる',['乃木坂46','櫻坂46'],['井上和','藤吉夏鈴']),
+  ):
+   with self.subTest(title=title):
+    row=self.record(title)
+    self.assertEqual((row['status'],row['groups']),('published',groups))
+    self.assertCountEqual(row['members'],members)
+
+ def test_article_subject_wins_over_author_history(self):
+  for titles,tier in ((['ハロプロの感想']*15+['AKB48の感想']*15,'B'),(['乃木坂46の感想']*30,'A')):
+   history=[{'url':str(i),'author_id':'mixed','title':title,'status':'published'} for i,title in enumerate(titles)]
+   self.assertEqual(eligibility.Eligibility(RULES,history,{}).profiles['mixed'][0],tier)
+   row=self.record('藤吉夏鈴の歌唱をAKB48のステージと比べる','良かった。',history=history)
+   self.assertEqual((row['status'],row['groups']),('published',['櫻坂46']))
+
+ def test_brief_reaction_and_nonfiction_body_subject(self):
+  self.assertEqual(self.record('藤吉夏鈴','よかった！')['status'],'published')
+  self.assertEqual(self.record('残ったもの','平手友梨奈の演技では沈黙が印象に残った。')['groups'],['櫻坂46'])
+
+ def test_protects_unrelated_homonymous_fiction_and_notice_records(self):
+  cases=(
+   ('【妄ツイ】藤吉夏鈴の物語','藤吉夏鈴の演技も想像しました。'),
+   ('藤吉夏鈴と同棲する話','ある夜のこと。'),
+   ('鉄道写真の撮り方','最後に藤吉夏鈴の名前を挙げただけです。'),
+   ('井上和彦の演技を考える',''),
+   ('藤吉夏鈴の人物論','同姓同名の大学教授への取材です。'),
+   ('同僚の藤吉夏鈴について','会社での仕事の感想です。'),
+   ('藤吉夏鈴の写真集発売のお知らせ','どうぞお楽しみに。'),
+   ('【PR】藤吉夏鈴の衣装を分析','クーポンコードで購入できます。'),
+   ('アンビバレントな真犯人【真犯人フラグ 最終回考察】',''),
+  )
+  for title,body in cases:
+   with self.subTest(title=title):
+    self.assertNotEqual(self.record(title,body)['status'],'published')
+
+ def test_known_homonyms_and_nicknames_need_corroboration(self):
+  rules=RULES|{'ambiguous_members':['藤吉夏鈴']}
+  self.assertNotEqual(self.record('藤吉夏鈴の演技',rules=rules)['status'],'published')
+  self.assertEqual(self.record('藤吉夏鈴の演技',tags=('櫻坂46',),rules=rules)['groups'],['櫻坂46'])
+  self.assertNotEqual(self.record('夏鈴ちゃんの歌唱について')['status'],'published')
+
+ def test_explicit_admin_stop_wins(self):
+  for editorial in ({'status':'excluded'},{'status':'pending','manual_hold':True}):
+   row=self.record('藤吉夏鈴の演技について',editorial=editorial)
+   self.assertEqual(row['status'],editorial['status'])
+
+
 class Reviews(unittest.TestCase):
  def setUp(self):
   self.tmp=tempfile.TemporaryDirectory();self.root=pathlib.Path(self.tmp.name)

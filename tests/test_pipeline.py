@@ -411,6 +411,32 @@ class Integration(unittest.TestCase):
   collect.run(self.cache);self.assertEqual(self.rows()[0]['status'],'published')
  def test_absent_from_feed_retained(self):
   collect.run(self.cache);(self.cache/'test.xml').write_bytes(RSS.replace(b'/abc?',b'/def?'));collect.run(self.cache);self.assertEqual(len(self.rows()),2)
+ def test_history_restores_expired_and_excluded_articles_from_absent_feeds(self):
+  rows=[]
+  for i,(title,status,code) in enumerate((
+   ('藤吉夏鈴の表現を誰が変えたのか','unresolved','insufficient'),
+   ('平手友梨奈の演技とキャリア','excluded','other_topic'),
+   ('大園玲の表現について','excluded','other_topic'),
+   ('井上和彦の演技','excluded','other_topic'),
+   ('藤吉夏鈴の歌唱','unresolved','fiction'),
+  )):
+   rows.append({'id':str(i),'url':f'https://note.com/test/n/old{i}','author_id':'test',
+                'title':title,'status':status,'decision_code':code,'published_at':'2026-01-01',
+                'last_seen_at':'2026-01-02','groups':[],'categories':[],
+                'members':['藤吉夏鈴'] if i in (0,4) else []})
+  collect.write(self.root/'state/articles.json',rows)
+  collect.write(self.root/'config/overrides.json',{'articles':{rows[2]['url']:{'status':'excluded'}}})
+  collect.run(self.cache)
+  result={row['id']:row for row in self.rows()}
+  self.assertEqual([result[str(i)]['status'] for i in range(5)],
+                   ['published','published','excluded','excluded','unresolved'])
+  self.assertEqual(result['0']['last_seen_at'],'2026-01-02')
+  self.assertEqual(result['1']['groups'],['櫻坂46'])
+  report=collect.read(self.root/'state/eligibility.json',{})
+  self.assertEqual(report['history_recheck']['restored_count'],2)
+  self.assertEqual(report['member_without_group_by_decision'],{'unresolved: fiction':1})
+  collect.run(self.cache)
+  self.assertEqual(collect.read(self.root/'state/eligibility.json',{})['history_recheck'],report['history_recheck'])
  def test_legacy_other_group_reclassification(self):
   old={'id':'legacy','url':'https://note.com/test/n/old','author_id':'test',
        'title':'乃木坂46の楽曲考察','published_at':'2026-01-01T00:00:00+00:00',

@@ -62,7 +62,7 @@ jobs:
           archive=false
           if [ "$EVENT_NAME" = push ] && git cat-file -e "$PREVIOUS_SHA^{commit}" 2>/dev/null; then
             changed=$(git diff --name-only "$PREVIOUS_SHA" "$CURRENT_SHA")
-            if ! grep -v '^config/archive_sources\.json$' <<< "$changed" | grep -Eq '^(config/|scripts/(collect|admin|eligibility|review|review_articles)\.py$)'; then
+            if ! grep -v '^config/archive_sources\.json$' <<< "$changed" | grep -Eq '^(config/|scripts/(collect|admin|eligibility|recheck_history|review|review_articles)\.py$)'; then
               collect=false
               if grep -Eq '^(config/archive_sources\.json|scripts/(backfill|archive_pages)\.py)$' <<< "$changed"; then
                 archive=true
@@ -102,8 +102,14 @@ jobs:
               summary.write("### Article eligibility\n\n")
               for key in ("collected_unique", "new_auto_published", "new_auto_excluded",
                           "rechecked_and_published", "retry_count", "unresolved_count",
-                          "manual_exceptions", "overdue_in_retry"):
+                          "manual_exceptions", "member_without_group_count", "overdue_in_retry"):
                   summary.write(f"- {key}: {eligibility[key]}\n")
+              for decision, count in eligibility["member_without_group_by_decision"].items():
+                  summary.write(f"  - {decision}: {count}\n")
+              if history := eligibility.get("history_recheck"):
+                  summary.write("\n### Historical eligibility recheck\n\n")
+                  for key in ("reviewed", "archive_only_reviewed", "candidates", "restored_count"):
+                      summary.write(f"- {key}: {history[key]}\n")
               if failed:
                   summary.write("\n### Feed failures\n\n")
               for feed in failed:

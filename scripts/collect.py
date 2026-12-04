@@ -63,6 +63,16 @@ def plain(s):
 
 def norm(s):return re.sub(r'\s+','',unicodedata.normalize('NFKC',s)).casefold().replace('山崎天','山﨑天')
 
+def member_terms(rules):
+    """Index official names and activity names with their canonical people and groups."""
+    names = {name: [] for name in rules.get('members', [])}
+    for group in GROUP_ORDER:
+        for name in rules.get('group_rules', {}).get(group, {}).get('members', []):
+            names.setdefault(name, []).append(group)
+    aliases = rules.get('member_name_variants', {})
+    return {norm(term): (name, groups) for name, groups in names.items()
+            for term in (name, *aliases.get(name, []))}
+
 def canonical(url):
     p=urllib.parse.urlsplit(url.strip())
     if p.scheme not in ('https','http') or not p.hostname or p.username or p.password: raise ValueError('unsafe article URL')
@@ -275,14 +285,15 @@ def detect_groups(title,text,rules):
     """Assign group(s) from the article title first; body text is only a fallback."""
     t,b=norm(title),norm(text)
     config=rules.get('group_rules',{})
+    named_groups=({g for term,(_,groups) in member_terms(rules).items()
+                   if song_match(term,t) for g in groups} if t else set())
     title_matches=[]
     body_matches=[]
     for group in GROUP_ORDER:
         spec=config.get(group,{})
         keys=[norm(k) for k in spec.get('keywords',[])]
-        members=[norm(m) for m in spec.get('members',[])]
         songs=spec.get('songs',[])
-        if (any(k in t for k in keys) or any(m in t for m in members)
+        if (any(k in t for k in keys) or group in named_groups
                 or any(song_match(s,t) for s in songs)):
             title_matches.append(group)
         if any(k in b for k in keys):
@@ -316,17 +327,17 @@ def creator_focus(title,text=''):
 
 def classify(title,text,rules):
     t,b=norm(title),norm(text);whole=t+' '+b
-    members=[m for m in rules['members'] if norm(m) in whole]
+    names=member_terms(rules)
+    members=list(dict.fromkeys(name for term,(name,_) in names.items()
+                              if song_match(term,whole)))
     songs=[s for s in rules['songs'] if song_match(s,whole)]
     for spec in rules.get('group_rules',{}).values():
-        for m in spec.get('members',[]):
-            if norm(m) in whole and m not in members:members.append(m)
         for s in spec.get('songs',[]):
             if song_match(s,whole) and s not in songs:songs.append(s)
     groups=detect_groups(title,text,rules)
     title_groups=detect_groups(title,'',rules)
     body_groups=detect_groups('',text,rules)
-    member_title=any(norm(m) in t for m in members)
+    member_title=any(song_match(term,t) for term in names)
     song_title=any(song_match(s,t) for s in songs)
     analysis=any(norm(k) in whole for k in ['考察','感想','批評','レビュー','ライブ','歌詞','MV','ダンス','パフォーマンス'])
     if any(k in t for k in ['自己紹介','このnoteについて','お知らせ','販売開始','商品紹介','アフィリエイト']):
@@ -400,6 +411,7 @@ def eligibility_report(prior, current, collected, statuses, eligibility, now):
     decisions = Counter()
     transitions = Counter()
     authors = defaultdict(Counter)
+    ungrouped_members = Counter()
     latencies = []
     new_auto_published = new_auto_excluded = 0
     for row in current:
@@ -418,6 +430,8 @@ def eligibility_report(prior, current, collected, statuses, eligibility, now):
             count[status] += 1
         if row.get('decision_code'):
             decisions[f"{status}: {row['decision_code']}"] += 1
+        if status != 'published' and row.get('members') and not row.get('groups'):
+            ungrouped_members[f"{status}: {row.get('decision_code') or 'manual'}"] += 1
         if status == 'published' and old != 'published':
             seen = instant(row.get('first_seen_at'))
             if seen:
@@ -429,10 +443,12 @@ def eligibility_report(prior, current, collected, statuses, eligibility, now):
         'new_auto_published': new_auto_published,
         'new_auto_excluded': new_auto_excluded,
         'rechecked_and_published': sum(transitions[f'{old} -> published']
-                                       for old in ('pending', 'retry', 'unresolved')),
+                                       for old in ('pending', 'retry', 'unresolved', 'excluded')),
         'retry_count': sum(size['retry'] for size in authors.values()),
         'unresolved_count': sum(size['unresolved'] for size in authors.values()),
         'manual_exceptions': sum(size['pending'] for size in authors.values()),
+        'member_without_group_count': sum(ungrouped_members.values()),
+        'member_without_group_by_decision': dict(sorted(ungrouped_members.items())),
         'overdue_in_retry': sum(1 for row in current if row['status']=='retry'
                                 and instant(row['retry_until']) <= now),
         'fetch_failures': sum(feed['status']=='error' for feed in statuses),
@@ -463,6 +479,7 @@ def archive_due(root, now):
 
 def run(cache_dir=None, source_ids=None):
     from eligibility import Eligibility, apply, retained_hold
+    from recheck_history import REVISION as HISTORY_REVISION, recheck
 
     now=dt.datetime.now(UTC);stamp=now.isoformat();rules=read(ROOT/'config/rules.json',{})
     sources=read(ROOT/'config/sources.json',[]);overrides=read(ROOT/'config/overrides.json',{})
@@ -602,6 +619,11 @@ def run(cache_dir=None, source_ids=None):
             apply(records[u],eligibility,manual_override,{},now)
         manually_added+=1
     if manually_added:print('Manually backfilled:',manually_added,flush=True)
+    history = read(ROOT/'state/eligibility.json', {}).get('history_recheck', {})
+    if history.get('revision') != HISTORY_REVISION and not source_ids:
+        history, _ = recheck(ROOT, prior, records, sources, rules, overrides, collected, now)
+        print('History recheck:', json.dumps({k: history[k] for k in ('reviewed', 'candidates', 'restored_count')},
+                                             ensure_ascii=False), flush=True)
     # Re-evaluate stored pending items even when they have dropped out of RSS.
     for u,a in records.items():
         o=editorials.get(u,{})
@@ -648,10 +670,11 @@ def run(cache_dir=None, source_ids=None):
     if source_ids:report.update(scope='selected',refreshed_source_ids=sorted(selected))
     write(ROOT/'state/status.json',report)
     diagnostics=eligibility_report(prior,articles,collected,attempted_statuses,eligibility,now)
+    if history:diagnostics['history_recheck'] = history
     write(ROOT/'state/eligibility.json',diagnostics)
     print('Eligibility:',json.dumps({k:diagnostics[k] for k in (
         'collected_unique','new_auto_published','new_auto_excluded','rechecked_and_published',
-        'retry_count','unresolved_count','manual_exceptions','overdue_in_retry',
+        'retry_count','unresolved_count','manual_exceptions','member_without_group_count','overdue_in_retry',
         'fetch_failures','missing_feeds','paused_feeds'
     )},ensure_ascii=False),flush=True)
     return 0 if attempted_statuses and all(
