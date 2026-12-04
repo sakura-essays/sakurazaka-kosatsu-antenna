@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-04T02:26:00.043526+00:00",
-  "collected_unique": 7644,
+  "updated_at": "2026-12-04T02:42:58.537161+00:00",
+  "collected_unique": 7649,
   "new_auto_published": 0,
   "new_auto_excluded": 1,
-  "rechecked_and_published": 24,
+  "rechecked_and_published": 0,
   "retry_count": 18,
   "unresolved_count": 994,
   "manual_exceptions": 3,
@@ -17,35 +17,27 @@
     "unresolved: insufficient": 36
   },
   "overdue_in_retry": 0,
-  "fetch_failures": 1,
+  "fetch_failures": 0,
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 64,
-    "p50": 0.0,
-    "max": 39965.8
+    "count": 0,
+    "p50": null,
+    "max": null
   },
   "transitions": {
-    "excluded -> excluded": 3478,
-    "excluded -> published": 5,
-    "excluded -> unresolved": 1,
+    "excluded -> excluded": 3504,
     "new -> excluded": 1,
-    "new -> published": 40,
     "pending -> pending": 3,
-    "published -> published": 9011,
-    "retry -> excluded": 4,
-    "retry -> published": 3,
+    "published -> published": 9075,
     "retry -> retry": 18,
-    "retry -> unresolved": 3,
-    "unresolved -> excluded": 21,
-    "unresolved -> published": 16,
-    "unresolved -> unresolved": 990
+    "unresolved -> unresolved": 994
   },
   "decision_reasons": {
     "excluded: feed": 10,
     "excluded: fiction": 14,
     "excluded: notice": 5,
-    "excluded: other_topic": 2999,
+    "excluded: other_topic": 3000,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 15,
@@ -689,8 +681,9 @@
       "retry_rate_percent": 0.0
     },
     "hitbit2009": {
+      "collected": 5,
       "tier": "B",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "hiyo_parumi": {
       "collected": 9,
@@ -1767,7 +1760,7 @@
     "shirokuma1112": {
       "collected": 25,
       "unresolved": 1,
-      "tier": "B",
+      "tier": "A",
       "retry_rate_percent": 0.0
     },
     "shou_4846": {
