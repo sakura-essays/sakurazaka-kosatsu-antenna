@@ -1,47 +1,64 @@
 {
-  "updated_at": "2026-12-04T00:03:07.010959+00:00",
+  "updated_at": "2026-12-04T02:26:00.043526+00:00",
   "collected_unique": 7644,
-  "new_auto_published": 1,
+  "new_auto_published": 0,
   "new_auto_excluded": 1,
-  "rechecked_and_published": 0,
-  "retry_count": 28,
-  "unresolved_count": 1027,
+  "rechecked_and_published": 24,
+  "retry_count": 18,
+  "unresolved_count": 994,
   "manual_exceptions": 3,
+  "member_without_group_count": 69,
+  "member_without_group_by_decision": {
+    "excluded: manual": 1,
+    "excluded: other_topic": 25,
+    "retry: fiction": 3,
+    "retry: insufficient": 1,
+    "unresolved: fiction": 3,
+    "unresolved: insufficient": 36
+  },
   "overdue_in_retry": 0,
   "fetch_failures": 1,
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 1,
+    "count": 64,
     "p50": 0.0,
-    "max": 0.0
+    "max": 39965.8
   },
   "transitions": {
-    "excluded -> excluded": 3483,
+    "excluded -> excluded": 3478,
+    "excluded -> published": 5,
+    "excluded -> unresolved": 1,
     "new -> excluded": 1,
-    "new -> published": 1,
+    "new -> published": 40,
     "pending -> pending": 3,
-    "published -> published": 9010,
-    "retry -> retry": 28,
-    "unresolved -> unresolved": 1027
+    "published -> published": 9011,
+    "retry -> excluded": 4,
+    "retry -> published": 3,
+    "retry -> retry": 18,
+    "retry -> unresolved": 3,
+    "unresolved -> excluded": 21,
+    "unresolved -> published": 16,
+    "unresolved -> unresolved": 990
   },
   "decision_reasons": {
     "excluded: feed": 10,
     "excluded: fiction": 14,
     "excluded: notice": 5,
-    "excluded: other_topic": 2979,
+    "excluded: other_topic": 2999,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 15,
     "published: editorial": 1854,
-    "published: feed": 920,
-    "published: tag": 231,
-    "published: title": 4178,
-    "published: work": 151,
+    "published: feed": 923,
+    "published: member": 25,
+    "published: tag": 232,
+    "published: title": 4212,
+    "published: work": 152,
     "retry: fiction": 3,
-    "retry: insufficient": 25,
+    "retry: insufficient": 15,
     "unresolved: fiction": 31,
-    "unresolved: insufficient": 995,
+    "unresolved: insufficient": 962,
     "unresolved: notice": 1
   },
   "authors": {
@@ -103,7 +120,7 @@
     },
     "7ia7rmgjw46a": {
       "collected": 25,
-      "unresolved": 11,
+      "unresolved": 10,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
@@ -187,7 +204,7 @@
     },
     "armi": {
       "collected": 25,
-      "unresolved": 1,
+      "unresolved": 2,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
@@ -378,7 +395,7 @@
     },
     "drashidnata": {
       "collected": 30,
-      "unresolved": 7,
+      "unresolved": 6,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
@@ -395,7 +412,7 @@
     },
     "eagle131": {
       "collected": 25,
-      "unresolved": 6,
+      "unresolved": 5,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
@@ -406,13 +423,13 @@
     },
     "echoyamabikosan": {
       "collected": 25,
-      "unresolved": 2,
+      "unresolved": 1,
       "tier": "A",
       "retry_rate_percent": 0.0
     },
     "emma-33": {
       "collected": 30,
-      "unresolved": 12,
+      "unresolved": 10,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
@@ -612,7 +629,7 @@
     },
     "hide-b247": {
       "collected": 30,
-      "unresolved": 5,
+      "unresolved": 3,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
@@ -702,7 +719,7 @@
     },
     "hot_badger7460": {
       "collected": 12,
-      "unresolved": 2,
+      "unresolved": 1,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
@@ -885,7 +902,7 @@
     },
     "keroppy": {
       "collected": 30,
-      "unresolved": 5,
+      "unresolved": 3,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
@@ -918,11 +935,9 @@
     },
     "kn_ykh_1985": {
       "collected": 25,
-      "collected_retry": 3,
-      "retry": 3,
-      "unresolved": 3,
+      "unresolved": 6,
       "tier": "B",
-      "retry_rate_percent": 12.0
+      "retry_rate_percent": 0.0
     },
     "kokokokua2": {
       "collected": 30,
@@ -969,7 +984,7 @@
     "kotechi20010625": {
       "collected": 25,
       "unresolved": 1,
-      "tier": "A",
+      "tier": "B",
       "retry_rate_percent": 0.0
     },
     "ksk": {
@@ -1032,15 +1047,15 @@
     },
     "legit_hare5977": {
       "collected": 25,
-      "collected_retry": 7,
-      "retry": 7,
-      "unresolved": 7,
+      "collected_retry": 3,
+      "retry": 3,
+      "unresolved": 3,
       "tier": "B",
-      "retry_rate_percent": 28.0
+      "retry_rate_percent": 12.0
     },
     "leoc": {
       "collected": 23,
-      "unresolved": 7,
+      "unresolved": 6,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
@@ -1061,11 +1076,11 @@
     },
     "light_clover2567": {
       "collected": 34,
-      "collected_retry": 2,
-      "retry": 2,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 7,
       "tier": "B",
-      "retry_rate_percent": 5.88
+      "retry_rate_percent": 2.94
     },
     "lightningrod46": {
       "collected": 30,
@@ -1098,10 +1113,8 @@
     },
     "lively_fennel526": {
       "collected": 56,
-      "collected_retry": 1,
-      "retry": 1,
       "tier": "B",
-      "retry_rate_percent": 1.79
+      "retry_rate_percent": 0.0
     },
     "lofty_hyena7409": {
       "collected": 25,
@@ -1121,7 +1134,6 @@
     },
     "macaronloving": {
       "collected": 25,
-      "unresolved": 1,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
@@ -1376,7 +1388,7 @@
     },
     "nmmmmmm": {
       "collected": 30,
-      "unresolved": 9,
+      "unresolved": 6,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
@@ -1407,7 +1419,7 @@
     "nogidake46": {
       "collected": 30,
       "unresolved": 1,
-      "tier": "A",
+      "tier": "B",
       "retry_rate_percent": 0.0
     },
     "nogikeyaki46area": {
@@ -1423,7 +1435,7 @@
     },
     "noidolnolife": {
       "collected": 30,
-      "unresolved": 9,
+      "unresolved": 8,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
@@ -1435,7 +1447,7 @@
     },
     "novel_oxalis6466": {
       "collected": 25,
-      "unresolved": 2,
+      "unresolved": 1,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
@@ -1481,7 +1493,6 @@
     },
     "osakaalpina": {
       "collected": 30,
-      "unresolved": 1,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
@@ -1545,13 +1556,12 @@
     },
     "quomoeer": {
       "collected": 25,
-      "unresolved": 1,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
     "qururi_46": {
       "collected": 25,
-      "unresolved": 6,
+      "unresolved": 4,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
@@ -1662,12 +1672,12 @@
     },
     "sakura_hinata46": {
       "collected": 26,
-      "tier": "A",
+      "tier": "B",
       "retry_rate_percent": 0.0
     },
     "sakurahinata04": {
       "collected": 25,
-      "unresolved": 8,
+      "unresolved": 7,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
@@ -1756,7 +1766,7 @@
     },
     "shirokuma1112": {
       "collected": 25,
-      "unresolved": 2,
+      "unresolved": 1,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
@@ -1820,7 +1830,7 @@
     },
     "sonkami": {
       "collected": 50,
-      "unresolved": 2,
+      "unresolved": 1,
       "tier": "A",
       "retry_rate_percent": 0.0
     },
@@ -1844,7 +1854,7 @@
     },
     "status_123456ak": {
       "collected": 25,
-      "unresolved": 10,
+      "unresolved": 7,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
@@ -1887,7 +1897,7 @@
     },
     "takenogi": {
       "collected": 30,
-      "unresolved": 7,
+      "unresolved": 3,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
@@ -1967,10 +1977,8 @@
     },
     "tk39fish": {
       "collected": 25,
-      "collected_retry": 1,
-      "retry": 1,
       "tier": "B",
-      "retry_rate_percent": 4.0
+      "retry_rate_percent": 0.0
     },
     "tkakab": {
       "collected": 1,
@@ -2115,7 +2123,7 @@
     },
     "weatheredwithyou": {
       "collected": 30,
-      "unresolved": 3,
+      "unresolved": 2,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
@@ -2224,6 +2232,764 @@
       "collected": 2,
       "tier": "C",
       "retry_rate_percent": 0.0
+    }
+  },
+  "history_recheck": {
+    "revision": 1,
+    "reviewed_at": "2026-12-04T02:26:00.043526+00:00",
+    "writers_in_history": 381,
+    "reviewed": 16493,
+    "reviewed_by_status": {
+      "excluded": 11759,
+      "retry": 3704,
+      "unresolved": 1027,
+      "pending": 3
+    },
+    "archive_only_reviewed": 11951,
+    "archive_without_title": 6449,
+    "signals": {
+      "other_topic": 11169,
+      "insufficient": 4094,
+      "member_without_group": 311,
+      "person_category": 31,
+      "group_or_work": 455,
+      "prior_non_topic_guard": 33,
+      "moderated_or_inactive": 71
+    },
+    "candidates": 579,
+    "restored_count": 63,
+    "restored": [
+      {
+        "url": "https://note.com/lively_fennel526/n/n819b547b3d3d",
+        "title": "藤吉夏鈴の「作品」を美しい物語にしたのは誰なのか",
+        "author_id": "lively_fennel526",
+        "status": "retry",
+        "signals": [
+          "member_without_group",
+          "person_category"
+        ],
+        "decision_code": "member",
+        "evidence": "feed"
+      },
+      {
+        "url": "https://note.com/light_clover2567/n/nc8076d19de52",
+        "title": "櫻坂46は、いつ「櫻坂46」になったのか。破壊ではなく、再生を選んだ6年間。",
+        "author_id": "light_clover2567",
+        "status": "retry",
+        "signals": [
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "feed"
+      },
+      {
+        "url": "https://note.com/tk39fish/n/n9a5da8658ed6",
+        "title": "坂道好き曲ランキングを作る【欅坂46 #3】",
+        "author_id": "tk39fish",
+        "status": "retry",
+        "signals": [
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "feed"
+      },
+      {
+        "url": "https://note.com/gentle_tern772/n/n7a6e2d16fc57",
+        "title": "ひなくりって最高だ",
+        "author_id": "gentle_tern772",
+        "status": "excluded",
+        "signals": [
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "feed"
+      },
+      {
+        "url": "https://note.com/sonkami/n/nd3c3bae4dda4",
+        "title": "#257 TAKAHIROさんと松田好花さんのトークショーへ――自分をみつめて お互いを見つめて",
+        "author_id": "sonkami",
+        "status": "unresolved",
+        "signals": [
+          "member_without_group",
+          "person_category"
+        ],
+        "decision_code": "member",
+        "evidence": "feed"
+      },
+      {
+        "url": "https://note.com/eagle131/n/n7a0cc6fa98af",
+        "title": "乃木坂ファンとして　野球好きとして",
+        "author_id": "eagle131",
+        "status": "unresolved",
+        "signals": [
+          "member_without_group",
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "feed"
+      },
+      {
+        "url": "https://note.com/novel_oxalis6466/n/nfad8e3914981",
+        "title": "センターが変わると、曲が翻訳される——16th Single BACKS LIVE!! を100倍楽しむ方法",
+        "author_id": "novel_oxalis6466",
+        "status": "unresolved",
+        "signals": [
+          "member_without_group",
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "feed"
+      },
+      {
+        "url": "https://note.com/qururi_46/n/nb8fa21a31c45",
+        "title": "日向坂メンバーの名前が入ってる曲",
+        "author_id": "qururi_46",
+        "status": "unresolved",
+        "signals": [
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "feed"
+      },
+      {
+        "url": "https://note.com/echoyamabikosan/n/ndb86e3e5df9e",
+        "title": "櫻坂46 山田桃実 地元岡山凱旋〜始まりの地 JFEスに降臨す！",
+        "author_id": "echoyamabikosan",
+        "status": "unresolved",
+        "signals": [
+          "member_without_group",
+          "group_or_work",
+          "person_category"
+        ],
+        "decision_code": "title",
+        "evidence": "feed"
+      },
+      {
+        "url": "https://note.com/shirokuma1112/n/nd2e46e702128",
+        "title": "【途中からネタバレ感想】ひなくり2026兵庫公演楽しかったー！",
+        "author_id": "shirokuma1112",
+        "status": "unresolved",
+        "signals": [
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "feed"
+      },
+      {
+        "url": "https://note.com/hot_badger7460/n/nf89cadfd6a5f",
+        "title": "#7 15th BACKS LIVE!!　感想　part1",
+        "author_id": "hot_badger7460",
+        "status": "excluded",
+        "signals": [
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "feed"
+      },
+      {
+        "url": "https://note.com/hot_badger7460/n/nedcfa08eb85c",
+        "title": "番外編 BACKS LIVE FC2次先行 当選発表",
+        "author_id": "hot_badger7460",
+        "status": "unresolved",
+        "signals": [
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "feed"
+      },
+      {
+        "url": "https://osakaalpina.hatenablog.com/entry/2026/07/13/191814",
+        "title": "マスコミなのに、キチンと評価デキないの？カネもらってヨイショ？",
+        "author_id": "osakaalpina",
+        "status": "unresolved",
+        "signals": [
+          "member_without_group",
+          "group_or_work"
+        ],
+        "decision_code": "feed",
+        "evidence": "feed"
+      },
+      {
+        "url": "https://note.com/sola4959/n/nca78256bde77",
+        "title": "「13th Single BACKS LIVE!!」目撃証言①～此れにて大詰め〆の段～",
+        "author_id": "sola4959",
+        "status": "excluded",
+        "signals": [
+          "group_or_work",
+          "person_category"
+        ],
+        "decision_code": "title",
+        "evidence": "feed"
+      },
+      {
+        "url": "https://note.com/macaronloving/n/n0becd31ec027",
+        "title": "『人は夢を二度見る』は、何が一度目で何が二度目なのか",
+        "author_id": "macaronloving",
+        "status": "unresolved",
+        "signals": [
+          "group_or_work"
+        ],
+        "decision_code": "work",
+        "evidence": "feed"
+      },
+      {
+        "url": "https://note.com/ohisama_trainee/n/n6ec609a8d8eb",
+        "title": "ひなくり2021",
+        "author_id": "ohisama_trainee",
+        "status": "excluded",
+        "signals": [
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "feed"
+      },
+      {
+        "url": "https://note.com/status_123456ak/n/n22f1be49a320",
+        "title": "おひさま大学生の独り言 ひなくり2019 セトリについて③",
+        "author_id": "status_123456ak",
+        "status": "unresolved",
+        "signals": [
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "feed"
+      },
+      {
+        "url": "https://note.com/status_123456ak/n/n63cd41e56752",
+        "title": "おひさま大学生の独り言 ひなくり2019 セトリについて②",
+        "author_id": "status_123456ak",
+        "status": "unresolved",
+        "signals": [
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "feed"
+      },
+      {
+        "url": "https://note.com/status_123456ak/n/n983672b2e027",
+        "title": "おひさま大学生のひとりごと ひなくり2019",
+        "author_id": "status_123456ak",
+        "status": "unresolved",
+        "signals": [
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "feed"
+      },
+      {
+        "url": "https://nmmmmmm.hatenablog.com/entry/hiraganachristmas2018/",
+        "title": "ひらがなくりすます2018",
+        "author_id": "nmmmmmm",
+        "status": "unresolved",
+        "signals": [
+          "member_without_group",
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "feed"
+      },
+      {
+        "url": "https://noidolnolife.hatenablog.jp/entry/2018/08/28/222257",
+        "title": "20180827 モデルプレスインタビュー",
+        "author_id": "noidolnolife",
+        "status": "unresolved",
+        "signals": [
+          "member_without_group"
+        ],
+        "decision_code": "feed",
+        "evidence": "feed"
+      },
+      {
+        "url": "https://emma-33.hatenablog.com/entry/2018/07/18/%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%81%AF%E3%81%A9%E3%82%8C%E3%81%8F%E3%82%89%E3%81%84%E7%B4%B0%E3%81%8F%E3%81%AA%E3%82%8C%E3%81%B0%E3%81%84%E3%81%84%E3%81%AE%E3%81%8B%EF%BC%9F",
+        "title": "アイドルはどれくらい細くなればいいのか？",
+        "author_id": "emma-33",
+        "status": "unresolved",
+        "signals": [
+          "member_without_group"
+        ],
+        "decision_code": "tag",
+        "evidence": "feed"
+      },
+      {
+        "url": "https://emma-33.hatenablog.com/entry/2018/07/15/%E7%99%BD%E7%9F%B3%E9%BA%BB%E8%A1%A3%E3%81%95%E3%82%93%E3%81%A8%E5%A4%A7%E5%9C%92%E6%A1%83%E5%AD%90%E3%81%A1%E3%82%83%E3%82%93%E3%81%8C%E9%80%9A%E3%81%86%E3%83%8D%E3%82%A4%E3%83%AB%E3%81%AE%E3%81%8A",
+        "title": "白石麻衣さんと大園桃子ちゃんが通うネイルのお店",
+        "author_id": "emma-33",
+        "status": "unresolved",
+        "signals": [
+          "member_without_group",
+          "person_category"
+        ],
+        "decision_code": "member",
+        "evidence": "feed"
+      },
+      {
+        "url": "https://note.com/siragen/n/nd46e31a76d4c",
+        "title": "大園玲ちゃんの魅力を語らせてほしい",
+        "author_id": "siragen",
+        "status": "retry",
+        "signals": [
+          "member_without_group"
+        ],
+        "decision_code": "member",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://nash96.hatenablog.com/entry/20160113/1452679304",
+        "title": "「今年こそは」乃木坂46の個別握手会に行きたいと思います。",
+        "author_id": "nash96",
+        "status": "retry",
+        "signals": [
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://nash96.hatenablog.com/entry/20150610/1433890596",
+        "title": "松井玲奈さん卒業とは本当衝撃的だな……",
+        "author_id": "nash96",
+        "status": "retry",
+        "signals": [
+          "member_without_group"
+        ],
+        "decision_code": "member",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://nash96.hatenablog.com/entry/20150420/1429492640",
+        "title": "遂に「乃木坂工事中」始まったのか",
+        "author_id": "nash96",
+        "status": "retry",
+        "signals": [
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://nash96.hatenablog.com/entry/2015/02/19/024433",
+        "title": "深川麻衣はゼルダの伝説やるのか！！",
+        "author_id": "nash96",
+        "status": "retry",
+        "signals": [
+          "member_without_group"
+        ],
+        "decision_code": "member",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://noidolnolife.hatenablog.jp/entry/2016/10/06/021843",
+        "title": "高山一実の魅力とは？",
+        "author_id": "noidolnolife",
+        "status": "retry",
+        "signals": [
+          "member_without_group"
+        ],
+        "decision_code": "member",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://osakaalpina.hatenablog.com/entry/2023/07/20/013630",
+        "title": "日向坂４６影山優佳、担ぐ必要ある？",
+        "author_id": "osakaalpina",
+        "status": "retry",
+        "signals": [
+          "member_without_group",
+          "group_or_work"
+        ],
+        "decision_code": "member",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://osakaalpina.hatenablog.com/entry/2023/06/04/191031",
+        "title": "日向坂４６富田鈴花、ホントにＳＵＶ欲しいの？",
+        "author_id": "osakaalpina",
+        "status": "retry",
+        "signals": [
+          "member_without_group",
+          "group_or_work"
+        ],
+        "decision_code": "member",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://osakaalpina.hatenablog.com/entry/2023/05/07/171300",
+        "title": "元乃木坂樋口日奈、こんなので株上がり？",
+        "author_id": "osakaalpina",
+        "status": "retry",
+        "signals": [
+          "member_without_group",
+          "group_or_work"
+        ],
+        "decision_code": "member",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://osakaalpina.hatenablog.com/entry/2023/01/30/221134",
+        "title": "日向坂４６影山優佳、ホントに有資格者？",
+        "author_id": "osakaalpina",
+        "status": "retry",
+        "signals": [
+          "member_without_group",
+          "group_or_work"
+        ],
+        "decision_code": "member",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://platanus0524.hatenablog.com/entry/2019/08/30/233710",
+        "title": "平手友梨奈が生きる「今」ー『NYLON JAPAN』『GQ JAPAN』インタビュー　2019年8月30日付",
+        "author_id": "platanus0524",
+        "status": "retry",
+        "signals": [
+          "member_without_group"
+        ],
+        "decision_code": "member",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://platanus0524.hatenablog.com/entry/2019/07/13/020226",
+        "title": "この世界にメミガイナイー柿崎芽実握手会・スペイベ対応発表",
+        "author_id": "platanus0524",
+        "status": "retry",
+        "signals": [
+          "member_without_group"
+        ],
+        "decision_code": "member",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://platanus0524.hatenablog.com/entry/2019/06/21/135814",
+        "title": "個握直前企画・握手会シミュレーション〜欅坂46個別握手会＠京都に向けて　2019年6月6月21日付",
+        "author_id": "platanus0524",
+        "status": "retry",
+        "signals": [
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://platanus0524.hatenablog.com/entry/2019/05/04/225910",
+        "title": "惹きつける無ーロキノン平手友梨奈インタビュー　2019年5月4日付",
+        "author_id": "platanus0524",
+        "status": "retry",
+        "signals": [
+          "member_without_group"
+        ],
+        "decision_code": "member",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://platanus0524.hatenablog.com/entry/2018/05/06/184255",
+        "title": "海辺に続く坂道を行くⅡー2018.5.4 欅坂46全国握手会",
+        "author_id": "platanus0524",
+        "status": "retry",
+        "signals": [
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://platanus0524.hatenablog.com/entry/2018/05/06/001603",
+        "title": "海辺に続く坂道を行くⅠー2018.4.30 乃木坂46個別握手会　2018年5月6日付",
+        "author_id": "platanus0524",
+        "status": "retry",
+        "signals": [
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://platanus0524.hatenablog.com/entry/2017/11/07/135405",
+        "title": "非日常の光と陰―2017/11/5 欅坂46個別握手会編　2017年11月7日付",
+        "author_id": "platanus0524",
+        "status": "retry",
+        "signals": [
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://sabakunonezumi.hatenablog.jp/entry/7aaff18c5e80ba2b5be7bd8cbf6e42f9",
+        "title": "欅坂と日向坂の最新配信指標、上村ひなのが見せた抜群の声の才能と気になる踊りの個性の行方 [11Nov20]",
+        "author_id": "sabakunonezumi",
+        "status": "retry",
+        "signals": [
+          "member_without_group",
+          "group_or_work"
+        ],
+        "decision_code": "member",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://sabakunonezumi.hatenablog.jp/entry/64e6ea1d10271eb49038d17397a2a071",
+        "title": "乃木坂3期の握手会人気に「格差」拡大の兆候、新人4期の登場と日向坂の存在感アップが影響か [17Jul19]",
+        "author_id": "sabakunonezumi",
+        "status": "retry",
+        "signals": [
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://sabakunonezumi.hatenablog.jp/entry/eefb49198c973b0ed86aabb94dfe7ff7",
+        "title": "『乃木坂46時間TV』で3期の注目度上昇、「いつかできるから今日できる」はどこまで売れたのか？ [01Apr18]",
+        "author_id": "sabakunonezumi",
+        "status": "retry",
+        "signals": [
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://sabakunonezumi.hatenablog.jp/entry/9c4dc7a668bec49046ad508d364c2993",
+        "title": "祝！乃木坂と欅坂の紅白出場が決定！いつもと少し違う大晦日、NHKは「変化」を求めたのか？ [24Nov16]",
+        "author_id": "sabakunonezumi",
+        "status": "retry",
+        "signals": [
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://sabakunonezumi.hatenablog.jp/entry/93c635dbeb00ccdae52bdd457c7a8132",
+        "title": "発売週ルックアップで「僕は」16位「金の愛」20位、無意味化する音楽CDと乃木坂握手会の変遷 [25Aug16]",
+        "author_id": "sabakunonezumi",
+        "status": "retry",
+        "signals": [
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://sabakunonezumi.hatenablog.jp/entry/3e95fc27064ef5cba0e9ae073b2b42c2",
+        "title": "TBSラジオが生駒里奈のグアム飲酒企画を「お詫び」、本当に乃木坂運営は「被害者」なのか？ [09Mar16]",
+        "author_id": "sabakunonezumi",
+        "status": "retry",
+        "signals": [
+          "member_without_group",
+          "group_or_work"
+        ],
+        "decision_code": "member",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://sabakunonezumi.hatenablog.jp/entry/856ee22797b0edc3f43ec28e56d73ef7",
+        "title": "AKB48本体の握手会人気は「支店」の3分の2、乃木坂の7分の1、生駒里奈が苦しむ「兼任」効果 [14Jan16]",
+        "author_id": "sabakunonezumi",
+        "status": "retry",
+        "signals": [
+          "member_without_group",
+          "group_or_work"
+        ],
+        "decision_code": "member",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://sabakunonezumi.hatenablog.jp/entry/51e398116743dbbb205a9213c0cb8780",
+        "title": "「良質な音楽」という視点を欠いた紅白、乃木坂14th握手会は欅坂と合同？それとも2016年問題？ [06Jan16]",
+        "author_id": "sabakunonezumi",
+        "status": "retry",
+        "signals": [
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://sabakunonezumi.hatenablog.jp/entry/fe24b23a7022ce8ace1364888d7cbf38",
+        "title": "圧巻の表現力と煌めく舞台センス、生田絵梨花が奏でる「虹のプレリュード」は秀逸な悲恋の叙事詩 [02Oct14]",
+        "author_id": "sabakunonezumi",
+        "status": "retry",
+        "signals": [
+          "member_without_group"
+        ],
+        "decision_code": "member",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://sabakunonezumi.hatenablog.jp/entry/2a09bcc2120c1e752663824a05852136",
+        "title": "「何度目の青空か？」個別握手会が7日915部へ緊急拡大、危険水域に入った乃木坂46とAKB48G [11Sep14]",
+        "author_id": "sabakunonezumi",
+        "status": "retry",
+        "signals": [
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://sabakunonezumi.hatenablog.jp/entry/73bd1f5c5fac381ddbc97a255293df92",
+        "title": "多日数握手会よりメンバーの独自活動優先を、10枚目初披露は松井玲奈出演の愛知公演も要注意 [13Aug14]",
+        "author_id": "sabakunonezumi",
+        "status": "retry",
+        "signals": [
+          "member_without_group"
+        ],
+        "decision_code": "member",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://sabakunonezumi.hatenablog.jp/entry/53b8f659c8041901aae09ab8d2748bdd",
+        "title": "SKE48が3作連続の初動前作割れも、「不器用太陽」握手会日数削減は乃木坂も検討すべき英断 [10Aug14]",
+        "author_id": "sabakunonezumi",
+        "status": "retry",
+        "signals": [
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://sabakunonezumi.hatenablog.jp/entry/1af9890543bfde1d586244e1ce85ffcb",
+        "title": "アクリル板越し握手の実現性、警察の「要請」はAKB48Gと乃木坂46の握手会を変えるか [28May14#2]",
+        "author_id": "sabakunonezumi",
+        "status": "retry",
+        "signals": [
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://sabakunonezumi.hatenablog.jp/entry/5eacc1188a6447e45eebe8f6b1357b25",
+        "title": "「ルビコン」を渡った乃木坂、生駒里奈大握手会参加で危惧される若手の成長とグループの独自性 [08May14]",
+        "author_id": "sabakunonezumi",
+        "status": "retry",
+        "signals": [
+          "member_without_group",
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://sabakunonezumi.hatenablog.jp/entry/70108437d03cb41c2b03872c66c8d308",
+        "title": "乃木坂の風 25Feb14 ～ AKB組閣の大山鳴動して「交換留学」、生駒里奈と松井玲奈は兼任先で何をするのか？",
+        "author_id": "sabakunonezumi",
+        "status": "retry",
+        "signals": [
+          "member_without_group",
+          "group_or_work"
+        ],
+        "decision_code": "member",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://sabakunonezumi.hatenablog.jp/entry/b1d1051d3225ede6b5e6e36bee8349e1",
+        "title": "乃木坂の風 30Oct13 ～ 堀未央奈の「バレッタ」物語は「ロックの学園 2013」から始まるのか",
+        "author_id": "sabakunonezumi",
+        "status": "retry",
+        "signals": [
+          "member_without_group",
+          "group_or_work"
+        ],
+        "decision_code": "member",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://sabakunonezumi.hatenablog.jp/entry/15b2d4107197e4df9f4b884604fa1632",
+        "title": "乃木坂の風 03Oct13 ～ 握手会商法は「こどもの権利」に配慮しているか？浮かび上がる三つの問題点",
+        "author_id": "sabakunonezumi",
+        "status": "retry",
+        "signals": [
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://sabakunonezumi.hatenablog.jp/entry/def625dacdd8cbb3b13b8b0d05f41c39",
+        "title": "乃木坂の風 13Sep13 ～ 握手会人気トップ10の平均年齢19.6歳が意味するもの",
+        "author_id": "sabakunonezumi",
+        "status": "retry",
+        "signals": [
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://sabakunonezumi.hatenablog.jp/entry/482aa5b97216ff80b67889990a99c08f",
+        "title": "乃木坂の風 12Jul13 ～ 「ガールズルール」は本当にヒットしているのか？",
+        "author_id": "sabakunonezumi",
+        "status": "retry",
+        "signals": [
+          "group_or_work"
+        ],
+        "decision_code": "title",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://sabakunonezumi.hatenablog.jp/entry/463a2b502be912714c7d577f20f744d5",
+        "title": "乃木坂の風 09Jul13 ～ 橋本奈々未、好発進！「SUMMER NUDE」は「プロポーズ大作戦」の続編？",
+        "author_id": "sabakunonezumi",
+        "status": "retry",
+        "signals": [
+          "member_without_group",
+          "group_or_work"
+        ],
+        "decision_code": "member",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://sabakunonezumi.hatenablog.jp/entry/2d0565d10fc660e499d34f2f5bae3ff7",
+        "title": "乃木坂の風 24Jun13 ～ 橋本奈々未の「演技力」と星野みなみの物語4",
+        "author_id": "sabakunonezumi",
+        "status": "retry",
+        "signals": [
+          "member_without_group",
+          "group_or_work"
+        ],
+        "decision_code": "member",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://sabakunonezumi.hatenablog.jp/entry/d7f857a189360b1e54f74af79e0dc2f0",
+        "title": "乃木坂の風 06Jun13 ～ 6th「ガールズルール」は白石麻衣、徹底フィーチャーか？",
+        "author_id": "sabakunonezumi",
+        "status": "retry",
+        "signals": [
+          "member_without_group",
+          "group_or_work"
+        ],
+        "decision_code": "member",
+        "evidence": "stored"
+      },
+      {
+        "url": "https://sabakunonezumi.hatenablog.jp/entry/d90639232439f2275dc4e3cff270d5e6",
+        "title": "乃木坂の風 25May13 ～ 生田絵梨花は桜井玲香の夢をみるのか？",
+        "author_id": "sabakunonezumi",
+        "status": "retry",
+        "signals": [
+          "member_without_group",
+          "group_or_work"
+        ],
+        "decision_code": "member",
+        "evidence": "stored"
+      }
+    ],
+    "before": {
+      "excluded": 3484,
+      "published": 9011,
+      "retry": 28,
+      "unresolved": 1027,
+      "pending": 3
+    },
+    "after": {
+      "excluded": 3504,
+      "published": 9075,
+      "retry": 18,
+      "unresolved": 994,
+      "pending": 3
     }
   }
 }

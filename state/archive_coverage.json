@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T18:18:03.052793+00:00",
+  "checked_at": "2026-12-04T02:26:00.043526+00:00",
   "writers": {
     "124578": {
       "id": "124578",
@@ -387,9 +387,9 @@
       "published": 5,
       "missing_confirmed": 0,
       "excluded": 17,
-      "unresolved": 7,
+      "unresolved": 6,
       "unresolved_reasons": {
-        "insufficient": 7
+        "insufficient": 6
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
@@ -405,7 +405,7 @@
       "last_eligible_article": "2025-12-02T12:25:34+00:00",
       "eligible_activity_days": 1148,
       "listing_checked_at": "2026-11-29T02:30:33.841639+00:00",
-      "last_investigated_at": "2026-12-03T18:18:03.052793+00:00",
+      "last_investigated_at": "2026-12-04T02:26:00.043526+00:00",
       "archive_status": "more_pages",
       "incomplete_reasons": [
         "公開一覧の続き・未取得の過去期間あり",
@@ -427,10 +427,10 @@
       "confirmed_eligible": 12,
       "published": 12,
       "missing_confirmed": 0,
-      "excluded": 3,
-      "unresolved": 14,
+      "excluded": 4,
+      "unresolved": 13,
       "unresolved_reasons": {
-        "insufficient": 14
+        "insufficient": 13
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
@@ -800,7 +800,7 @@
       "last_eligible_article": "2026-12-03T14:25:45+00:00",
       "eligible_activity_days": 702,
       "listing_checked_at": "2026-11-29T02:30:33.841639+00:00",
-      "last_investigated_at": "2026-11-29T02:30:33.841639+00:00",
+      "last_investigated_at": "2026-12-04T02:26:00.043526+00:00",
       "archive_status": "more_pages",
       "incomplete_reasons": [
         "公開一覧の続き・未取得の過去期間あり",
@@ -820,9 +820,9 @@
       "published": 2,
       "missing_confirmed": 0,
       "excluded": 24,
-      "unresolved": 18,
+      "unresolved": 3,
       "unresolved_reasons": {
-        "insufficient": 18
+        "insufficient": 3
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
@@ -838,7 +838,7 @@
       "last_eligible_article": "2025-05-01T16:41:08+00:00",
       "eligible_activity_days": 71,
       "listing_checked_at": "2026-11-29T02:30:33.841639+00:00",
-      "last_investigated_at": "2026-11-29T02:30:33.841639+00:00",
+      "last_investigated_at": "2026-12-04T02:26:00.043526+00:00",
       "archive_status": "more_pages",
       "incomplete_reasons": [
         "公開一覧の続き・未取得の過去期間あり",
@@ -1057,7 +1057,7 @@
       "confirmed_eligible": 3,
       "published": 3,
       "missing_confirmed": 0,
-      "excluded": 43,
+      "excluded": 44,
       "unresolved": 1,
       "unresolved_reasons": {
         "insufficient": 1
@@ -1070,7 +1070,7 @@
       "first_observed_article": "2022-02-09T13:08:00+00:00",
       "observed_period": [
         "2022-02-09T13:08:00+00:00",
-        "2026-12-02T19:58:25+00:00"
+        "2026-12-03T20:16:32+00:00"
       ],
       "first_eligible_article": "2022-02-09T13:08:00+00:00",
       "last_eligible_article": "2026-11-27T03:00:45+00:00",
@@ -1099,10 +1099,10 @@
       "confirmed_eligible": 27,
       "published": 27,
       "missing_confirmed": 0,
-      "excluded": 3,
-      "unresolved": 2,
+      "excluded": 4,
+      "unresolved": 1,
       "unresolved_reasons": {
-        "insufficient": 2
+        "insufficient": 1
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
@@ -1118,7 +1118,7 @@
       "last_eligible_article": "2026-11-21T14:00:08+00:00",
       "eligible_activity_days": 1619,
       "listing_checked_at": "2026-11-29T02:30:33.841639+00:00",
-      "last_investigated_at": "2026-11-29T02:30:33.841639+00:00",
+      "last_investigated_at": "2026-12-04T02:26:00.043526+00:00",
       "archive_status": "more_pages",
       "incomplete_reasons": [
         "公開一覧の続き・未取得の過去期間あり",
@@ -1328,7 +1328,7 @@
       "confirmed_eligible": 10,
       "published": 10,
       "missing_confirmed": 0,
-      "excluded": 24,
+      "excluded": 25,
       "unresolved": 10,
       "unresolved_reasons": {
         "insufficient": 10
@@ -1341,7 +1341,7 @@
       "first_observed_article": "2021-08-30T12:09:15+00:00",
       "observed_period": [
         "2021-08-30T12:09:15+00:00",
-        "2026-12-02T11:40:08+00:00"
+        "2026-12-04T00:19:31+00:00"
       ],
       "first_eligible_article": "2026-06-18T14:24:36+00:00",
       "last_eligible_article": "2026-12-02T11:40:08+00:00",
@@ -1486,10 +1486,10 @@
       "confirmed_eligible": 3,
       "published": 3,
       "missing_confirmed": 0,
-      "excluded": 24,
-      "unresolved": 18,
+      "excluded": 25,
+      "unresolved": 12,
       "unresolved_reasons": {
-        "insufficient": 18
+        "insufficient": 12
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
@@ -1505,7 +1505,7 @@
       "last_eligible_article": "2026-02-28T15:03:12+00:00",
       "eligible_activity_days": 837,
       "listing_checked_at": "2026-11-29T02:30:33.841639+00:00",
-      "last_investigated_at": "2026-11-29T02:30:33.841639+00:00",
+      "last_investigated_at": "2026-12-04T02:26:00.043526+00:00",
       "archive_status": "more_pages",
       "incomplete_reasons": [
         "公開一覧の続き・未取得の過去期間あり",
@@ -2540,29 +2540,30 @@
       "registered": true,
       "qualification": [
         "long_term",
-        "mid_term"
+        "mid_term",
+        "at_least_25"
       ],
-      "confirmed_eligible": 24,
-      "published": 24,
+      "confirmed_eligible": 25,
+      "published": 25,
       "missing_confirmed": 0,
       "excluded": 2,
-      "unresolved": 7,
+      "unresolved": 6,
       "unresolved_reasons": {
-        "insufficient": 7
+        "insufficient": 6
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
       "denominator_confirmed": false,
       "baseline_published": 23,
-      "baseline_confirmed_subset_coverage_percent": 95.83,
+      "baseline_confirmed_subset_coverage_percent": 92.0,
       "first_observed_article": "2025-08-15T17:55:26+00:00",
       "observed_period": [
         "2025-08-15T17:55:26+00:00",
         "2026-11-29T16:32:48+00:00"
       ],
       "first_eligible_article": "2025-08-15T17:55:26+00:00",
-      "last_eligible_article": "2026-11-22T21:11:57+00:00",
-      "eligible_activity_days": 464,
+      "last_eligible_article": "2026-11-27T22:53:26+00:00",
+      "eligible_activity_days": 469,
       "listing_checked_at": "2026-11-29T02:30:33.841639+00:00",
       "last_investigated_at": "2026-12-02T02:17:12.575941+00:00",
       "archive_status": "more_pages",
@@ -2624,33 +2625,30 @@
         "mid_term",
         "at_least_25"
       ],
-      "confirmed_eligible": 39,
-      "published": 39,
+      "confirmed_eligible": 40,
+      "published": 40,
       "missing_confirmed": 0,
       "excluded": 3,
-      "unresolved": 1,
-      "unresolved_reasons": {
-        "insufficient": 1
-      },
+      "unresolved": 0,
+      "unresolved_reasons": {},
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
       "denominator_confirmed": false,
       "baseline_published": 37,
-      "baseline_confirmed_subset_coverage_percent": 94.87,
+      "baseline_confirmed_subset_coverage_percent": 92.5,
       "first_observed_article": "2022-06-04T18:50:23+00:00",
       "observed_period": [
         "2022-06-04T18:50:23+00:00",
         "2026-11-25T16:43:35+00:00"
       ],
       "first_eligible_article": "2022-06-04T18:50:23+00:00",
-      "last_eligible_article": "2026-11-16T06:05:12+00:00",
-      "eligible_activity_days": 1625,
+      "last_eligible_article": "2026-11-25T16:43:35+00:00",
+      "eligible_activity_days": 1635,
       "listing_checked_at": "2026-11-29T02:30:33.841639+00:00",
       "last_investigated_at": "2026-12-02T14:19:20.997054+00:00",
       "archive_status": "more_pages",
       "incomplete_reasons": [
-        "公開一覧の続き・未取得の過去期間あり",
-        "元記事の情報不足・取得未完の候補あり"
+        "公開一覧の続き・未取得の過去期間あり"
       ],
       "listing_pages": 1,
       "next_page": null
@@ -2698,13 +2696,13 @@
         "mid_term",
         "at_least_25"
       ],
-      "confirmed_eligible": 37,
-      "published": 37,
+      "confirmed_eligible": 39,
+      "published": 39,
       "missing_confirmed": 0,
       "excluded": 24,
-      "unresolved": 18,
+      "unresolved": 16,
       "unresolved_reasons": {
-        "insufficient": 18
+        "insufficient": 16
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
@@ -3439,10 +3437,10 @@
         "long_term",
         "mid_term"
       ],
-      "confirmed_eligible": 17,
-      "published": 17,
+      "confirmed_eligible": 18,
+      "published": 18,
       "missing_confirmed": 0,
-      "excluded": 2,
+      "excluded": 1,
       "unresolved": 10,
       "unresolved_reasons": {
         "insufficient": 10
@@ -3451,15 +3449,15 @@
       "confirmed_subset_coverage_percent": null,
       "denominator_confirmed": false,
       "baseline_published": 16,
-      "baseline_confirmed_subset_coverage_percent": 94.12,
+      "baseline_confirmed_subset_coverage_percent": 88.89,
       "first_observed_article": "2023-08-11T05:06:31+00:00",
       "observed_period": [
         "2023-08-11T05:06:31+00:00",
         "2026-12-01T06:31:22+00:00"
       ],
       "first_eligible_article": "2023-08-19T15:53:00+00:00",
-      "last_eligible_article": "2026-03-18T04:31:14+00:00",
-      "eligible_activity_days": 941,
+      "last_eligible_article": "2026-12-01T06:31:22+00:00",
+      "eligible_activity_days": 1199,
       "listing_checked_at": "2026-11-29T02:30:33.841639+00:00",
       "last_investigated_at": "2026-11-29T02:30:33.841639+00:00",
       "archive_status": "more_pages",
@@ -3522,7 +3520,7 @@
       "confirmed_eligible": 31,
       "published": 31,
       "missing_confirmed": 0,
-      "excluded": 4240,
+      "excluded": 4241,
       "unresolved": 383,
       "unresolved_reasons": {
         "insufficient": 359,
@@ -3536,7 +3534,7 @@
       "first_observed_article": "2022-08-16",
       "observed_period": [
         "2022-08-16",
-        "2026-12-03T01:03:59+00:00"
+        "2026-12-03T21:29:53+00:00"
       ],
       "first_eligible_article": "2023-01-20",
       "last_eligible_article": "2026-09-16",
@@ -4744,19 +4742,19 @@
       "qualification": [
         "mid_term"
       ],
-      "confirmed_eligible": 9,
-      "published": 9,
+      "confirmed_eligible": 11,
+      "published": 11,
       "missing_confirmed": 0,
-      "excluded": 1,
-      "unresolved": 2,
+      "excluded": 0,
+      "unresolved": 1,
       "unresolved_reasons": {
-        "insufficient": 2
+        "insufficient": 1
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
       "denominator_confirmed": false,
       "baseline_published": 5,
-      "baseline_confirmed_subset_coverage_percent": 55.56,
+      "baseline_confirmed_subset_coverage_percent": 45.45,
       "first_observed_article": "2026-06-22T15:18:17+00:00",
       "observed_period": [
         "2026-06-22T15:18:17+00:00",
@@ -5988,7 +5986,7 @@
       "confirmed_eligible": 35,
       "published": 35,
       "missing_confirmed": 0,
-      "excluded": 1558,
+      "excluded": 1559,
       "unresolved": 345,
       "unresolved_reasons": {
         "insufficient": 335,
@@ -6989,28 +6987,28 @@
       "qualification": [
         "at_least_25"
       ],
-      "confirmed_eligible": 61,
-      "published": 61,
+      "confirmed_eligible": 63,
+      "published": 63,
       "missing_confirmed": 0,
-      "excluded": 11,
-      "unresolved": 13,
+      "excluded": 17,
+      "unresolved": 8,
       "unresolved_reasons": {
-        "insufficient": 10,
+        "insufficient": 5,
         "fiction": 3
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
       "denominator_confirmed": false,
       "baseline_published": 55,
-      "baseline_confirmed_subset_coverage_percent": 90.16,
+      "baseline_confirmed_subset_coverage_percent": 87.3,
       "first_observed_article": "2026-10-25T16:40:17+00:00",
       "observed_period": [
         "2026-10-25T16:40:17+00:00",
-        "2026-12-03T15:14:45+00:00"
+        "2026-12-03T23:19:47+00:00"
       ],
       "first_eligible_article": "2026-10-25T16:40:17+00:00",
-      "last_eligible_article": "2026-12-02T15:03:07+00:00",
-      "eligible_activity_days": 38,
+      "last_eligible_article": "2026-12-03T23:19:47+00:00",
+      "eligible_activity_days": 39,
       "listing_checked_at": "2026-11-29T02:30:33.841639+00:00",
       "last_investigated_at": "2026-12-01T14:13:50.267146+00:00",
       "archive_status": "more_pages",
@@ -7191,28 +7189,28 @@
       "qualification": [
         "mid_term"
       ],
-      "confirmed_eligible": 9,
-      "published": 9,
+      "confirmed_eligible": 10,
+      "published": 10,
       "missing_confirmed": 0,
       "excluded": 52,
-      "unresolved": 7,
+      "unresolved": 6,
       "unresolved_reasons": {
         "fiction": 2,
-        "insufficient": 5
+        "insufficient": 4
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
       "denominator_confirmed": false,
       "baseline_published": 9,
-      "baseline_confirmed_subset_coverage_percent": null,
+      "baseline_confirmed_subset_coverage_percent": 90.0,
       "first_observed_article": "2026-08-08T21:30:34+00:00",
       "observed_period": [
         "2026-08-08T21:30:34+00:00",
         "2026-12-03T09:34:53+00:00"
       ],
       "first_eligible_article": "2026-08-08T21:30:34+00:00",
-      "last_eligible_article": "2026-11-11T11:25:58+00:00",
-      "eligible_activity_days": 94,
+      "last_eligible_article": "2026-12-03T08:25:10+00:00",
+      "eligible_activity_days": 116,
       "listing_checked_at": "2026-11-29T02:30:33.841639+00:00",
       "last_investigated_at": "2026-12-02T20:01:08.032248+00:00",
       "archive_status": "more_pages",
@@ -7424,8 +7422,8 @@
         "mid_term",
         "at_least_25"
       ],
-      "confirmed_eligible": 91,
-      "published": 91,
+      "confirmed_eligible": 92,
+      "published": 92,
       "missing_confirmed": 0,
       "excluded": 9,
       "unresolved": 0,
@@ -7434,15 +7432,15 @@
       "confirmed_subset_coverage_percent": null,
       "denominator_confirmed": false,
       "baseline_published": 90,
-      "baseline_confirmed_subset_coverage_percent": 98.9,
+      "baseline_confirmed_subset_coverage_percent": 97.83,
       "first_observed_article": "2026-08-04T09:57:42+00:00",
       "observed_period": [
         "2026-08-04T09:57:42+00:00",
-        "2026-12-02T22:42:34+00:00"
+        "2026-12-03T22:05:46+00:00"
       ],
       "first_eligible_article": "2026-08-04T09:57:42+00:00",
-      "last_eligible_article": "2026-11-30T06:10:38+00:00",
-      "eligible_activity_days": 118,
+      "last_eligible_article": "2026-12-03T22:05:46+00:00",
+      "eligible_activity_days": 122,
       "listing_checked_at": "2026-11-29T02:30:33.841639+00:00",
       "last_investigated_at": "2026-12-02T08:32:56.656597+00:00",
       "archive_status": "more_pages",
@@ -7568,19 +7566,19 @@
         "long_term",
         "mid_term"
       ],
-      "confirmed_eligible": 16,
-      "published": 16,
+      "confirmed_eligible": 17,
+      "published": 17,
       "missing_confirmed": 0,
       "excluded": 8,
-      "unresolved": 8,
+      "unresolved": 7,
       "unresolved_reasons": {
-        "insufficient": 8
+        "insufficient": 7
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
       "denominator_confirmed": false,
       "baseline_published": 16,
-      "baseline_confirmed_subset_coverage_percent": null,
+      "baseline_confirmed_subset_coverage_percent": 94.12,
       "first_observed_article": "2023-03-18T06:45:53+00:00",
       "observed_period": [
         "2023-03-18T06:45:53+00:00",
@@ -9033,19 +9031,19 @@
         "mid_term",
         "at_least_25"
       ],
-      "confirmed_eligible": 286,
-      "published": 286,
+      "confirmed_eligible": 290,
+      "published": 290,
       "missing_confirmed": 0,
       "excluded": 76,
-      "unresolved": 219,
+      "unresolved": 215,
       "unresolved_reasons": {
-        "insufficient": 219
+        "insufficient": 215
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
       "denominator_confirmed": false,
       "baseline_published": 25,
-      "baseline_confirmed_subset_coverage_percent": 8.74,
+      "baseline_confirmed_subset_coverage_percent": 8.62,
       "first_observed_article": "2015-01-04",
       "observed_period": [
         "2015-01-04",
@@ -9432,13 +9430,13 @@
         "long_term",
         "mid_term"
       ],
-      "confirmed_eligible": 13,
-      "published": 13,
+      "confirmed_eligible": 14,
+      "published": 14,
       "missing_confirmed": 0,
-      "excluded": 71,
-      "unresolved": 29,
+      "excluded": 73,
+      "unresolved": 27,
       "unresolved_reasons": {
-        "insufficient": 29
+        "insufficient": 27
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
@@ -9758,13 +9756,13 @@
         "mid_term",
         "at_least_25"
       ],
-      "confirmed_eligible": 113,
-      "published": 113,
+      "confirmed_eligible": 115,
+      "published": 115,
       "missing_confirmed": 0,
       "excluded": 46,
-      "unresolved": 156,
+      "unresolved": 154,
       "unresolved_reasons": {
-        "insufficient": 155,
+        "insufficient": 153,
         "fiction": 1
       },
       "coverage_percent": null,
@@ -9839,19 +9837,17 @@
       "qualification": [
         "mid_term"
       ],
-      "confirmed_eligible": 22,
-      "published": 22,
+      "confirmed_eligible": 23,
+      "published": 23,
       "missing_confirmed": 0,
       "excluded": 9,
-      "unresolved": 1,
-      "unresolved_reasons": {
-        "insufficient": 1
-      },
+      "unresolved": 0,
+      "unresolved_reasons": {},
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
       "denominator_confirmed": false,
       "baseline_published": 22,
-      "baseline_confirmed_subset_coverage_percent": null,
+      "baseline_confirmed_subset_coverage_percent": 95.65,
       "first_observed_article": "2026-08-02T06:54:18+00:00",
       "observed_period": [
         "2026-08-02T06:54:18+00:00",
@@ -9864,8 +9860,7 @@
       "last_investigated_at": "2026-12-02T08:32:56.656597+00:00",
       "archive_status": "more_pages",
       "incomplete_reasons": [
-        "公開一覧の続き・未取得の過去期間あり",
-        "元記事の情報不足・取得未完の候補あり"
+        "公開一覧の続き・未取得の過去期間あり"
       ],
       "listing_pages": 1,
       "next_page": null
@@ -10032,19 +10027,19 @@
         "long_term",
         "mid_term"
       ],
-      "confirmed_eligible": 8,
-      "published": 8,
+      "confirmed_eligible": 9,
+      "published": 9,
       "missing_confirmed": 0,
-      "excluded": 3,
-      "unresolved": 3,
+      "excluded": 2,
+      "unresolved": 2,
       "unresolved_reasons": {
-        "insufficient": 3
+        "insufficient": 2
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
       "denominator_confirmed": false,
       "baseline_published": 8,
-      "baseline_confirmed_subset_coverage_percent": null,
+      "baseline_confirmed_subset_coverage_percent": 88.89,
       "first_observed_article": "2021-11-14T13:52:33+00:00",
       "observed_period": [
         "2021-11-14T13:52:33+00:00",
@@ -10189,13 +10184,13 @@
         "mid_term",
         "at_least_25"
       ],
-      "confirmed_eligible": 46,
-      "published": 46,
+      "confirmed_eligible": 51,
+      "published": 51,
       "missing_confirmed": 0,
-      "excluded": 4845,
-      "unresolved": 179,
+      "excluded": 4844,
+      "unresolved": 175,
       "unresolved_reasons": {
-        "insufficient": 175,
+        "insufficient": 171,
         "fiction": 4
       },
       "coverage_percent": null,
@@ -10209,8 +10204,8 @@
         "2026-09-21"
       ],
       "first_eligible_article": "2022-02-24",
-      "last_eligible_article": "2025-04-04",
-      "eligible_activity_days": 1135,
+      "last_eligible_article": "2026-07-13T10:18:14+00:00",
+      "eligible_activity_days": 1600,
       "listing_checked_at": "2026-12-01T08:32:33.714259+00:00",
       "last_investigated_at": "2026-12-01T14:13:50.267146+00:00",
       "archive_status": "fetch_incomplete",
@@ -10422,13 +10417,13 @@
         "mid_term",
         "at_least_25"
       ],
-      "confirmed_eligible": 269,
-      "published": 269,
+      "confirmed_eligible": 276,
+      "published": 276,
       "missing_confirmed": 0,
       "excluded": 24,
-      "unresolved": 128,
+      "unresolved": 121,
       "unresolved_reasons": {
-        "insufficient": 128
+        "insufficient": 121
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
@@ -10613,7 +10608,7 @@
       "confirmed_eligible": 3,
       "published": 3,
       "missing_confirmed": 0,
-      "excluded": 37,
+      "excluded": 38,
       "unresolved": 7,
       "unresolved_reasons": {
         "insufficient": 7
@@ -10652,19 +10647,19 @@
         "mid_term",
         "at_least_25"
       ],
-      "confirmed_eligible": 26,
-      "published": 26,
+      "confirmed_eligible": 28,
+      "published": 28,
       "missing_confirmed": 0,
       "excluded": 10,
-      "unresolved": 11,
+      "unresolved": 9,
       "unresolved_reasons": {
-        "insufficient": 11
+        "insufficient": 9
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
       "denominator_confirmed": false,
       "baseline_published": 21,
-      "baseline_confirmed_subset_coverage_percent": 80.77,
+      "baseline_confirmed_subset_coverage_percent": 75.0,
       "first_observed_article": "2024-06-03T01:56:45+00:00",
       "observed_period": [
         "2024-06-03T01:56:45+00:00",
@@ -11270,13 +11265,13 @@
         "mid_term",
         "at_least_25"
       ],
-      "confirmed_eligible": 2042,
-      "published": 2042,
+      "confirmed_eligible": 2065,
+      "published": 2065,
       "missing_confirmed": 0,
       "excluded": 349,
-      "unresolved": 619,
+      "unresolved": 596,
       "unresolved_reasons": {
-        "insufficient": 610,
+        "insufficient": 587,
         "fiction": 9
       },
       "coverage_percent": null,
@@ -11512,10 +11507,10 @@
       "confirmed_eligible": 14,
       "published": 14,
       "missing_confirmed": 0,
-      "excluded": 7,
-      "unresolved": 9,
+      "excluded": 8,
+      "unresolved": 8,
       "unresolved_reasons": {
-        "insufficient": 9
+        "insufficient": 8
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
@@ -12174,19 +12169,19 @@
         "mid_term",
         "at_least_25"
       ],
-      "confirmed_eligible": 34,
-      "published": 34,
+      "confirmed_eligible": 35,
+      "published": 35,
       "missing_confirmed": 0,
       "excluded": 2,
-      "unresolved": 3,
+      "unresolved": 2,
       "unresolved_reasons": {
-        "insufficient": 3
+        "insufficient": 2
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
       "denominator_confirmed": false,
       "baseline_published": 31,
-      "baseline_confirmed_subset_coverage_percent": 91.18,
+      "baseline_confirmed_subset_coverage_percent": 88.57,
       "first_observed_article": "2022-01-12T14:49:57+00:00",
       "observed_period": [
         "2022-01-12T14:49:57+00:00",
@@ -12359,28 +12354,31 @@
       "name": "しらげん",
       "archive_url": "https://note.com/siragen/all",
       "registered": true,
-      "qualification": [],
-      "confirmed_eligible": 12,
-      "published": 12,
+      "qualification": [
+        "long_term",
+        "mid_term"
+      ],
+      "confirmed_eligible": 14,
+      "published": 14,
       "missing_confirmed": 0,
       "excluded": 39,
-      "unresolved": 9,
+      "unresolved": 8,
       "unresolved_reasons": {
-        "insufficient": 9
+        "insufficient": 8
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
       "denominator_confirmed": false,
       "baseline_published": 11,
-      "baseline_confirmed_subset_coverage_percent": 91.67,
+      "baseline_confirmed_subset_coverage_percent": 78.57,
       "first_observed_article": "2025-01-31T21:22:46+00:00",
       "observed_period": [
         "2025-01-31T21:22:46+00:00",
-        "2026-12-02T21:20:24+00:00"
+        "2026-12-03T21:04:12+00:00"
       ],
-      "first_eligible_article": "2026-09-17T00:19:04+00:00",
-      "last_eligible_article": "2026-12-02T21:20:24+00:00",
-      "eligible_activity_days": 77,
+      "first_eligible_article": "2025-01-31T21:22:46+00:00",
+      "last_eligible_article": "2026-12-03T21:04:12+00:00",
+      "eligible_activity_days": 671,
       "listing_checked_at": "2026-11-29T02:30:33.841639+00:00",
       "last_investigated_at": "2026-12-01T20:07:50.328918+00:00",
       "archive_status": "more_pages",
@@ -12597,17 +12595,17 @@
         "mid_term",
         "at_least_25"
       ],
-      "confirmed_eligible": 26,
-      "published": 26,
+      "confirmed_eligible": 27,
+      "published": 27,
       "missing_confirmed": 0,
-      "excluded": 2,
+      "excluded": 1,
       "unresolved": 0,
       "unresolved_reasons": {},
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
       "denominator_confirmed": false,
       "baseline_published": 25,
-      "baseline_confirmed_subset_coverage_percent": 96.15,
+      "baseline_confirmed_subset_coverage_percent": 92.59,
       "first_observed_article": "2024-12-13T18:14:31+00:00",
       "observed_period": [
         "2024-12-13T18:14:31+00:00",
@@ -12636,19 +12634,19 @@
         "mid_term",
         "at_least_25"
       ],
-      "confirmed_eligible": 219,
-      "published": 219,
+      "confirmed_eligible": 220,
+      "published": 220,
       "missing_confirmed": 0,
       "excluded": 9,
-      "unresolved": 31,
+      "unresolved": 30,
       "unresolved_reasons": {
-        "insufficient": 31
+        "insufficient": 30
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
       "denominator_confirmed": false,
       "baseline_published": 75,
-      "baseline_confirmed_subset_coverage_percent": 34.25,
+      "baseline_confirmed_subset_coverage_percent": 34.09,
       "first_observed_article": "2024-02-21T13:07:01+00:00",
       "observed_period": [
         "2024-02-21T13:07:01+00:00",
@@ -12799,19 +12797,19 @@
         "long_term",
         "mid_term"
       ],
-      "confirmed_eligible": 10,
-      "published": 10,
+      "confirmed_eligible": 13,
+      "published": 13,
       "missing_confirmed": 0,
       "excluded": 5,
-      "unresolved": 14,
+      "unresolved": 11,
       "unresolved_reasons": {
-        "insufficient": 14
+        "insufficient": 11
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
       "denominator_confirmed": false,
       "baseline_published": 9,
-      "baseline_confirmed_subset_coverage_percent": 90.0,
+      "baseline_confirmed_subset_coverage_percent": 69.23,
       "first_observed_article": "2019-12-15T15:09:01+00:00",
       "observed_period": [
         "2019-12-15T15:09:01+00:00",
@@ -13114,7 +13112,7 @@
       "confirmed_eligible": 54,
       "published": 54,
       "missing_confirmed": 0,
-      "excluded": 129,
+      "excluded": 132,
       "unresolved": 32,
       "unresolved_reasons": {
         "insufficient": 32
@@ -13651,28 +13649,30 @@
       "name": "メニホビ",
       "archive_url": "https://note.com/tk39fish/all",
       "registered": true,
-      "qualification": [],
-      "confirmed_eligible": 6,
-      "published": 6,
+      "qualification": [
+        "mid_term"
+      ],
+      "confirmed_eligible": 7,
+      "published": 7,
       "missing_confirmed": 0,
       "excluded": 37,
-      "unresolved": 13,
+      "unresolved": 12,
       "unresolved_reasons": {
-        "insufficient": 13
+        "insufficient": 12
       },
       "coverage_percent": null,
       "confirmed_subset_coverage_percent": null,
       "denominator_confirmed": false,
       "baseline_published": 6,
-      "baseline_confirmed_subset_coverage_percent": null,
+      "baseline_confirmed_subset_coverage_percent": 85.71,
       "first_observed_article": "2026-08-25T14:36:00+00:00",
       "observed_period": [
         "2026-08-25T14:36:00+00:00",
         "2026-12-02T15:54:36+00:00"
       ],
       "first_eligible_article": "2026-08-25T14:36:00+00:00",
-      "last_eligible_article": "2026-11-22T08:42:52+00:00",
-      "eligible_activity_days": 89,
+      "last_eligible_article": "2026-12-02T15:54:36+00:00",
+      "eligible_activity_days": 100,
       "listing_checked_at": "2026-11-29T02:30:33.841639+00:00",
       "last_investigated_at": "2026-12-01T20:07:50.328918+00:00",
       "archive_status": "more_pages",
@@ -13963,7 +13963,7 @@
       "confirmed_eligible": 24,
       "published": 24,
       "missing_confirmed": 0,
-      "excluded": 6,
+      "excluded": 7,
       "unresolved": 4,
       "unresolved_reasons": {
         "insufficient": 4
@@ -13976,7 +13976,7 @@
       "first_observed_article": "2022-08-20T01:27:45+00:00",
       "observed_period": [
         "2022-08-20T01:27:45+00:00",
-        "2026-11-28T02:23:07+00:00"
+        "2026-12-03T23:49:59+00:00"
       ],
       "first_eligible_article": "2022-08-20T01:27:45+00:00",
       "last_eligible_article": "2026-11-28T02:23:07+00:00",
