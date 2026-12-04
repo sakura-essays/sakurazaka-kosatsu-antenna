@@ -1,44 +1,45 @@
 {
-  "updated_at": "2026-12-04T07:49:01.779526+00:00",
-  "collected_unique": 7644,
-  "new_auto_published": 0,
-  "new_auto_excluded": 1,
+  "updated_at": "2026-12-04T09:35:24.136729+00:00",
+  "collected_unique": 7649,
+  "new_auto_published": 2,
+  "new_auto_excluded": 2,
   "rechecked_and_published": 0,
-  "retry_count": 19,
-  "unresolved_count": 994,
+  "retry_count": 18,
+  "unresolved_count": 995,
   "manual_exceptions": 3,
   "member_without_group_count": 70,
   "member_without_group_by_decision": {
     "excluded: manual": 1,
     "excluded: other_topic": 25,
     "retry: fiction": 3,
-    "retry: insufficient": 2,
+    "retry: insufficient": 1,
     "unresolved: fiction": 3,
-    "unresolved: insufficient": 36
+    "unresolved: insufficient": 37
   },
   "overdue_in_retry": 0,
-  "fetch_failures": 1,
+  "fetch_failures": 0,
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 0,
-    "p50": null,
-    "max": null
+    "count": 2,
+    "p50": 0.0,
+    "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 3505,
-    "new -> excluded": 1,
-    "new -> retry": 1,
+    "excluded -> excluded": 3506,
+    "new -> excluded": 2,
+    "new -> published": 2,
     "pending -> pending": 3,
     "published -> published": 9076,
     "retry -> retry": 18,
+    "retry -> unresolved": 1,
     "unresolved -> unresolved": 994
   },
   "decision_reasons": {
     "excluded: feed": 10,
     "excluded: fiction": 14,
     "excluded: notice": 5,
-    "excluded: other_topic": 3001,
+    "excluded: other_topic": 3003,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 15,
@@ -46,12 +47,12 @@
     "published: feed": 924,
     "published: member": 25,
     "published: tag": 232,
-    "published: title": 4212,
+    "published: title": 4214,
     "published: work": 152,
     "retry: fiction": 3,
-    "retry: insufficient": 16,
+    "retry: insufficient": 15,
     "unresolved: fiction": 31,
-    "unresolved: insufficient": 962,
+    "unresolved: insufficient": 963,
     "unresolved: notice": 1
   },
   "authors": {
@@ -682,8 +683,9 @@
       "retry_rate_percent": 0.0
     },
     "hitbit2009": {
+      "collected": 5,
       "tier": "B",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "hiyo_parumi": {
       "collected": 9,
@@ -1946,11 +1948,9 @@
     },
     "tgmmcbg": {
       "collected": 25,
-      "collected_retry": 1,
-      "retry": 1,
-      "unresolved": 1,
+      "unresolved": 2,
       "tier": "B",
-      "retry_rate_percent": 4.0
+      "retry_rate_percent": 0.0
     },
     "thank0122": {
       "collected": 25,
