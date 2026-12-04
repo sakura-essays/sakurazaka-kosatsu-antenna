@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-04T21:10:46.911652+00:00",
+  "updated_at": "2026-12-04T23:15:33.145660+00:00",
   "collected_unique": 7650,
-  "new_auto_published": 0,
-  "new_auto_excluded": 0,
+  "new_auto_published": 3,
+  "new_auto_excluded": 3,
   "rechecked_and_published": 0,
   "retry_count": 21,
   "unresolved_count": 997,
@@ -21,31 +21,32 @@
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 0,
-    "p50": null,
-    "max": null
+    "count": 3,
+    "p50": 0.0,
+    "max": 0.0
   },
   "transitions": {
     "excluded -> excluded": 3514,
+    "new -> excluded": 3,
+    "new -> published": 3,
     "pending -> pending": 3,
     "published -> published": 9089,
     "retry -> retry": 21,
-    "retry -> unresolved": 1,
-    "unresolved -> unresolved": 996
+    "unresolved -> unresolved": 997
   },
   "decision_reasons": {
     "excluded: feed": 10,
     "excluded: fiction": 15,
     "excluded: notice": 5,
-    "excluded: other_topic": 3008,
+    "excluded: other_topic": 3011,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 15,
     "published: editorial": 1854,
     "published: feed": 926,
-    "published: member": 32,
+    "published: member": 33,
     "published: tag": 232,
-    "published: title": 4216,
+    "published: title": 4218,
     "published: work": 152,
     "retry: fiction": 3,
     "retry: insufficient": 18,
