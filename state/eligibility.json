@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-05T15:02:07.074361+00:00",
-  "collected_unique": 7651,
-  "new_auto_published": 0,
-  "new_auto_excluded": 6,
-  "rechecked_and_published": 0,
+  "updated_at": "2026-12-05T17:10:06.790110+00:00",
+  "collected_unique": 7653,
+  "new_auto_published": 3,
+  "new_auto_excluded": 2,
+  "rechecked_and_published": 1,
   "retry_count": 19,
-  "unresolved_count": 1000,
+  "unresolved_count": 999,
   "manual_exceptions": 3,
   "member_without_group_count": 73,
   "member_without_group_by_decision": {
@@ -21,37 +21,38 @@
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 0,
-    "p50": null,
-    "max": null
+    "count": 4,
+    "p50": 0.0,
+    "max": 39650.9
   },
   "transitions": {
-    "excluded -> excluded": 3529,
-    "new -> excluded": 6,
+    "excluded -> excluded": 3535,
+    "new -> excluded": 2,
+    "new -> published": 3,
     "pending -> pending": 3,
     "published -> published": 9102,
     "retry -> retry": 19,
-    "retry -> unresolved": 3,
-    "unresolved -> unresolved": 997
+    "unresolved -> published": 1,
+    "unresolved -> unresolved": 999
   },
   "decision_reasons": {
     "excluded: feed": 10,
     "excluded: fiction": 18,
     "excluded: notice": 5,
-    "excluded: other_topic": 3026,
+    "excluded: other_topic": 3028,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 15,
     "published: editorial": 1854,
-    "published: feed": 929,
+    "published: feed": 931,
     "published: member": 36,
     "published: tag": 232,
-    "published: title": 4225,
+    "published: title": 4227,
     "published: work": 152,
     "retry: fiction": 3,
     "retry: insufficient": 16,
     "unresolved: fiction": 31,
-    "unresolved: insufficient": 968,
+    "unresolved: insufficient": 967,
     "unresolved: notice": 1
   },
   "authors": {
@@ -505,7 +506,7 @@
     },
     "gano_nagi": {
       "collected": 25,
-      "unresolved": 15,
+      "unresolved": 14,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
@@ -913,7 +914,7 @@
     },
     "kitoka_": {
       "collected": 25,
-      "tier": "A",
+      "tier": "B",
       "retry_rate_percent": 0.0
     },
     "kkwus_nmomo": {
@@ -1081,7 +1082,7 @@
       "retry_rate_percent": 0.0
     },
     "like_dill7264": {
-      "collected": 13,
+      "collected": 14,
       "unresolved": 1,
       "tier": "B",
       "retry_rate_percent": 0.0
@@ -1686,7 +1687,7 @@
       "retry_rate_percent": 0.0
     },
     "sanbooks": {
-      "collected": 7,
+      "collected": 8,
       "unresolved": 3,
       "tier": "C",
       "retry_rate_percent": 0.0
