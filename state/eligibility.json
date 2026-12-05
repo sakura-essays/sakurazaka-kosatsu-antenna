@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-04T23:15:33.145660+00:00",
+  "updated_at": "2026-12-05T01:50:32.321694+00:00",
   "collected_unique": 7650,
-  "new_auto_published": 3,
+  "new_auto_published": 1,
   "new_auto_excluded": 3,
-  "rechecked_and_published": 0,
+  "rechecked_and_published": 3,
   "retry_count": 21,
-  "unresolved_count": 997,
+  "unresolved_count": 996,
   "manual_exceptions": 3,
   "member_without_group_count": 70,
   "member_without_group_by_decision": {
@@ -21,37 +21,39 @@
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 3,
-    "p50": 0.0,
-    "max": 0.0
+    "count": 4,
+    "p50": 38731.3,
+    "max": 38731.3
   },
   "transitions": {
-    "excluded -> excluded": 3514,
+    "excluded -> excluded": 3515,
+    "excluded -> published": 2,
     "new -> excluded": 3,
-    "new -> published": 3,
+    "new -> published": 1,
     "pending -> pending": 3,
-    "published -> published": 9089,
+    "published -> published": 9092,
     "retry -> retry": 21,
-    "unresolved -> unresolved": 997
+    "unresolved -> published": 1,
+    "unresolved -> unresolved": 996
   },
   "decision_reasons": {
     "excluded: feed": 10,
-    "excluded: fiction": 15,
+    "excluded: fiction": 16,
     "excluded: notice": 5,
     "excluded: other_topic": 3011,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 15,
     "published: editorial": 1854,
-    "published: feed": 926,
+    "published: feed": 929,
     "published: member": 33,
     "published: tag": 232,
-    "published: title": 4218,
+    "published: title": 4219,
     "published: work": 152,
     "retry: fiction": 3,
     "retry: insufficient": 18,
     "unresolved: fiction": 31,
-    "unresolved: insufficient": 965,
+    "unresolved: insufficient": 964,
     "unresolved: notice": 1
   },
   "authors": {
@@ -375,7 +377,6 @@
     },
     "daaken": {
       "collected": 4,
-      "unresolved": 1,
       "tier": "C",
       "retry_rate_percent": 0.0
     },
