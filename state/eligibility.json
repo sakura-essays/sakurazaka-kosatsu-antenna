@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-05T13:28:51.207043+00:00",
+  "updated_at": "2026-12-05T15:02:07.074361+00:00",
   "collected_unique": 7651,
-  "new_auto_published": 2,
-  "new_auto_excluded": 3,
+  "new_auto_published": 0,
+  "new_auto_excluded": 6,
   "rechecked_and_published": 0,
-  "retry_count": 22,
-  "unresolved_count": 997,
+  "retry_count": 19,
+  "unresolved_count": 1000,
   "manual_exceptions": 3,
-  "member_without_group_count": 72,
+  "member_without_group_count": 73,
   "member_without_group_by_decision": {
     "excluded: manual": 1,
-    "excluded: other_topic": 27,
+    "excluded: other_topic": 28,
     "retry: fiction": 3,
     "retry: insufficient": 1,
     "unresolved: fiction": 3,
@@ -21,24 +21,24 @@
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 2,
-    "p50": 0.0,
-    "max": 0.0
+    "count": 0,
+    "p50": null,
+    "max": null
   },
   "transitions": {
-    "excluded -> excluded": 3526,
-    "new -> excluded": 3,
-    "new -> published": 2,
+    "excluded -> excluded": 3529,
+    "new -> excluded": 6,
     "pending -> pending": 3,
-    "published -> published": 9100,
-    "retry -> retry": 22,
+    "published -> published": 9102,
+    "retry -> retry": 19,
+    "retry -> unresolved": 3,
     "unresolved -> unresolved": 997
   },
   "decision_reasons": {
     "excluded: feed": 10,
-    "excluded: fiction": 16,
+    "excluded: fiction": 18,
     "excluded: notice": 5,
-    "excluded: other_topic": 3022,
+    "excluded: other_topic": 3026,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 15,
@@ -49,9 +49,9 @@
     "published: title": 4225,
     "published: work": 152,
     "retry: fiction": 3,
-    "retry: insufficient": 19,
+    "retry: insufficient": 16,
     "unresolved: fiction": 31,
-    "unresolved: insufficient": 965,
+    "unresolved: insufficient": 968,
     "unresolved: notice": 1
   },
   "authors": {
@@ -699,11 +699,9 @@
     },
     "holy_oxalis1429": {
       "collected": 25,
-      "collected_retry": 1,
-      "retry": 1,
-      "unresolved": 8,
+      "unresolved": 9,
       "tier": "B",
-      "retry_rate_percent": 4.0
+      "retry_rate_percent": 0.0
     },
     "honoyuzu_skz46": {
       "collected": 2,
@@ -1067,11 +1065,9 @@
     },
     "light_clover2567": {
       "collected": 34,
-      "collected_retry": 1,
-      "retry": 1,
-      "unresolved": 7,
+      "unresolved": 8,
       "tier": "B",
-      "retry_rate_percent": 2.94
+      "retry_rate_percent": 0.0
     },
     "lightningrod46": {
       "collected": 30,
@@ -1564,10 +1560,9 @@
     },
     "r1242": {
       "collected": 5,
-      "collected_retry": 1,
-      "retry": 1,
+      "unresolved": 1,
       "tier": "C",
-      "retry_rate_percent": 20.0
+      "retry_rate_percent": 0.0
     },
     "rayseimiya": {
       "collected": 2,
