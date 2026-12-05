@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-05T17:10:06.790110+00:00",
+  "updated_at": "2026-12-05T19:17:31.349109+00:00",
   "collected_unique": 7653,
-  "new_auto_published": 3,
+  "new_auto_published": 0,
   "new_auto_excluded": 2,
-  "rechecked_and_published": 1,
+  "rechecked_and_published": 0,
   "retry_count": 19,
   "unresolved_count": 999,
   "manual_exceptions": 3,
-  "member_without_group_count": 73,
+  "member_without_group_count": 74,
   "member_without_group_by_decision": {
     "excluded: manual": 1,
-    "excluded: other_topic": 28,
+    "excluded: other_topic": 29,
     "retry: fiction": 3,
     "retry: insufficient": 1,
     "unresolved: fiction": 3,
@@ -21,25 +21,23 @@
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 4,
-    "p50": 0.0,
-    "max": 39650.9
+    "count": 0,
+    "p50": null,
+    "max": null
   },
   "transitions": {
-    "excluded -> excluded": 3535,
+    "excluded -> excluded": 3537,
     "new -> excluded": 2,
-    "new -> published": 3,
     "pending -> pending": 3,
-    "published -> published": 9102,
+    "published -> published": 9106,
     "retry -> retry": 19,
-    "unresolved -> published": 1,
     "unresolved -> unresolved": 999
   },
   "decision_reasons": {
     "excluded: feed": 10,
     "excluded: fiction": 18,
     "excluded: notice": 5,
-    "excluded: other_topic": 3028,
+    "excluded: other_topic": 3030,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 15,
