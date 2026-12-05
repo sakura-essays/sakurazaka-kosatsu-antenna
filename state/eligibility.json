@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-05T07:37:56.168346+00:00",
-  "collected_unique": 7651,
-  "new_auto_published": 1,
-  "new_auto_excluded": 1,
-  "rechecked_and_published": 0,
+  "updated_at": "2026-12-05T09:13:59.233350+00:00",
+  "collected_unique": 7646,
+  "new_auto_published": 0,
+  "new_auto_excluded": 0,
+  "rechecked_and_published": 1,
   "retry_count": 22,
   "unresolved_count": 997,
   "manual_exceptions": 3,
@@ -17,34 +17,32 @@
     "unresolved: insufficient": 37
   },
   "overdue_in_retry": 0,
-  "fetch_failures": 0,
+  "fetch_failures": 1,
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
     "count": 1,
-    "p50": 0.0,
-    "max": 0.0
+    "p50": 39174.7,
+    "max": 39174.7
   },
   "transitions": {
     "excluded -> excluded": 3521,
-    "new -> excluded": 1,
-    "new -> published": 1,
-    "new -> retry": 1,
+    "excluded -> published": 1,
     "pending -> pending": 3,
-    "published -> published": 9098,
-    "retry -> retry": 21,
+    "published -> published": 9099,
+    "retry -> retry": 22,
     "unresolved -> unresolved": 997
   },
   "decision_reasons": {
     "excluded: feed": 10,
     "excluded: fiction": 16,
     "excluded: notice": 5,
-    "excluded: other_topic": 3015,
+    "excluded: other_topic": 3014,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 15,
     "published: editorial": 1854,
-    "published: feed": 928,
+    "published: feed": 929,
     "published: member": 35,
     "published: tag": 232,
     "published: title": 4221,
@@ -682,9 +680,8 @@
       "retry_rate_percent": 0.0
     },
     "hitbit2009": {
-      "collected": 5,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": null
     },
     "hiyo_parumi": {
       "collected": 9,
