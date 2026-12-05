@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-05T01:50:32.321694+00:00",
-  "collected_unique": 7650,
-  "new_auto_published": 1,
-  "new_auto_excluded": 3,
-  "rechecked_and_published": 3,
-  "retry_count": 21,
-  "unresolved_count": 996,
+  "updated_at": "2026-12-05T03:23:20.573695+00:00",
+  "collected_unique": 7651,
+  "new_auto_published": 2,
+  "new_auto_excluded": 2,
+  "rechecked_and_published": 0,
+  "retry_count": 20,
+  "unresolved_count": 997,
   "manual_exceptions": 3,
   "member_without_group_count": 70,
   "member_without_group_by_decision": {
@@ -21,39 +21,38 @@
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 4,
-    "p50": 38731.3,
-    "max": 38731.3
+    "count": 2,
+    "p50": 0.0,
+    "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 3515,
-    "excluded -> published": 2,
-    "new -> excluded": 3,
-    "new -> published": 1,
+    "excluded -> excluded": 3518,
+    "new -> excluded": 2,
+    "new -> published": 2,
     "pending -> pending": 3,
-    "published -> published": 9092,
-    "retry -> retry": 21,
-    "unresolved -> published": 1,
+    "published -> published": 9096,
+    "retry -> retry": 20,
+    "retry -> unresolved": 1,
     "unresolved -> unresolved": 996
   },
   "decision_reasons": {
     "excluded: feed": 10,
     "excluded: fiction": 16,
     "excluded: notice": 5,
-    "excluded: other_topic": 3011,
+    "excluded: other_topic": 3013,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 15,
     "published: editorial": 1854,
-    "published: feed": 929,
-    "published: member": 33,
+    "published: feed": 928,
+    "published: member": 35,
     "published: tag": 232,
-    "published: title": 4219,
+    "published: title": 4220,
     "published: work": 152,
     "retry: fiction": 3,
-    "retry: insufficient": 18,
+    "retry: insufficient": 17,
     "unresolved: fiction": 31,
-    "unresolved: insufficient": 964,
+    "unresolved: insufficient": 965,
     "unresolved: notice": 1
   },
   "authors": {
@@ -1085,7 +1084,7 @@
       "retry_rate_percent": 0.0
     },
     "like_dill7264": {
-      "collected": 12,
+      "collected": 13,
       "unresolved": 1,
       "tier": "B",
       "retry_rate_percent": 0.0
@@ -1742,11 +1741,11 @@
     },
     "shiho_yofukashi": {
       "collected": 25,
-      "collected_retry": 5,
-      "retry": 5,
-      "unresolved": 18,
+      "collected_retry": 4,
+      "retry": 4,
+      "unresolved": 19,
       "tier": "B",
-      "retry_rate_percent": 20.0
+      "retry_rate_percent": 16.0
     },
     "shinigamidriver": {
       "collected": 8,
