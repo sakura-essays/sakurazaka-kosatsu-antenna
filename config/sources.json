@@ -6741,5 +6741,322 @@
     "verified_at": "2026-12-06T00:00:00+09:00",
     "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
     "feed": "https://note.com/yado___kari/rss"
+  },
+  {
+    "id": "writer-d5e1ace8aa176ae0",
+    "name": "わたしがレイチェル",
+    "url": "https://realsound.jp/tag/%e3%82%8f%e3%81%9f%e3%81%97%e3%81%8c%e3%83%ac%e3%82%a4%e3%83%81%e3%82%a7%e3%83%ab",
+    "feed": null,
+    "platform": "商業媒体・専門資料",
+    "enabled": true,
+    "verified_at": "2026-12-06",
+    "verification": "媒体の署名・著者欄と原文を照合。",
+    "publication_mode": "manual",
+    "publisher_hosts": [
+      "realsound.jp"
+    ],
+    "publisher_names": [
+      "Real Sound"
+    ],
+    "publisher_profiles": [
+      "https://realsound.jp/tag/%e3%82%8f%e3%81%9f%e3%81%97%e3%81%8c%e3%83%ac%e3%82%a4%e3%83%81%e3%82%a7%e3%83%ab"
+    ]
+  },
+  {
+    "id": "writer-ca2407cea94062c9",
+    "name": "西廣智一",
+    "url": "https://realsound.jp/tag/%e8%a5%bf%e5%bb%a3%e6%99%ba%e4%b8%80",
+    "feed": null,
+    "platform": "商業媒体・専門資料",
+    "enabled": true,
+    "verified_at": "2026-12-06",
+    "verification": "媒体の署名・著者欄と原文を照合。",
+    "publication_mode": "manual",
+    "publisher_hosts": [
+      "realsound.jp"
+    ],
+    "publisher_names": [
+      "Real Sound"
+    ],
+    "publisher_profiles": [
+      "https://realsound.jp/tag/%e8%a5%bf%e5%bb%a3%e6%99%ba%e4%b8%80"
+    ]
+  },
+  {
+    "id": "writer-4cf1452ec75ae6f2",
+    "name": "香月孝史",
+    "url": "https://qjweb.jp/contributor/73006/",
+    "feed": null,
+    "platform": "商業媒体・専門資料",
+    "enabled": true,
+    "verified_at": "2026-12-06",
+    "verification": "媒体の署名・著者欄と原文を照合。",
+    "publication_mode": "manual",
+    "publisher_hosts": [
+      "otonanswer.jp",
+      "qjweb.jp",
+      "realsound.jp"
+    ],
+    "publisher_names": [
+      "QJWeb",
+      "Real Sound",
+      "オトナンサー"
+    ],
+    "publisher_profiles": [
+      "https://qjweb.jp/contributor/73006/",
+      "https://realsound.jp/tag/%e9%a6%99%e6%9c%88%e5%ad%9d%e5%8f%b2",
+      "https://qjweb.jp/contributor/73006"
+    ]
+  },
+  {
+    "id": "writer-67ea8f60f9f019b8",
+    "name": "円堂都司昭",
+    "url": "https://realsound.jp/tag/%e5%86%86%e5%a0%82%e9%83%bd%e5%8f%b8%e6%98%ad",
+    "feed": null,
+    "platform": "商業媒体・専門資料",
+    "enabled": true,
+    "verified_at": "2026-12-06",
+    "verification": "媒体の署名・著者欄と原文を照合。",
+    "publication_mode": "manual",
+    "publisher_hosts": [
+      "realsound.jp"
+    ],
+    "publisher_names": [
+      "Real Sound"
+    ],
+    "publisher_profiles": [
+      "https://realsound.jp/tag/%e5%86%86%e5%a0%82%e9%83%bd%e5%8f%b8%e6%98%ad"
+    ]
+  },
+  {
+    "id": "writer-042123e22ceedee1",
+    "name": "本手",
+    "url": "https://realsound.jp/tag/%e6%9c%ac-%e6%89%8b",
+    "feed": null,
+    "platform": "商業媒体・専門資料",
+    "enabled": true,
+    "verified_at": "2026-12-06",
+    "verification": "媒体の署名・著者欄と原文を照合。",
+    "publication_mode": "manual",
+    "publisher_hosts": [
+      "realsound.jp"
+    ],
+    "publisher_names": [
+      "Real Sound"
+    ],
+    "publisher_profiles": [
+      "https://realsound.jp/tag/%e6%9c%ac-%e6%89%8b"
+    ]
+  },
+  {
+    "id": "writer-5a37d16f2a4f6f94",
+    "name": "荻原梓",
+    "url": "https://realsound.jp/tag/%e8%8d%bb%e5%8e%9f%e6%a2%93",
+    "feed": null,
+    "platform": "商業媒体・専門資料",
+    "enabled": true,
+    "verified_at": "2026-12-06",
+    "verification": "媒体の署名・著者欄と原文を照合。",
+    "publication_mode": "manual",
+    "publisher_hosts": [
+      "realsound.jp"
+    ],
+    "publisher_names": [
+      "Real Sound"
+    ],
+    "publisher_profiles": [
+      "https://realsound.jp/tag/%e8%8d%bb%e5%8e%9f%e6%a2%93"
+    ]
+  },
+  {
+    "id": "writer-fa9b14e0f8601e37",
+    "name": "渡辺彰浩",
+    "url": "https://realsound.jp/tag/%e6%b8%a1%e8%be%ba%e5%bd%b0%e6%b5%a9",
+    "feed": null,
+    "platform": "商業媒体・専門資料",
+    "enabled": true,
+    "verified_at": "2026-12-06",
+    "verification": "媒体の署名・著者欄と原文を照合。",
+    "publication_mode": "manual",
+    "publisher_hosts": [
+      "realsound.jp"
+    ],
+    "publisher_names": [
+      "Real Sound"
+    ],
+    "publisher_profiles": [
+      "https://realsound.jp/tag/%e6%b8%a1%e8%be%ba%e5%bd%b0%e6%b5%a9"
+    ]
+  },
+  {
+    "id": "writer-83c47333a3cd7b28",
+    "name": "宮川翔",
+    "url": "https://realsound.jp/tag/%e5%ae%ae%e5%b7%9d%e7%bf%94",
+    "feed": null,
+    "platform": "商業媒体・専門資料",
+    "enabled": true,
+    "verified_at": "2026-12-06",
+    "verification": "媒体の署名・著者欄と原文を照合。",
+    "publication_mode": "manual",
+    "publisher_hosts": [
+      "realsound.jp"
+    ],
+    "publisher_names": [
+      "Real Sound"
+    ],
+    "publisher_profiles": [
+      "https://realsound.jp/tag/%e5%ae%ae%e5%b7%9d%e7%bf%94"
+    ]
+  },
+  {
+    "id": "writer-18b3ae02c98be896",
+    "name": "原友昭",
+    "url": "https://www.cinra.net/contributor/608",
+    "feed": null,
+    "platform": "商業媒体・専門資料",
+    "enabled": true,
+    "verified_at": "2026-12-06",
+    "verification": "媒体の署名・著者欄と原文を照合。",
+    "publication_mode": "manual",
+    "publisher_hosts": [
+      "www.cinra.net"
+    ],
+    "publisher_names": [
+      "CINRA"
+    ],
+    "publisher_profiles": [
+      "https://www.cinra.net/contributor/608"
+    ]
+  },
+  {
+    "id": "writer-1982c461ed5747c3",
+    "name": "豊崎由美",
+    "url": "https://qjweb.jp/contributor/14601",
+    "feed": null,
+    "platform": "商業媒体・専門資料",
+    "enabled": true,
+    "verified_at": "2026-12-06",
+    "verification": "媒体の署名・著者欄と原文を照合。",
+    "publication_mode": "manual",
+    "publisher_hosts": [
+      "qjweb.jp"
+    ],
+    "publisher_names": [
+      "QJWeb"
+    ],
+    "publisher_profiles": [
+      "https://qjweb.jp/contributor/14601"
+    ]
+  },
+  {
+    "id": "writer-af392a9e877315a3",
+    "name": "イソガイマサト",
+    "url": "https://press.moviewalker.jp/news/author/isogai/",
+    "feed": null,
+    "platform": "商業媒体・専門資料",
+    "enabled": true,
+    "verified_at": "2026-12-06",
+    "verification": "媒体の署名・著者欄と原文を照合。",
+    "publication_mode": "manual",
+    "publisher_hosts": [
+      "press.moviewalker.jp"
+    ],
+    "publisher_names": [
+      "MOVIE WALKER PRESS"
+    ],
+    "publisher_profiles": [
+      "https://press.moviewalker.jp/news/author/isogai/"
+    ]
+  },
+  {
+    "id": "writer-548be0f466722b2f",
+    "name": "林尚之",
+    "url": "https://www.nikkansports.com/entertainment/column/hayashi/",
+    "feed": null,
+    "platform": "商業媒体・専門資料",
+    "enabled": true,
+    "verified_at": "2026-12-06",
+    "verification": "媒体の署名・著者欄と原文を照合。",
+    "publication_mode": "manual",
+    "publisher_hosts": [
+      "www.nikkansports.com"
+    ],
+    "publisher_names": [
+      "日刊スポーツ"
+    ],
+    "publisher_profiles": [
+      "https://www.nikkansports.com/entertainment/column/hayashi/"
+    ]
+  },
+  {
+    "id": "writer-d55b96361218af1c",
+    "name": "私はこーへ",
+    "url": "https://mikiki.tokyo.jp/list/author/%E7%A7%81%E3%81%AF%E3%81%93%E3%83%BC%E3%81%B8",
+    "feed": null,
+    "platform": "商業媒体・専門資料",
+    "enabled": true,
+    "verified_at": "2026-12-06",
+    "verification": "媒体の署名・著者欄と原文を照合。",
+    "publication_mode": "manual",
+    "publisher_hosts": [
+      "mikiki.tokyo.jp"
+    ],
+    "publisher_names": [
+      "Mikiki"
+    ],
+    "publisher_profiles": [
+      "https://mikiki.tokyo.jp/list/author/%E7%A7%81%E3%81%AF%E3%81%93%E3%83%BC%E3%81%B8"
+    ]
+  },
+  {
+    "id": "writer-da29f21801a80665",
+    "name": "杉浦美恵",
+    "url": "https://rockinon.com/disc/detail/195586",
+    "feed": null,
+    "platform": "商業媒体・専門資料",
+    "enabled": true,
+    "verified_at": "2026-12-06",
+    "verification": "媒体の署名・著者欄と原文を照合。",
+    "publication_mode": "manual",
+    "publisher_hosts": [
+      "rockinon.com"
+    ],
+    "publisher_names": [
+      "rockin'on.com"
+    ]
+  },
+  {
+    "id": "writer-3e7eae9023bbf91e",
+    "name": "大宮高史",
+    "url": "https://encount.press/archives/660555/",
+    "feed": null,
+    "platform": "商業媒体・専門資料",
+    "enabled": true,
+    "verified_at": "2026-12-06",
+    "verification": "媒体の署名・著者欄と原文を照合。",
+    "publication_mode": "manual",
+    "publisher_hosts": [
+      "encount.press"
+    ],
+    "publisher_names": [
+      "ENCOUNT"
+    ]
+  },
+  {
+    "id": "writer-5cbfc7ffd7e924db",
+    "name": "廣田一馬",
+    "url": "https://www.cinra.net/article/202511-unhappybirthday_hrtkzm",
+    "feed": null,
+    "platform": "商業媒体・専門資料",
+    "enabled": true,
+    "verified_at": "2026-12-06",
+    "verification": "媒体の署名・著者欄と原文を照合。",
+    "publication_mode": "manual",
+    "publisher_hosts": [
+      "www.cinra.net"
+    ],
+    "publisher_names": [
+      "CINRA"
+    ]
   }
 ]

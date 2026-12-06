@@ -506,6 +506,9 @@ def run(cache_dir=None, source_ids=None):
     prior=read(ROOT/'state/articles.json',[])
     records={canonical(a['url']):dict(a) for a in prior if a['author_id'] in allowed and canonical(a['url']) not in blocked}
     manual_items=read(ROOT/'config/manual_articles.json',[])
+    if cache_dir is None and not source_ids:
+        from publisher_feeds import collect_publisher_candidates
+        collect_publisher_candidates(ROOT, (canonical(item['url']) for item in manual_items))
     editorials={}
     for item in manual_items:
         if item.get('verified_nonfiction') and item['author_id'] in allowed:
@@ -617,7 +620,9 @@ def run(cache_dir=None, source_ids=None):
         src=source_by_id[sid]
         u=canonical(item['url'])
         home=urllib.parse.urlsplit(src['url']);target=urllib.parse.urlsplit(u)
-        if not source_owns_article(home,target):
+        publisher_match = (item.get('verified_nonfiction') and target.scheme == 'https'
+                           and target.hostname in src.get('publisher_hosts', ()))
+        if not publisher_match and not source_owns_article(home,target):
             raise ValueError('Manual article URL is outside its author site')
         if u in blocked or u in records:continue
         raw_pub=item['published_at']
@@ -639,6 +644,9 @@ def run(cache_dir=None, source_ids=None):
                         last_seen_at=stamp,status=status,reason=reason,
                         categories=cats,members=members,songs=songs,
                         groups=(item['groups'] if 'groups' in item else (detect_groups(title,'',rules) or ['櫻坂46'])))
+        for key in ('publisher', 'source_kind', 'access', 'editorial_kind', 'byline'):
+            if item.get(key):
+                records[u][key] = item[key]
         if manual_override.get('status') == 'excluded' or retained_hold(manual_override):
             apply(records[u],eligibility,manual_override,{},now)
         manually_added+=1

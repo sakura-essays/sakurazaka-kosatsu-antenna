@@ -1,6 +1,6 @@
 # 坂道考察アンテナ
 
-実在するnote・はてなブログのRSSを使う、個人の考察・批評・感想へのリンク集です。
+個人ブログ、note、商業媒体などに掲載された坂道シリーズの考察・批評・感想へのリンク集です。
 公開先：https://github.com/sakura-essays/sakurazaka-kosatsu-antenna
 
 サイト： https://sakura-essays.github.io/sakurazaka-kosatsu-antenna/
@@ -13,6 +13,8 @@
 書き手別ページも `dist/authors/` にあります。データはファイルに同梱しており、閲覧のたびに筆者のサイトにアクセスしません。
 
 ## 実装済み
+
+商業媒体の確認済み記事も書き手・作品・人物のページで探せます。媒体のRSSは `config/publisher_feeds.json` で対象・記事種別・署名を指定し、候補を `state/publisher-candidates.json` に記録します。原文を確認した記事を `config/manual_articles.json` に追加します。
 
 - RSS/Atomによる自動取得と、公開記事一覧・サイトマップ・元記事の公開メタデータからの過去記事収集。
 - URL正規化・重複排除・過去記事の蓄積・公開日の保持。

@@ -129,7 +129,7 @@ def build(public=False):
  people,by_name,ids=resolve_people(rules,prior.get('ids',{}),read(ROOT/'config/person-ids.json',{}))
  attach_subjects(articles,people,by_name,rules,overrides.get('articles',{}))
  names={a['id']:a['name'] for a in authors}
- selected=[dict(a,people=a['person_ids'],writer=names[a['author_id']],
+ selected=[dict(a,people=a['person_ids'],writer=a.get('byline') or names[a['author_id']],
                 topics=topics(a['title'],a['categories']))
            for a in articles if a['person_ids'] and a['author_id'] in names]
  missing=verify_links(ROOT,selected,read,write,safe_url,UA)
