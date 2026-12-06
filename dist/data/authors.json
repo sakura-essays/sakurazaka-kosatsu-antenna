@@ -3127,6 +3127,17 @@
     ]
   },
   {
+    "id": "writer-d5e1ace8aa176ae0",
+    "name": "わたしがレイチェル",
+    "url": "https://realsound.jp/tag/%e3%82%8f%e3%81%9f%e3%81%97%e3%81%8c%e3%83%ac%e3%82%a4%e3%83%81%e3%82%a7%e3%83%ab",
+    "platform": "商業媒体・専門資料",
+    "count": 2,
+    "themes": [
+      "グループ運営・アイドル論",
+      "ダンス・パフォーマンス考察"
+    ]
+  },
+  {
     "id": "idolkowai",
     "name": "アイドルこわい",
     "url": "https://idolkowai.hatenablog.com",
@@ -3240,6 +3251,16 @@
     "count": 1,
     "themes": [
       "ライブ・コンサート"
+    ]
+  },
+  {
+    "id": "writer-af392a9e877315a3",
+    "name": "イソガイマサト",
+    "url": "https://press.moviewalker.jp/news/author/isogai/",
+    "platform": "商業媒体・専門資料",
+    "count": 1,
+    "themes": [
+      "メンバー考察・人物論"
     ]
   },
   {
@@ -4526,6 +4547,17 @@
     ]
   },
   {
+    "id": "writer-67ea8f60f9f019b8",
+    "name": "円堂都司昭",
+    "url": "https://realsound.jp/tag/%e5%86%86%e5%a0%82%e9%83%bd%e5%8f%b8%e6%98%ad",
+    "platform": "商業媒体・専門資料",
+    "count": 1,
+    "themes": [
+      "楽曲・歌詞考察",
+      "ダンス・パフォーマンス考察"
+    ]
+  },
+  {
     "id": "ameblo-sayuri-inoue-fu",
     "name": "刹那に輝く",
     "url": "https://ameblo.jp/sayuri-inoue-fu",
@@ -4555,6 +4587,18 @@
     "platform": "note",
     "count": 1,
     "themes": [
+      "楽曲・歌詞考察"
+    ]
+  },
+  {
+    "id": "writer-18b3ae02c98be896",
+    "name": "原友昭",
+    "url": "https://www.cinra.net/contributor/608",
+    "platform": "商業媒体・専門資料",
+    "count": 4,
+    "themes": [
+      "メンバー考察・人物論",
+      "ダンス・パフォーマンス考察",
       "楽曲・歌詞考察"
     ]
   },
@@ -4638,6 +4682,17 @@
     ]
   },
   {
+    "id": "writer-3e7eae9023bbf91e",
+    "name": "大宮高史",
+    "url": "https://encount.press/archives/660555/",
+    "platform": "商業媒体・専門資料",
+    "count": 1,
+    "themes": [
+      "メンバー考察・人物論",
+      "グループ運営・アイドル論"
+    ]
+  },
+  {
     "id": "soutanopapa0722",
     "name": "太陽光線",
     "url": "https://note.com/soutanopapa0722",
@@ -4647,6 +4702,16 @@
       "グループ運営・アイドル論",
       "メンバー考察・人物論",
       "その他の感想・批評"
+    ]
+  },
+  {
+    "id": "writer-83c47333a3cd7b28",
+    "name": "宮川翔",
+    "url": "https://realsound.jp/tag/%e5%ae%ae%e5%b7%9d%e7%bf%94",
+    "platform": "商業媒体・専門資料",
+    "count": 1,
+    "themes": [
+      "メンバー考察・人物論"
     ]
   },
   {
@@ -4763,6 +4828,17 @@
     "count": 2,
     "themes": [
       "その他の感想・批評"
+    ]
+  },
+  {
+    "id": "writer-5cbfc7ffd7e924db",
+    "name": "廣田一馬",
+    "url": "https://www.cinra.net/article/202511-unhappybirthday_hrtkzm",
+    "platform": "商業媒体・専門資料",
+    "count": 1,
+    "themes": [
+      "楽曲・歌詞考察",
+      "グループ運営・アイドル論"
     ]
   },
   {
@@ -4938,6 +5014,29 @@
     ]
   },
   {
+    "id": "writer-042123e22ceedee1",
+    "name": "本手",
+    "url": "https://realsound.jp/tag/%e6%9c%ac-%e6%89%8b",
+    "platform": "商業媒体・専門資料",
+    "count": 3,
+    "themes": [
+      "グループ運営・アイドル論",
+      "ライブ・コンサート"
+    ]
+  },
+  {
+    "id": "writer-da29f21801a80665",
+    "name": "杉浦美恵",
+    "url": "https://rockinon.com/disc/detail/195586",
+    "platform": "商業媒体・専門資料",
+    "count": 2,
+    "themes": [
+      "ライブ・コンサート",
+      "ダンス・パフォーマンス考察",
+      "楽曲・歌詞考察"
+    ]
+  },
+  {
     "id": "komura3",
     "name": "村長（旧：個村長継）",
     "url": "https://note.com/komura3",
@@ -4970,6 +5069,17 @@
     "themes": [
       "その他の感想・批評",
       "楽曲・歌詞考察",
+      "ダンス・パフォーマンス考察"
+    ]
+  },
+  {
+    "id": "writer-548be0f466722b2f",
+    "name": "林尚之",
+    "url": "https://www.nikkansports.com/entertainment/column/hayashi/",
+    "platform": "商業媒体・専門資料",
+    "count": 1,
+    "themes": [
+      "メンバー考察・人物論",
       "ダンス・パフォーマンス考察"
     ]
   },
@@ -5233,6 +5343,18 @@
     ]
   },
   {
+    "id": "writer-fa9b14e0f8601e37",
+    "name": "渡辺彰浩",
+    "url": "https://realsound.jp/tag/%e6%b8%a1%e8%be%ba%e5%bd%b0%e6%b5%a9",
+    "platform": "商業媒体・専門資料",
+    "count": 4,
+    "themes": [
+      "メンバー考察・人物論",
+      "グループ運営・アイドル論",
+      "ダンス・パフォーマンス考察"
+    ]
+  },
+  {
     "id": "milia639",
     "name": "渡邉 清文",
     "url": "https://note.com/milia639",
@@ -5307,6 +5429,17 @@
     "themes": [
       "ファンダム・ファン文化",
       "メンバー考察・人物論",
+      "ダンス・パフォーマンス考察"
+    ]
+  },
+  {
+    "id": "writer-d55b96361218af1c",
+    "name": "私はこーへ",
+    "url": "https://mikiki.tokyo.jp/list/author/%E7%A7%81%E3%81%AF%E3%81%93%E3%83%BC%E3%81%B8",
+    "platform": "商業媒体・専門資料",
+    "count": 1,
+    "themes": [
+      "楽曲・歌詞考察",
       "ダンス・パフォーマンス考察"
     ]
   },
@@ -5408,6 +5541,18 @@
     ]
   },
   {
+    "id": "writer-5a37d16f2a4f6f94",
+    "name": "荻原梓",
+    "url": "https://realsound.jp/tag/%e8%8d%bb%e5%8e%9f%e6%a2%93",
+    "platform": "商業媒体・専門資料",
+    "count": 5,
+    "themes": [
+      "メンバー考察・人物論",
+      "楽曲・歌詞考察",
+      "ダンス・パフォーマンス考察"
+    ]
+  },
+  {
     "id": "masashi3122",
     "name": "菰田将司",
     "url": "https://note.com/masashi3122",
@@ -5452,6 +5597,18 @@
     ]
   },
   {
+    "id": "writer-ca2407cea94062c9",
+    "name": "西廣智一",
+    "url": "https://realsound.jp/tag/%e8%a5%bf%e5%bb%a3%e6%99%ba%e4%b8%80",
+    "platform": "商業媒体・専門資料",
+    "count": 6,
+    "themes": [
+      "ライブ・コンサート",
+      "グループ運営・アイドル論",
+      "ダンス・パフォーマンス考察"
+    ]
+  },
+  {
     "id": "clever_beetle339",
     "name": "視差 / SHISA",
     "url": "https://note.com/clever_beetle339",
@@ -5485,6 +5642,16 @@
       "グループ運営・アイドル論",
       "楽曲・歌詞考察",
       "ダンス・パフォーマンス考察"
+    ]
+  },
+  {
+    "id": "writer-1982c461ed5747c3",
+    "name": "豊崎由美",
+    "url": "https://qjweb.jp/contributor/14601",
+    "platform": "商業媒体・専門資料",
+    "count": 1,
+    "themes": [
+      "ファンダム・ファン文化"
     ]
   },
   {
@@ -5715,6 +5882,18 @@
     "count": 1,
     "themes": [
       "グループ運営・アイドル論"
+    ]
+  },
+  {
+    "id": "writer-4cf1452ec75ae6f2",
+    "name": "香月孝史",
+    "url": "https://qjweb.jp/contributor/73006/",
+    "platform": "商業媒体・専門資料",
+    "count": 11,
+    "themes": [
+      "グループ運営・アイドル論",
+      "メンバー考察・人物論",
+      "ライブ・コンサート"
     ]
   },
   {

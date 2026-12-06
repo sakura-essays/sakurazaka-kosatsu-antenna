@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-12-06T07:11:37.270662+00:00",
+  "feeds": [
+    {
+      "publisher": "QJWeb",
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "publisher": "Mikiki",
+      "status": "ok"
+    }
+  ],
+  "candidates": []
+}
