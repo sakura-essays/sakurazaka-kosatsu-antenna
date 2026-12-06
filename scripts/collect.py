@@ -372,6 +372,7 @@ def classify(title,text,rules):
 
 def feed_record(url, item, source, previous, editorial, classification, eligibility, now):
     from eligibility import apply, instant
+    from person_index import feed_subjects
     _, _, categories, members, songs = classification
     title, body = item['title'], item['text']
     stamp = now.isoformat()
@@ -402,6 +403,11 @@ def feed_record(url, item, source, previous, editorial, classification, eligibil
     if previous.get('status')=='published' and row['status'] in ('retry','unresolved'):
         # A changed feed title with incomplete evidence does not erase a known release.
         return previous | {'last_seen_at': stamp}
+    subjects = feed_subjects(title, body, item.get('tags', ()), eligibility.names, eligibility.name_pattern)
+    if subjects or not same_title or 'person_subjects' not in previous:
+        row['person_subjects'] = subjects
+    else:
+        row['person_subjects'] = previous['person_subjects']
     return row
 
 

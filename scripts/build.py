@@ -1,6 +1,11 @@
 """Publish metadata only; never copy review queues/feed bodies to dist."""
 import collections,hashlib,html,json,os,pathlib,re,shutil,urllib.parse
-from collect import ROOT,read,write,detect_groups,GROUP_ORDER,song_match,norm,normalize_categories
+from collect import ROOT,UA,read,safe_url,write,detect_groups,GROUP_ORDER,song_match,norm,normalize_categories
+
+from person_index import attach_subjects, resolve_people
+from person_pages import digest, generate, group_anchor, publication_key, sitemap, topics
+from person_link_check import verify_links
+
 
 def sync_github_owner(settings):
  """Keep Pages and Issue URLs valid after a GitHub account rename."""
@@ -109,15 +114,38 @@ def build(public=False):
   for key in ['status','reason','last_seen_at','retry_until','decision_code','content_warning']:a.pop(key,None)
  attach_article_guides(articles,read(ROOT/'config/article_guides.json',{}))
  sources=read(ROOT/'config/sources.json',[]);authors=[]
- blocked=read(ROOT/'config/overrides.json',{}).get('blocked_authors',[])
+ overrides=read(ROOT/'config/overrides.json',{})
+ blocked=overrides.get('blocked_authors',[])
  for s in sources:
   if not s.get('enabled') or s['id'] in blocked:continue
   own=[a for a in articles if a['author_id']==s['id']]
   authors.append({k:s[k] for k in ('id','name','url','platform')}|{'count':len(own),'themes':[c for c,n in collections.Counter(c for a in own for c in a['categories']).most_common(3)]})
  authors.sort(key=lambda a:a['name'])
- data={'articles':articles,'authors':authors,'settings':settings,'categories':list(rules['categories']),'groups':list(GROUP_ORDER),'pickups':curated_pickups(articles,read(ROOT/'config/pickups.json',[])),'status':read(ROOT/'state/status.json',{})}
  out=ROOT/'dist';out.mkdir(exist_ok=True)
  for p in (ROOT/'web').iterdir():shutil.copy2(p,out/p.name)
+ base=settings.get('base_url','').rstrip('/')
+ person_state=ROOT/'state/person-pages.json'
+ prior=read(person_state,{})
+ people,by_name,ids=resolve_people(rules,prior.get('ids',{}),read(ROOT/'config/person-ids.json',{}))
+ attach_subjects(articles,people,by_name,rules,overrides.get('articles',{}))
+ names={a['id']:a['name'] for a in authors}
+ selected=[dict(a,people=a['person_ids'],writer=names[a['author_id']],
+                topics=topics(a['title'],a['categories']))
+           for a in articles if a['person_ids'] and a['author_id'] in names]
+ missing=verify_links(ROOT,selected,read,write,safe_url,UA)
+ selected=[a for a in selected if digest(publication_key(a['url'])) not in missing]
+ group_names={group:group for group in GROUP_ORDER}
+ group_names.update({'櫻坂46':'櫻坂46・欅坂46','日向坂46':'日向坂46・けやき坂46'})
+ person_urls=[]
+ if base:
+  person_urls,state,active,in_groups=generate(out,base,settings.get('title','坂道考察アンテナ'),people,
+        selected,group_names,prior.get('pages',{}),
+        search_key=lambda row:'?member='+urllib.parse.quote(row['name'],safe=''))
+  write(person_state,{'ids':ids,'pages':state})
+ else:
+  active,in_groups=set(),set()
+ people_links=[{'id':row['id'],'name':row['name'],'aliases':row['aliases']} for row in people if row['id'] in active]
+ data={'people':people_links,'personGroups':{group:group_anchor(group) for group in in_groups},'articles':articles,'authors':authors,'settings':settings,'categories':list(rules['categories']),'groups':list(GROUP_ORDER),'pickups':curated_pickups(articles,read(ROOT/'config/pickups.json',[])),'status':read(ROOT/'state/status.json',{})}
  write(out/'data/articles.json',articles);write(out/'data/authors.json',authors);write(out/'data/status.json',data['status'])
  payload=json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c').replace('\u2028','\\u2028').replace('\u2029','\\u2029')
  (out/'data.js').write_text('window.ANTENNA='+payload+';\n',encoding='utf-8')
@@ -153,8 +181,8 @@ def build(public=False):
  (out/'contact.html').write_text((ROOT/'web/contact.html').read_text().replace('{{CONTACT_URL}}',html.escape(settings.get('contact_url',''),quote=True)).replace('"analytics.js"','"analytics.js?v='+hashlib.sha256((out/'analytics.js').read_bytes()).hexdigest()[:12]+'"'))
  (out/'.nojekyll').touch()
  if base:
-  pages=[base+'/',base+'/contact.html',base+'/songs.html']+[base+'/authors/'+a['id']+'.html' for a in authors]
-  (out/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+html.escape(u)+'</loc></url>' for u in pages)+'</urlset>')
+  paths=['','contact.html','songs.html','people/','people/groups/']+['authors/'+a['id']+'.html' for a in authors]
+  sitemap(out,base,[(base+'/'+path,'') for path in paths]+person_urls)
   (out/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+base+'/sitemap.xml\n')
  else:(out/'robots.txt').write_text('User-agent: *\nDisallow: /\n')
  print(f'Built {len(articles)} articles / {len(authors)} authors')
