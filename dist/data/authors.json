@@ -24,6 +24,18 @@
     ]
   },
   {
+    "id": "tedpapa",
+    "name": "AKB48 チームBのファンより",
+    "url": "https://tedpapa.hatenablog.com",
+    "platform": "はてなブログ",
+    "count": 12,
+    "themes": [
+      "楽曲・歌詞考察",
+      "グループ運営・アイドル論",
+      "その他の感想・批評"
+    ]
+  },
+  {
     "id": "armi",
     "name": "ARATA",
     "url": "https://note.com/armi",
@@ -33,6 +45,18 @@
       "楽曲・歌詞考察",
       "ライブ・コンサート",
       "ダンス・パフォーマンス考察"
+    ]
+  },
+  {
+    "id": "nogizaka64.blogspot.com",
+    "name": "Allez! Nogizaka 46 / 乃木坂46応援ブログ",
+    "url": "https://nogizaka64.blogspot.com",
+    "platform": "Blogger",
+    "count": 23,
+    "themes": [
+      "ライブ・コンサート",
+      "ダンス・パフォーマンス考察",
+      "グループ運営・アイドル論"
     ]
   },
   {
@@ -128,6 +152,16 @@
     ]
   },
   {
+    "id": "tizy",
+    "name": "IZU",
+    "url": "https://note.com/tizy",
+    "platform": "note",
+    "count": 1,
+    "themes": [
+      "メンバー考察・人物論"
+    ]
+  },
+  {
     "id": "jafanalysisroom",
     "name": "JAF Football Analysis Room",
     "url": "https://note.com/jafanalysisroom",
@@ -135,6 +169,18 @@
     "count": 2,
     "themes": [
       "グループ運営・アイドル論",
+      "ライブ・コンサート"
+    ]
+  },
+  {
+    "id": "ameblo-5151-555666",
+    "name": "JRNY Styles",
+    "url": "https://ameblo.jp/5151-555666",
+    "platform": "Amebaブログ",
+    "count": 4,
+    "themes": [
+      "楽曲・歌詞考察",
+      "その他の感想・批評",
       "ライブ・コンサート"
     ]
   },
@@ -148,6 +194,16 @@
       "メンバー考察・人物論",
       "ライブ・コンサート",
       "楽曲・歌詞考察"
+    ]
+  },
+  {
+    "id": "threekeng_3246",
+    "name": "KENJI",
+    "url": "https://note.com/threekeng_3246",
+    "platform": "note",
+    "count": 1,
+    "themes": [
+      "メンバー考察・人物論"
     ]
   },
   {
@@ -195,6 +251,18 @@
     ]
   },
   {
+    "id": "large_zephyr846",
+    "name": "Kの化身",
+    "url": "https://note.com/large_zephyr846",
+    "platform": "note",
+    "count": 11,
+    "themes": [
+      "その他の感想・批評",
+      "グループ運営・アイドル論",
+      "メンバー考察・人物論"
+    ]
+  },
+  {
     "id": "meshow",
     "name": "ME SHOW",
     "url": "https://note.com/meshow",
@@ -219,6 +287,16 @@
     ]
   },
   {
+    "id": "biryanist",
+    "name": "Moepoly",
+    "url": "https://note.com/biryanist",
+    "platform": "note",
+    "count": 1,
+    "themes": [
+      "その他の感想・批評"
+    ]
+  },
+  {
     "id": "neruson17",
     "name": "NERU17",
     "url": "https://note.com/neruson17",
@@ -226,6 +304,29 @@
     "count": 1,
     "themes": [
       "グループ運営・アイドル論"
+    ]
+  },
+  {
+    "id": "ameblo-nmbnogi4846",
+    "name": "NMB48と乃木坂46＆日向坂46＆欅坂46を応援するブログ！",
+    "url": "https://ameblo.jp/nmbnogi4846",
+    "platform": "Amebaブログ",
+    "count": 14,
+    "themes": [
+      "ライブ・コンサート",
+      "その他の感想・批評",
+      "楽曲・歌詞考察"
+    ]
+  },
+  {
+    "id": "naoyuki007",
+    "name": "Naoyuki",
+    "url": "https://note.com/naoyuki007",
+    "platform": "note",
+    "count": 2,
+    "themes": [
+      "メンバー考察・人物論",
+      "楽曲・歌詞考察"
     ]
   },
   {
@@ -238,6 +339,17 @@
       "グループ運営・アイドル論",
       "メンバー考察・人物論",
       "その他の感想・批評"
+    ]
+  },
+  {
+    "id": "poi-lab.com",
+    "name": "POI LAB",
+    "url": "https://www.poi-lab.com",
+    "platform": "個人サイト",
+    "count": 1,
+    "themes": [
+      "ライブ・コンサート",
+      "ダンス・パフォーマンス考察"
     ]
   },
   {
@@ -333,6 +445,16 @@
     ]
   },
   {
+    "id": "kracpot",
+    "name": "TOKYO ALONE",
+    "url": "https://kracpot.hatenablog.com",
+    "platform": "はてなブログ",
+    "count": 1,
+    "themes": [
+      "楽曲・歌詞考察"
+    ]
+  },
+  {
     "id": "twc_corpworks",
     "name": "TWC",
     "url": "https://note.com/twc_corpworks",
@@ -351,6 +473,16 @@
     "themes": [
       "メンバー考察・人物論",
       "グループ運営・アイドル論",
+      "ライブ・コンサート"
+    ]
+  },
+  {
+    "id": "mosmome",
+    "name": "The Mossan Planet",
+    "url": "https://mosmome.blog.fc2.com",
+    "platform": "FC2ブログ",
+    "count": 1,
+    "themes": [
       "ライブ・コンサート"
     ]
   },
@@ -388,6 +520,28 @@
       "グループ運営・アイドル論",
       "メンバー考察・人物論",
       "ライブ・コンサート"
+    ]
+  },
+  {
+    "id": "ktorachief",
+    "name": "Yehoy",
+    "url": "https://note.com/ktorachief",
+    "platform": "note",
+    "count": 1,
+    "themes": [
+      "メンバー考察・人物論"
+    ]
+  },
+  {
+    "id": "candykissme",
+    "name": "You're my sweetest!",
+    "url": "https://candykissme.hatenablog.com",
+    "platform": "はてなブログ",
+    "count": 3,
+    "themes": [
+      "楽曲・歌詞考察",
+      "ライブ・コンサート",
+      "グループ運営・アイドル論"
     ]
   },
   {
@@ -446,6 +600,18 @@
       "ライブ・コンサート",
       "グループ運営・アイドル論",
       "乃木坂工事中"
+    ]
+  },
+  {
+    "id": "blueroll.jp",
+    "name": "blueroll",
+    "url": "https://blueroll.jp",
+    "platform": "WordPress",
+    "count": 8,
+    "themes": [
+      "その他の感想・批評",
+      "楽曲・歌詞考察",
+      "メンバー考察・人物論"
     ]
   },
   {
@@ -518,6 +684,18 @@
     ]
   },
   {
+    "id": "dekamarablog",
+    "name": "dekamara",
+    "url": "https://dekamarablog.hatenablog.com",
+    "platform": "はてなブログ",
+    "count": 9,
+    "themes": [
+      "ライブ・コンサート",
+      "メンバー考察・人物論",
+      "ファンダム・ファン文化"
+    ]
+  },
+  {
     "id": "driftwood",
     "name": "driftwood",
     "url": "https://note.com/driftwood",
@@ -527,6 +705,16 @@
       "楽曲・歌詞考察",
       "グループ運営・アイドル論",
       "メンバー考察・人物論"
+    ]
+  },
+  {
+    "id": "ameblo-flaredrive",
+    "name": "flaredriveの徒然草",
+    "url": "https://ameblo.jp/flaredrive",
+    "platform": "Amebaブログ",
+    "count": 1,
+    "themes": [
+      "楽曲・歌詞考察"
     ]
   },
   {
@@ -574,6 +762,18 @@
     ]
   },
   {
+    "id": "ameblo-hang2he2",
+    "name": "hang2he2のブログ",
+    "url": "https://ameblo.jp/hang2he2",
+    "platform": "Amebaブログ",
+    "count": 6,
+    "themes": [
+      "ライブ・コンサート",
+      "グループ運営・アイドル論",
+      "ダンス・パフォーマンス考察"
+    ]
+  },
+  {
     "id": "hayashi10",
     "name": "hayashi10",
     "url": "https://note.com/hayashi10",
@@ -610,6 +810,18 @@
     ]
   },
   {
+    "id": "k-link",
+    "name": "k_linkのブログ",
+    "url": "https://k-link.hatenablog.com",
+    "platform": "はてなブログ",
+    "count": 4,
+    "themes": [
+      "楽曲・歌詞考察",
+      "ダンス・パフォーマンス考察",
+      "メンバー考察・人物論"
+    ]
+  },
+  {
     "id": "kn_ykh_1985",
     "name": "ka2の語り場",
     "url": "https://note.com/kn_ykh_1985",
@@ -619,6 +831,28 @@
       "グループ運営・アイドル論",
       "ライブ・コンサート",
       "メンバー考察・人物論"
+    ]
+  },
+  {
+    "id": "kansou-blog.jp",
+    "name": "kansou",
+    "url": "https://www.kansou-blog.jp",
+    "platform": "WordPress",
+    "count": 1,
+    "themes": [
+      "楽曲・歌詞考察"
+    ]
+  },
+  {
+    "id": "katsunari",
+    "name": "katsunari1977’s diary",
+    "url": "https://katsunari.hatenadiary.com",
+    "platform": "はてなブログ",
+    "count": 19,
+    "themes": [
+      "ライブ・コンサート",
+      "グループ運営・アイドル論",
+      "楽曲・歌詞考察"
     ]
   },
   {
@@ -667,6 +901,28 @@
     ]
   },
   {
+    "id": "m-narechi0531blog",
+    "name": "m_narechi’s blog",
+    "url": "https://m-narechi0531blog.hatenadiary.com",
+    "platform": "はてなブログ",
+    "count": 8,
+    "themes": [
+      "その他の感想・批評",
+      "楽曲・歌詞考察",
+      "ライブ・コンサート"
+    ]
+  },
+  {
+    "id": "manab_us",
+    "name": "manabu",
+    "url": "https://note.com/manab_us",
+    "platform": "note",
+    "count": 1,
+    "themes": [
+      "その他の感想・批評"
+    ]
+  },
+  {
     "id": "matobanaoki",
     "name": "matobanaoki",
     "url": "https://note.com/matobanaoki",
@@ -679,6 +935,18 @@
     ]
   },
   {
+    "id": "safe_abelia4431",
+    "name": "muro",
+    "url": "https://note.com/safe_abelia4431",
+    "platform": "note",
+    "count": 6,
+    "themes": [
+      "メンバー考察・人物論",
+      "グループ運営・アイドル論",
+      "その他の感想・批評"
+    ]
+  },
+  {
     "id": "usaku",
     "name": "music swimmer / さく",
     "url": "https://note.com/usaku",
@@ -688,6 +956,30 @@
       "楽曲・歌詞考察",
       "ダンス・パフォーマンス考察",
       "ライブ・コンサート"
+    ]
+  },
+  {
+    "id": "myaun",
+    "name": "myaun’s blog",
+    "url": "https://myaun.hatenablog.com",
+    "platform": "はてなブログ",
+    "count": 10,
+    "themes": [
+      "その他の感想・批評",
+      "乃木坂工事中",
+      "グループ運営・アイドル論"
+    ]
+  },
+  {
+    "id": "noname_dareka",
+    "name": "noname",
+    "url": "https://note.com/noname_dareka",
+    "platform": "note",
+    "count": 8,
+    "themes": [
+      "グループ運営・アイドル論",
+      "楽曲・歌詞考察",
+      "メンバー考察・人物論"
     ]
   },
   {
@@ -769,6 +1061,18 @@
     ]
   },
   {
+    "id": "ameblo-saylove32125",
+    "name": "sho⊿のブログ",
+    "url": "https://ameblo.jp/saylove32125",
+    "platform": "Amebaブログ",
+    "count": 8,
+    "themes": [
+      "ライブ・コンサート",
+      "乃木坂工事中",
+      "グループ運営・アイドル論"
+    ]
+  },
+  {
     "id": "skerok",
     "name": "skerok",
     "url": "https://note.com/skerok",
@@ -778,6 +1082,18 @@
       "ライブ・コンサート",
       "楽曲・歌詞考察",
       "グループ運営・アイドル論"
+    ]
+  },
+  {
+    "id": "suta0223",
+    "name": "suta",
+    "url": "https://note.com/suta0223",
+    "platform": "note",
+    "count": 4,
+    "themes": [
+      "メンバー考察・人物論",
+      "楽曲・歌詞考察",
+      "ライブ・コンサート"
     ]
   },
   {
@@ -863,6 +1179,18 @@
     ]
   },
   {
+    "id": "tieckp",
+    "name": "tieckP実験工房",
+    "url": "https://tieckp.blog.fc2.com",
+    "platform": "FC2ブログ",
+    "count": 3,
+    "themes": [
+      "ライブ・コンサート",
+      "ファンダム・ファン文化",
+      "乃木坂工事中"
+    ]
+  },
+  {
     "id": "tkakab",
     "name": "tkakab",
     "url": "https://note.com/tkakab",
@@ -882,6 +1210,16 @@
       "グループ運営・アイドル論",
       "その他の感想・批評",
       "制作者・クリエイター論"
+    ]
+  },
+  {
+    "id": "vegetableceiyrs.blogspot.com",
+    "name": "vegetableceiyrs",
+    "url": "https://vegetableceiyrs.blogspot.com",
+    "platform": "Blogger",
+    "count": 1,
+    "themes": [
+      "その他の感想・批評"
     ]
   },
   {
@@ -919,6 +1257,30 @@
     ]
   },
   {
+    "id": "oozonomomoko",
+    "name": "⊿853評論雑記⊿",
+    "url": "https://note.com/oozonomomoko",
+    "platform": "note",
+    "count": 17,
+    "themes": [
+      "メンバー考察・人物論",
+      "グループ運営・アイドル論",
+      "その他の感想・批評"
+    ]
+  },
+  {
+    "id": "ameblo-misaki9674",
+    "name": "□■乃木坂46をとことん応援するブログ■□",
+    "url": "https://ameblo.jp/misaki9674",
+    "platform": "Amebaブログ",
+    "count": 5,
+    "themes": [
+      "メンバー考察・人物論",
+      "その他の感想・批評",
+      "楽曲・歌詞考察"
+    ]
+  },
+  {
     "id": "3939_nekoze",
     "name": "⸝꙳",
     "url": "https://note.com/3939_nekoze",
@@ -943,6 +1305,18 @@
     ]
   },
   {
+    "id": "ameblo-tamakyu7102",
+    "name": "「N」から始まるDiary",
+    "url": "https://ameblo.jp/tamakyu7102",
+    "platform": "Amebaブログ",
+    "count": 9,
+    "themes": [
+      "グループ運営・アイドル論",
+      "メンバー考察・人物論",
+      "楽曲・歌詞考察"
+    ]
+  },
+  {
     "id": "mio_yu_know",
     "name": "あ り あ",
     "url": "https://note.com/mio_yu_know",
@@ -951,6 +1325,18 @@
     "themes": [
       "楽曲・歌詞考察",
       "ファンダム・ファン文化"
+    ]
+  },
+  {
+    "id": "cre8a2mart",
+    "name": "あきもりブログ",
+    "url": "https://cre8a2mart.hatenablog.com",
+    "platform": "はてなブログ",
+    "count": 9,
+    "themes": [
+      "楽曲・歌詞考察",
+      "ダンス・パフォーマンス考察",
+      "グループ運営・アイドル論"
     ]
   },
   {
@@ -975,6 +1361,27 @@
       "ライブ・コンサート",
       "メンバー考察・人物論",
       "ダンス・パフォーマンス考察"
+    ]
+  },
+  {
+    "id": "atheos007",
+    "name": "あておす",
+    "url": "https://note.com/atheos007",
+    "platform": "note",
+    "count": 2,
+    "themes": [
+      "メンバー考察・人物論"
+    ]
+  },
+  {
+    "id": "asloop-itidai.blog.jp",
+    "name": "いちだいとあ坂を登るブログ",
+    "url": "https://asloop-itidai.blog.jp",
+    "platform": "livedoor Blog",
+    "count": 3,
+    "themes": [
+      "グループ運営・アイドル論",
+      "その他の感想・批評"
     ]
   },
   {
@@ -1072,6 +1479,18 @@
     ]
   },
   {
+    "id": "ameblo-0908ellie",
+    "name": "えりの言の葉～この世に真実はない、あるのは解釈だけだ！～",
+    "url": "https://ameblo.jp/0908ellie",
+    "platform": "Amebaブログ",
+    "count": 2,
+    "themes": [
+      "メンバー考察・人物論",
+      "グループ運営・アイドル論",
+      "制作者・クリエイター論"
+    ]
+  },
+  {
     "id": "keyaki3rd",
     "name": "おしゃかな",
     "url": "https://note.com/keyaki3rd",
@@ -1104,6 +1523,16 @@
       "楽曲・歌詞考察",
       "ファンダム・ファン文化",
       "ライブ・コンサート"
+    ]
+  },
+  {
+    "id": "ameblo-obata023",
+    "name": "おばたのお兄さんオフィシャルブログ「おばたのブログさん」Powered by Ameba",
+    "url": "https://ameblo.jp/obata023",
+    "platform": "Amebaブログ",
+    "count": 1,
+    "themes": [
+      "その他の感想・批評"
     ]
   },
   {
@@ -1225,6 +1654,18 @@
     ]
   },
   {
+    "id": "yorozu831",
+    "name": "かわや（旧よろずや）のブログ",
+    "url": "https://yorozu831.hatenadiary.jp",
+    "platform": "はてなブログ",
+    "count": 23,
+    "themes": [
+      "楽曲・歌詞考察",
+      "グループ運営・アイドル論",
+      "ファンダム・ファン文化"
+    ]
+  },
+  {
     "id": "masamk2",
     "name": "かんたむ@日向櫻",
     "url": "https://note.com/masamk2",
@@ -1271,6 +1712,18 @@
     ]
   },
   {
+    "id": "choumiryou",
+    "name": "ぎんちゃん",
+    "url": "https://note.com/choumiryou",
+    "platform": "note",
+    "count": 7,
+    "themes": [
+      "ライブ・コンサート",
+      "その他の感想・批評",
+      "楽曲・歌詞考察"
+    ]
+  },
+  {
     "id": "serene_shark4853",
     "name": "くう",
     "url": "https://note.com/serene_shark4853",
@@ -1290,6 +1743,18 @@
     "count": 1,
     "themes": [
       "ファンダム・ファン文化"
+    ]
+  },
+  {
+    "id": "black_sanfre_kk",
+    "name": "くろ",
+    "url": "https://note.com/black_sanfre_kk",
+    "platform": "note",
+    "count": 5,
+    "themes": [
+      "ライブ・コンサート",
+      "メンバー考察・人物論",
+      "グループ運営・アイドル論"
     ]
   },
   {
@@ -1363,6 +1828,18 @@
     ]
   },
   {
+    "id": "nogizaka46suki",
+    "name": "こころ　推し活×心理学",
+    "url": "https://note.com/nogizaka46suki",
+    "platform": "note",
+    "count": 11,
+    "themes": [
+      "ライブ・コンサート",
+      "メンバー考察・人物論",
+      "グループ運営・アイドル論"
+    ]
+  },
+  {
     "id": "kotechi20010625",
     "name": "こてち⊿",
     "url": "https://note.com/kotechi20010625",
@@ -1384,6 +1861,16 @@
       "その他の感想・批評",
       "ファンダム・ファン文化",
       "ライブ・コンサート"
+    ]
+  },
+  {
+    "id": "gomashio-salad.com",
+    "name": "ごましおさらだ",
+    "url": "https://gomashio-salad.com",
+    "platform": "WordPress",
+    "count": 1,
+    "themes": [
+      "楽曲・歌詞考察"
     ]
   },
   {
@@ -1491,6 +1978,18 @@
     ]
   },
   {
+    "id": "ameblo-n110justice",
+    "name": "じゃすてぃすの備忘録",
+    "url": "https://ameblo.jp/n110justice",
+    "platform": "Amebaブログ",
+    "count": 6,
+    "themes": [
+      "グループ運営・アイドル論",
+      "楽曲・歌詞考察",
+      "そこ曲がったら、櫻坂？"
+    ]
+  },
+  {
     "id": "jupemovie",
     "name": "じゅぺ",
     "url": "https://note.com/jupemovie",
@@ -1511,6 +2010,17 @@
       "ライブ・コンサート",
       "ファンダム・ファン文化",
       "楽曲・歌詞考察"
+    ]
+  },
+  {
+    "id": "swi_switch",
+    "name": "すいっち",
+    "url": "https://note.com/swi_switch",
+    "platform": "note",
+    "count": 3,
+    "themes": [
+      "メンバー考察・人物論",
+      "グループ運営・アイドル論"
     ]
   },
   {
@@ -1583,6 +2093,17 @@
       "ライブ・コンサート",
       "その他の感想・批評",
       "グループ運営・アイドル論"
+    ]
+  },
+  {
+    "id": "tadano_wotaku",
+    "name": "ただのオタク。",
+    "url": "https://note.com/tadano_wotaku",
+    "platform": "note",
+    "count": 1,
+    "themes": [
+      "ライブ・コンサート",
+      "メンバー考察・人物論"
     ]
   },
   {
@@ -1751,6 +2272,18 @@
       "グループ運営・アイドル論",
       "メンバー考察・人物論",
       "楽曲・歌詞考察"
+    ]
+  },
+  {
+    "id": "akabaneouji.blogspot.com",
+    "name": "とあるブロガーの備忘録（仮）",
+    "url": "https://akabaneouji.blogspot.com",
+    "platform": "Blogger",
+    "count": 9,
+    "themes": [
+      "その他の感想・批評",
+      "楽曲・歌詞考察",
+      "ライブ・コンサート"
     ]
   },
   {
@@ -2137,6 +2670,16 @@
     ]
   },
   {
+    "id": "firm_mint8850",
+    "name": "ほしくずスターダスト(firm_mint8850)",
+    "url": "https://note.com/firm_mint8850",
+    "platform": "note",
+    "count": 1,
+    "themes": [
+      "メンバー考察・人物論"
+    ]
+  },
+  {
     "id": "sung_xing_63",
     "name": "ほっしー",
     "url": "https://note.com/sung_xing_63",
@@ -2180,6 +2723,18 @@
     ]
   },
   {
+    "id": "169kurage",
+    "name": "ぽせい",
+    "url": "https://note.com/169kurage",
+    "platform": "note",
+    "count": 13,
+    "themes": [
+      "日向坂で会いましょう",
+      "グループ運営・アイドル論",
+      "楽曲・歌詞考察"
+    ]
+  },
+  {
     "id": "ponoponono",
     "name": "ぽのぽのーぽ",
     "url": "https://note.com/ponoponono",
@@ -2213,6 +2768,18 @@
       "ライブ・コンサート",
       "その他の感想・批評",
       "ファンダム・ファン文化"
+    ]
+  },
+  {
+    "id": "ameblo-1012a5",
+    "name": "まねのブログ ＊アラシアンだけど 乃木坂46⊿生駒里奈ちゃんの応援ブログしていますヾξo・ω・oヾ♯",
+    "url": "https://ameblo.jp/1012a5",
+    "platform": "Amebaブログ",
+    "count": 4,
+    "themes": [
+      "グループ運営・アイドル論",
+      "乃木坂工事中",
+      "その他の感想・批評"
     ]
   },
   {
@@ -2292,6 +2859,29 @@
     ]
   },
   {
+    "id": "mdai.jp",
+    "name": "みやだい｜櫻の頂点はいつも「今」",
+    "url": "https://mdai.jp/keyaki-sakura",
+    "platform": "個人サイト",
+    "count": 13,
+    "themes": [
+      "楽曲・歌詞考察",
+      "グループ運営・アイドル論",
+      "ライブ・コンサート"
+    ]
+  },
+  {
+    "id": "miyusaku_n46",
+    "name": "みゅうさく",
+    "url": "https://note.com/miyusaku_n46",
+    "platform": "note",
+    "count": 2,
+    "themes": [
+      "その他の感想・批評",
+      "グループ運営・アイドル論"
+    ]
+  },
+  {
     "id": "kuroihitsuzi46",
     "name": "みらん。ぷれみあめどれっくす。",
     "url": "https://note.com/kuroihitsuzi46",
@@ -2301,6 +2891,18 @@
       "ファンダム・ファン文化",
       "グループ運営・アイドル論",
       "その他の感想・批評"
+    ]
+  },
+  {
+    "id": "murasagi",
+    "name": "むらさぎ",
+    "url": "https://note.com/murasagi",
+    "platform": "note",
+    "count": 5,
+    "themes": [
+      "その他の感想・批評",
+      "グループ運営・アイドル論",
+      "メンバー考察・人物論"
     ]
   },
   {
@@ -2324,6 +2926,27 @@
     "themes": [
       "その他の感想・批評",
       "制作者・クリエイター論"
+    ]
+  },
+  {
+    "id": "entermeomakas",
+    "name": "もねろのダラダラ日記",
+    "url": "https://entermeomakas.hateblo.jp",
+    "platform": "はてなブログ",
+    "count": 8,
+    "themes": [
+      "楽曲・歌詞考察",
+      "その他の感想・批評"
+    ]
+  },
+  {
+    "id": "mofco_0602",
+    "name": "もふこ",
+    "url": "https://note.com/mofco_0602",
+    "platform": "note",
+    "count": 1,
+    "themes": [
+      "メンバー考察・人物論"
     ]
   },
   {
@@ -2374,6 +2997,18 @@
     ]
   },
   {
+    "id": "yuz_inu",
+    "name": "ゆず",
+    "url": "https://note.com/yuz_inu",
+    "platform": "note",
+    "count": 10,
+    "themes": [
+      "ライブ・コンサート",
+      "ファンダム・ファン文化",
+      "乃木坂工事中"
+    ]
+  },
+  {
     "id": "yuzunyank_0628",
     "name": "ゆずぅ～",
     "url": "https://note.com/yuzunyank_0628",
@@ -2407,6 +3042,18 @@
       "ダンス・パフォーマンス考察",
       "ライブ・コンサート",
       "メンバー考察・人物論"
+    ]
+  },
+  {
+    "id": "ameblo-tomotuba007",
+    "name": "よねともが気ままに思うブログ",
+    "url": "https://ameblo.jp/tomotuba007",
+    "platform": "Amebaブログ",
+    "count": 4,
+    "themes": [
+      "グループ運営・アイドル論",
+      "ダンス・パフォーマンス考察",
+      "その他の感想・批評"
     ]
   },
   {
@@ -2489,6 +3136,17 @@
       "その他の感想・批評",
       "グループ運営・アイドル論",
       "メンバー考察・人物論"
+    ]
+  },
+  {
+    "id": "ameblo-heysaytenjump09211128",
+    "name": "アイドルの応援ブログ♡",
+    "url": "https://ameblo.jp/heysaytenjump09211128",
+    "platform": "Amebaブログ",
+    "count": 4,
+    "themes": [
+      "その他の感想・批評",
+      "グループ運営・アイドル論"
     ]
   },
   {
@@ -2575,6 +3233,40 @@
     ]
   },
   {
+    "id": "ameblo-anbro-dairy",
+    "name": "アンブロ",
+    "url": "https://ameblo.jp/anbro-dairy",
+    "platform": "Amebaブログ",
+    "count": 1,
+    "themes": [
+      "ライブ・コンサート"
+    ]
+  },
+  {
+    "id": "ameblo-eteponge-stew",
+    "name": "エテポンゲのお出かけブログ⊿",
+    "url": "https://ameblo.jp/eteponge-stew",
+    "platform": "Amebaブログ",
+    "count": 3,
+    "themes": [
+      "ライブ・コンサート",
+      "メンバー考察・人物論",
+      "グループ運営・アイドル論"
+    ]
+  },
+  {
+    "id": "skl46",
+    "name": "エメリンゴ",
+    "url": "https://note.com/skl46",
+    "platform": "note",
+    "count": 10,
+    "themes": [
+      "その他の感想・批評",
+      "グループ運営・アイドル論",
+      "メンバー考察・人物論"
+    ]
+  },
+  {
     "id": "drashidnata",
     "name": "エンタメな現実逃避",
     "url": "https://drashidnata.hatenablog.com",
@@ -2584,6 +3276,40 @@
       "ライブ・コンサート",
       "グループ運営・アイドル論",
       "ダンス・パフォーマンス考察"
+    ]
+  },
+  {
+    "id": "msssmsss0128",
+    "name": "オカルト大学スピリチュアル学部",
+    "url": "https://msssmsss0128.hatenablog.com",
+    "platform": "はてなブログ",
+    "count": 7,
+    "themes": [
+      "グループ運営・アイドル論",
+      "楽曲・歌詞考察",
+      "メンバー考察・人物論"
+    ]
+  },
+  {
+    "id": "ameblo-sashikoah",
+    "name": "オタクが日常を垂れ流す全記録(｡・ω・｡)",
+    "url": "https://ameblo.jp/sashikoah",
+    "platform": "Amebaブログ",
+    "count": 1,
+    "themes": [
+      "その他の感想・批評"
+    ]
+  },
+  {
+    "id": "blacksheepkun",
+    "name": "オタクの暇つぶし",
+    "url": "https://blacksheepkun.hatenablog.com",
+    "platform": "はてなブログ",
+    "count": 14,
+    "themes": [
+      "楽曲・歌詞考察",
+      "その他の感想・批評",
+      "ライブ・コンサート"
     ]
   },
   {
@@ -2606,6 +3332,18 @@
       "ライブ・コンサート",
       "その他の感想・批評",
       "グループ運営・アイドル論"
+    ]
+  },
+  {
+    "id": "ameblo-kablogkun",
+    "name": "カブログ君の音楽と旅",
+    "url": "https://ameblo.jp/kablogkun",
+    "platform": "Amebaブログ",
+    "count": 7,
+    "themes": [
+      "その他の感想・批評",
+      "メンバー考察・人物論",
+      "楽曲・歌詞考察"
     ]
   },
   {
@@ -2657,6 +3395,16 @@
     ]
   },
   {
+    "id": "caramelmakinote",
+    "name": "キャラメルマキノート",
+    "url": "https://note.com/caramelmakinote",
+    "platform": "note",
+    "count": 1,
+    "themes": [
+      "その他の感想・批評"
+    ]
+  },
+  {
     "id": "124578",
     "name": "キャン太",
     "url": "https://note.com/124578",
@@ -2676,6 +3424,16 @@
       "楽曲・歌詞考察",
       "ダンス・パフォーマンス考察",
       "ライブ・コンサート"
+    ]
+  },
+  {
+    "id": "masatomy.com",
+    "name": "ギターを学ぶ【放課後トミータイム】",
+    "url": "https://masatomy.com",
+    "platform": "WordPress",
+    "count": 1,
+    "themes": [
+      "楽曲・歌詞考察"
     ]
   },
   {
@@ -2763,6 +3521,18 @@
     ]
   },
   {
+    "id": "burning.doorblog.jp",
+    "name": "コンサルタントのはみだしレビュー",
+    "url": "https://burning.doorblog.jp",
+    "platform": "livedoor Blog",
+    "count": 22,
+    "themes": [
+      "楽曲・歌詞考察",
+      "グループ運営・アイドル論",
+      "ライブ・コンサート"
+    ]
+  },
+  {
     "id": "sakananosurimi",
     "name": "サカナノスリミ",
     "url": "https://note.com/sakananosurimi",
@@ -2772,6 +3542,16 @@
       "ライブ・コンサート",
       "楽曲・歌詞考察",
       "そこ曲がったら、櫻坂？"
+    ]
+  },
+  {
+    "id": "cinema_universe",
+    "name": "シネマ犬",
+    "url": "https://note.com/cinema_universe",
+    "platform": "note",
+    "count": 1,
+    "themes": [
+      "メンバー考察・人物論"
     ]
   },
   {
@@ -2796,6 +3576,16 @@
       "ライブ・コンサート",
       "グループ運営・アイドル論",
       "楽曲・歌詞考察"
+    ]
+  },
+  {
+    "id": "ameblo-allsunday55",
+    "name": "ジャニヲタ兼アニヲタのメッポ。ブログ",
+    "url": "https://ameblo.jp/allsunday55",
+    "platform": "Amebaブログ",
+    "count": 1,
+    "themes": [
+      "ライブ・コンサート"
     ]
   },
   {
@@ -2835,6 +3625,18 @@
     ]
   },
   {
+    "id": "ss0729",
+    "name": "セントロメア",
+    "url": "https://note.com/ss0729",
+    "platform": "note",
+    "count": 8,
+    "themes": [
+      "ライブ・コンサート",
+      "その他の感想・批評",
+      "メンバー考察・人物論"
+    ]
+  },
+  {
     "id": "rivzerooooo",
     "name": "ゼロ",
     "url": "https://note.com/rivzerooooo",
@@ -2844,6 +3646,16 @@
       "楽曲・歌詞考察",
       "グループ運営・アイドル論",
       "メンバー考察・人物論"
+    ]
+  },
+  {
+    "id": "ameblo-tairanght",
+    "name": "タイらんとのブログ",
+    "url": "https://ameblo.jp/tairanght",
+    "platform": "Amebaブログ",
+    "count": 1,
+    "themes": [
+      "その他の感想・批評"
     ]
   },
   {
@@ -3051,6 +3863,18 @@
     ]
   },
   {
+    "id": "pata_gent46",
+    "name": "パタグラフ",
+    "url": "https://note.com/pata_gent46",
+    "platform": "note",
+    "count": 12,
+    "themes": [
+      "ライブ・コンサート",
+      "その他の感想・批評",
+      "グループ運営・アイドル論"
+    ]
+  },
+  {
     "id": "pata-gent46",
     "name": "パタブログ",
     "url": "https://pata-gent46.hatenablog.com",
@@ -3073,6 +3897,18 @@
     ]
   },
   {
+    "id": "akumavivi",
+    "name": "ビビ",
+    "url": "https://note.com/akumavivi",
+    "platform": "note",
+    "count": 3,
+    "themes": [
+      "メンバー考察・人物論",
+      "グループ運営・アイドル論",
+      "ライブ・コンサート"
+    ]
+  },
+  {
     "id": "footballista_lab",
     "name": "フットボリスタ・ラボnote",
     "url": "https://note.com/footballista_lab",
@@ -3082,6 +3918,16 @@
       "ライブ・コンサート",
       "グループ運営・アイドル論",
       "ダンス・パフォーマンス考察"
+    ]
+  },
+  {
+    "id": "kutsushita5",
+    "name": "ベクトルみつき",
+    "url": "https://note.com/kutsushita5",
+    "platform": "note",
+    "count": 1,
+    "themes": [
+      "メンバー考察・人物論"
     ]
   },
   {
@@ -3121,6 +3967,18 @@
     ]
   },
   {
+    "id": "ameblo-shin16legacy",
+    "name": "ボラボラボラボラボラーレヴィーアBlog！",
+    "url": "https://ameblo.jp/shin16legacy",
+    "platform": "Amebaブログ",
+    "count": 5,
+    "themes": [
+      "ファンダム・ファン文化",
+      "楽曲・歌詞考察",
+      "ライブ・コンサート"
+    ]
+  },
+  {
     "id": "takanohashi_46",
     "name": "ボータカノハシコウモリ（RN：お腹いっぱい食べてほしいな）",
     "url": "https://note.com/takanohashi_46",
@@ -3143,6 +4001,27 @@
     ]
   },
   {
+    "id": "popironn.com",
+    "name": "ポピ論",
+    "url": "https://popironn.com",
+    "platform": "個人サイト",
+    "count": 2,
+    "themes": [
+      "その他の感想・批評",
+      "楽曲・歌詞考察"
+    ]
+  },
+  {
+    "id": "_kk1127_",
+    "name": "ポメ山チワ男",
+    "url": "https://note.com/_kk1127_",
+    "platform": "note",
+    "count": 1,
+    "themes": [
+      "メンバー考察・人物論"
+    ]
+  },
+  {
     "id": "macaronloving",
     "name": "マカロンは好きではない",
     "url": "https://note.com/macaronloving",
@@ -3155,6 +4034,17 @@
     ]
   },
   {
+    "id": "ameblo-eg98",
+    "name": "マニファクチャード・ガールズ・クロニクル manufactured girls chronicle",
+    "url": "https://ameblo.jp/eg98",
+    "platform": "Amebaブログ",
+    "count": 2,
+    "themes": [
+      "グループ運営・アイドル論",
+      "メンバー考察・人物論"
+    ]
+  },
+  {
     "id": "mayo_46",
     "name": "マヨネーズ",
     "url": "https://note.com/mayo_46",
@@ -3164,6 +4054,16 @@
       "メンバー考察・人物論",
       "ライブ・コンサート",
       "グループ運営・アイドル論"
+    ]
+  },
+  {
+    "id": "brainy_harte2622",
+    "name": "マンギマン",
+    "url": "https://note.com/brainy_harte2622",
+    "platform": "note",
+    "count": 1,
+    "themes": [
+      "メンバー考察・人物論"
     ]
   },
   {
@@ -3217,6 +4117,17 @@
     "count": 12,
     "themes": [
       "グループ運営・アイドル論",
+      "メンバー考察・人物論",
+      "その他の感想・批評"
+    ]
+  },
+  {
+    "id": "me-me-koyagi",
+    "name": "メーメー子ヤギ雑感",
+    "url": "https://me-me-koyagi.hatenablog.com",
+    "platform": "はてなブログ",
+    "count": 2,
+    "themes": [
       "メンバー考察・人物論",
       "その他の感想・批評"
     ]
@@ -3382,6 +4293,18 @@
     ]
   },
   {
+    "id": "ameblo-kyz46-ozk",
+    "name": "乃木坂46(欅坂46)と共に坂道登り続け応援するブログ",
+    "url": "https://ameblo.jp/kyz46-ozk",
+    "platform": "Amebaブログ",
+    "count": 11,
+    "themes": [
+      "その他の感想・批評",
+      "グループ運営・アイドル論",
+      "ライブ・コンサート"
+    ]
+  },
+  {
     "id": "tamatetsu",
     "name": "乃木坂46　データの部屋",
     "url": "https://tamatetsu.hatenablog.jp",
@@ -3391,6 +4314,18 @@
       "その他の感想・批評",
       "グループ運営・アイドル論",
       "楽曲・歌詞考察"
+    ]
+  },
+  {
+    "id": "nogizakaisbeautiful.seesaa.net",
+    "name": "乃木坂46は美しい",
+    "url": "https://nogizakaisbeautiful.seesaa.net",
+    "platform": "Seesaaブログ",
+    "count": 9,
+    "themes": [
+      "その他の感想・批評",
+      "楽曲・歌詞考察",
+      "グループ運営・アイドル論"
     ]
   },
   {
@@ -3466,6 +4401,18 @@
     ]
   },
   {
+    "id": "ameblo-fencer-of-thunder",
+    "name": "今さら日向坂を振り返る！",
+    "url": "https://ameblo.jp/fencer-of-thunder",
+    "platform": "Amebaブログ",
+    "count": 11,
+    "themes": [
+      "その他の感想・批評",
+      "メンバー考察・人物論",
+      "ライブ・コンサート"
+    ]
+  },
+  {
     "id": "kakkysan_4g46",
     "name": "今日から一番たくましいとわ",
     "url": "https://note.com/kakkysan_4g46",
@@ -3534,6 +4481,29 @@
     ]
   },
   {
+    "id": "ameblo-kakki-only",
+    "name": "備忘録",
+    "url": "https://ameblo.jp/kakki-only",
+    "platform": "Amebaブログ",
+    "count": 5,
+    "themes": [
+      "ライブ・コンサート",
+      "ファンダム・ファン文化",
+      "楽曲・歌詞考察"
+    ]
+  },
+  {
+    "id": "ameblo-ojun501",
+    "name": "元乃木坂46 井上小百合ちゃんと乃木坂46 5・6期生ちゃん推しのブログ",
+    "url": "https://ameblo.jp/ojun501",
+    "platform": "Amebaブログ",
+    "count": 8,
+    "themes": [
+      "ライブ・コンサート",
+      "その他の感想・批評"
+    ]
+  },
+  {
     "id": "_yatu_hasyi",
     "name": "八ツ橋",
     "url": "https://note.com/_yatu_hasyi",
@@ -3556,6 +4526,29 @@
     ]
   },
   {
+    "id": "ameblo-sayuri-inoue-fu",
+    "name": "刹那に輝く",
+    "url": "https://ameblo.jp/sayuri-inoue-fu",
+    "platform": "Amebaブログ",
+    "count": 1,
+    "themes": [
+      "メンバー考察・人物論",
+      "ライブ・コンサート",
+      "グループ運営・アイドル論"
+    ]
+  },
+  {
+    "id": "1000_hakusai",
+    "name": "千円の白菜",
+    "url": "https://note.com/1000_hakusai",
+    "platform": "note",
+    "count": 1,
+    "themes": [
+      "メンバー考察・人物論",
+      "ファンダム・ファン文化"
+    ]
+  },
+  {
     "id": "nice_mimosa5884",
     "name": "千田洋幸",
     "url": "https://note.com/nice_mimosa5884",
@@ -3575,6 +4568,39 @@
       "グループ運営・アイドル論",
       "楽曲・歌詞考察",
       "ファンダム・ファン文化"
+    ]
+  },
+  {
+    "id": "y_naka",
+    "name": "四時",
+    "url": "https://note.com/y_naka",
+    "platform": "note",
+    "count": 1,
+    "themes": [
+      "メンバー考察・人物論"
+    ]
+  },
+  {
+    "id": "sakagumi46",
+    "name": "坂組46 ～坂道シリーズ 欅坂46、日向坂46（けやき坂46）、乃木坂46の軌跡～",
+    "url": "https://sakagumi46.blog.fc2.com",
+    "platform": "FC2ブログ",
+    "count": 8,
+    "themes": [
+      "グループ運営・アイドル論",
+      "ライブ・コンサート",
+      "メンバー考察・人物論"
+    ]
+  },
+  {
+    "id": "sakamichiwatcher.seesaa.net",
+    "name": "坂道ウォッチャーズファイル",
+    "url": "https://sakamichiwatcher.seesaa.net",
+    "platform": "Seesaaブログ",
+    "count": 1,
+    "themes": [
+      "楽曲・歌詞考察",
+      "そこ曲がったら、櫻坂？"
     ]
   },
   {
@@ -3636,6 +4662,18 @@
     ]
   },
   {
+    "id": "yado___kari",
+    "name": "宿",
+    "url": "https://note.com/yado___kari",
+    "platform": "note",
+    "count": 3,
+    "themes": [
+      "楽曲・歌詞考察",
+      "ライブ・コンサート",
+      "ファンダム・ファン文化"
+    ]
+  },
+  {
     "id": "tunabook03",
     "name": "小さなツナの缶詰。齧る。",
     "url": "https://tunabook03.hatenablog.com",
@@ -3657,6 +4695,16 @@
       "楽曲・歌詞考察",
       "グループ運営・アイドル論",
       "ライブ・コンサート"
+    ]
+  },
+  {
+    "id": "drifter-2181",
+    "name": "小娘のつれづれ",
+    "url": "https://drifter-2181.hateblo.jp",
+    "platform": "はてなブログ",
+    "count": 1,
+    "themes": [
+      "その他の感想・批評"
     ]
   },
   {
@@ -3708,6 +4756,16 @@
     ]
   },
   {
+    "id": "ameblo-vyc13162",
+    "name": "平山朝治のブログ",
+    "url": "https://ameblo.jp/vyc13162",
+    "platform": "Amebaブログ",
+    "count": 2,
+    "themes": [
+      "その他の感想・批評"
+    ]
+  },
+  {
     "id": "hiroo-a744",
     "name": "建築と日記",
     "url": "https://hiroo-a744.hatenablog.com",
@@ -3716,6 +4774,74 @@
     "themes": [
       "乃木坂工事中",
       "グループ運営・アイドル論"
+    ]
+  },
+  {
+    "id": "sibainu08",
+    "name": "後ろ向きには最適の日々",
+    "url": "https://sibainu08.hatenablog.com",
+    "platform": "はてなブログ",
+    "count": 22,
+    "themes": [
+      "ライブ・コンサート",
+      "グループ運営・アイドル論",
+      "楽曲・歌詞考察"
+    ]
+  },
+  {
+    "id": "yahen",
+    "name": "感想と愚痴と…",
+    "url": "https://yahen.hatenablog.jp",
+    "platform": "はてなブログ",
+    "count": 6,
+    "themes": [
+      "その他の感想・批評",
+      "ライブ・コンサート",
+      "制作者・クリエイター論"
+    ]
+  },
+  {
+    "id": "pirukurukurip",
+    "name": "推しのおはなし。",
+    "url": "https://pirukurukurip.hatenablog.com",
+    "platform": "はてなブログ",
+    "count": 19,
+    "themes": [
+      "グループ運営・アイドル論",
+      "ライブ・コンサート",
+      "ファンダム・ファン文化"
+    ]
+  },
+  {
+    "id": "ameblo-umibouzu46",
+    "name": "推し事ブログ",
+    "url": "https://ameblo.jp/umibouzu46",
+    "platform": "Amebaブログ",
+    "count": 2,
+    "themes": [
+      "ライブ・コンサート",
+      "ファンダム・ファン文化",
+      "楽曲・歌詞考察"
+    ]
+  },
+  {
+    "id": "ikuyaku-baseball.blog.jp",
+    "name": "斜陽ブログ。～高校野球とかアニメとか～",
+    "url": "https://ikuyaku-baseball.blog.jp",
+    "platform": "livedoor Blog",
+    "count": 1,
+    "themes": [
+      "その他の感想・批評"
+    ]
+  },
+  {
+    "id": "ameblo-ingrecord",
+    "name": "新月灯花ブログ",
+    "url": "https://ameblo.jp/ingrecord",
+    "platform": "Amebaブログ",
+    "count": 1,
+    "themes": [
+      "楽曲・歌詞考察"
     ]
   },
   {
@@ -3752,6 +4878,28 @@
       "メンバー考察・人物論",
       "ライブ・コンサート",
       "グループ運営・アイドル論"
+    ]
+  },
+  {
+    "id": "ameblo-collection-moto-0717",
+    "name": "日向坂 櫻坂 乃木坂 おでこにサングラスのブログ",
+    "url": "https://ameblo.jp/collection-moto-0717",
+    "platform": "Amebaブログ",
+    "count": 10,
+    "themes": [
+      "グループ運営・アイドル論",
+      "その他の感想・批評",
+      "メンバー考察・人物論"
+    ]
+  },
+  {
+    "id": "inusuke",
+    "name": "映画のブログ",
+    "url": "https://inusuke.hatenablog.com",
+    "platform": "はてなブログ",
+    "count": 1,
+    "themes": [
+      "その他の感想・批評"
     ]
   },
   {
@@ -3906,6 +5054,17 @@
     ]
   },
   {
+    "id": "pipipi_toge",
+    "name": "権田",
+    "url": "https://note.com/pipipi_toge",
+    "platform": "note",
+    "count": 1,
+    "themes": [
+      "メンバー考察・人物論",
+      "ライブ・コンサート"
+    ]
+  },
+  {
     "id": "yiyi_sakuradron",
     "name": "櫻のポーリーヌ",
     "url": "https://note.com/yiyi_sakuradron",
@@ -3963,6 +5122,42 @@
       "楽曲・歌詞考察",
       "制作者・クリエイター論",
       "ファンダム・ファン文化"
+    ]
+  },
+  {
+    "id": "keyaki-sakura.com",
+    "name": "欅と櫻の坂道で",
+    "url": "https://keyaki-sakura.com",
+    "platform": "WordPress",
+    "count": 11,
+    "themes": [
+      "ライブ・コンサート",
+      "ファンダム・ファン文化",
+      "グループ運営・アイドル論"
+    ]
+  },
+  {
+    "id": "ameblo-raita0914",
+    "name": "欅坂考察記録",
+    "url": "https://ameblo.jp/raita0914",
+    "platform": "Amebaブログ",
+    "count": 7,
+    "themes": [
+      "ライブ・コンサート",
+      "グループ運営・アイドル論",
+      "ダンス・パフォーマンス考察"
+    ]
+  },
+  {
+    "id": "ameblo-small-god999",
+    "name": "歌うラーメンマイスターのブログ",
+    "url": "https://ameblo.jp/small-god999",
+    "platform": "Amebaブログ",
+    "count": 9,
+    "themes": [
+      "グループ運営・アイドル論",
+      "楽曲・歌詞考察",
+      "ライブ・コンサート"
     ]
   },
   {
@@ -4060,6 +5255,26 @@
     ]
   },
   {
+    "id": "n7_ycs",
+    "name": "独白",
+    "url": "https://note.com/n7_ycs",
+    "platform": "note",
+    "count": 1,
+    "themes": [
+      "メンバー考察・人物論"
+    ]
+  },
+  {
+    "id": "necoyaneko",
+    "name": "生きにくい、生きるの向いてない、生きていたくないを打破する",
+    "url": "https://necoyaneko.hatenablog.com",
+    "platform": "はてなブログ",
+    "count": 1,
+    "themes": [
+      "楽曲・歌詞考察"
+    ]
+  },
+  {
     "id": "quomoeer",
     "name": "神経質がゆえの悲劇",
     "url": "https://note.com/quomoeer",
@@ -4084,6 +5299,30 @@
     ]
   },
   {
+    "id": "hideki-sansho",
+    "name": "秀樹杉松",
+    "url": "https://hideki-sansho.hatenablog.com",
+    "platform": "はてなブログ",
+    "count": 4,
+    "themes": [
+      "ファンダム・ファン文化",
+      "メンバー考察・人物論",
+      "ダンス・パフォーマンス考察"
+    ]
+  },
+  {
+    "id": "sougoutekinichijyou",
+    "name": "空き時間にどうぞ",
+    "url": "https://sougoutekinichijyou.hatenablog.com",
+    "platform": "はてなブログ",
+    "count": 24,
+    "themes": [
+      "ライブ・コンサート",
+      "グループ運営・アイドル論",
+      "ダンス・パフォーマンス考察"
+    ]
+  },
+  {
     "id": "liquidmaniacs",
     "name": "立ちくらみ日記",
     "url": "https://liquidmaniacs.hatenablog.com",
@@ -4103,6 +5342,48 @@
     "count": 1,
     "themes": [
       "ファンダム・ファン文化"
+    ]
+  },
+  {
+    "id": "ameblo-zoku-sakamichi",
+    "name": "続・坂道シリーズ研究",
+    "url": "https://ameblo.jp/zoku-sakamichi",
+    "platform": "Amebaブログ",
+    "count": 9,
+    "themes": [
+      "グループ運営・アイドル論",
+      "メンバー考察・人物論",
+      "楽曲・歌詞考察"
+    ]
+  },
+  {
+    "id": "neatnobibouroku.info",
+    "name": "考察ラボ",
+    "url": "https://neatnobibouroku.info",
+    "platform": "WordPress",
+    "count": 1,
+    "themes": [
+      "楽曲・歌詞考察"
+    ]
+  },
+  {
+    "id": "ameblo-982274",
+    "name": "自分日記。",
+    "url": "https://ameblo.jp/982274",
+    "platform": "Amebaブログ",
+    "count": 1,
+    "themes": [
+      "ライブ・コンサート"
+    ]
+  },
+  {
+    "id": "takaoharada",
+    "name": "自腹批評",
+    "url": "https://takaoharada.hatenablog.com",
+    "platform": "はてなブログ",
+    "count": 3,
+    "themes": [
+      "その他の感想・批評"
     ]
   },
   {
@@ -4161,6 +5442,16 @@
     ]
   },
   {
+    "id": "ameblo-rsn48",
+    "name": "裏旋の超絶☆塩レビュー",
+    "url": "https://ameblo.jp/rsn48",
+    "platform": "Amebaブログ",
+    "count": 3,
+    "themes": [
+      "その他の感想・批評"
+    ]
+  },
+  {
     "id": "clever_beetle339",
     "name": "視差 / SHISA",
     "url": "https://note.com/clever_beetle339",
@@ -4215,6 +5506,28 @@
     "count": 1,
     "themes": [
       "楽曲・歌詞考察"
+    ]
+  },
+  {
+    "id": "ameblo-motokar",
+    "name": "超絶メタアナリシス",
+    "url": "https://ameblo.jp/motokar",
+    "platform": "Amebaブログ",
+    "count": 9,
+    "themes": [
+      "楽曲・歌詞考察",
+      "メンバー考察・人物論",
+      "グループ運営・アイドル論"
+    ]
+  },
+  {
+    "id": "shuminoblog.blogspot.com",
+    "name": "趣味のブログ",
+    "url": "https://shuminoblog.blogspot.com",
+    "platform": "Blogger",
+    "count": 1,
+    "themes": [
+      "ダンス・パフォーマンス考察"
     ]
   },
   {
@@ -4360,6 +5673,30 @@
     ]
   },
   {
+    "id": "ongakudaisukiclub",
+    "name": "音楽だいすきクラブ",
+    "url": "https://ongakudaisukiclub.hateblo.jp",
+    "platform": "はてなブログ",
+    "count": 2,
+    "themes": [
+      "その他の感想・批評",
+      "楽曲・歌詞考察",
+      "グループ運営・アイドル論"
+    ]
+  },
+  {
+    "id": "kazeno-yukue.com",
+    "name": "風の行方〜船橋スイカの勝手にJ-POPレビュー〜",
+    "url": "https://kazeno-yukue.com",
+    "platform": "WordPress",
+    "count": 9,
+    "themes": [
+      "楽曲・歌詞考察",
+      "メンバー考察・人物論",
+      "ダンス・パフォーマンス考察"
+    ]
+  },
+  {
     "id": "tobita_1031",
     "name": "飛田将行",
     "url": "https://note.com/tobita_1031",
@@ -4393,6 +5730,26 @@
     ]
   },
   {
+    "id": "ameblo-the-impressions-of-jpops",
+    "name": "Ｊポップの感想文",
+    "url": "https://ameblo.jp/the-impressions-of-jpops",
+    "platform": "Amebaブログ",
+    "count": 1,
+    "themes": [
+      "楽曲・歌詞考察"
+    ]
+  },
+  {
+    "id": "ameblo-ma7360",
+    "name": "ＭＣＮP－media cross network premium／RENSA",
+    "url": "https://ameblo.jp/ma7360",
+    "platform": "Amebaブログ",
+    "count": 1,
+    "themes": [
+      "ライブ・コンサート"
+    ]
+  },
+  {
     "id": "mc_joem",
     "name": "Ｐ☼☀☼Ｙ",
     "url": "https://note.com/mc_joem",
@@ -4414,6 +5771,29 @@
       "ライブ・コンサート",
       "グループ運営・アイドル論",
       "ファンダム・ファン文化"
+    ]
+  },
+  {
+    "id": "akane_moroll",
+    "name": "𝐌𝐚𝐲𝐮𝐧𝐚",
+    "url": "https://note.com/akane_moroll",
+    "platform": "note",
+    "count": 1,
+    "themes": [
+      "メンバー考察・人物論",
+      "その他の感想・批評"
+    ]
+  },
+  {
+    "id": "matsuorious",
+    "name": "🐢",
+    "url": "https://note.com/matsuorious",
+    "platform": "note",
+    "count": 2,
+    "themes": [
+      "メンバー考察・人物論",
+      "グループ運営・アイドル論",
+      "その他の感想・批評"
     ]
   },
   {
