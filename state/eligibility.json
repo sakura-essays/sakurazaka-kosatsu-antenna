@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-05T23:02:13.955697+00:00",
+  "updated_at": "2026-12-06T01:37:06.251762+00:00",
   "collected_unique": 7653,
   "new_auto_published": 0,
   "new_auto_excluded": 2,
   "rechecked_and_published": 0,
-  "retry_count": 20,
-  "unresolved_count": 999,
+  "retry_count": 18,
+  "unresolved_count": 1001,
   "manual_exceptions": 3,
   "member_without_group_count": 75,
   "member_without_group_by_decision": {
@@ -26,18 +26,19 @@
     "max": null
   },
   "transitions": {
-    "excluded -> excluded": 3539,
+    "excluded -> excluded": 3541,
     "new -> excluded": 2,
     "pending -> pending": 3,
     "published -> published": 9106,
-    "retry -> retry": 20,
+    "retry -> retry": 18,
+    "retry -> unresolved": 2,
     "unresolved -> unresolved": 999
   },
   "decision_reasons": {
     "excluded: feed": 10,
     "excluded: fiction": 18,
     "excluded: notice": 5,
-    "excluded: other_topic": 3032,
+    "excluded: other_topic": 3034,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 15,
@@ -48,9 +49,9 @@
     "published: title": 4227,
     "published: work": 152,
     "retry: fiction": 3,
-    "retry: insufficient": 17,
+    "retry: insufficient": 15,
     "unresolved: fiction": 31,
-    "unresolved: insufficient": 967,
+    "unresolved: insufficient": 969,
     "unresolved: notice": 1
   },
   "authors": {
@@ -594,11 +595,11 @@
     },
     "hattori823": {
       "collected": 25,
-      "collected_retry": 2,
-      "retry": 2,
-      "unresolved": 18,
+      "collected_retry": 1,
+      "retry": 1,
+      "unresolved": 19,
       "tier": "B",
-      "retry_rate_percent": 8.0
+      "retry_rate_percent": 4.0
     },
     "hayashi10": {
       "collected": 25,
@@ -848,11 +849,9 @@
     },
     "kawaya333": {
       "collected": 25,
-      "collected_retry": 1,
-      "retry": 1,
-      "unresolved": 1,
+      "unresolved": 2,
       "tier": "B",
-      "retry_rate_percent": 4.0
+      "retry_rate_percent": 0.0
     },
     "kayn_0424": {
       "collected": 2,
