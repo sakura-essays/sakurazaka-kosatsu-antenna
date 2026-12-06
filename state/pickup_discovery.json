@@ -675,6 +675,158 @@
       "full_text_read": true,
       "recheck_needed": false,
       "evidence": "note_public_api_v3_body_or_hatena_entry_content_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://tkmt-182.hatenablog.com/entry/2020/03/03/232043",
+      "checked_on": "2026-12-06",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "hatena_entry_content_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://platanus0524.hatenablog.com/entry/2019/08/30/233710",
+      "checked_on": "2026-12-06",
+      "full_text_obtained": true,
+      "full_text_read": false,
+      "recheck_needed": true,
+      "evidence": "hatena_entry_content_obtained; reading_partial"
+    },
+    {
+      "url": "https://platanus0524.hatenablog.com/entry/2019/07/07/124852",
+      "checked_on": "2026-12-06",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "hatena_entry_content_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://note.com/fullinning/n/n27ba1f97c807",
+      "checked_on": "2026-12-06",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://note.com/yuz_inu/n/n09fea72a4c93",
+      "checked_on": "2026-12-06",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://note.com/kn_ykh_1985/n/n73a4a856e682",
+      "checked_on": "2026-12-06",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://note.com/lively_fennel526/n/neae0fa6b474d",
+      "checked_on": "2026-12-06",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://note.com/hattori823/n/n03b38c18507d",
+      "checked_on": "2026-12-06",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://note.com/keiichi_kaneko/n/n6758014fec5b",
+      "checked_on": "2026-12-06",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://note.com/8823film/n/n580c36d821ef",
+      "checked_on": "2026-12-06",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://note.com/fleuves_64/n/n302226f3f04a",
+      "checked_on": "2026-12-06",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://note.com/nitani555/n/n9db2d3628cb2",
+      "checked_on": "2026-12-06",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://note.com/babuchi/n/n4c8ef46401ef",
+      "checked_on": "2026-12-06",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://note.com/iwa_m_flyer/n/n774c41285617",
+      "checked_on": "2026-12-06",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://note.com/keiichi_kaneko/n/nf37fe79d60b7",
+      "checked_on": "2026-12-06",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://note.com/lively_fennel526/n/n634f503fe8f3",
+      "checked_on": "2026-12-06",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://note.com/hurohuro/n/nf4e88e1aa986",
+      "checked_on": "2026-12-06",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://note.com/kusofantasy/n/nc4d8856fcd9a",
+      "checked_on": "2026-12-06",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_read_through_end; linked_media_not_exhaustively_viewed"
+    },
+    {
+      "url": "https://note.com/echoyamabikosan/n/n598d981a1f0e",
+      "checked_on": "2026-12-06",
+      "full_text_obtained": true,
+      "full_text_read": true,
+      "recheck_needed": false,
+      "evidence": "note_public_api_v3_body_read_through_end; linked_media_not_exhaustively_viewed"
     }
   ],
   "runs": [
@@ -1314,6 +1466,414 @@
           "url": "https://note.com/tag/%E6%AC%85%E5%9D%8246?mode=new",
           "first_page": true,
           "article_link_count": 51
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "main_commit": "b7ade895d233ceceb93dd735a2b90292a35d3d11",
+      "state_metadata_count": 15744,
+      "public_metadata_count": 9841,
+      "eligible_count": 9738,
+      "unread_available_count": 9685,
+      "seed": "2026-12-06",
+      "candidate_count": 39,
+      "first_appearance_candidate_count": 25,
+      "candidates": [
+        {
+          "url": "https://tkmt-182.hatenablog.com/entry/2020/03/03/232043",
+          "method": "random"
+        },
+        {
+          "url": "https://sabakunonezumi.hatenablog.jp/entry/3b05c67c1b1477f85a329c8b83abb832",
+          "method": "random"
+        },
+        {
+          "url": "https://platanus0524.hatenablog.com/entry/2019/06/26/124825",
+          "method": "random"
+        },
+        {
+          "url": "https://platanus0524.hatenablog.com/entry/2019/08/30/233710",
+          "method": "random"
+        },
+        {
+          "url": "https://platanus0524.hatenablog.com/entry/2019/07/07/124852",
+          "method": "random"
+        },
+        {
+          "url": "https://sabakunonezumi.hatenablog.jp/entry/d3fb8f5c72bdc7786d26bcfef31e7f78",
+          "method": "random"
+        },
+        {
+          "url": "https://note.com/nogikeyaksh/n/nee5e9d561934",
+          "method": "coverage"
+        },
+        {
+          "url": "https://tkfuji.hatenablog.com/entry/2026/08/18/100000",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/fullinning/n/n27ba1f97c807",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/like_dill7264/n/na9f96de8617d",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/jellyfish_kaimii/n/n4f9214b6bf1f",
+          "method": "coverage"
+        },
+        {
+          "url": "https://pirukurukurip.hatenablog.com/entry/2019/07/13/202142",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/777incage/n/n936af06d06ab",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/suzukikenjiro/n/n90afd8c28a09",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/ddmaru_saku/n/n5ed27948f547",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/hiragana1/n/n255e2cca16cc",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/firm_fennel8957/n/ne04ca2116201",
+          "method": "coverage"
+        },
+        {
+          "url": "https://tyunenhiroyuki.hatenablog.com/entry/2026/10/09/032632",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/yuz_inu/n/n09fea72a4c93",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/idle_kenkyu/n/na7280428a67e",
+          "method": "coverage"
+        },
+        {
+          "url": "https://ameblo.jp/collection-moto-0717/entry-12979663394.html",
+          "method": "coverage"
+        },
+        {
+          "url": "https://ameblo.jp/sashikoah/entry-12543670931.html",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/kn_ykh_1985/n/n73a4a856e682",
+          "method": "coverage"
+        },
+        {
+          "url": "https://leoc.hatenablog.com/entry/2026/11/16/010928",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/holy_oxalis1429/n/n815bf25d8c6a",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/shack_46/n/n87069a76f614",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/lively_fennel526/n/neae0fa6b474d",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/hattori823/n/n03b38c18507d",
+          "method": "coverage"
+        },
+        {
+          "url": "https://ameblo.jp/obata023/entry-12725275540.html",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/qururi_46/n/n8d8c14bea275",
+          "method": "coverage"
+        },
+        {
+          "url": "https://note.com/keiichi_kaneko/n/n6758014fec5b",
+          "method": "supplemental_title_search_mv_dance_creator_historical"
+        },
+        {
+          "url": "https://note.com/8823film/n/n580c36d821ef",
+          "method": "supplemental_title_search_mv_dance_creator_historical"
+        },
+        {
+          "url": "https://note.com/fleuves_64/n/n302226f3f04a",
+          "method": "supplemental_title_search_mv_dance_creator_historical"
+        },
+        {
+          "url": "https://note.com/nitani555/n/n9db2d3628cb2",
+          "method": "supplemental_title_search_mv_dance_creator_historical"
+        },
+        {
+          "url": "https://note.com/babuchi/n/n4c8ef46401ef",
+          "method": "supplemental_title_search_mv_dance_creator_historical"
+        },
+        {
+          "url": "https://note.com/iwa_m_flyer/n/n774c41285617",
+          "method": "supplemental_title_search_mv_dance_creator_historical"
+        },
+        {
+          "url": "https://note.com/hurohuro/n/nf4e88e1aa986",
+          "method": "supplemental_title_search_mv_dance_creator_historical"
+        },
+        {
+          "url": "https://note.com/kusofantasy/n/nc4d8856fcd9a",
+          "method": "supplemental_title_search_mv_dance_creator_historical"
+        },
+        {
+          "url": "https://note.com/echoyamabikosan/n/n598d981a1f0e",
+          "method": "supplemental_title_search_mv_dance_creator_historical"
+        }
+      ],
+      "new_full_text_obtained_count": 17,
+      "new_full_text_read_count": 16,
+      "previous_pickup_comparison_count": 2,
+      "tag_pages_checked": [
+        {
+          "group": "乃木坂46",
+          "mode": "hot",
+          "url": "https://note.com/tag/%E4%B9%83%E6%9C%A8%E5%9D%8246?mode=hot",
+          "article_link_count": 50,
+          "first_page": true
+        },
+        {
+          "group": "乃木坂46",
+          "mode": "new",
+          "url": "https://note.com/tag/%E4%B9%83%E6%9C%A8%E5%9D%8246?mode=new",
+          "article_link_count": 50,
+          "first_page": true
+        },
+        {
+          "group": "櫻坂46",
+          "mode": "hot",
+          "url": "https://note.com/tag/%E6%AB%BB%E5%9D%8246?mode=hot",
+          "article_link_count": 51,
+          "first_page": true
+        },
+        {
+          "group": "櫻坂46",
+          "mode": "new",
+          "url": "https://note.com/tag/%E6%AB%BB%E5%9D%8246?mode=new",
+          "article_link_count": 51,
+          "first_page": true
+        },
+        {
+          "group": "日向坂46",
+          "mode": "hot",
+          "url": "https://note.com/tag/%E6%97%A5%E5%90%91%E5%9D%8246?mode=hot",
+          "article_link_count": 51,
+          "first_page": true
+        },
+        {
+          "group": "日向坂46",
+          "mode": "new",
+          "url": "https://note.com/tag/%E6%97%A5%E5%90%91%E5%9D%8246?mode=new",
+          "article_link_count": 51,
+          "first_page": true
+        },
+        {
+          "group": "欅坂46",
+          "mode": "hot",
+          "url": "https://note.com/tag/%E6%AC%85%E5%9D%8246?mode=hot",
+          "article_link_count": 51,
+          "first_page": true
+        },
+        {
+          "group": "欅坂46",
+          "mode": "new",
+          "url": "https://note.com/tag/%E6%AC%85%E5%9D%8246?mode=new",
+          "article_link_count": 50,
+          "first_page": true
+        },
+        {
+          "group": "青葉坂46",
+          "mode": "hot",
+          "url": "https://note.com/tag/%E9%9D%92%E8%91%89%E5%9D%8246?mode=hot",
+          "article_link_count": 51,
+          "first_page": true
+        },
+        {
+          "group": "青葉坂46",
+          "mode": "new",
+          "url": "https://note.com/tag/%E9%9D%92%E8%91%89%E5%9D%8246?mode=new",
+          "article_link_count": 50,
+          "first_page": true
+        }
+      ],
+      "public_pages_checked": [
+        {
+          "url": "https://note.com/fullinning/n/n27ba1f97c807",
+          "http_status": 200,
+          "bytes": 311358,
+          "final_url": "https://note.com/fullinning/n/n27ba1f97c807"
+        },
+        {
+          "url": "https://note.com/yuz_inu/n/n09fea72a4c93",
+          "http_status": 200,
+          "bytes": 218843,
+          "final_url": "https://note.com/yuz_inu/n/n09fea72a4c93"
+        },
+        {
+          "url": "https://note.com/lively_fennel526/n/neae0fa6b474d",
+          "http_status": 200,
+          "bytes": 321712,
+          "final_url": "https://note.com/lively_fennel526/n/neae0fa6b474d"
+        },
+        {
+          "url": "https://note.com/babuchi/n/n4c8ef46401ef",
+          "http_status": 200,
+          "bytes": 319210,
+          "final_url": "https://note.com/babuchi/n/n4c8ef46401ef"
+        },
+        {
+          "url": "https://note.com/iwa_m_flyer/n/n774c41285617",
+          "http_status": 200,
+          "bytes": 254293,
+          "final_url": "https://note.com/iwa_m_flyer/n/n774c41285617"
+        },
+        {
+          "url": "https://note.com/echoyamabikosan/n/n598d981a1f0e",
+          "http_status": 200,
+          "bytes": 246710,
+          "final_url": "https://note.com/echoyamabikosan/n/n598d981a1f0e"
+        },
+        {
+          "url": "https://note.com/fullinning",
+          "http_status": 200,
+          "bytes": 953541,
+          "final_url": "https://note.com/fullinning"
+        },
+        {
+          "url": "https://note.com/yuz_inu",
+          "http_status": 200,
+          "bytes": 721816,
+          "final_url": "https://note.com/yuz_inu"
+        },
+        {
+          "url": "https://note.com/lively_fennel526",
+          "http_status": 200,
+          "bytes": 696935,
+          "final_url": "https://note.com/lively_fennel526"
+        },
+        {
+          "url": "https://note.com/babuchi",
+          "http_status": 200,
+          "bytes": 691643,
+          "final_url": "https://note.com/babuchi"
+        },
+        {
+          "url": "https://note.com/iwa_m_flyer",
+          "http_status": 200,
+          "bytes": 502211,
+          "final_url": "https://note.com/iwa_m_flyer"
+        },
+        {
+          "url": "https://note.com/echoyamabikosan",
+          "http_status": 200,
+          "bytes": 730466,
+          "final_url": "https://note.com/echoyamabikosan"
+        }
+      ],
+      "external_candidate_urls": [
+        "https://note.com/hikage46/n/n6ed5fd21a5ba",
+        "https://note.com/tk39fish/n/n4becad001be1"
+      ],
+      "author_public_lists_checked": [
+        {
+          "url": "https://note.com/fullinning",
+          "api_url": "https://note.com/api/v2/creators/fullinning/contents?kind=note&page=1",
+          "first_page": true,
+          "article_link_count": 6,
+          "article_urls": [
+            "https://note.com/fullinning/n/nd1ca4a1f59f8",
+            "https://note.com/fullinning/n/n1928d21d71bc",
+            "https://note.com/fullinning/n/n27ba1f97c807",
+            "https://note.com/fullinning/n/nb2d4e45ff33b",
+            "https://note.com/fullinning/n/n2953f12e170d",
+            "https://note.com/fullinning/n/nc811082342fb"
+          ]
+        },
+        {
+          "url": "https://note.com/yuz_inu",
+          "api_url": "https://note.com/api/v2/creators/yuz_inu/contents?kind=note&page=1",
+          "first_page": true,
+          "article_link_count": 6,
+          "article_urls": [
+            "https://note.com/yuz_inu/n/n8bfac1a3871c",
+            "https://note.com/yuz_inu/n/n4985df478a6c",
+            "https://note.com/yuz_inu/n/nd00bec906073",
+            "https://note.com/yuz_inu/n/n624cc6cfe8e9",
+            "https://note.com/yuz_inu/n/n09fea72a4c93",
+            "https://note.com/yuz_inu/n/n0e9ebdb0d866"
+          ]
+        },
+        {
+          "url": "https://note.com/lively_fennel526",
+          "api_url": "https://note.com/api/v2/creators/lively_fennel526/contents?kind=note&page=1",
+          "first_page": true,
+          "article_link_count": 6,
+          "article_urls": [
+            "https://note.com/lively_fennel526/n/n17fffd870834",
+            "https://note.com/lively_fennel526/n/n4aa55088fb34",
+            "https://note.com/lively_fennel526/n/n819b547b3d3d",
+            "https://note.com/lively_fennel526/n/ndb6983504432",
+            "https://note.com/lively_fennel526/n/n80fb9cb88595",
+            "https://note.com/lively_fennel526/n/ne8a287c13a56"
+          ]
+        },
+        {
+          "url": "https://note.com/babuchi",
+          "api_url": "https://note.com/api/v2/creators/babuchi/contents?kind=note&page=1",
+          "first_page": true,
+          "article_link_count": 6,
+          "article_urls": [
+            "https://note.com/babuchi/n/n5d7391a7e208",
+            "https://note.com/babuchi/n/n452fcd2d82dc",
+            "https://note.com/babuchi/n/naa26ca54db8f",
+            "https://note.com/babuchi/n/nc66c3c00ea4a",
+            "https://note.com/babuchi/n/n06a3705209ce",
+            "https://note.com/babuchi/n/nbd2562d26c65"
+          ]
+        },
+        {
+          "url": "https://note.com/iwa_m_flyer",
+          "api_url": "https://note.com/api/v2/creators/iwa_m_flyer/contents?kind=note&page=1",
+          "first_page": true,
+          "article_link_count": 6,
+          "article_urls": [
+            "https://note.com/iwa_m_flyer/n/n04ed98ddddeb",
+            "https://note.com/iwa_m_flyer/n/n0b81ee1c2efc",
+            "https://note.com/iwa_m_flyer/n/nbd7d8bf20baf",
+            "https://note.com/iwa_m_flyer/n/nb67da8db294f",
+            "https://note.com/iwa_m_flyer/n/nbc43b8b410ac",
+            "https://note.com/iwa_m_flyer/n/n1fd76707efa8"
+          ]
+        },
+        {
+          "url": "https://note.com/echoyamabikosan",
+          "api_url": "https://note.com/api/v2/creators/echoyamabikosan/contents?kind=note&page=1",
+          "first_page": true,
+          "article_link_count": 6,
+          "article_urls": [
+            "https://note.com/echoyamabikosan/n/ndb86e3e5df9e",
+            "https://note.com/echoyamabikosan/n/n73057da8820b",
+            "https://note.com/echoyamabikosan/n/nc5a9004d3dda",
+            "https://note.com/echoyamabikosan/n/ndfcda079b3ca",
+            "https://note.com/echoyamabikosan/n/n3cd040c4afc9",
+            "https://note.com/echoyamabikosan/n/ne2b0dafe15b4"
+          ]
         }
       ]
     }
