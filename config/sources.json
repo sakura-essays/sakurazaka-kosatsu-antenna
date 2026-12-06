@@ -5513,5 +5513,1233 @@
     "enabled": true,
     "verified_at": "2026-11-29T19:00:02.029568+00:00",
     "verification": "公開記事の公開日・見出し・概要と掲載基準で過去記事を確認"
+  },
+  {
+    "id": "akabaneouji.blogspot.com",
+    "name": "とあるブロガーの備忘録（仮）",
+    "url": "https://akabaneouji.blogspot.com",
+    "platform": "Blogger",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://akabaneouji.blogspot.com/feeds/posts/default"
+  },
+  {
+    "id": "ameblo-0908ellie",
+    "name": "えりの言の葉～この世に真実はない、あるのは解釈だけだ！～",
+    "url": "https://ameblo.jp/0908ellie",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/0908ellie/rss.html"
+  },
+  {
+    "id": "ameblo-1012a5",
+    "name": "まねのブログ ＊アラシアンだけど 乃木坂46⊿生駒里奈ちゃんの応援ブログしていますヾξo・ω・oヾ♯",
+    "url": "https://ameblo.jp/1012a5",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/1012a5/rss.html"
+  },
+  {
+    "id": "ameblo-5151-555666",
+    "name": "JRNY Styles",
+    "url": "https://ameblo.jp/5151-555666",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/5151-555666/rss.html"
+  },
+  {
+    "id": "ameblo-anbro-dairy",
+    "name": "アンブロ",
+    "url": "https://ameblo.jp/anbro-dairy",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/anbro-dairy/rss.html"
+  },
+  {
+    "id": "ameblo-collection-moto-0717",
+    "name": "日向坂 櫻坂 乃木坂 おでこにサングラスのブログ",
+    "url": "https://ameblo.jp/collection-moto-0717",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/collection-moto-0717/rss.html"
+  },
+  {
+    "id": "ameblo-eteponge-stew",
+    "name": "エテポンゲのお出かけブログ⊿",
+    "url": "https://ameblo.jp/eteponge-stew",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/eteponge-stew/rss.html"
+  },
+  {
+    "id": "ameblo-fencer-of-thunder",
+    "name": "今さら日向坂を振り返る！",
+    "url": "https://ameblo.jp/fencer-of-thunder",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/fencer-of-thunder/rss.html"
+  },
+  {
+    "id": "ameblo-flaredrive",
+    "name": "flaredriveの徒然草",
+    "url": "https://ameblo.jp/flaredrive",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/flaredrive/rss.html"
+  },
+  {
+    "id": "ameblo-hang2he2",
+    "name": "hang2he2のブログ",
+    "url": "https://ameblo.jp/hang2he2",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/hang2he2/rss.html"
+  },
+  {
+    "id": "ameblo-heysaytenjump09211128",
+    "name": "アイドルの応援ブログ♡",
+    "url": "https://ameblo.jp/heysaytenjump09211128",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/heysaytenjump09211128/rss.html"
+  },
+  {
+    "id": "ameblo-ingrecord",
+    "name": "新月灯花ブログ",
+    "url": "https://ameblo.jp/ingrecord",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/ingrecord/rss.html"
+  },
+  {
+    "id": "ameblo-kablogkun",
+    "name": "カブログ君の音楽と旅",
+    "url": "https://ameblo.jp/kablogkun",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/kablogkun/rss.html"
+  },
+  {
+    "id": "ameblo-kakki-only",
+    "name": "備忘録",
+    "url": "https://ameblo.jp/kakki-only",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/kakki-only/rss.html"
+  },
+  {
+    "id": "ameblo-kyz46-ozk",
+    "name": "乃木坂46(欅坂46)と共に坂道登り続け応援するブログ",
+    "url": "https://ameblo.jp/kyz46-ozk",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/kyz46-ozk/rss.html"
+  },
+  {
+    "id": "ameblo-ma7360",
+    "name": "ＭＣＮP－media cross network premium／RENSA",
+    "url": "https://ameblo.jp/ma7360",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/ma7360/rss.html"
+  },
+  {
+    "id": "ameblo-misaki9674",
+    "name": "□■乃木坂46をとことん応援するブログ■□",
+    "url": "https://ameblo.jp/misaki9674",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/misaki9674/rss.html"
+  },
+  {
+    "id": "ameblo-motokar",
+    "name": "超絶メタアナリシス",
+    "url": "https://ameblo.jp/motokar",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/motokar/rss.html"
+  },
+  {
+    "id": "ameblo-n110justice",
+    "name": "じゃすてぃすの備忘録",
+    "url": "https://ameblo.jp/n110justice",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/n110justice/rss.html"
+  },
+  {
+    "id": "ameblo-nmbnogi4846",
+    "name": "NMB48と乃木坂46＆日向坂46＆欅坂46を応援するブログ！",
+    "url": "https://ameblo.jp/nmbnogi4846",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/nmbnogi4846/rss.html"
+  },
+  {
+    "id": "ameblo-ojun501",
+    "name": "元乃木坂46 井上小百合ちゃんと乃木坂46 5・6期生ちゃん推しのブログ",
+    "url": "https://ameblo.jp/ojun501",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/ojun501/rss.html"
+  },
+  {
+    "id": "ameblo-raita0914",
+    "name": "欅坂考察記録",
+    "url": "https://ameblo.jp/raita0914",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/raita0914/rss.html"
+  },
+  {
+    "id": "ameblo-rsn48",
+    "name": "裏旋の超絶☆塩レビュー",
+    "url": "https://ameblo.jp/rsn48",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/rsn48/rss.html"
+  },
+  {
+    "id": "ameblo-sashikoah",
+    "name": "オタクが日常を垂れ流す全記録(｡・ω・｡)",
+    "url": "https://ameblo.jp/sashikoah",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/sashikoah/rss.html"
+  },
+  {
+    "id": "ameblo-saylove32125",
+    "name": "sho⊿のブログ",
+    "url": "https://ameblo.jp/saylove32125",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/saylove32125/rss.html"
+  },
+  {
+    "id": "ameblo-sayuri-inoue-fu",
+    "name": "刹那に輝く",
+    "url": "https://ameblo.jp/sayuri-inoue-fu",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/sayuri-inoue-fu/rss.html"
+  },
+  {
+    "id": "ameblo-shin16legacy",
+    "name": "ボラボラボラボラボラーレヴィーアBlog！",
+    "url": "https://ameblo.jp/shin16legacy",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/shin16legacy/rss.html"
+  },
+  {
+    "id": "ameblo-small-god999",
+    "name": "歌うラーメンマイスターのブログ",
+    "url": "https://ameblo.jp/small-god999",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/small-god999/rss.html"
+  },
+  {
+    "id": "ameblo-tairanght",
+    "name": "タイらんとのブログ",
+    "url": "https://ameblo.jp/tairanght",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/tairanght/rss.html"
+  },
+  {
+    "id": "ameblo-tamakyu7102",
+    "name": "「N」から始まるDiary",
+    "url": "https://ameblo.jp/tamakyu7102",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/tamakyu7102/rss.html"
+  },
+  {
+    "id": "ameblo-the-impressions-of-jpops",
+    "name": "Ｊポップの感想文",
+    "url": "https://ameblo.jp/the-impressions-of-jpops",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/the-impressions-of-jpops/rss.html"
+  },
+  {
+    "id": "ameblo-umibouzu46",
+    "name": "推し事ブログ",
+    "url": "https://ameblo.jp/umibouzu46",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/umibouzu46/rss.html"
+  },
+  {
+    "id": "ameblo-vyc13162",
+    "name": "平山朝治のブログ",
+    "url": "https://ameblo.jp/vyc13162",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/vyc13162/rss.html"
+  },
+  {
+    "id": "blacksheepkun",
+    "name": "オタクの暇つぶし",
+    "url": "https://blacksheepkun.hatenablog.com",
+    "platform": "はてなブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://blacksheepkun.hatenablog.com/feed"
+  },
+  {
+    "id": "blueroll.jp",
+    "name": "blueroll",
+    "url": "https://blueroll.jp",
+    "platform": "WordPress",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://blueroll.jp/feed"
+  },
+  {
+    "id": "burning.doorblog.jp",
+    "name": "コンサルタントのはみだしレビュー",
+    "url": "https://burning.doorblog.jp",
+    "platform": "livedoor Blog",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://burning.doorblog.jp/index.rdf"
+  },
+  {
+    "id": "candykissme",
+    "name": "You're my sweetest!",
+    "url": "https://candykissme.hatenablog.com",
+    "platform": "はてなブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://candykissme.hatenablog.com/feed"
+  },
+  {
+    "id": "cre8a2mart",
+    "name": "あきもりブログ",
+    "url": "https://cre8a2mart.hatenablog.com",
+    "platform": "はてなブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://cre8a2mart.hatenablog.com/feed"
+  },
+  {
+    "id": "dekamarablog",
+    "name": "dekamara",
+    "url": "https://dekamarablog.hatenablog.com",
+    "platform": "はてなブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://dekamarablog.hatenablog.com/feed"
+  },
+  {
+    "id": "entermeomakas",
+    "name": "もねろのダラダラ日記",
+    "url": "https://entermeomakas.hateblo.jp",
+    "platform": "はてなブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://entermeomakas.hateblo.jp/feed"
+  },
+  {
+    "id": "hideki-sansho",
+    "name": "秀樹杉松",
+    "url": "https://hideki-sansho.hatenablog.com",
+    "platform": "はてなブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://hideki-sansho.hatenablog.com/feed"
+  },
+  {
+    "id": "ikuyaku-baseball.blog.jp",
+    "name": "斜陽ブログ。～高校野球とかアニメとか～",
+    "url": "https://ikuyaku-baseball.blog.jp",
+    "platform": "livedoor Blog",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ikuyaku-baseball.blog.jp/index.rdf"
+  },
+  {
+    "id": "inusuke",
+    "name": "映画のブログ",
+    "url": "https://inusuke.hatenablog.com",
+    "platform": "はてなブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://inusuke.hatenablog.com/feed"
+  },
+  {
+    "id": "k-link",
+    "name": "k_linkのブログ",
+    "url": "https://k-link.hatenablog.com",
+    "platform": "はてなブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://k-link.hatenablog.com/feed"
+  },
+  {
+    "id": "kansou-blog.jp",
+    "name": "kansou",
+    "url": "https://www.kansou-blog.jp",
+    "platform": "WordPress",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://www.kansou-blog.jp/feed"
+  },
+  {
+    "id": "katsunari",
+    "name": "katsunari1977’s diary",
+    "url": "https://katsunari.hatenadiary.com",
+    "platform": "はてなブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://katsunari.hatenadiary.com/feed"
+  },
+  {
+    "id": "kazeno-yukue.com",
+    "name": "風の行方〜船橋スイカの勝手にJ-POPレビュー〜",
+    "url": "https://kazeno-yukue.com",
+    "platform": "WordPress",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://kazeno-yukue.com/feed/"
+  },
+  {
+    "id": "keyaki-sakura.com",
+    "name": "欅と櫻の坂道で",
+    "url": "https://keyaki-sakura.com",
+    "platform": "WordPress",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://keyaki-sakura.com/feed/"
+  },
+  {
+    "id": "m-narechi0531blog",
+    "name": "m_narechi’s blog",
+    "url": "https://m-narechi0531blog.hatenadiary.com",
+    "platform": "はてなブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://m-narechi0531blog.hatenadiary.com/feed"
+  },
+  {
+    "id": "masatomy.com",
+    "name": "ギターを学ぶ【放課後トミータイム】",
+    "url": "https://masatomy.com",
+    "platform": "WordPress",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://masatomy.com/feed"
+  },
+  {
+    "id": "mdai.jp",
+    "name": "みやだい｜櫻の頂点はいつも「今」",
+    "url": "https://mdai.jp/keyaki-sakura",
+    "platform": "個人サイト",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）"
+  },
+  {
+    "id": "me-me-koyagi",
+    "name": "メーメー子ヤギ雑感",
+    "url": "https://me-me-koyagi.hatenablog.com",
+    "platform": "はてなブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://me-me-koyagi.hatenablog.com/feed"
+  },
+  {
+    "id": "mosmome",
+    "name": "The Mossan Planet",
+    "url": "https://mosmome.blog.fc2.com",
+    "platform": "FC2ブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://mosmome.blog.fc2.com/?xml"
+  },
+  {
+    "id": "msssmsss0128",
+    "name": "オカルト大学スピリチュアル学部",
+    "url": "https://msssmsss0128.hatenablog.com",
+    "platform": "はてなブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://msssmsss0128.hatenablog.com/feed"
+  },
+  {
+    "id": "myaun",
+    "name": "myaun’s blog",
+    "url": "https://myaun.hatenablog.com",
+    "platform": "はてなブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://myaun.hatenablog.com/feed"
+  },
+  {
+    "id": "neatnobibouroku.info",
+    "name": "考察ラボ",
+    "url": "https://neatnobibouroku.info",
+    "platform": "WordPress",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://neatnobibouroku.info/feed/"
+  },
+  {
+    "id": "necoyaneko",
+    "name": "生きにくい、生きるの向いてない、生きていたくないを打破する",
+    "url": "https://necoyaneko.hatenablog.com",
+    "platform": "はてなブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://necoyaneko.hatenablog.com/feed"
+  },
+  {
+    "id": "nogizaka64.blogspot.com",
+    "name": "Allez! Nogizaka 46 / 乃木坂46応援ブログ",
+    "url": "https://nogizaka64.blogspot.com",
+    "platform": "Blogger",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://nogizaka64.blogspot.com/feeds/posts/default"
+  },
+  {
+    "id": "nogizakaisbeautiful.seesaa.net",
+    "name": "乃木坂46は美しい",
+    "url": "https://nogizakaisbeautiful.seesaa.net",
+    "platform": "Seesaaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://nogizakaisbeautiful.seesaa.net/index.rdf"
+  },
+  {
+    "id": "ongakudaisukiclub",
+    "name": "音楽だいすきクラブ",
+    "url": "https://ongakudaisukiclub.hateblo.jp",
+    "platform": "はてなブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ongakudaisukiclub.hateblo.jp/feed"
+  },
+  {
+    "id": "pirukurukurip",
+    "name": "推しのおはなし。",
+    "url": "https://pirukurukurip.hatenablog.com",
+    "platform": "はてなブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://pirukurukurip.hatenablog.com/feed"
+  },
+  {
+    "id": "poi-lab.com",
+    "name": "POI LAB",
+    "url": "https://www.poi-lab.com",
+    "platform": "個人サイト",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）"
+  },
+  {
+    "id": "popironn.com",
+    "name": "ポピ論",
+    "url": "https://popironn.com",
+    "platform": "個人サイト",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）"
+  },
+  {
+    "id": "sakagumi46",
+    "name": "坂組46 ～坂道シリーズ 欅坂46、日向坂46（けやき坂46）、乃木坂46の軌跡～",
+    "url": "https://sakagumi46.blog.fc2.com",
+    "platform": "FC2ブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://sakagumi46.blog.fc2.com/?xml",
+    "archive_url": "http://sakagumi46.blog.fc2.com/blog-category-22.html"
+  },
+  {
+    "id": "sakamichiwatcher.seesaa.net",
+    "name": "坂道ウォッチャーズファイル",
+    "url": "https://sakamichiwatcher.seesaa.net",
+    "platform": "Seesaaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://sakamichiwatcher.seesaa.net/index.rdf"
+  },
+  {
+    "id": "shuminoblog.blogspot.com",
+    "name": "趣味のブログ",
+    "url": "https://shuminoblog.blogspot.com",
+    "platform": "Blogger",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://shuminoblog.blogspot.com/feeds/posts/default"
+  },
+  {
+    "id": "sibainu08",
+    "name": "後ろ向きには最適の日々",
+    "url": "https://sibainu08.hatenablog.com",
+    "platform": "はてなブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://sibainu08.hatenablog.com/feed"
+  },
+  {
+    "id": "sougoutekinichijyou",
+    "name": "空き時間にどうぞ",
+    "url": "https://sougoutekinichijyou.hatenablog.com",
+    "platform": "はてなブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://sougoutekinichijyou.hatenablog.com/feed"
+  },
+  {
+    "id": "takaoharada",
+    "name": "自腹批評",
+    "url": "https://takaoharada.hatenablog.com",
+    "platform": "はてなブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://takaoharada.hatenablog.com/feed"
+  },
+  {
+    "id": "tedpapa",
+    "name": "AKB48 チームBのファンより",
+    "url": "https://tedpapa.hatenablog.com",
+    "platform": "はてなブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://tedpapa.hatenablog.com/feed"
+  },
+  {
+    "id": "yahen",
+    "name": "感想と愚痴と…",
+    "url": "https://yahen.hatenablog.jp",
+    "platform": "はてなブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://yahen.hatenablog.jp/feed"
+  },
+  {
+    "id": "yorozu831",
+    "name": "かわや（旧よろずや）のブログ",
+    "url": "https://yorozu831.hatenadiary.jp",
+    "platform": "はてなブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://yorozu831.hatenadiary.jp/feed"
+  },
+  {
+    "id": "_kk1127_",
+    "name": "ポメ山チワ男",
+    "url": "https://note.com/_kk1127_",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/_kk1127_/rss"
+  },
+  {
+    "id": "akane_moroll",
+    "name": "𝐌𝐚𝐲𝐮𝐧𝐚",
+    "url": "https://note.com/akane_moroll",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/akane_moroll/rss"
+  },
+  {
+    "id": "atheos007",
+    "name": "あておす",
+    "url": "https://note.com/atheos007",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/atheos007/rss"
+  },
+  {
+    "id": "biryanist",
+    "name": "Moepoly",
+    "url": "https://note.com/biryanist",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/biryanist/rss"
+  },
+  {
+    "id": "caramelmakinote",
+    "name": "キャラメルマキノート",
+    "url": "https://note.com/caramelmakinote",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/caramelmakinote/rss"
+  },
+  {
+    "id": "choumiryou",
+    "name": "ぎんちゃん",
+    "url": "https://note.com/choumiryou",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/choumiryou/rss"
+  },
+  {
+    "id": "firm_mint8850",
+    "name": "ほしくずスターダスト(firm_mint8850)",
+    "url": "https://note.com/firm_mint8850",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/firm_mint8850/rss"
+  },
+  {
+    "id": "ktorachief",
+    "name": "Yehoy",
+    "url": "https://note.com/ktorachief",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/ktorachief/rss"
+  },
+  {
+    "id": "kutsushita5",
+    "name": "ベクトルみつき",
+    "url": "https://note.com/kutsushita5",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/kutsushita5/rss"
+  },
+  {
+    "id": "large_zephyr846",
+    "name": "Kの化身",
+    "url": "https://note.com/large_zephyr846",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/large_zephyr846/rss"
+  },
+  {
+    "id": "manab_us",
+    "name": "manabu",
+    "url": "https://note.com/manab_us",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/manab_us/rss"
+  },
+  {
+    "id": "matsuorious",
+    "name": "🐢",
+    "url": "https://note.com/matsuorious",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/matsuorious/rss"
+  },
+  {
+    "id": "miyusaku_n46",
+    "name": "みゅうさく",
+    "url": "https://note.com/miyusaku_n46",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/miyusaku_n46/rss"
+  },
+  {
+    "id": "mofco_0602",
+    "name": "もふこ",
+    "url": "https://note.com/mofco_0602",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/mofco_0602/rss"
+  },
+  {
+    "id": "naoyuki007",
+    "name": "Naoyuki",
+    "url": "https://note.com/naoyuki007",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/naoyuki007/rss"
+  },
+  {
+    "id": "nogizaka46suki",
+    "name": "こころ　推し活×心理学",
+    "url": "https://note.com/nogizaka46suki",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/nogizaka46suki/rss"
+  },
+  {
+    "id": "noname_dareka",
+    "name": "noname",
+    "url": "https://note.com/noname_dareka",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/noname_dareka/rss"
+  },
+  {
+    "id": "oozonomomoko",
+    "name": "⊿853評論雑記⊿",
+    "url": "https://note.com/oozonomomoko",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/oozonomomoko/rss"
+  },
+  {
+    "id": "safe_abelia4431",
+    "name": "muro",
+    "url": "https://note.com/safe_abelia4431",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/safe_abelia4431/rss"
+  },
+  {
+    "id": "skl46",
+    "name": "エメリンゴ",
+    "url": "https://note.com/skl46",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/skl46/rss"
+  },
+  {
+    "id": "swi_switch",
+    "name": "すいっち",
+    "url": "https://note.com/swi_switch",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/swi_switch/rss"
+  },
+  {
+    "id": "tadano_wotaku",
+    "name": "ただのオタク。",
+    "url": "https://note.com/tadano_wotaku",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/tadano_wotaku/rss"
+  },
+  {
+    "id": "threekeng_3246",
+    "name": "KENJI",
+    "url": "https://note.com/threekeng_3246",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/threekeng_3246/rss"
+  },
+  {
+    "id": "y_naka",
+    "name": "四時",
+    "url": "https://note.com/y_naka",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/y_naka/rss"
+  },
+  {
+    "id": "yuz_inu",
+    "name": "ゆず",
+    "url": "https://note.com/yuz_inu",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/yuz_inu/rss"
+  },
+  {
+    "id": "ameblo-982274",
+    "name": "自分日記。",
+    "url": "https://ameblo.jp/982274",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/982274/rss.html"
+  },
+  {
+    "id": "ameblo-allsunday55",
+    "name": "ジャニヲタ兼アニヲタのメッポ。ブログ",
+    "url": "https://ameblo.jp/allsunday55",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/allsunday55/rss.html"
+  },
+  {
+    "id": "ameblo-eg98",
+    "name": "マニファクチャード・ガールズ・クロニクル manufactured girls chronicle",
+    "url": "https://ameblo.jp/eg98",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/eg98/rss.html"
+  },
+  {
+    "id": "ameblo-obata023",
+    "name": "おばたのお兄さんオフィシャルブログ「おばたのブログさん」Powered by Ameba",
+    "url": "https://ameblo.jp/obata023",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/obata023/rss.html"
+  },
+  {
+    "id": "ameblo-tomotuba007",
+    "name": "よねともが気ままに思うブログ",
+    "url": "https://ameblo.jp/tomotuba007",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/tomotuba007/rss.html"
+  },
+  {
+    "id": "ameblo-zoku-sakamichi",
+    "name": "続・坂道シリーズ研究",
+    "url": "https://ameblo.jp/zoku-sakamichi",
+    "platform": "Amebaブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://ameblo.jp/zoku-sakamichi/rss.html"
+  },
+  {
+    "id": "asloop-itidai.blog.jp",
+    "name": "いちだいとあ坂を登るブログ",
+    "url": "https://asloop-itidai.blog.jp",
+    "platform": "livedoor Blog",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://asloop-itidai.blog.jp/index.rdf"
+  },
+  {
+    "id": "drifter-2181",
+    "name": "小娘のつれづれ",
+    "url": "https://drifter-2181.hateblo.jp",
+    "platform": "はてなブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://drifter-2181.hateblo.jp/feed"
+  },
+  {
+    "id": "gomashio-salad.com",
+    "name": "ごましおさらだ",
+    "url": "https://gomashio-salad.com",
+    "platform": "WordPress",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://gomashio-salad.com/feed/"
+  },
+  {
+    "id": "kracpot",
+    "name": "TOKYO ALONE",
+    "url": "https://kracpot.hatenablog.com",
+    "platform": "はてなブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://kracpot.hatenablog.com/feed"
+  },
+  {
+    "id": "tieckp",
+    "name": "tieckP実験工房",
+    "url": "https://tieckp.blog.fc2.com",
+    "platform": "FC2ブログ",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://tieckp.blog.fc2.com/?xml"
+  },
+  {
+    "id": "vegetableceiyrs.blogspot.com",
+    "name": "vegetableceiyrs",
+    "url": "https://vegetableceiyrs.blogspot.com",
+    "platform": "Blogger",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://vegetableceiyrs.blogspot.com/feeds/posts/default"
+  },
+  {
+    "id": "1000_hakusai",
+    "name": "千円の白菜",
+    "url": "https://note.com/1000_hakusai",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/1000_hakusai/rss"
+  },
+  {
+    "id": "169kurage",
+    "name": "ぽせい",
+    "url": "https://note.com/169kurage",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/169kurage/rss"
+  },
+  {
+    "id": "akumavivi",
+    "name": "ビビ",
+    "url": "https://note.com/akumavivi",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/akumavivi/rss"
+  },
+  {
+    "id": "black_sanfre_kk",
+    "name": "くろ",
+    "url": "https://note.com/black_sanfre_kk",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/black_sanfre_kk/rss"
+  },
+  {
+    "id": "brainy_harte2622",
+    "name": "マンギマン",
+    "url": "https://note.com/brainy_harte2622",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/brainy_harte2622/rss"
+  },
+  {
+    "id": "cinema_universe",
+    "name": "シネマ犬",
+    "url": "https://note.com/cinema_universe",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/cinema_universe/rss"
+  },
+  {
+    "id": "murasagi",
+    "name": "むらさぎ",
+    "url": "https://note.com/murasagi",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/murasagi/rss"
+  },
+  {
+    "id": "n7_ycs",
+    "name": "独白",
+    "url": "https://note.com/n7_ycs",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/n7_ycs/rss"
+  },
+  {
+    "id": "pata_gent46",
+    "name": "パタグラフ",
+    "url": "https://note.com/pata_gent46",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/pata_gent46/rss"
+  },
+  {
+    "id": "pipipi_toge",
+    "name": "権田",
+    "url": "https://note.com/pipipi_toge",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/pipipi_toge/rss"
+  },
+  {
+    "id": "ss0729",
+    "name": "セントロメア",
+    "url": "https://note.com/ss0729",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/ss0729/rss"
+  },
+  {
+    "id": "suta0223",
+    "name": "suta",
+    "url": "https://note.com/suta0223",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/suta0223/rss"
+  },
+  {
+    "id": "tizy",
+    "name": "IZU",
+    "url": "https://note.com/tizy",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/tizy/rss"
+  },
+  {
+    "id": "yado___kari",
+    "name": "宿",
+    "url": "https://note.com/yado___kari",
+    "platform": "note",
+    "enabled": true,
+    "verified_at": "2026-12-06T00:00:00+09:00",
+    "verification": "公開ページの同一書き手・記事の見出し・公開日・考察内容を確認（2026-12-06 歴史記事調査）",
+    "feed": "https://note.com/yado___kari/rss"
   }
 ]

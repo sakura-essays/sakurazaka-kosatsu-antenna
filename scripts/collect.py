@@ -256,7 +256,17 @@ def song_match(song,text):
     if re.fullmatch('[a-z]+',key):return bool(re.search(r'(?<![a-z])'+re.escape(key)+r'(?![a-z])',text))
     return key in text
 
-GROUP_ORDER=('乃木坂46','櫻坂46','日向坂46','青葉坂46')
+GROUP_ORDER=('乃木坂46','櫻坂46','日向坂46','吉本坂46','青葉坂46')
+SHARED_BLOG_HOSTS={'ameblo.jp','blog.livedoor.jp','blog.goo.ne.jp'}
+
+def source_owns_article(home, target):
+    if target.hostname != home.hostname:
+        return False
+    if home.hostname == 'note.com':
+        return target.path.startswith(home.path.rstrip('/')+'/n/')
+    if home.hostname in SHARED_BLOG_HOSTS:
+        return bool(home.path.strip('/')) and target.path.startswith(home.path.rstrip('/')+'/')
+    return True
 
 def fiction_guard(title,text):
     """Article-level guard. Creative work elsewhere never disqualifies an author."""
@@ -313,7 +323,7 @@ def creator_focus(title,text=''):
                  '表現','作っている','いなかったら','支える','違い','思想','のか','？','?')
     if not any(word in t for word in perspective):return False
     if '秋元康' in t or '秋元さん' in t or '秋元p' in t:return True
-    group_names=('乃木坂','櫻坂','欅坂','日向坂','akb48','坂道','48グループ','ひなた坂')
+    group_names=('乃木坂','櫻坂','欅坂','日向坂','吉本坂','akb48','坂道','48グループ','ひなた坂')
     if not any(g in norm(title+' '+text) for g in group_names):return False
     if any(g in t for g in group_names) and any(
         focus in t for focus in ('表現は誰が作','誰が作っている','制作体制','制作者の役割',
@@ -495,7 +505,16 @@ def run(cache_dir=None, source_ids=None):
     if not selected <= allowed:raise ValueError('Selected source is unknown, disabled or blocked')
     prior=read(ROOT/'state/articles.json',[])
     records={canonical(a['url']):dict(a) for a in prior if a['author_id'] in allowed and canonical(a['url']) not in blocked}
-    editorials=overrides.get('articles',{})
+    manual_items=read(ROOT/'config/manual_articles.json',[])
+    editorials={}
+    for item in manual_items:
+        if item.get('verified_nonfiction') and item['author_id'] in allowed:
+            editorial={key:item[key] for key in ('groups','categories','members') if key in item}
+            editorials[canonical(item['url'])]=dict(editorial,status='published',
+                verified_nonfiction=True,reviewed_title=item['title'])
+    moderation=overrides.get('articles',{})
+    verified_manual_urls=editorials.keys()-moderation.keys()
+    editorials.update(moderation)
     eligibility=Eligibility(rules,list(records.values()),editorials)
     collected=set()
     # Earlier releases curated Sakura/Keyaki only. Title clues override that
@@ -541,10 +560,9 @@ def run(cache_dir=None, source_ids=None):
                         continue
                     target = urllib.parse.urlsplit(u)
                     # Only index original articles by the source, including in magazines.
-                    if u in blocked or not item['title'] or target.hostname != home.hostname:
+                    if u in blocked or not item['title'] or not source_owns_article(home,target):
                         continue
-                    if ((home.hostname == 'note.com' or magazine is not None)
-                            and not target.path.startswith(home.path.rstrip('/')+'/n/')):
+                    if magazine is not None and not target.path.startswith(home.path.rstrip('/')+'/n/'):
                         continue
                     if (magazine and magazine.get('require_creator_focus')
                             and not creator_focus(item['title'], item['text'])):
@@ -571,7 +589,7 @@ def run(cache_dir=None, source_ids=None):
 
     for source in sources:
         sid = source['id']
-        if sid in selected:
+        if sid in selected and source.get('feed'):
             cached = pathlib.Path(cache_dir)/(sid+'.xml') if cache_dir else None
             collect_feed(source, sid, source['feed'], cached=cached)
 
@@ -593,14 +611,14 @@ def run(cache_dir=None, source_ids=None):
     # RSS entries take precedence. Manual records persist without pretending
     # that their day-precision publication date is an exact timestamp.
     manually_added=0
-    for item in read(ROOT/'config/manual_articles.json',[]):
+    for item in manual_items:
         sid=item['author_id']
         if sid not in allowed:continue
         src=source_by_id[sid]
         u=canonical(item['url'])
         home=urllib.parse.urlsplit(src['url']);target=urllib.parse.urlsplit(u)
-        if target.hostname!=home.hostname or (home.hostname=='note.com' and not target.path.startswith(home.path.rstrip('/')+'/n/')):
-            raise ValueError('Manual article URL is outside its author feed')
+        if not source_owns_article(home,target):
+            raise ValueError('Manual article URL is outside its author site')
         if u in blocked or u in records:continue
         raw_pub=item['published_at']
         parsed_pub=date(raw_pub) if 'T' in raw_pub else None
@@ -643,7 +661,10 @@ def run(cache_dir=None, source_ids=None):
         if editor_title_matches:
             if 'groups' in o:a['groups']=o['groups']
             if 'categories' in o:a['categories']=normalize_categories(o['categories'])
-            if 'members' in o:a['members']=confirmed_members(o['members'],rules)
+            if 'members' in o:
+                a['members']=confirmed_members(o['members'],rules)
+                if u in verified_manual_urls:
+                    a['person_subjects']=a['members']
         if (a.get('decision_code')=='creator' or creator_focus(a['title'])) and CREATOR_CATEGORY not in a['categories']:
             a['categories'].append(CREATOR_CATEGORY)
         if (CREATOR_CATEGORY in a['categories'] and not detect_groups(a['title'],'',rules)
@@ -683,6 +704,8 @@ def run(cache_dir=None, source_ids=None):
         'retry_count','unresolved_count','manual_exceptions','member_without_group_count','overdue_in_retry',
         'fetch_failures','missing_feeds','paused_feeds'
     )},ensure_ascii=False),flush=True)
+    if source_ids and not attempted_statuses:
+        return 0
     return 0 if attempted_statuses and all(
         feed['status'] in ('ok', 'unchanged', 'paused') for feed in attempted_statuses
     ) else 2

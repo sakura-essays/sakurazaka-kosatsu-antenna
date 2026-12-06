@@ -32,6 +32,27 @@ class Rules(unittest.TestCase):
   self.assertEqual(collect.detect_groups('青葉坂46の仕組み','櫻坂46とも関係する',RULES),['青葉坂46'])
   self.assertEqual(collect.classify('青葉坂46のオーディション制度を考察','',RULES)[0],'published')
   self.assertEqual(collect.classify('青葉坂46 自己紹介','',RULES)[0],'pending')
+ def test_yoshimotozaka_detection(self):
+  self.assertEqual(collect.detect_groups('吉本坂46 冬眠ライブの感想','',RULES),['吉本坂46'])
+  self.assertEqual(collect.detect_groups('乃木坂46と吉本坂46の比較','',RULES),['乃木坂46','吉本坂46'])
+ def test_static_shared_blog_keeps_its_own_author_and_group(self):
+  source={'id':'test','name':'筆者','url':'https://ameblo.jp/test','platform':'Amebaブログ','enabled':True}
+  article={'url':'https://ameblo.jp/test/entry-1.html','author_id':'test','title':'吉本坂46 冬眠ライブの感想',
+           'published_at':'2022-02-09','categories':['ライブ・コンサート'],'groups':['吉本坂46']}
+  with tempfile.TemporaryDirectory() as tmp:
+   root=pathlib.Path(tmp)
+   collect.write(root/'config/sources.json',[source])
+   collect.write(root/'config/rules.json',RULES)
+   collect.write(root/'config/manual_articles.json',[article])
+   with patch.object(collect,'ROOT',root), patch.object(collect,'probe_feed') as probe:
+    self.assertEqual(collect.run(source_ids=['test']),0)
+    probe.assert_not_called()
+    row,=collect.read(root/'state/articles.json',[])
+    self.assertEqual((row['url'],row['published_at'],row['status'],row['groups']),
+                     (article['url'],'2022-02-09','published',['吉本坂46']))
+    collect.write(root/'config/manual_articles.json',[article|{'url':'https://ameblo.jp/test-other/entry-1.html'}])
+    with self.assertRaisesRegex(ValueError,'outside its author site'):
+     collect.run(source_ids=['test'])
  def test_akimoto_creator_focus(self):
   examples=['秋元康は今、いくつのアイドルをプロデュースしているのか？',
             '秋元康氏は坂道グループから離れるべきか？',
