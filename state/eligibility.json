@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-06T03:12:29.465451+00:00",
-  "collected_unique": 7653,
-  "new_auto_published": 0,
+  "updated_at": "2026-12-06T05:23:43.118333+00:00",
+  "collected_unique": 7654,
+  "new_auto_published": 1,
   "new_auto_excluded": 2,
   "rechecked_and_published": 0,
-  "retry_count": 18,
+  "retry_count": 19,
   "unresolved_count": 1001,
   "manual_exceptions": 3,
-  "member_without_group_count": 75,
+  "member_without_group_count": 77,
   "member_without_group_by_decision": {
     "excluded: manual": 1,
-    "excluded: other_topic": 30,
+    "excluded: other_topic": 31,
     "retry: fiction": 3,
-    "retry: insufficient": 1,
+    "retry: insufficient": 2,
     "unresolved: fiction": 3,
     "unresolved: insufficient": 37
   },
@@ -21,13 +21,15 @@
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 0,
-    "p50": null,
-    "max": null
+    "count": 1,
+    "p50": 0.0,
+    "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 3543,
+    "excluded -> excluded": 3545,
     "new -> excluded": 2,
+    "new -> published": 1,
+    "new -> retry": 1,
     "pending -> pending": 3,
     "published -> published": 9106,
     "retry -> retry": 18,
@@ -37,7 +39,7 @@
     "excluded: feed": 10,
     "excluded: fiction": 18,
     "excluded: notice": 5,
-    "excluded: other_topic": 3036,
+    "excluded: other_topic": 3038,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 15,
@@ -45,10 +47,10 @@
     "published: feed": 931,
     "published: member": 36,
     "published: tag": 232,
-    "published: title": 4227,
+    "published: title": 4228,
     "published: work": 152,
     "retry: fiction": 3,
-    "retry: insufficient": 15,
+    "retry: insufficient": 16,
     "unresolved: fiction": 31,
     "unresolved: insufficient": 969,
     "unresolved: notice": 1
@@ -635,10 +637,12 @@
       "retry_rate_percent": 0.0
     },
     "hinata0514": {
-      "collected": 9,
+      "collected": 10,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 1,
       "tier": "C",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 10.0
     },
     "hinatahappy": {
       "collected": 25,
