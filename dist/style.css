@@ -278,3 +278,5 @@ select,.filter-grid input,#author-query{border-radius:8px;min-height:44px}
  .article h3{font-size:17px;line-height:1.65;margin:6px 0 8px}
  .article h3>a{min-height:44px;padding-top:5px;padding-bottom:5px}
 }
+
+.person-card-links{display:flex;flex-wrap:wrap;gap:.35rem .75rem;font-size:.8rem}.person-card-links a,.person-cross-link{text-decoration:underline;text-underline-offset:.2em}

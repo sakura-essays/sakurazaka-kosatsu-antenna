@@ -6,6 +6,16 @@
  const normalize=s=>String(s).normalize('NFKC').toLowerCase().replace(/\s/g,'').replaceAll('山崎天','山﨑天');
  const url=s=>{try{const u=new URL(s);return ['https:','http:'].includes(u.protocol)?esc(u.href):'#';}catch{return '#';}};
  const byId=Object.fromEntries(D.authors.map(a=>[a.id,a]));
+ const people=new Map((D.people||[]).map(person=>[person.id,person]));
+ const personPath=id=>'people/'+encodeURIComponent(id)+'/';
+ const personLinks=ids=>ids.map(id=>people.get(id)).filter(Boolean)
+   .map(person=>`<a href="${personPath(person.id)}">${esc(person.name)}</a>`).join('');
+ const personFromQuery=value=>{
+   const query=normalize(value);
+   if(!query)return [];
+   return [...people.values()].filter(person=>[person.name,...person.aliases]
+     .some(name=>normalize(name)===query)).map(person=>person.id);
+ };
  const authorPath=id=>new URL('authors/'+encodeURIComponent(id)+'.html',document.baseURI).href;
  const date=s=>s?new Intl.DateTimeFormat('ja-JP',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(s)).replaceAll('/','.'):'公開日未確認';
  const day=s=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(s));
@@ -200,7 +210,7 @@
   ].slice(0,3);
   return cues.length?`<p class="article-context article-context-auto"><span class="article-context-label">関連語（自動抽出）</span>${esc(cues.join(' / '))}</p>`:'';
  }
- function card(a){const w=byId[a.author_id];return `<article class="article"><div class="article-top"><time datetime="${esc(a.published_at)}">${date(a.published_at)}</time><span class="group-labels">${articleLabels(a).map(g=>`<span class="group-label tone-${toneFor(a)}">${esc(g)}</span>`).join('')}</span><span class="platform">${esc(w.platform)}</span></div><h3><a class="tracked-article" data-author-id="${esc(a.author_id)}" data-article-title="${esc(a.title)}" href="${url(a.url)}" target="_blank" rel="noopener">${esc(a.title)}<span class="external" aria-hidden="true">↗</span><span class="sr-only">（元記事を新しいタブで開く）</span></a></h3>${contextMarkup(a)}<div class="article-bottom"><a class="author-link" href="${esc(authorPath(w.id))}">${esc(w.name)}</a><div class="tags">${a.categories.map(c=>`<button class="tag" aria-pressed="${state.cat===c}" data-category="${esc(c)}">${esc(c)}</button>`).join('')}</div></div>${relatedMarkup(a)}</article>`;}
+ function card(a){const w=byId[a.author_id];return `<article class="article"><div class="article-top"><time datetime="${esc(a.published_at)}">${date(a.published_at)}</time><span class="group-labels">${articleLabels(a).map(g=>`<span class="group-label tone-${toneFor(a)}">${esc(g)}</span>`).join('')}</span><span class="platform">${esc(w.platform)}</span></div><h3><a class="tracked-article" data-author-id="${esc(a.author_id)}" data-article-title="${esc(a.title)}" href="${url(a.url)}" target="_blank" rel="noopener">${esc(a.title)}<span class="external" aria-hidden="true">↗</span><span class="sr-only">（元記事を新しいタブで開く）</span></a></h3>${contextMarkup(a)}<div class="article-bottom"><a class="author-link" href="${esc(authorPath(w.id))}">${esc(w.name)}</a><div class="tags">${a.categories.map(c=>`<button class="tag" aria-pressed="${state.cat===c}" data-category="${esc(c)}">${esc(c)}</button>`).join('')}</div></div>${(a.person_ids||[]).length?`<p class="person-card-links">${personLinks(a.person_ids)}</p>`:''}${relatedMarkup(a)}</article>`;}
  function renderActiveFilters(){
   const labels={group:'グループ',q:'検索',cat:'テーマ',author:'書き手',member:'メンバー',song:'楽曲',platform:'媒体',from:'開始日',to:'終了日'};
   const active=Object.entries(labels).filter(([key])=>state[key]);
@@ -231,12 +241,19 @@
   if(state.view==='authors'){renderAuthors();return;}
   if(state.view!=='articles'){window.AntennaAnalytics?.update(state,0);return;}
   renderRandomEssay();
+  const groupLink=$('person-group-link');
+  const groupAnchor=D.personGroups?.[state.group];
+  groupLink.href='people/groups/'+(groupAnchor?'#'+groupAnchor:'');
+  groupLink.textContent=groupAnchor?state.group+'の人物一覧':'グループ別人物一覧';
   $('group-tabs').innerHTML=[['','すべて'],...allGroups.map(g=>[g,g])].map(([g,label])=>`<button type="button" class="group-tab ${state.group===g?'active':''}" data-group="${esc(g)}" data-tone="${tones[g]||'neutral'}" aria-pressed="${state.group===g}">${esc(label)}<span class="num">${D.articles.filter(a=>!g||articleGroups(a).includes(g)).length}</span></button>`).join('');
   renderPickups();
   $('categories').innerHTML=['',...D.categories].map(c=>`<button class="category ${state.cat===c?'active':''}" aria-pressed="${state.cat===c}" data-category="${esc(c)}"><span>${esc(c||'すべての記事')}</span><span class="num">${D.articles.filter(a=>inGroup(a)&&(!c||a.categories.includes(c))).length}</span></button>`).join('');
+  const personMatches=personFromQuery(state.member||state.q);
+  $('person-results').innerHTML=personMatches.length?'人物別ページ '+personLinks(personMatches):'';
+  $('person-results').hidden=!personMatches.length;
   let filtered=D.articles.filter(a=>{
    const author=byId[a.author_id];const hay=normalize([a.title,a.guide||'',author.name,...a.members,...a.songs,...a.categories].join(' '));
-   return inGroup(a)&&state.q.trim().split(/\s+/).every(q=>hay.includes(normalize(q)))&&(!state.cat||a.categories.includes(state.cat))&&(!state.author||a.author_id===state.author)&&(!state.member||a.members.includes(state.member))&&(!state.song||a.songs.includes(state.song))&&(!state.platform||author.platform===state.platform)&&(!state.from||day(a.published_at)>=state.from)&&(!state.to||day(a.published_at)<=state.to);
+   return inGroup(a)&&state.q.trim().split(/\s+/).every(q=>hay.includes(normalize(q)))&&(!state.cat||a.categories.includes(state.cat))&&(!state.author||a.author_id===state.author)&&(!state.member||(personMatches.length?(a.person_ids||[]).some(id=>personMatches.includes(id)):a.members.includes(state.member)))&&(!state.song||a.songs.includes(state.song))&&(!state.platform||author.platform===state.platform)&&(!state.from||day(a.published_at)>=state.from)&&(!state.to||day(a.published_at)<=state.to);
   });
   if(state.sort==='random')filtered.sort((a,b)=>randomRanks.get(a.url)-randomRanks.get(b.url));
   else {
