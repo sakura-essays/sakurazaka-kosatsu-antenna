@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-06T01:56:02.906033+00:00",
+  "updated_at": "2026-12-06T03:12:29.465451+00:00",
   "collected_unique": 7653,
   "new_auto_published": 0,
-  "new_auto_excluded": 0,
+  "new_auto_excluded": 2,
   "rechecked_and_published": 0,
   "retry_count": 18,
   "unresolved_count": 1001,
@@ -27,6 +27,7 @@
   },
   "transitions": {
     "excluded -> excluded": 3543,
+    "new -> excluded": 2,
     "pending -> pending": 3,
     "published -> published": 9106,
     "retry -> retry": 18,
@@ -36,7 +37,7 @@
     "excluded: feed": 10,
     "excluded: fiction": 18,
     "excluded: notice": 5,
-    "excluded: other_topic": 3034,
+    "excluded: other_topic": 3036,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 15,
