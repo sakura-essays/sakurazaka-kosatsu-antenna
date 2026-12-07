@@ -1,57 +1,59 @@
 {
-  "updated_at": "2026-12-07T03:35:29.127176+00:00",
-  "collected_unique": 9492,
-  "new_auto_published": 82,
-  "new_auto_excluded": 5,
-  "rechecked_and_published": 0,
-  "retry_count": 381,
-  "unresolved_count": 1010,
+  "updated_at": "2026-12-07T15:39:35.269310+00:00",
+  "collected_unique": 9490,
+  "new_auto_published": 106,
+  "new_auto_excluded": 10,
+  "rechecked_and_published": 1,
+  "retry_count": 379,
+  "unresolved_count": 1013,
   "manual_exceptions": 3,
-  "member_without_group_count": 156,
+  "member_without_group_count": 157,
   "member_without_group_by_decision": {
     "excluded: manual": 1,
-    "excluded: other_topic": 51,
-    "retry: insufficient": 61,
+    "excluded: other_topic": 52,
+    "retry: insufficient": 60,
     "unresolved: fiction": 6,
-    "unresolved: insufficient": 37
+    "unresolved: insufficient": 38
   },
   "overdue_in_retry": 0,
   "fetch_failures": 2,
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 82,
+    "count": 107,
     "p50": 0.0,
-    "max": 0.0
+    "max": 2009.4
   },
   "transitions": {
-    "excluded -> excluded": 4524,
-    "new -> excluded": 5,
-    "new -> published": 82,
+    "excluded -> excluded": 4528,
+    "excluded -> published": 1,
+    "new -> excluded": 10,
+    "new -> published": 106,
     "new -> retry": 1,
     "pending -> pending": 3,
-    "published -> published": 9926,
-    "retry -> retry": 380,
+    "published -> published": 10008,
+    "retry -> retry": 378,
+    "retry -> unresolved": 3,
     "unresolved -> unresolved": 1010
   },
   "decision_reasons": {
     "excluded: feed": 10,
     "excluded: fiction": 18,
     "excluded: notice": 7,
-    "excluded: other_topic": 4018,
+    "excluded: other_topic": 4027,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 17,
     "published: editorial": 2200,
-    "published: feed": 1104,
-    "published: member": 108,
-    "published: tag": 247,
-    "published: title": 4512,
-    "published: work": 161,
+    "published: feed": 1122,
+    "published: member": 118,
+    "published: tag": 251,
+    "published: title": 4587,
+    "published: work": 163,
     "retry: fiction": 4,
-    "retry: insufficient": 377,
+    "retry: insufficient": 375,
     "unresolved: fiction": 34,
-    "unresolved: insufficient": 975,
+    "unresolved: insufficient": 978,
     "unresolved: notice": 1
   },
   "authors": {
@@ -609,9 +611,11 @@
     },
     "bunko_x": {
       "collected": 25,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 5,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 4.0
     },
     "buridaikon": {
       "collected": 30,
@@ -1281,11 +1285,11 @@
       "retry_rate_percent": 0.0
     },
     "katsunari": {
-      "collected": 51,
+      "collected": 68,
       "collected_retry": 7,
       "retry": 7,
       "tier": "B",
-      "retry_rate_percent": 13.73
+      "retry_rate_percent": 10.29
     },
     "kawaya333": {
       "collected": 25,
@@ -1685,11 +1689,11 @@
       "retry_rate_percent": null
     },
     "me-me-koyagi": {
-      "collected": 30,
+      "collected": 31,
       "collected_retry": 13,
       "retry": 13,
       "tier": "B",
-      "retry_rate_percent": 43.33
+      "retry_rate_percent": 41.94
     },
     "mell15": {
       "collected": 12,
@@ -2064,11 +2068,11 @@
       "retry_rate_percent": 0.0
     },
     "ongakudaisukiclub": {
-      "collected": 32,
+      "collected": 30,
       "collected_retry": 23,
       "retry": 23,
       "tier": "B",
-      "retry_rate_percent": 71.88
+      "retry_rate_percent": 76.67
     },
     "ontaikun": {
       "collected": 25,
@@ -2389,11 +2393,9 @@
     },
     "shiho_yofukashi": {
       "collected": 25,
-      "collected_retry": 2,
-      "retry": 2,
-      "unresolved": 21,
+      "unresolved": 23,
       "tier": "B",
-      "retry_rate_percent": 8.0
+      "retry_rate_percent": 0.0
     },
     "shinigamidriver": {
       "collected": 8,
@@ -2423,18 +2425,16 @@
       "retry_rate_percent": 0.0
     },
     "shuminoblog.blogspot.com": {
-      "collected": 25,
-      "collected_retry": 2,
       "retry": 2,
       "tier": "B",
-      "retry_rate_percent": 8.0
+      "retry_rate_percent": null
     },
     "sibainu08": {
-      "collected": 33,
+      "collected": 38,
       "collected_retry": 5,
       "retry": 5,
       "tier": "B",
-      "retry_rate_percent": 15.15
+      "retry_rate_percent": 13.16
     },
     "sickpplus": {
       "collected": 2,
@@ -2500,11 +2500,11 @@
       "retry_rate_percent": 0.0
     },
     "sougoutekinichijyou": {
-      "collected": 46,
+      "collected": 36,
       "collected_retry": 3,
       "retry": 3,
       "tier": "B",
-      "retry_rate_percent": 6.52
+      "retry_rate_percent": 8.33
     },
     "soupcurryhorse": {
       "collected": 24,
@@ -2587,11 +2587,11 @@
       "retry_rate_percent": null
     },
     "takaoharada": {
-      "collected": 32,
+      "collected": 30,
       "collected_retry": 3,
       "retry": 3,
       "tier": "B",
-      "retry_rate_percent": 9.38
+      "retry_rate_percent": 10.0
     },
     "takebuchan": {
       "collected": 25,
@@ -2655,11 +2655,11 @@
       "retry_rate_percent": 0.0
     },
     "tedpapa": {
-      "collected": 35,
+      "collected": 47,
       "collected_retry": 6,
       "retry": 6,
       "tier": "B",
-      "retry_rate_percent": 17.14
+      "retry_rate_percent": 12.77
     },
     "tgmmcbg": {
       "collected": 25,
@@ -2870,11 +2870,11 @@
     },
     "witty_yarrow2667": {
       "collected": 25,
-      "collected_retry": 2,
-      "retry": 2,
-      "unresolved": 3,
+      "collected_retry": 1,
+      "retry": 1,
+      "unresolved": 4,
       "tier": "B",
-      "retry_rate_percent": 8.0
+      "retry_rate_percent": 4.0
     },
     "witty_zuuki": {
       "collected": 23,
@@ -2961,11 +2961,11 @@
       "retry_rate_percent": 92.0
     },
     "yahen": {
-      "collected": 44,
+      "collected": 60,
       "collected_retry": 4,
       "retry": 4,
       "tier": "B",
-      "retry_rate_percent": 9.09
+      "retry_rate_percent": 6.67
     },
     "yangyang_film987": {
       "collected": 25,
@@ -2990,7 +2990,7 @@
       "retry_rate_percent": 0.0
     },
     "yorozu831": {
-      "collected": 43,
+      "collected": 29,
       "tier": "B",
       "retry_rate_percent": 0.0
     },

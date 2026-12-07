@@ -28,7 +28,7 @@
     "name": "AKB48 チームBのファンより",
     "url": "https://tedpapa.hatenablog.com",
     "platform": "はてなブログ",
-    "count": 25,
+    "count": 42,
     "themes": [
       "楽曲・歌詞考察",
       "グループ運営・アイドル論",
@@ -201,9 +201,11 @@
     "name": "KENJI",
     "url": "https://note.com/threekeng_3246",
     "platform": "note",
-    "count": 1,
+    "count": 2,
     "themes": [
-      "メンバー考察・人物論"
+      "メンバー考察・人物論",
+      "ダンス・パフォーマンス考察",
+      "ライブ・コンサート"
     ]
   },
   {
@@ -848,11 +850,11 @@
     "name": "katsunari1977’s diary",
     "url": "https://katsunari.hatenadiary.com",
     "platform": "はてなブログ",
-    "count": 61,
+    "count": 99,
     "themes": [
       "ライブ・コンサート",
       "グループ運営・アイドル論",
-      "楽曲・歌詞考察"
+      "その他の感想・批評"
     ]
   },
   {
@@ -1101,11 +1103,11 @@
     "name": "swingo",
     "url": "https://note.com/swingo",
     "platform": "note",
-    "count": 7,
+    "count": 8,
     "themes": [
       "日向坂で会いましょう",
       "メンバー考察・人物論",
-      "ライブ・コンサート"
+      "グループ運営・アイドル論"
     ]
   },
   {
@@ -1227,11 +1229,11 @@
     "name": "ymtmnn",
     "url": "https://note.com/novel_oxalis6466",
     "platform": "note",
-    "count": 27,
+    "count": 28,
     "themes": [
       "楽曲・歌詞考察",
-      "ライブ・コンサート",
-      "グループ運営・アイドル論"
+      "グループ運営・アイドル論",
+      "ライブ・コンサート"
     ]
   },
   {
@@ -3745,11 +3747,11 @@
     "name": "ディスコ",
     "url": "https://note.com/qururi_46",
     "platform": "note",
-    "count": 29,
+    "count": 30,
     "themes": [
       "グループ運営・アイドル論",
-      "ライブ・コンサート",
-      "日向坂で会いましょう"
+      "日向坂で会いましょう",
+      "ライブ・コンサート"
     ]
   },
   {
@@ -4148,10 +4150,10 @@
     "name": "メーメー子ヤギ雑感",
     "url": "https://me-me-koyagi.hatenablog.com",
     "platform": "はてなブログ",
-    "count": 2,
+    "count": 3,
     "themes": [
-      "メンバー考察・人物論",
-      "その他の感想・批評"
+      "その他の感想・批評",
+      "メンバー考察・人物論"
     ]
   },
   {
@@ -4858,7 +4860,7 @@
     "name": "後ろ向きには最適の日々",
     "url": "https://sibainu08.hatenablog.com",
     "platform": "はてなブログ",
-    "count": 27,
+    "count": 35,
     "themes": [
       "ライブ・コンサート",
       "グループ運営・アイドル論",
@@ -4870,11 +4872,11 @@
     "name": "感想と愚痴と…",
     "url": "https://yahen.hatenablog.jp",
     "platform": "はてなブログ",
-    "count": 32,
+    "count": 62,
     "themes": [
       "その他の感想・批評",
       "ライブ・コンサート",
-      "ダンス・パフォーマンス考察"
+      "グループ運営・アイドル論"
     ]
   },
   {
@@ -4974,7 +4976,7 @@
     "name": "映画のブログ",
     "url": "https://inusuke.hatenablog.com",
     "platform": "はてなブログ",
-    "count": 2,
+    "count": 3,
     "themes": [
       "その他の感想・批評"
     ]
@@ -5449,7 +5451,7 @@
     "name": "空き時間にどうぞ",
     "url": "https://sougoutekinichijyou.hatenablog.com",
     "platform": "はてなブログ",
-    "count": 52,
+    "count": 59,
     "themes": [
       "ライブ・コンサート",
       "メンバー考察・人物論",
@@ -5714,7 +5716,7 @@
     "name": "通過儀礼",
     "url": "https://note.com/tsukagirei",
     "platform": "note",
-    "count": 48,
+    "count": 49,
     "themes": [
       "メンバー考察・人物論",
       "楽曲・歌詞考察",
