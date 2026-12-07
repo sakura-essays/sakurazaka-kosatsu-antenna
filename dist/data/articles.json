@@ -1,5 +1,61 @@
 [
   {
+    "id": "7342ac4be949679cdb3f",
+    "url": "https://note.com/lively_fennel526/n/n7649528583e0",
+    "title": "運動会が嫌いな私が、櫻坂46の大運動会で少し泣いた理由",
+    "author_id": "lively_fennel526",
+    "published_at": "2026-12-07T03:04:01+00:00",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "その他の感想・批評"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "6a62f1b428e6dfaa3f39",
+    "url": "https://note.com/armi/n/n0c3a4adb359a",
+    "title": "クリスマスツリーの日",
+    "author_id": "armi",
+    "published_at": "2026-12-07T02:05:26+00:00",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "ライブ・コンサート"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "0c570f9b80adccf1e19b",
+    "url": "https://note.com/qururi_46/n/n5d07129c7428",
+    "title": "チャレンジは止めない",
+    "author_id": "qururi_46",
+    "published_at": "2026-12-06T22:49:29+00:00",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "グループ運営・アイドル論",
+      "日向坂で会いましょう"
+    ],
+    "members": [
+      "森本茉莉",
+      "石塚瑶季"
+    ],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "36f7e58cc22e7307c899",
     "url": "https://note.com/shirokuma1112/n/n362338ddc8e4",
     "title": "ひなた坂46がアツい",
@@ -35148,14 +35204,9 @@
     "published_at": "2026-06-05T12:48:46+00:00",
     "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
     "categories": [
-      "ダンス・パフォーマンス考察",
-      "ライブ・コンサート",
-      "グループ運営・アイドル論",
-      "ファンダム・ファン文化"
+      "その他の感想・批評"
     ],
-    "members": [
-      "浅井恋乃未"
-    ],
+    "members": [],
     "songs": [],
     "groups": [
       "櫻坂46"
@@ -52965,14 +53016,9 @@
     "published_at": "2025-12-25T01:25:19+00:00",
     "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
     "categories": [
-      "楽曲・歌詞考察"
+      "その他の感想・批評"
     ],
-    "members": [
-      "桜井玲香",
-      "秋元真夏",
-      "若月佑美",
-      "中田花奈"
-    ],
+    "members": [],
     "songs": [],
     "groups": [
       "乃木坂46"
@@ -75138,6 +75184,25 @@
     "person_ids": []
   },
   {
+    "id": "fecc4b536a2b043b963b",
+    "url": "https://tedpapa.hatenablog.com/entry/2025/04/05/105127",
+    "title": "乃木坂46『ネーブルオレンジ』を深掘りする。（ときめき研究家）",
+    "author_id": "tedpapa",
+    "published_at": "2025-04-05",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [
+      "ネーブルオレンジ"
+    ],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "b804aa2055889c20cfe5",
     "url": "https://note.com/8823film/n/n501ebfd7f5f9",
     "title": "推しメンを誰にするか考える　その4",
@@ -75352,6 +75417,25 @@
       "池田瑛紗"
     ],
     "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "f337c2f3625a5e695eaa",
+    "url": "https://tedpapa.hatenablog.com/entry/2025/04/02/222326",
+    "title": "乃木坂46『ネーブルオレンジ』を聴く。センチメンタルジャーニーの行く先は？（ときめき研究家）",
+    "author_id": "tedpapa",
+    "published_at": "2025-04-02",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [
+      "ネーブルオレンジ"
+    ],
     "groups": [
       "乃木坂46"
     ],
@@ -76590,6 +76674,23 @@
     "songs": [],
     "groups": [
       "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "f38947a337064094433e",
+    "url": "https://tedpapa.hatenablog.com/entry/2025/03/15/165346",
+    "title": "日向坂46『卒業写真だけが知っている』を聴く。（ときめき研究家）",
+    "author_id": "tedpapa",
+    "published_at": "2025-03-15",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
     ],
     "person_ids": []
   },
@@ -81587,6 +81688,25 @@
     "person_ids": []
   },
   {
+    "id": "e5e62937eccb781f9ef9",
+    "url": "https://tedpapa.hatenablog.com/entry/2024/12/23/205311",
+    "title": "乃木坂46『歩道橋』を聴く。（ときめき研究家）",
+    "author_id": "tedpapa",
+    "published_at": "2024-12-23",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [
+      "歩道橋"
+    ],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "337437c887315d230b2e",
     "url": "https://note.com/8823film/n/n8ba3c648f1d9",
     "title": "卒業しても乃木坂ということを考える",
@@ -82208,6 +82328,26 @@
     "person_ids": [
       "p-4bcd2fe74c431a38fb"
     ]
+  },
+  {
+    "id": "09a30ce99ef8b3dcd389",
+    "url": "https://tedpapa.hatenablog.com/entry/2024/12/11/202247",
+    "title": "櫻坂46『I want tomorrow to come』を聴く。（ときめき研究家）",
+    "author_id": "tedpapa",
+    "published_at": "2024-12-11",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [
+      "自業自得",
+      "I want tomorrow to come"
+    ],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
   },
   {
     "id": "ad1dbd867086873ab21b",
@@ -101260,6 +101400,23 @@
     "person_ids": []
   },
   {
+    "id": "e05e1208f6b484a4d644",
+    "url": "https://yorozu831.hatenadiary.jp/entry/2023/12/07/115607",
+    "title": "祝発売34枚目シングル『Monopoly』、感想や考察もどきなど",
+    "author_id": "yorozu831",
+    "published_at": "2023-12-07",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "8a52bc9f23168aad1ac5",
     "url": "https://sabakunonezumi.hatenablog.jp/entry/7c4d10bba9f407affaa822eefbc54ee8",
     "title": "乃木坂の海 ～ 34th表題曲「Monopoly」MVがYouTube公開2週目(w)終了、累計再生回数208.4万回は15th以降歴代ワースト2位 [07Dec23]",
@@ -101903,6 +102060,25 @@
     ],
     "members": [],
     "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "86c2b767fe31a99c6d63",
+    "url": "https://yorozu831.hatenadiary.jp/entry/2023/11/28/112349",
+    "title": "『承認欲求』MVの考察もどき",
+    "author_id": "yorozu831",
+    "published_at": "2023-11-28",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [
+      "承認欲求"
+    ],
     "groups": [
       "櫻坂46"
     ],
@@ -105091,6 +105267,27 @@
     "person_ids": []
   },
   {
+    "id": "98bab927a5b819fa2a60",
+    "url": "https://yorozu831.hatenadiary.jp/entry/2023/09/26/143719",
+    "title": "『踏んでしまった』と『考えないようにする』その2",
+    "author_id": "yorozu831",
+    "published_at": "2023-09-26",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "グループ運営・アイドル論"
+    ],
+    "members": [
+      "梅澤美波",
+      "井上和"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "e08517e2128fdf9fa8bf",
     "url": "https://sabakunonezumi.hatenablog.jp/entry/7a93d199cbc9a86e2af0485780af46b7",
     "title": "乃木坂の海 ～ 33rdシングル表題曲「おひとりさま天国」MVがYouTube公開6週目(w)終了、再生回数から見える「I see」の人気 [22Sep23]",
@@ -106472,6 +106669,27 @@
     "person_ids": []
   },
   {
+    "id": "b1273ed72d1b77bb4da5",
+    "url": "https://yorozu831.hatenadiary.jp/entry/2023/09/02/181025",
+    "title": "菅原咲月さんについて思うこと～乃木坂という枠を広げる存在(2/2)",
+    "author_id": "yorozu831",
+    "published_at": "2023-09-02",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "メンバー考察・人物論"
+    ],
+    "members": [
+      "菅原咲月"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-278c718eb2781eebf6"
+    ]
+  },
+  {
     "id": "559ec1cca88b85f1894f",
     "url": "https://note.com/witty_zuuki/n/ne8fa6af75b4c",
     "title": "真夏の全国ツアー2023終わり。秋はまだ遠い",
@@ -106911,6 +107129,26 @@
     "songs": [],
     "groups": [
       "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "3ee7b927641723b1391f",
+    "url": "https://yorozu831.hatenadiary.jp/entry/2023/08/26/183226",
+    "title": "33枚目シングル収録『踏んでしまった』と『考えないようにする』【リンク更新済み】",
+    "author_id": "yorozu831",
+    "published_at": "2023-08-26",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "楽曲・歌詞考察"
+    ],
+    "members": [
+      "池田瑛紗",
+      "冨里奈央"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
     ],
     "person_ids": []
   },
@@ -107803,6 +108041,25 @@
     "songs": [],
     "groups": [
       "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "edcf760160cd48a75b81",
+    "url": "https://yorozu831.hatenadiary.jp/entry/2023/08/12/094628",
+    "title": "33枚目シングル表題曲『おひとりさま天国』感想、考察もどき",
+    "author_id": "yorozu831",
+    "published_at": "2023-08-12",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [
+      "おひとりさま天国"
+    ],
+    "groups": [
+      "乃木坂46"
     ],
     "person_ids": []
   },
@@ -109113,6 +109370,46 @@
     "person_ids": [
       "p-105de78d4d9b3108a4"
     ]
+  },
+  {
+    "id": "3730cf25d42081bb1ef7",
+    "url": "https://yorozu831.hatenadiary.jp/entry/2023/07/09/172329",
+    "title": "33枚目シングル選抜予想反省会",
+    "author_id": "yorozu831",
+    "published_at": "2023-07-09",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "グループ運営・アイドル論"
+    ],
+    "members": [
+      "井上和"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "16dcd887a21a5de84ee7",
+    "url": "https://yorozu831.hatenadiary.jp/entry/2023/07/09/112902",
+    "title": "7枚目シングル『バレッタ』～その壱 選抜発表とMV【リンク更新済み】",
+    "author_id": "yorozu831",
+    "published_at": "2023-07-09",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "グループ運営・アイドル論"
+    ],
+    "members": [
+      "白石麻衣",
+      "堀未央奈"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
   },
   {
     "id": "b6d1ac220a07c734319f",
@@ -110667,6 +110964,27 @@
     "person_ids": []
   },
   {
+    "id": "ceba32c8695f154f3b51",
+    "url": "https://yorozu831.hatenadiary.jp/entry/2023/06/08/170442",
+    "title": "乃木坂46、5期生楽曲「バンドエイド剥がすような別れ方」～咲月さんは5期生の接着剤？！",
+    "author_id": "yorozu831",
+    "published_at": "2023-06-08",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "グループ運営・アイドル論"
+    ],
+    "members": [
+      "井上和",
+      "菅原咲月"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "bd17f827679ed39deb4e",
     "url": "https://sabakunonezumi.hatenablog.jp/entry/71911d9e505e8bd60e5ce8145521c9b3",
     "title": "櫻坂の風 (増刊号) ～ 櫻坂46「Start over!」MVのYouTube公開1週目(w)再生回数は櫻坂・欅坂歴代表題曲MV中の5位 [08Jun23]",
@@ -111973,6 +112291,23 @@
     "person_ids": []
   },
   {
+    "id": "7082a60c77e1ba8a7af5",
+    "url": "https://yorozu831.hatenadiary.jp/entry/2023/05/21/181155",
+    "title": "組織論で見る32枚目シングルと33枚目シングルの選抜",
+    "author_id": "yorozu831",
+    "published_at": "2023-05-21",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "7d48abab6f85a2933432",
     "url": "https://osakaalpina.hatenablog.com/entry/2023/05/21/110851",
     "title": "生駒里奈(２７)、人間不信？ソレが何？しょうもない！",
@@ -112482,6 +112817,30 @@
     "person_ids": []
   },
   {
+    "id": "086b9e791f59f1b44739",
+    "url": "https://yorozu831.hatenadiary.jp/entry/2023/05/15/150157",
+    "title": "中西アルノさん、いろいろ～その壱 Actually...",
+    "author_id": "yorozu831",
+    "published_at": "2023-05-15",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "楽曲・歌詞考察"
+    ],
+    "members": [
+      "中西アルノ"
+    ],
+    "songs": [
+      "Actually..."
+    ],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-fb6a81c18c2d807ed0"
+    ]
+  },
+  {
     "id": "030a4c94007ee5394b93",
     "url": "https://sabakunonezumi.hatenablog.jp/entry/b80d2edfdbf336e1b2632a9e64e0879a",
     "title": "坂道の夜明け ～ 日向坂46「僕なんか」MVの累計再生回数が1千万回にあと10万回を切るまで接近 [15May23]",
@@ -112968,6 +113327,28 @@
     "person_ids": []
   },
   {
+    "id": "1bc3e64ad4d39b84cf09",
+    "url": "https://yorozu831.hatenadiary.jp/entry/2023/05/07/140306",
+    "title": "菅原咲月さんについて思うこと～乃木坂という枠を広げる存在？(1/2)",
+    "author_id": "yorozu831",
+    "published_at": "2023-05-07",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "楽曲・歌詞考察"
+    ],
+    "members": [
+      "菅原咲月"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-278c718eb2781eebf6"
+    ]
+  },
+  {
     "url": "https://osakaalpina.hatenablog.com/entry/2023/05/07/171300",
     "title": "元乃木坂樋口日奈、こんなので株上がり？",
     "published_at": "2023-05-07",
@@ -113146,6 +113527,26 @@
       "その他の感想・批評"
     ],
     "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "60f1fe443ba9ec3980d1",
+    "url": "https://yorozu831.hatenadiary.jp/entry/2023/05/02/083010",
+    "title": "乃木坂工事中第396回で見せた黒見明香さんの賢さ",
+    "author_id": "yorozu831",
+    "published_at": "2023-05-02",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "乃木坂工事中"
+    ],
+    "members": [
+      "黒見明香"
+    ],
     "songs": [],
     "groups": [
       "乃木坂46"
@@ -113419,6 +113820,24 @@
     "songs": [],
     "groups": [
       "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "4de75737a8fe944362f0",
+    "url": "https://yorozu831.hatenadiary.jp/entry/2023/04/29/061632",
+    "title": "乃木坂46、32枚目シングル5期生楽曲「心にもないこと」～君たちには帰る場所がある",
+    "author_id": "yorozu831",
+    "published_at": "2023-04-29",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
     ],
     "person_ids": []
   },
@@ -126807,6 +127226,23 @@
     ]
   },
   {
+    "id": "c314cb68440b826637b2",
+    "url": "https://sibainu08.hatenablog.com/entry/2022/11/14/003910",
+    "title": "Happyが強すぎるだろうが（日向坂46『Happy Smile Tour 2022』東京公演2日目を観た話）",
+    "author_id": "sibainu08",
+    "published_at": "2022-11-14",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "ライブ・コンサート"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "51d1ab94c9b0ca3e3e93",
     "url": "https://sabakunonezumi.hatenablog.jp/entry/f080bfb372338046640ff29e779ad8e8",
     "title": "櫻坂の風 ～ 櫻坂46&欅坂46楽曲の動画・配信指標 [14Nov22]",
@@ -127020,6 +127456,23 @@
     "person_ids": [
       "p-ffdc253a6e7d088ae3"
     ]
+  },
+  {
+    "id": "17af69691154115a3971",
+    "url": "https://sibainu08.hatenablog.com/entry/2022/11/13/015906",
+    "title": "フレッシュさに騙されてはいけない（日向坂46『Happy Smile Tour 2022』東京公演1日目に参加してきた話）",
+    "author_id": "sibainu08",
+    "published_at": "2022-11-13",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "ライブ・コンサート"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
   },
   {
     "id": "c36b7d4d7b69167aaeeb",
@@ -128496,6 +128949,27 @@
     "songs": [],
     "groups": [
       "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "41a6bc5c63331fbe15bf",
+    "url": "https://sibainu08.hatenablog.com/entry/2022/10/26/020726",
+    "title": "きょんこハートは宇宙のはじまり",
+    "author_id": "sibainu08",
+    "published_at": "2022-10-26",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "その他の感想・批評"
+    ],
+    "members": [
+      "高瀬愛奈"
+    ],
+    "songs": [
+      "月と星が踊るMidnight"
+    ],
+    "groups": [
+      "日向坂46"
     ],
     "person_ids": []
   },
@@ -142051,6 +142525,26 @@
     "person_ids": []
   },
   {
+    "id": "f2f47359e25f8dd7e2ef",
+    "url": "https://sougoutekinichijyou.hatenablog.com/entry/2021/12/13/233748",
+    "title": "2021年ラストミーグリ",
+    "author_id": "sougoutekinichijyou",
+    "published_at": "2021-12-13",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "ファンダム・ファン文化"
+    ],
+    "members": [
+      "伊藤万理華",
+      "岩本蓮加"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "b9d3990393d54e8d7548",
     "url": "https://note.com/usaku/n/n63206b7f631a",
     "title": "[2021年12月度] 日向坂46・櫻坂46 俺的ベストソングTOP30＋α",
@@ -142232,6 +142726,28 @@
       "日向坂46"
     ],
     "person_ids": []
+  },
+  {
+    "id": "1fcf9cfff64be0e558c6",
+    "url": "https://sougoutekinichijyou.hatenablog.com/entry/2021/12/07/002043",
+    "title": "岩本蓮加ちゃんが健康で楽しい日々を送れることを願うブログ",
+    "author_id": "sougoutekinichijyou",
+    "published_at": "2021-12-07",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ファンダム・ファン文化"
+    ],
+    "members": [
+      "岩本蓮加"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-76307b0104096006ef"
+    ]
   },
   {
     "id": "6ec4807b7881064511e7",
@@ -142720,6 +143236,25 @@
     ]
   },
   {
+    "id": "7f37f22495ff25d2d28c",
+    "url": "https://sougoutekinichijyou.hatenablog.com/entry/2021/11/23/095220",
+    "title": "東京ドーム",
+    "author_id": "sougoutekinichijyou",
+    "published_at": "2021-11-23",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "ライブ・コンサート"
+    ],
+    "members": [
+      "岩本蓮加"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "c1ccc87ad92a09071837",
     "url": "https://platanus0524.hatenablog.com/entry/2021/11/23/000000",
     "title": "武元唯衣の魂を受け止めることはできたのかーあなたにありがとう2021  2021年11月23日付",
@@ -143081,6 +143616,26 @@
     ]
   },
   {
+    "id": "226815d8851427f76626",
+    "url": "https://sougoutekinichijyou.hatenablog.com/entry/2021/11/13/215528",
+    "title": "岩本蓮加ちゃんミーグリレポ(11/13第5部)",
+    "author_id": "sougoutekinichijyou",
+    "published_at": "2021-11-13",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ファンダム・ファン文化"
+    ],
+    "members": [
+      "岩本蓮加"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "1ba6adfdacc319acf8a4",
     "url": "https://platanus0524.hatenablog.com/entry/2021/11/13/000000",
     "title": "幸阪茉里乃の存在感に見えた未来ーあなたにありがとう2021  2021年11月13日付",
@@ -143351,6 +143906,26 @@
     ],
     "members": [
       "影山優佳"
+    ],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "ea4a5da4f9e6709a2edf",
+    "url": "https://sougoutekinichijyou.hatenablog.com/entry/2021/10/28/224242",
+    "title": "金村美玖ちゃんセンター祝い@すしセンター",
+    "author_id": "sougoutekinichijyou",
+    "published_at": "2021-10-28",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "グループ運営・アイドル論"
+    ],
+    "members": [
+      "金村美玖"
     ],
     "songs": [],
     "groups": [
@@ -144801,6 +145376,25 @@
     "person_ids": []
   },
   {
+    "id": "f45fde1e1160491b7fd1",
+    "url": "https://sougoutekinichijyou.hatenablog.com/entry/2021/08/16/194329",
+    "title": "期待ではない感触〜乃木坂46 28枚目シングル選抜発表について〜",
+    "author_id": "sougoutekinichijyou",
+    "published_at": "2021-08-16",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "グループ運営・アイドル論"
+    ],
+    "members": [
+      "岩本蓮加"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "eecd52fe337d22fa7a30",
     "url": "https://buridaikon.hatenablog.com/entry/2021/08/16/004230",
     "title": "乃木坂46 28th選抜メンバー予想の答え合わせ",
@@ -144962,6 +145556,26 @@
     "person_ids": []
   },
   {
+    "id": "d1ff7e4e202f4071d7c3",
+    "url": "https://sougoutekinichijyou.hatenablog.com/entry/2021/08/04/201155",
+    "title": "岩本蓮加ちゃんからサイン色紙が届きました@乃木坂46 27thシングル「ごめんねFingers crossed」スペシャルイベント",
+    "author_id": "sougoutekinichijyou",
+    "published_at": "2021-08-04",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "グループ運営・アイドル論"
+    ],
+    "members": [
+      "岩本蓮加"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "f980431ce1d3e0b1fe3c",
     "url": "https://sabakunonezumi.hatenablog.jp/entry/7220d8778bdccfcb5772fc77c9807e7a",
     "title": "08/04公開ビルボードHot100における乃木坂、日向坂、櫻坂の楽曲順位状況 [04Aug21]",
@@ -145057,6 +145671,27 @@
       "乃木坂46"
     ],
     "person_ids": []
+  },
+  {
+    "id": "a474c96a2b14356e568b",
+    "url": "https://sougoutekinichijyou.hatenablog.com/entry/2021/07/31/214804",
+    "title": "岩本蓮加ちゃんのオンラインサイン会に参加しました@乃木坂46 27thシングル「ごめんねFingers crossed」スペシャルイベント",
+    "author_id": "sougoutekinichijyou",
+    "published_at": "2021-07-31",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "メンバー考察・人物論"
+    ],
+    "members": [
+      "岩本蓮加"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-76307b0104096006ef"
+    ]
   },
   {
     "id": "76571a745c16c3f2ba20",
@@ -148754,6 +149389,25 @@
     "person_ids": []
   },
   {
+    "id": "b4a0b530be124e6f6784",
+    "url": "https://takaoharada.hatenablog.com/entry/2021/01/30/103534",
+    "title": "乃木坂46「僕は僕を好きになる」の歌詞を考える",
+    "author_id": "takaoharada",
+    "published_at": "2021-01-30",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [
+      "僕は僕を好きになる"
+    ],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "3133ebc21777887afec3",
     "url": "https://note.com/itagakiblog/n/ne0d7465a9166",
     "title": "乃木坂46の楽曲を一日一曲語る。203日目『アナスターシャ』(α)",
@@ -148818,6 +149472,27 @@
     "person_ids": [
       "p-e131288aa0b2536884"
     ]
+  },
+  {
+    "id": "3ea8b9d20954d1e1dec8",
+    "url": "https://takaoharada.hatenablog.com/entry/2021/01/26/144436",
+    "title": "僕は僕を好きになる/乃木坂46",
+    "author_id": "takaoharada",
+    "published_at": "2021-01-26",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [
+      "帰り道は遠回りしたくなる",
+      "君の名は希望",
+      "僕は僕を好きになる"
+    ],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
   },
   {
     "id": "c1859eb8b5eec59625fd",
@@ -151326,6 +152001,31 @@
       "櫻坂46"
     ],
     "person_ids": []
+  },
+  {
+    "id": "a0c4bf0c64c5514201ec",
+    "url": "https://sougoutekinichijyou.hatenablog.com/entry/2020/10/31/223635",
+    "title": "白石麻衣さんの卒業と岩本蓮加ちゃんについて",
+    "author_id": "sougoutekinichijyou",
+    "published_at": "2020-10-31",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "グループ運営・アイドル論",
+      "ファンダム・ファン文化"
+    ],
+    "members": [
+      "白石麻衣",
+      "岩本蓮加"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-76307b0104096006ef",
+      "p-794cfa3fb02c47201c"
+    ]
   },
   {
     "id": "8b7691577f2d8eee6327",
@@ -156426,6 +157126,41 @@
     "person_ids": []
   },
   {
+    "id": "0ede8a2699c0da8be525",
+    "url": "https://katsunari.hatenadiary.com/entry/2020/02/05/235900",
+    "title": "日向坂46×DASADA LIVE＆FASHION SHOW ＠20200205横浜アリーナ レポ",
+    "author_id": "katsunari",
+    "published_at": "2020-02-05",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "ライブ・コンサート"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "44ef0785fd65b6251efa",
+    "url": "https://katsunari.hatenadiary.com/entry/2020/02/04/235900",
+    "title": "日向坂46×DASADA LIVE＆FASHION SHOW ＠20200204横浜アリーナ レポ",
+    "author_id": "katsunari",
+    "published_at": "2020-02-04",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "dc8ef7cf309cd1190174",
     "url": "https://takenogi.hatenablog.com/entry/2020/02/03/004057",
     "title": "乃木坂46 25枚目シングル　選抜発表！",
@@ -157272,6 +158007,45 @@
     "person_ids": []
   },
   {
+    "id": "482407a8173716a783b7",
+    "url": "https://sougoutekinichijyou.hatenablog.com/entry/2019/12/31/152716",
+    "title": "2019年を振り返ってもいい",
+    "author_id": "sougoutekinichijyou",
+    "published_at": "2019-12-31",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "グループ運営・アイドル論"
+    ],
+    "members": [
+      "西野七瀬"
+    ],
+    "songs": [
+      "帰り道は遠回りしたくなる"
+    ],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "583336b85517cea50d5f",
+    "url": "https://katsunari.hatenadiary.com/entry/2019/12/31/201918",
+    "title": "いけ年こい年 2019-2020",
+    "author_id": "katsunari",
+    "published_at": "2019-12-31",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "その他の感想・批評"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "ab35734b64daba80ac78",
     "url": "https://note.com/status_123456ak/n/nd62382669b6c",
     "title": "おひさま大学生のひとりごと 2018年のけやき坂46 握手会",
@@ -157697,6 +158471,23 @@
     "person_ids": []
   },
   {
+    "id": "23238dae3831da0d0e5c",
+    "url": "https://katsunari.hatenadiary.com/entry/2019/12/18/235900",
+    "title": "ひなくり2019 ~17人のサンタクロースと空のクリスマス~ ＠20191218幕張メッセ国際展示場4−6ホール レポ",
+    "author_id": "katsunari",
+    "published_at": "2019-12-18",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "ライブ・コンサート"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "cf2adb59473c796d0e5f",
     "url": "https://note.com/status_123456ak/n/n983672b2e027",
     "title": "おひさま大学生のひとりごと ひなくり2019",
@@ -157722,6 +158513,23 @@
     "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
     "categories": [
       "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "444ad2da1b2dd3948b03",
+    "url": "https://katsunari.hatenadiary.com/entry/2019/12/17/235900",
+    "title": "ひなくり2019 ~17人のサンタクロースと空のクリスマス~ ＠20191217幕張メッセ国際展示場4〜6ホール レポ",
+    "author_id": "katsunari",
+    "published_at": "2019-12-17",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "ライブ・コンサート"
     ],
     "members": [],
     "songs": [],
@@ -157757,6 +158565,23 @@
     "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
     "categories": [
       "その他の感想・批評"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "8c97a2153f337abcd8ef",
+    "url": "https://katsunari.hatenadiary.com/entry/2019/12/16/235900",
+    "title": "いざ！幕張！！",
+    "author_id": "katsunari",
+    "published_at": "2019-12-16",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "ライブ・コンサート"
     ],
     "members": [],
     "songs": [],
@@ -158764,6 +159589,26 @@
     "person_ids": []
   },
   {
+    "id": "981325ae6b109605e70f",
+    "url": "https://sougoutekinichijyou.hatenablog.com/entry/2019/10/24/000041",
+    "title": "10/22夢メッセみやぎ個別握手会　岩本蓮加レポまとめ～アンダーライブと今後の展望については一切書かれていません。好きなおでんの具ならわかります。～",
+    "author_id": "sougoutekinichijyou",
+    "published_at": "2019-10-24",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ライブ・コンサート"
+    ],
+    "members": [
+      "岩本蓮加"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "cab84275855b5234143b",
     "url": "https://nishimaal.hatenablog.jp/entry/2019/10/23/222810",
     "title": "聖地巡礼！「こんな好きになっちゃっていいの？」のMV撮影地が最高だった",
@@ -159177,6 +160022,23 @@
     "person_ids": []
   },
   {
+    "id": "2b8e23330081e1b9a06d",
+    "url": "https://katsunari.hatenadiary.com/entry/2019/10/06/235900",
+    "title": "MBS音祭2019＠20191006大阪城ホール レポ",
+    "author_id": "katsunari",
+    "published_at": "2019-10-06",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "ライブ・コンサート"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "e119bbbe982796c651a1",
     "url": "https://note.com/hinatahappy/n/n77be4f39dc34",
     "title": "日向坂46 こんなに好きになっちゃっていいの？ レビュー",
@@ -159356,6 +160218,23 @@
     "author_id": "nmmmmmm",
     "published_at": "2019-09-27T16:10:18+00:00",
     "first_seen_at": "2026-11-29T02:33:56.966743+00:00",
+    "categories": [
+      "ライブ・コンサート"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "9e90ea32fdc97307a5e9",
+    "url": "https://katsunari.hatenadiary.com/entry/2019/09/26/235900",
+    "title": "3rdシングル発売記念ワンマンライブ＠20190926さいたまスーパーアリーナレポ",
+    "author_id": "katsunari",
+    "published_at": "2019-09-26",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
     "categories": [
       "ライブ・コンサート"
     ],
@@ -161440,6 +162319,27 @@
     "person_ids": []
   },
   {
+    "id": "c732e7fba62288cda026",
+    "url": "https://katsunari.hatenadiary.com/entry/2019/07/30/214800",
+    "title": "欅坂46長濱ねる卒業イベント「ありがとうをめいっぱい伝える日」LV@札幌シネマフロンティア　レポ",
+    "author_id": "katsunari",
+    "published_at": "2019-07-30",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "グループ運営・アイドル論"
+    ],
+    "members": [
+      "長濱ねる"
+    ],
+    "songs": [],
+    "groups": [
+      "櫻坂46",
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "e34238cf9a9c1f69e375",
     "url": "https://note.com/torimono0/n/ncb2930e7421a",
     "title": "すずほりを歴史的に考察する",
@@ -162935,6 +163835,24 @@
     "person_ids": []
   },
   {
+    "id": "42e168f48cd2f90cd853",
+    "url": "https://katsunari.hatenadiary.com/entry/2019/06/21/202749",
+    "title": "あ～ライブ行きてぇ･･･(MVの感想でも書こうと思ったけど･･･)",
+    "author_id": "katsunari",
+    "published_at": "2019-06-21",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "ライブ・コンサート"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "62bedc23e9584b28d11c",
     "url": "https://platanus0524.hatenablog.com/entry/2019/06/20/161734",
     "title": "キツネにつままれているのは私たち？？〜〜日向坂46「キツネ」MV解禁　2019年6月20日付",
@@ -162973,6 +163891,25 @@
     "person_ids": []
   },
   {
+    "id": "1aa4cf402509f413f193",
+    "url": "https://sougoutekinichijyou.hatenablog.com/entry/2019/06/16/142300",
+    "title": "第3回メンバー対抗乃木坂46ボーリング大会！&第4回豪華客船“シンフォニーモデルナ”東京湾クルージング～乃木坂46 4thアルバム「今が思い出になるまで」“ファン感謝祭”スペシャルイベント～",
+    "author_id": "sougoutekinichijyou",
+    "published_at": "2019-06-16",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "その他の感想・批評"
+    ],
+    "members": [
+      "岩本蓮加"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "bbe94ec8a3d8d0c827f9",
     "url": "https://platanus0524.hatenablog.com/entry/2019/06/16/153628",
     "title": "日向坂46ってこんなコたちなんですーNHK明石家紅白出演　2019年6月16日付",
@@ -162998,6 +163935,23 @@
     "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
     "categories": [
       "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "396e7d7088942bb605f3",
+    "url": "https://sougoutekinichijyou.hatenablog.com/entry/2019/06/15/004353",
+    "title": "乃木坂46のメンバーと運動会！？～乃木坂46 4thアルバム「今が思い出になるまで」“ファン感謝祭”スペシャルイベント～",
+    "author_id": "sougoutekinichijyou",
+    "published_at": "2019-06-15",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "その他の感想・批評"
     ],
     "members": [],
     "songs": [],
@@ -164962,6 +165916,23 @@
     "person_ids": []
   },
   {
+    "id": "ad2faf6ebf57bb49142f",
+    "url": "https://katsunari.hatenadiary.com/entry/2019/04/06/235900",
+    "title": "欅坂46「3rd YEAR ANNIVERSARY LIVE」ライブビューイング＠20190406ユナイテッドシネマ札幌 レポ",
+    "author_id": "katsunari",
+    "published_at": "2019-04-06",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "ライブ・コンサート"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "2c63451acc808ea425b3",
     "url": "https://noidolnolife.hatenablog.jp/entry/2019/04/04/232421",
     "title": "金村美玖をお寿司かない。",
@@ -165944,12 +166915,46 @@
     "person_ids": []
   },
   {
+    "id": "b4aa8ac5ecdf7622b740",
+    "url": "https://katsunari.hatenadiary.com/entry/2019/03/07/213938",
+    "title": "レポの〆",
+    "author_id": "katsunari",
+    "published_at": "2019-03-07",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "76b50d1981258e019def",
     "url": "https://lightningrod46.hatenablog.com/entry/2019/03/06/220631",
     "title": "終わりから始まりへ【日向坂46デビューカウントダウンライブ　3/5,6レポート】",
     "author_id": "lightningrod46",
     "published_at": "2019-03-06",
     "first_seen_at": "2026-11-29T02:30:33.841639+00:00",
+    "categories": [
+      "ライブ・コンサート"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "0787bdd81de310a34896",
+    "url": "https://katsunari.hatenadiary.com/entry/2019/03/06/235900",
+    "title": "日向坂46デビューカウントダウンライブ!!＠20190306横浜アリーナレポ",
+    "author_id": "katsunari",
+    "published_at": "2019-03-06",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
     "categories": [
       "ライブ・コンサート"
     ],
@@ -165978,6 +166983,23 @@
     "person_ids": []
   },
   {
+    "id": "4b60fa1de7ee3deab964",
+    "url": "https://katsunari.hatenadiary.com/entry/2019/03/05/235900",
+    "title": "日向坂46デビューカウントダウンライブ!!＠20190305横浜アリーナレポ",
+    "author_id": "katsunari",
+    "published_at": "2019-03-05",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "ライブ・コンサート"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "a5ae576e7ea6c94f8e42",
     "url": "https://entermeomakas.hateblo.jp/entry/2019/03/05/213751",
     "title": "日向坂46 「キュン」 MV・歌詞考察",
@@ -165986,6 +167008,23 @@
     "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
     "categories": [
       "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "4ac6af152aa4cbff1c8c",
+    "url": "https://katsunari.hatenadiary.com/entry/2019/03/04/235900",
+    "title": "待ってろ！横アリ！！はじめての日向坂46遠征。(ひさしぶりだよ･･･この感覚)",
+    "author_id": "katsunari",
+    "published_at": "2019-03-04",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "ライブ・コンサート"
     ],
     "members": [],
     "songs": [],
@@ -167604,6 +168643,23 @@
     "person_ids": []
   },
   {
+    "id": "4b96fd18a425ed2c6c2b",
+    "url": "https://katsunari.hatenadiary.com/entry/2018/12/19/232044",
+    "title": "小ネタいろいろ",
+    "author_id": "katsunari",
+    "published_at": "2018-12-19",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "その他の感想・批評"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "dc6f806d56c35ac41a28",
     "url": "https://ameblo.jp/nmbnogi4846/entry-12426871765.html",
     "title": "2018/12/11-13 けやき坂46 ひらがなくりすます2018@日本武道館 レポ 後編",
@@ -167679,6 +168735,40 @@
     "person_ids": []
   },
   {
+    "id": "218156bff4658c008625",
+    "url": "https://katsunari.hatenadiary.com/entry/2018/12/13/235900",
+    "title": "ひらがなくりすます2018 千秋楽 @20181213日本武道館 レポ",
+    "author_id": "katsunari",
+    "published_at": "2018-12-13",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "その他の感想・批評"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "95f57b064912a73453d1",
+    "url": "https://katsunari.hatenadiary.com/entry/2018/12/12/235900",
+    "title": "ひらがなくりすます2018 中日 @20181212日本武道館 レポ",
+    "author_id": "katsunari",
+    "published_at": "2018-12-12",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "ライブ・コンサート"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "e7163d3ac2372a2235c9",
     "url": "https://ameblo.jp/rsn48/entry-12420952838.html",
     "title": "「このアイドルソングがすごい！2018年版」20位～11位",
@@ -167687,6 +168777,23 @@
     "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
     "categories": [
       "その他の感想・批評"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "77a7006018a1d5e73f24",
+    "url": "https://katsunari.hatenadiary.com/entry/2018/12/11/235900",
+    "title": "ひらがなくりすます2018 初日 @20181211日本武道館 レポ",
+    "author_id": "katsunari",
+    "published_at": "2018-12-11",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "ライブ・コンサート"
     ],
     "members": [],
     "songs": [],
@@ -168077,6 +169184,27 @@
     ]
   },
   {
+    "id": "959251ac91ba7cc4c233",
+    "url": "https://inusuke.hatenablog.com/entry/2018/11/19/230309",
+    "title": "超能力研究部の3人",
+    "author_id": "inusuke",
+    "published_at": "2018-11-19",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "その他の感想・批評"
+    ],
+    "members": [
+      "橋本奈々未",
+      "生田絵梨花",
+      "秋元真夏"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "41588bfe7cec1c402746",
     "url": "https://ryo-kng.hatenablog.com/entry/2018/11/18/213121",
     "title": "卒業まで16日 厳選な抽選",
@@ -168109,6 +169237,23 @@
     ],
     "groups": [
       "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "42573104d472c9b8bff9",
+    "url": "https://katsunari.hatenadiary.com/entry/2018/11/16/235900",
+    "title": "きゃりーぱみゅぱみゅ JAPAMYU HALL TOUR 2018「星屑のCHERRY MARTINI」＠20181116わくわくホリデーホール レポ",
+    "author_id": "katsunari",
+    "published_at": "2018-11-16",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "その他の感想・批評"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
     ],
     "person_ids": []
   },
@@ -168179,6 +169324,23 @@
     "songs": [],
     "groups": [
       "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "481d99dbecc7b0d73abe",
+    "url": "https://katsunari.hatenadiary.com/entry/2018/10/26/235900",
+    "title": "Hot Stuff Promotion 40th Anniversary MASAKA きゃりーぱみゅぱみゅ×けやき坂46 Mutation of POP ＠20181026日本武道館 レポ",
+    "author_id": "katsunari",
+    "published_at": "2018-10-26",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "ライブ・コンサート"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
     ],
     "person_ids": []
   },
@@ -168769,6 +169931,28 @@
     "person_ids": [
       "p-7158a02dcb2c66ee26"
     ]
+  },
+  {
+    "id": "cee00332ef9f662f4849",
+    "url": "https://sougoutekinichijyou.hatenablog.com/entry/2018/08/19/001022",
+    "title": "20thシングル『シンクロニシティ』スペシャルイベント(ゲーム！会)〜岩本蓮加ちゃんの右腕後肘部をポツポツと紅色に隆起させる汗疹〜",
+    "author_id": "sougoutekinichijyou",
+    "published_at": "2018-08-19",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "楽曲・歌詞考察"
+    ],
+    "members": [
+      "岩本蓮加"
+    ],
+    "songs": [
+      "シンクロニシティ"
+    ],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
   },
   {
     "id": "8f302ac18e0b62e87959",
@@ -172740,6 +173924,26 @@
     "person_ids": []
   },
   {
+    "id": "67b53c63290c358c5055",
+    "url": "https://sougoutekinichijyou.hatenablog.com/entry/2017/12/03/233827",
+    "title": "お茶会&似顔絵会ダブルヘッダー指定メンバー伊藤万理華（『逃げ水』スペシャルイベント）",
+    "author_id": "sougoutekinichijyou",
+    "published_at": "2017-12-03",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "グループ運営・アイドル論"
+    ],
+    "members": [
+      "伊藤万理華"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "8204f1a3d9eab01c1ed3",
     "url": "https://hideki-sansho.hatenablog.com/entry/2017/12/03/121504",
     "title": "欅坂46「不協和音」と枝野さん",
@@ -174462,6 +175666,23 @@
     "person_ids": []
   },
   {
+    "id": "295048c089a7f0b4f2c0",
+    "url": "https://sougoutekinichijyou.hatenablog.com/entry/2017/08/08/002236",
+    "title": "乃木坂46マネージャーと乗る“屋形船”台場～越中島～東京スカイツリーの旅",
+    "author_id": "sougoutekinichijyou",
+    "published_at": "2017-08-08",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "その他の感想・批評"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "f94ebb9f15c8f1586c05",
     "url": "https://toshixxx.hatenadiary.jp/entry/2017/08/07/060000",
     "title": "欅坂４６　１ｓｔアルバムレビュー～刺さるコンテンツ（６）",
@@ -174771,6 +175992,26 @@
     ],
     "members": [
       "生駒里奈"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "7cae23d74d9fe1756466",
+    "url": "https://sougoutekinichijyou.hatenablog.com/entry/2017/07/17/235721",
+    "title": "7/16京都パルスプラザ&7/17ポートメッセ名古屋　伊藤万理華握手会レポ",
+    "author_id": "sougoutekinichijyou",
+    "published_at": "2017-07-17",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ファンダム・ファン文化"
+    ],
+    "members": [
+      "伊藤万理華"
     ],
     "songs": [],
     "groups": [
@@ -175112,6 +176353,40 @@
     "songs": [],
     "groups": [
       "乃木坂46",
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "c9b50f42bf62cd96ee54",
+    "url": "https://ongakudaisukiclub.hateblo.jp/entry/2017/06/26/203811",
+    "title": "欅坂46論 最終章 欅坂46と東京オリンピック",
+    "author_id": "ongakudaisukiclub",
+    "published_at": "2017-06-26",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "その他の感想・批評"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "7cae238761dcfd1a3ae9",
+    "url": "https://ongakudaisukiclub.hateblo.jp/entry/2017/06/23/203000",
+    "title": "欅坂46論 第3章 欅坂46とサイボーグ009",
+    "author_id": "ongakudaisukiclub",
+    "published_at": "2017-06-23",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "その他の感想・批評"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
       "櫻坂46"
     ],
     "person_ids": []
@@ -187099,6 +188374,25 @@
     "person_ids": []
   },
   {
+    "id": "f53eaa4b329bada8e65d",
+    "url": "https://yahen.hatenablog.jp/entry/2015/10/25/170533",
+    "title": "乃木坂46 「太陽ノック」個別握手会＠幕張メッセ 10/18",
+    "author_id": "yahen",
+    "published_at": "2015-10-25",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "その他の感想・批評"
+    ],
+    "members": [
+      "生田絵梨花"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "406ac8e3da130fbfcaf3",
     "url": "https://sabakunonezumi.hatenablog.jp/entry/810c052ac0e73878201614fc37eb889b",
     "title": "13枚目「今、話したい」初動予想は前作並み61万枚も、店頭17万枚以上なら歴代最高が視野に [23Oct15]",
@@ -187491,6 +188785,23 @@
     "person_ids": []
   },
   {
+    "id": "ed3e9d8f267fbf7f2a71",
+    "url": "https://yahen.hatenablog.jp/entry/2015/10/04/025100",
+    "title": "すべての犬は天国へ行く",
+    "author_id": "yahen",
+    "published_at": "2015-10-04",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "その他の感想・批評"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "7190b72147fbcbeb936f",
     "url": "https://nash96.hatenablog.com/entry/20151004/1443894150",
     "title": "「今、話したい誰かがいる」のジャケット写真が公開されたけどアンダーメンバーが見当たらない(´・ω・`)",
@@ -187791,6 +189102,25 @@
     "person_ids": []
   },
   {
+    "id": "d848a2b937fd3459c44f",
+    "url": "https://yahen.hatenablog.jp/entry/2015/09/15/023405",
+    "title": "乃木坂46 「太陽ノック」個別握手会＠パシフィコ横浜 9/13",
+    "author_id": "yahen",
+    "published_at": "2015-09-15",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "その他の感想・批評"
+    ],
+    "members": [
+      "生田絵梨花"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "7fe0e727825c691f7db8",
     "url": "https://sabakunonezumi.hatenablog.jp/entry/fc8ddcbf61f2b1868143fa0b269592a1",
     "title": "西野白石Wセンターは視聴率の壁を越えられるか、能條愛未を起用する『NOGIBINGO!』が示すもの [15Sep15]",
@@ -187983,6 +189313,23 @@
     "author_id": "ameblo-saylove32125",
     "published_at": "2015-09-01T01:35:00+00:00",
     "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "ライブ・コンサート"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "4cc58048decbcc2d6a1f",
+    "url": "https://yahen.hatenablog.jp/entry/2015/09/01/022304",
+    "title": "乃木坂46「乃木坂46 真夏の全国ツアー2015 明治神宮球場 8/30」",
+    "author_id": "yahen",
+    "published_at": "2015-09-01",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
     "categories": [
       "ライブ・コンサート"
     ],
@@ -188475,6 +189822,23 @@
     "members": [
       "新内眞衣"
     ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "3fabc195006ee8755afc",
+    "url": "https://yahen.hatenablog.jp/entry/2015/08/09/022822",
+    "title": "乃木坂46「乃木坂46 真夏の全国ツアー2015 日本ガイシホール 8/8」",
+    "author_id": "yahen",
+    "published_at": "2015-08-09",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "ライブ・コンサート"
+    ],
+    "members": [],
     "songs": [],
     "groups": [
       "乃木坂46"
@@ -188990,6 +190354,23 @@
     "person_ids": []
   },
   {
+    "id": "7f0f2b7f96354fbe5af8",
+    "url": "https://yahen.hatenablog.jp/entry/2015/06/29/001038",
+    "title": "乃木坂46 2nd YEAR BIRTHDAY LIVE 2014.2.22 YOKOHAMA ARENA",
+    "author_id": "yahen",
+    "published_at": "2015-06-29",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "ライブ・コンサート"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "1bca52678de6f1789dad",
     "url": "https://nash96.hatenablog.com/entry/20150629/1435577718",
     "title": "乃木坂えいご教育番組としては面白かった",
@@ -189238,6 +190619,25 @@
     ],
     "members": [
       "伊藤万理華"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "cc33c97db11c86405d0a",
+    "url": "https://yahen.hatenablog.jp/entry/2015/06/14/003252",
+    "title": "乃木坂46 「命は美しい」個別握手会＠パシフィコ横浜 6/7",
+    "author_id": "yahen",
+    "published_at": "2015-06-14",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "その他の感想・批評"
+    ],
+    "members": [
+      "生田絵梨花"
     ],
     "songs": [],
     "groups": [
@@ -189613,6 +191013,25 @@
     "person_ids": []
   },
   {
+    "id": "7b2d72b91451cf5fb0c9",
+    "url": "https://yahen.hatenablog.jp/entry/2015/05/27/023149",
+    "title": "乃木坂46 「命は美しい」個別握手会＠パシフィコ横浜 5/24",
+    "author_id": "yahen",
+    "published_at": "2015-05-27",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "その他の感想・批評"
+    ],
+    "members": [
+      "生田絵梨花"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "1eb97c7b547ebac8a8b4",
     "url": "https://sabakunonezumi.hatenablog.jp/entry/434266cd0847cb254b98ed2e3278cb26",
     "title": "『しくじり先生』で高山一実が涙の大活躍！「1人家飲み」は衛藤美彩がセクシーの新分野を開拓 [26May15]",
@@ -189847,6 +191266,23 @@
     "person_ids": []
   },
   {
+    "id": "177d3ededde700684898",
+    "url": "https://yahen.hatenablog.jp/entry/2015/05/11/230905",
+    "title": "12thシングル選抜発表…",
+    "author_id": "yahen",
+    "published_at": "2015-05-11",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "39df1ca42e10aa509106",
     "url": "https://sabakunonezumi.hatenablog.jp/entry/3c0242b961f5ce7679a3edde93471e6f",
     "title": "乃木坂12枚目は全国ツアー&メディア対策選抜、しゃべる生駒高山、舞台栄えの井上優里新内 [11May15]",
@@ -189967,6 +191403,23 @@
     "categories": [
       "グループ運営・アイドル論",
       "乃木坂工事中"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "8ab237b8ab196bbc4c91",
+    "url": "https://yahen.hatenablog.jp/entry/2015/05/04/054053",
+    "title": "乃木坂46 「命は美しい」個別握手会＠パシフィコ横浜 5/3",
+    "author_id": "yahen",
+    "published_at": "2015-05-04",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "その他の感想・批評"
     ],
     "members": [],
     "songs": [],
@@ -190247,6 +191700,23 @@
     "person_ids": [
       "p-730f58fa4625f16148"
     ]
+  },
+  {
+    "id": "9ffb9501796202cf0111",
+    "url": "https://yahen.hatenablog.jp/entry/2015/04/19/032139",
+    "title": "乃木坂46 「命は美しい」個別握手会＠東京ビッグサイト 4/12",
+    "author_id": "yahen",
+    "published_at": "2015-04-19",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "その他の感想・批評"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
   },
   {
     "id": "9a3111059ce79c96b63f",
@@ -190615,6 +192085,23 @@
     "first_seen_at": "2026-11-29T02:30:33.841639+00:00",
     "categories": [
       "その他の感想・批評"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "87ccff73fa1e752db1d4",
+    "url": "https://yahen.hatenablog.jp/entry/2015/03/25/021306",
+    "title": "乃木坂46の『命は美しい』はSKE48の紅組を思い起こさせる…",
+    "author_id": "yahen",
+    "published_at": "2015-03-25",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "楽曲・歌詞考察"
     ],
     "members": [],
     "songs": [],
@@ -191328,6 +192815,24 @@
     "person_ids": []
   },
   {
+    "id": "e46ad232de52abd548e6",
+    "url": "https://yahen.hatenablog.jp/entry/2015/02/22/235909",
+    "title": "乃木坂46 「乃木坂46 3rd YEAR BIRTHDAY LIVE」(スカパー！)",
+    "author_id": "yahen",
+    "published_at": "2015-02-22",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "ダンス・パフォーマンス考察",
+      "ライブ・コンサート"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "58ab61235d92244e4ab0",
     "url": "https://nash96.hatenablog.com/entry/2015/02/22/020634",
     "title": "中田花奈のブログが7日ぶりなんて珍しい",
@@ -191626,6 +193131,25 @@
     "person_ids": [
       "p-794cfa3fb02c47201c"
     ]
+  },
+  {
+    "id": "25037b54f268378fedf2",
+    "url": "https://yahen.hatenablog.jp/entry/2015/02/11/154843",
+    "title": "乃木坂46 「何度目の青空か？」個別握手会＠パシフィコ横浜 2/8",
+    "author_id": "yahen",
+    "published_at": "2015-02-11",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [
+      "何度目の青空か？"
+    ],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
   },
   {
     "id": "a5894ea898e947854f0e",
