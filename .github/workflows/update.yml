@@ -4,7 +4,7 @@ on:
     - cron: '17 */2 * * *'
   push:
     branches: [main]
-    paths: ['web/**', 'scripts/**', 'config/**', 'tests/**', '.github/workflows/update.yml']
+    paths: ['web/**', 'scripts/**', 'config/**', 'tests/**', 'state/search-archive.json.gz', '.github/workflows/update.yml']
   workflow_dispatch:
     inputs:
       action:
@@ -62,7 +62,7 @@ jobs:
           archive=false
           if [ "$EVENT_NAME" = push ] && git cat-file -e "$PREVIOUS_SHA^{commit}" 2>/dev/null; then
             changed=$(git diff --name-only "$PREVIOUS_SHA" "$CURRENT_SHA")
-            if ! grep -v '^config/archive_sources\.json$' <<< "$changed" | grep -Eq '^(config/|scripts/(collect|admin|eligibility|recheck_history|review|review_articles)\.py$)'; then
+            if ! grep -Ev '^config/(archive_sources|search-people|search-programs|search-topics)\.json$' <<< "$changed" | grep -Eq '^(config/|scripts/(collect|admin|eligibility|recheck_history|review|review_articles)\.py$)'; then
               collect=false
               if grep -Eq '^(config/archive_sources\.json|scripts/(backfill|archive_pages)\.py)$' <<< "$changed"; then
                 archive=true
@@ -126,6 +126,9 @@ jobs:
           if failed:
               print(f"::warning::{len(failed)} of {total} RSS feeds failed. Existing entries were retained. See the job summary.")
           PY
+      - name: Recover search metadata for previously indexed articles
+        if: github.event_name == 'schedule'
+        run: python scripts/search_backfill.py --feeds 12 --pages 18
       - name: Stop unexpected public article losses
         run: python scripts/check_release.py
       - name: Build metadata-only public site
@@ -172,7 +175,7 @@ jobs:
           {
             echo 'digests<<SHA256'
             sha256sum index.html data.js data/articles.json data/authors.json data/status.json \
-              app.js style.css analytics.js songs.html sitemap.xml robots.txt
+              app.js search.js data/search.json style.css analytics.js songs.html sitemap.xml robots.txt
             echo SHA256
           } >> "$GITHUB_OUTPUT"
       - name: Upload GitHub Pages artifact

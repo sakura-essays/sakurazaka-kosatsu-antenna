@@ -5,6 +5,7 @@ from collect import ROOT,UA,read,safe_url,write,detect_groups,GROUP_ORDER,song_m
 from person_index import attach_subjects, resolve_people
 from person_pages import digest, generate, group_anchor, publication_key, sitemap, topics
 from person_link_check import verify_links
+from search_index import build_index, read_archive, search_roster
 
 
 def sync_github_owner(settings):
@@ -126,8 +127,13 @@ def build(public=False):
  base=settings.get('base_url','').rstrip('/')
  person_state=ROOT/'state/person-pages.json'
  prior=read(person_state,{})
- people,by_name,ids=resolve_people(rules,prior.get('ids',{}),read(ROOT/'config/person-ids.json',{}))
+ people,by_name,ids=resolve_people(search_roster(rules,ROOT),prior.get('ids',{}),read(ROOT/'config/person-ids.json',{}))
  attach_subjects(articles,people,by_name,rules,overrides.get('articles',{}))
+ search=build_index(articles,people,rules,read_archive(ROOT),ROOT)
+ search_payload=json.dumps(search,ensure_ascii=False,separators=(',',':')).encode('utf-8')
+ search_version=hashlib.sha256(search_payload).hexdigest()[:12]
+ (out/'data').mkdir(exist_ok=True)
+ (out/'data/search.json').write_bytes(search_payload)
  names={a['id']:a['name'] for a in authors}
  selected=[dict(a,people=a['person_ids'],writer=a.get('byline') or names[a['author_id']],
                 topics=topics(a['title'],a['categories']))
@@ -140,18 +146,18 @@ def build(public=False):
  if base:
   person_urls,state,active,in_groups=generate(out,base,settings.get('title','坂道考察アンテナ'),people,
         selected,group_names,prior.get('pages',{}),
-        search_key=lambda row:'?member='+urllib.parse.quote(row['name'],safe=''))
+        search_key=lambda row:'?q='+urllib.parse.quote(row['name'],safe=''))
   write(person_state,{'ids':ids,'pages':state})
  else:
   active,in_groups=set(),set()
  people_links=[{'id':row['id'],'name':row['name'],'aliases':row['aliases']} for row in people if row['id'] in active]
- data={'people':people_links,'personGroups':{group:group_anchor(group) for group in in_groups},'articles':articles,'authors':authors,'settings':settings,'categories':list(rules['categories']),'groups':list(GROUP_ORDER),'pickups':curated_pickups(articles,read(ROOT/'config/pickups.json',[])),'status':read(ROOT/'state/status.json',{})}
+ data={'searchIndex':'data/search.json?v='+search_version,'people':people_links,'personGroups':{group:group_anchor(group) for group in in_groups},'articles':articles,'authors':authors,'settings':settings,'categories':list(rules['categories']),'groups':list(GROUP_ORDER),'pickups':curated_pickups(articles,read(ROOT/'config/pickups.json',[])),'status':read(ROOT/'state/status.json',{})}
  write(out/'data/articles.json',articles);write(out/'data/authors.json',authors);write(out/'data/status.json',data['status'])
  payload=json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c').replace('\u2028','\\u2028').replace('\u2029','\\u2029')
  (out/'data.js').write_text('window.ANTENNA='+payload+';\n',encoding='utf-8')
  template=(ROOT/'web/index.html').read_text()
  # Never combine newly deployed HTML with an older cached data/app bundle.
- for asset in ('data.js','app.js','style.css','analytics.js'):
+ for asset in ('data.js','app.js','style.css','analytics.js','search.js'):
   version=hashlib.sha256((out/asset).read_bytes()).hexdigest()[:12]
   template=template.replace(chr(34)+asset+chr(34),chr(34)+asset+'?v='+version+chr(34))
  def fallback(rows):return '<ul>'+''.join('<li><a href="'+html.escape(a['url'],quote=True)+'">'+html.escape(a['title'])+'</a></li>' for a in rows)+'</ul>'

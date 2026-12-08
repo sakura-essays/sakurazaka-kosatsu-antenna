@@ -280,3 +280,9 @@ select,.filter-grid input,#author-query{border-radius:8px;min-height:44px}
 }
 
 .person-card-links{display:flex;flex-wrap:wrap;gap:.35rem .75rem;font-size:.8rem}.person-card-links a,.person-cross-link{text-decoration:underline;text-underline-offset:.2em}
+
+
+.search-tools{display:flex;flex-wrap:wrap;gap:.4rem 1rem;margin:.25rem 0 .75rem}
+.search-tools[hidden]{display:none}
+.search-match{font-size:.82rem;margin:.55rem 0;color:var(--muted,#59545a)}
+.search-partial{padding:.5rem 0;margin:0;font-size:.88rem}

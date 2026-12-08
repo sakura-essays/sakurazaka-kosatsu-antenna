@@ -252,7 +252,7 @@ def person_content(root, row, articles, groups, related, lastmod, home_link, dup
             f'<div><dt>公開時期</dt><dd>{duration}</dd></div>'
             f'<div><dt>最終更新</dt><dd>{date_tag(lastmod)}</dd></div></dl>{duplicate_link}</section>'
             f'<section aria-labelledby="person-articles-heading"><div class="person-section-head">'
-            f'<h2 id="person-articles-heading">記事一覧</h2>{home_link}</div>'
+            f'<h2 id="person-articles-heading">人物考察</h2>{home_link}</div>'
             f'{filters(writers, labels) if articles else ""}'
             '<p id="person-result-count" class="person-reading" role="status" hidden></p>'
             f'<div id="person-articles">{list_items or "<p>現在公開できる関連記事はありません。</p>"}</div>'
@@ -260,7 +260,7 @@ def person_content(root, row, articles, groups, related, lastmod, home_link, dup
 
 
 def person_item(root, row, count, groups):
-    search = ' '.join([row['name'], row.get('reading', ''), *row.get('aliases', []),
+    search = ' '.join([row['name'], row.get('reading', ''), *row.get('aliases', []), *row.get('search_aliases', []),
                        *(groups[group] for group in row['groups'])])
     memberships = '・'.join(groups[group] for group in row['groups'])
     return (f'<li data-person-search="{esc(search)}">{link(root + people_path(row["id"]), row["name"])}'
@@ -361,7 +361,7 @@ def generate(out, base, site, people, articles, groups, previous, *, sister=None
         related = [directory[other] for other, _ in sorted(related_ids.items(),
                    key=lambda item: (-item[1], item[0]))[:8]]
         search = search_key(row)
-        home_link = (link(root + search, '横断検索で開く', data_person_nav='article_search') if search else '')
+        home_link = (link(root + search, '関連・言及記事も探す', data_person_nav='article_search') if search else '')
         inner = person_content(root, row, content, groups, related, '%%LASTMOD%%', home_link, duplicate)
         stamp = digest(inner)
         prior = previous.get(ident, {})

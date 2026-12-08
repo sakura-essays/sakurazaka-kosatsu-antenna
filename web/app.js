@@ -20,6 +20,25 @@
  const date=s=>s?new Intl.DateTimeFormat('ja-JP',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(s)).replaceAll('/','.'):'公開日未確認';
  const day=s=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(s));
  let state={},limit=30;
+ let searchEngine,searchRequest,searchFailed=false,lastLookup=null,inputTimer;
+ const sortOrder=()=>state.sort||(state.q.trim()?'relevance':'new');
+ function loadSearch(){
+  if(!D.searchIndex||!window.AntennaSearch||searchRequest)return;
+  searchRequest=fetch(new URL(D.searchIndex,document.baseURI)).then(response=>{
+   if(!response.ok)throw new Error('Search index unavailable');
+   return response.json();
+  }).then(pack=>{
+   if(pack.version!==1)throw new Error('Unexpected search index version');
+   searchEngine=window.AntennaSearch.create(pack,D.articles,byId);
+  }).catch(()=>{searchFailed=true;}).finally(()=>{
+   if(state.view==='articles'&&state.q.trim())render();
+  });
+ }
+ function lookup(){
+  const searchKey=JSON.stringify([state.q,state.history]);
+  if(lastLookup?.key!==searchKey)lastLookup={key:searchKey,match:searchEngine.search(state.q,state.history==='1')};
+  return lastLookup.match;
+ }
  let randomRanks=new Map();
  // Keep one stable randomized author order per page load, until explicitly remixed.
  let shuffledAuthors=[];
@@ -201,10 +220,10 @@
   ...platformNames.sort((a,b)=>a.localeCompare(b,'ja')).map(x=>[x,x]),
  ]);
  for(const [id,field] of [['member','members'],['song','songs']])options(id,[...new Set(D.articles.flatMap(a=>a[field]))].sort((a,b)=>a.localeCompare(b,'ja')).map(x=>[x,x]));
- function readState(){const p=new URLSearchParams(location.search);state={view:p.get('view')||'articles',group:allGroups.includes(p.get('group'))?p.get('group'):'',q:p.get('q')||'',cat:p.get('cat')||'',author:p.has('author')?p.get('author'):(window.PRESET_AUTHOR||''),member:p.get('member')||'',song:p.get('song')||'',platform:p.get('platform')||'',from:p.get('from')||'',to:p.get('to')||'',sort:p.get('sort')||'new'};if(!['articles','authors','about'].includes(state.view))state.view='articles';limit=30;sync();render();}
- function sync(){ $('query').value=state.q;controls.forEach(id=>$(id).value=state[id]);if(controls.some(k=>k!=='sort'&&state[k]))document.querySelector('.filters').open=true;}
+ function readState(){const p=new URLSearchParams(location.search);state={view:p.get('view')||'articles',group:allGroups.includes(p.get('group'))?p.get('group'):'',q:(p.get('q')||'').slice(0,120),cat:p.get('cat')||'',author:p.has('author')?p.get('author'):(window.PRESET_AUTHOR||''),member:p.get('member')||'',song:p.get('song')||'',platform:p.get('platform')||'',from:p.get('from')||'',to:p.get('to')||'',sort:['relevance','new','old','balanced','random'].includes(p.get('sort'))?p.get('sort'):'',history:p.get('history')==='1'?'1':''};if(!['articles','authors','about'].includes(state.view))state.view='articles';limit=30;sync();render();}
+ function sync(){ $('query').value=state.q;controls.forEach(id=>$(id).value=id==='sort'?sortOrder():state[id]);if(controls.some(k=>k!=='sort'&&state[k]))document.querySelector('.filters').open=true;}
  function save(){const p=new URLSearchParams();Object.entries(state).forEach(([k,v])=>{if(v)p.set(k,v)});if(window.PRESET_AUTHOR&&!state.author)p.set('author','');history.pushState(null,'','?'+p.toString());render();}
- function reset(){state={view:'articles',group:'',q:'',cat:'',author:'',member:'',song:'',platform:'',from:'',to:'',sort:'new'};limit=30;sync();save();}
+ function reset(){state={view:'articles',group:'',q:'',cat:'',author:'',member:'',song:'',platform:'',from:'',to:'',sort:'',history:''};limit=30;sync();save();}
  function contextMarkup(a){
   const guide=typeof a.guide==='string'?a.guide.trim():'';
   if(guide)return `<p class="article-context article-context-editor"><span class="article-context-label">この記事の内容</span>${esc(guide)}</p>`;
@@ -217,7 +236,10 @@
   return cues.length?`<p class="article-context article-context-auto"><span class="article-context-label">関連語（自動抽出）</span>${esc(cues.join(' / '))}</p>`:'';
  }
  function publisherLabel(article, writer){return article.publisher || writer?.platform || "";}
- function card(a){const w=byId[a.author_id];return `<article class="article"><div class="article-top"><time datetime="${esc(a.published_at)}">${date(a.published_at)}</time><span class="group-labels">${articleLabels(a).map(g=>`<span class="group-label tone-${toneFor(a)}">${esc(g)}</span>`).join('')}</span><span class="platform">${esc(publisherLabel(a,w))}</span></div><h3><a class="tracked-article" data-author-id="${esc(a.author_id)}" data-article-title="${esc(a.title)}" href="${url(a.url)}" target="_blank" rel="noopener">${esc(a.title)}<span class="external" aria-hidden="true">↗</span><span class="sr-only">（元記事を新しいタブで開く）</span></a></h3>${contextMarkup(a)}<div class="article-bottom"><a class="author-link" href="${esc(authorPath(w.id))}">${esc(a.byline||w.name)}</a><div class="tags">${[a.editorial_kind,a.access].filter(Boolean).map(v=>`<span class="tag">${esc(v)}</span>`).join('')}${a.categories.map(c=>`<button class="tag" aria-pressed="${state.cat===c}" data-category="${esc(c)}">${esc(c)}</button>`).join('')}</div></div>${(a.person_ids||[]).length?`<p class="person-card-links">${personLinks(a.person_ids)}</p>`:''}${relatedMarkup(a)}</article>`;}
+ function card(a,match=null,partial=false){const w=byId[a.author_id];
+  const reasons=match?.reasons.slice(0,3)||[];
+  const why=reasons.length?'<p class="search-match">'+reasons.map(esc).join(' ／ ')+'</p>':'';
+  const resultType=match?(' data-search-result="'+(partial?'partial':'full')+'"'):'';return `<article class="article"><div class="article-top"><time datetime="${esc(a.published_at)}">${date(a.published_at)}</time><span class="group-labels">${articleLabels(a).map(g=>`<span class="group-label tone-${toneFor(a)}">${esc(g)}</span>`).join('')}</span><span class="platform">${esc(publisherLabel(a,w))}</span></div><h3><a class="tracked-article"${resultType} data-author-id="${esc(a.author_id)}" data-article-title="${esc(a.title)}" href="${url(a.url)}" target="_blank" rel="noopener">${esc(a.title)}<span class="external" aria-hidden="true">↗</span><span class="sr-only">（元記事を新しいタブで開く）</span></a></h3>${why}${contextMarkup(a)}<div class="article-bottom"><a class="author-link" href="${esc(authorPath(w.id))}">${esc(a.byline||w.name)}</a><div class="tags">${[a.editorial_kind,a.access].filter(Boolean).map(v=>`<span class="tag">${esc(v)}</span>`).join('')}${a.categories.map(c=>`<button class="tag" aria-pressed="${state.cat===c}" data-category="${esc(c)}">${esc(c)}</button>`).join('')}</div></div>${(a.person_ids||[]).length?`<p class="person-card-links">${personLinks(a.person_ids)}</p>`:''}${relatedMarkup(a)}</article>`;}
  function renderActiveFilters(){
   const labels={group:'グループ',q:'検索',cat:'テーマ',author:'書き手',member:'メンバー',song:'楽曲',platform:'媒体',from:'開始日',to:'終了日'};
   const active=Object.entries(labels).filter(([key])=>state[key]);
@@ -255,29 +277,74 @@
   $('group-tabs').innerHTML=[['','すべて'],...allGroups.map(g=>[g,g])].map(([g,label])=>`<button type="button" class="group-tab ${state.group===g?'active':''}" data-group="${esc(g)}" data-tone="${tones[g]||'neutral'}" aria-pressed="${state.group===g}">${esc(label)}<span class="num">${D.articles.filter(a=>!g||articleGroups(a).includes(g)).length}</span></button>`).join('');
   renderPickups();
   $('categories').innerHTML=['',...D.categories].map(c=>`<button class="category ${state.cat===c?'active':''}" aria-pressed="${state.cat===c}" data-category="${esc(c)}"><span>${esc(c||'すべての記事')}</span><span class="num">${D.articles.filter(a=>inGroup(a)&&(!c||a.categories.includes(c))).length}</span></button>`).join('');
-  const personMatches=personFromQuery(state.member||state.q);
-  $('person-results').innerHTML=personMatches.length?'人物別ページ '+personLinks(personMatches):'';
-  $('person-results').hidden=!personMatches.length;
-  let filtered=D.articles.filter(a=>{
-   const author=byId[a.author_id];const hay=normalize([a.title,a.guide||'',a.publisher,a.byline,a.editorial_kind,author.name,...a.members,...a.songs,...a.categories].join(' '));
-   return inGroup(a)&&state.q.trim().split(/\s+/).every(q=>hay.includes(normalize(q)))&&(!state.cat||a.categories.includes(state.cat))&&(!state.author||a.author_id===state.author)&&(!state.member||(personMatches.length?(a.person_ids||[]).some(id=>personMatches.includes(id)):a.members.includes(state.member)))&&(!state.song||a.songs.includes(state.song))&&(!state.platform||(state.platform.startsWith('@')?(a.source_kind||'personal')===state.platform.slice(1):publisherLabel(a,author)===state.platform))&&(!state.from||day(a.published_at)>=state.from)&&(!state.to||day(a.published_at)<=state.to);
-  });
-  if(state.sort==='random')filtered.sort((a,b)=>randomRanks.get(a.url)-randomRanks.get(b.url));
-  else {
-   filtered.sort((a,b)=>state.sort==='old'?a.published_at.localeCompare(b.published_at)||a.url.localeCompare(b.url):b.published_at.localeCompare(a.published_at)||a.url.localeCompare(b.url));
-   if(state.sort==='balanced')filtered=balanced(filtered);
+  const order=sortOrder();
+  $('sort').value=order;
+  const searching=Boolean(state.q.trim());
+  if(searching)loadSearch();
+  const loading=searching&&D.searchIndex&&window.AntennaSearch&&!searchEngine&&!searchFailed;
+  const query=searching&&searchEngine?lookup():null;
+  const memberMatches=personFromQuery(state.member);
+  const personMatches=new Set([...memberMatches,...(query?[...query.personNames.values()].flat():personFromQuery(state.q))]);
+  const peopleMarkup=query?.ambiguous?[...query.personNames].map(([name,ids])=>
+   personLinks(ids)||`<a href="?q=${encodeURIComponent(name)}">${esc(name)}</a>`).join(''):personLinks([...personMatches]);
+  $('person-results').innerHTML=peopleMarkup?(query?.ambiguous?'人物の候補 ':'人物別ページ ')+peopleMarkup:'';
+  $('person-results').hidden=!peopleMarkup;
+  const tools=$('search-tools');
+  tools.innerHTML=(query?.hasHistory?`<label><input type="checkbox" id="include-history"${state.history?' checked':''}> 関連番組も含める</label>`:'')+
+   (query?.hasPast?`<button type="button" class="text-button" data-search-oldest>公開日の古い順で見る</button>`:'');
+  tools.hidden=!tools.innerHTML;
+  const filters=a=>{
+   const author=byId[a.author_id];
+   return inGroup(a)&&(!state.cat||a.categories.includes(state.cat))&&(!state.author||a.author_id===state.author)
+    &&(!state.member||(memberMatches.length?(a.person_ids||[]).some(id=>memberMatches.includes(id)):a.members.includes(state.member)))
+    &&(!state.song||a.songs.includes(state.song))
+    &&(!state.platform||(state.platform.startsWith('@')?(a.source_kind||'personal')===state.platform.slice(1):publisherLabel(a,author)===state.platform))
+    &&(!state.from||a.published_at&&day(a.published_at)>=state.from)&&(!state.to||a.published_at&&day(a.published_at)<=state.to);
+  };
+  const match=a=>query?.results.get(a.id);
+  const partial=[];
+  let filtered=[];
+  if(!loading)for(const a of D.articles){
+   if(!filters(a))continue;
+   if(query){
+    const hit=match(a);
+    if(hit&&hit.matched===query.count)filtered.push(a);
+    else if(hit)partial.push(a);
+   }else if(!searching||state.q.trim().split(/\s+/).every(word=>
+    normalize([a.title,a.guide||'',a.publisher,a.byline,a.editorial_kind,byId[a.author_id].name,...a.members,...a.songs,...a.categories].join(' ')).includes(normalize(word)))){
+    filtered.push(a);
+   }
   }
-  $('reshuffle').hidden=state.sort!=='random';
+  function sortArticles(rows){
+   if(order==='random')return rows.sort((a,b)=>randomRanks.get(a.url)-randomRanks.get(b.url));
+   rows.sort((a,b)=>(order==='relevance'?(match(b)?.matched||0)-(match(a)?.matched||0)||
+      (match(b)?.score||0)-(match(a)?.score||0):0)||
+     (order==='old'?(a.published_at||'').localeCompare(b.published_at||''):(b.published_at||'').localeCompare(a.published_at||''))||
+      a.url.localeCompare(b.url));
+   return order==='balanced'?balanced(rows):rows;
+  }
+  const fullCount=filtered.length;
+  const showingPartial=!fullCount&&partial.length>0;
+  filtered=sortArticles(showingPartial?partial:filtered);
+  $('reshuffle').hidden=order!=='random';
   const author=byId[state.author];$('author-profile').hidden=!author;
   if(author)$('author-profile').innerHTML=`<p class="eyebrow">WRITER</p><h2>${esc(author.name)}</h2><p>${esc(author.platform)} · 収集済み ${author.count} 記事</p><p>主なテーマ（自動集計）：${esc(author.themes.join(' / '))}</p><a href="${url(author.url)}" target="_blank" rel="noopener">書き手のサイトへ ↗</a>`;
   const has=state.group||state.q||state.cat||state.author||state.member||state.song||state.platform||state.from||state.to;
-  $('list-title').textContent=has?'条件に合う記事':state.sort==='old'?'過去の記事':state.sort==='balanced'?'書き手を交互に':state.sort==='random'?'ランダムに読む':'新着記事';
-  $('list-eyebrow').textContent=has?'EXPLORE ESSAYS':state.sort==='old'?'FROM THE ARCHIVE':state.sort==='random'?'DISCOVER AT RANDOM':'LATEST ESSAYS';
+  $('list-title').textContent=has?'条件に合う記事':order==='old'?'過去の記事':order==='balanced'?'書き手を交互に':order==='random'?'ランダムに読む':'新着記事';
+  $('list-eyebrow').textContent=has?'EXPLORE ESSAYS':order==='old'?'FROM THE ARCHIVE':order==='random'?'DISCOVER AT RANDOM':'LATEST ESSAYS';
   renderActiveFilters();
-  $('result-count').textContent=`${filtered.length} 件${filtered.length>limit?` / ${limit} 件を表示`:''}`;
-  $('articles').innerHTML=filtered.length?filtered.slice(0,limit).map(card).join(''):'<div class="empty"><p>この条件に合う記事はまだありません。</p><p>キーワードを短くするか、絞り込み条件を減らしてください。</p></div>';
+  $('result-count').textContent=loading?'検索データを読み込み中…':showingPartial?
+   `すべての語に一致 0 件 / 一部一致 ${filtered.length} 件`:
+   `${filtered.length} 件${filtered.length>limit?` / ${limit} 件を表示`:''}`;
+  const partialNote=showingPartial?'<p class="search-partial">一部のキーワードに一致する記事</p>':'';
+  const fallback=searching&&searchFailed?'<p class="search-partial">検索データを取得できなかったため、タイトルと基本情報を検索しています。</p>':'';
+  $('articles').innerHTML=loading?'':fallback+partialNote+(filtered.length?
+   filtered.slice(0,limit).map(a=>card(a,match(a),showingPartial)).join(''):
+   '<div class="empty"><p>この条件に合う記事はまだありません。</p><p>キーワードを短くするか、絞り込み条件を減らしてください。</p></div>');
   $('more').hidden=filtered.length<=limit;
-  window.AntennaAnalytics?.update(state,filtered.length);
+  if(!loading)window.AntennaAnalytics?.update({...state,sort:order,searchMeta:query?
+   {kind:query.kind,alias:query.aliasUsed,partial:showingPartial?partial.length:0}:null},fullCount);
+
  }
  $('stats').innerHTML=`<span><strong>${D.articles.length}</strong>記事</span><span><strong>${D.authors.length}</strong>書き手</span>`;
  const errors=D.status.feeds.filter(f=>f.status==='error').length;
@@ -298,12 +365,39 @@
  };
  $('feed-status').innerHTML=`<p>${D.status.successful_feeds} / ${D.status.total_feeds} フィード取得成功。${unavailable?`RSS取得不可・休止中 ${unavailable} 件。掲載済みの記事情報は保持しています。`:''}${deferred?`配信元の応答により再確認を延期中 ${deferred} 件。`:''}各記事の公開日はRSS、または手動登録時に確認した日付に基づきます。</p><table class="status-table"><thead><tr><th>書き手</th><th>状態</th><th>最終成功日</th></tr></thead><tbody>${D.status.feeds.map(f=>`<tr><td>${esc(byId[f.id]?.name||f.id)}${f.feed_name?'（'+esc(f.feed_name)+'）':''}</td><td>${feedStatus(f)}</td><td>${date(f.last_success)}</td></tr>`).join('')}</tbody></table>`;
 
- document.addEventListener('click',e=>{const clear=e.target.closest('[data-clear-filter]');if(clear){state[clear.dataset.clearFilter]='';limit=30;sync();save();$('reset').focus();return;}const g=e.target.closest('[data-group]');if(g){state.group=g.dataset.group;state.member='';state.song='';state.view='articles';limit=30;sync();save();document.querySelector('.group-tab.active').focus();return;}const c=e.target.closest('[data-category]');if(c){state.cat=c.dataset.category;state.view='articles';limit=30;save();
+ document.addEventListener('click',e=>{const clear=e.target.closest('[data-clear-filter]');if(clear){state[clear.dataset.clearFilter]='';if(clear.dataset.clearFilter==='q')state.history='';limit=30;sync();save();$('reset').focus();return;}const g=e.target.closest('[data-group]');if(g){state.group=g.dataset.group;state.member='';state.song='';state.view='articles';limit=30;sync();save();document.querySelector('.group-tab.active').focus();return;}const c=e.target.closest('[data-category]');if(c){state.cat=c.dataset.category;state.view='articles';limit=30;save();
   const filters=document.querySelector('.filters');
   document.querySelector(compact?.matches&&!filters.open?'.filters summary':'.category.active').focus();
   return;}const nav=e.target.closest('[data-view]');if(nav){e.preventDefault();state.view=nav.dataset.view;save();}});
- $('search-form').addEventListener('submit',e=>{e.preventDefault();state.q=$('query').value;limit=30;save();window.AntennaAnalytics?.flushSearch();});
- $('query').addEventListener('input',()=>{state.q=$('query').value;limit=30;render();});
+ function setQuery(){
+  const next=$('query').value;
+  if(next!==state.q)state.history='';
+  state.q=next;
+  limit=30;
+ }
+ function queueSearch(){
+  clearTimeout(inputTimer);
+  inputTimer=setTimeout(()=>{setQuery();render();},220);
+ }
+ $('search-form').addEventListener('submit',e=>{
+  e.preventDefault();clearTimeout(inputTimer);setQuery();save();
+  if(!D.searchIndex||searchEngine||searchFailed)window.AntennaAnalytics?.flushSearch();
+ });
+ $('query').addEventListener('input',event=>{if(!event.isComposing)queueSearch();});
+ $('query').addEventListener('compositionend',queueSearch);
+ $('search-tools').addEventListener('change',event=>{
+  if(event.target.id==='include-history'){state.history=event.target.checked?'1':'';limit=30;save();
+   $('include-history')?.focus();}
+ });
+ $('search-tools').addEventListener('click',event=>{
+  if(event.target.closest('[data-search-oldest]')){state.sort='old';limit=30;save();$('result-count').setAttribute('tabindex','-1');$('result-count').focus();}
+ });
+ document.addEventListener('click',event=>{
+  const link=event.target.closest('.person-card-links a[href*="people/"]');
+  if(link)window.AntennaAnalytics?.track('person_navigation',{
+   destination:'search_person_page',target_person_id:link.getAttribute('href').split('/').at(-2)
+  });
+ });
  controls.forEach(id=>$(id).addEventListener('change',()=>{state[id]=$(id).value;if(id==='sort'&&state.sort==='random')reshuffle();limit=30;save();}));
  $('reshuffle').addEventListener('click',()=>{reshuffle();limit=30;render();window.AntennaAnalytics?.track('random_shuffle');});
  $('random-essay-trigger').addEventListener('click',drawRandomEssay);

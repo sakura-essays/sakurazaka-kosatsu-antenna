@@ -123,5 +123,5 @@ console.log('Pickup cards + random archive: render, colors, escaping, opt-in, da
 module.exports={run,article};
 
 const telemetry=run([archive],[]);telemetry.clickButton('random-essay-trigger');assert.equal(telemetry.analytics.events.at(-1).event,'random_draw');
-telemetry.element('query').value='見つからない語';telemetry.element('query').events.input();telemetry.analytics.flushSearch();assert.equal(telemetry.analytics.events.at(-1).zero_results,'true');
+telemetry.element('query').value='見つからない語';telemetry.element('search-form').events.submit({preventDefault(){}});telemetry.analytics.flushSearch();assert.equal(telemetry.analytics.events.at(-1).zero_results,'true');
 console.log('Application telemetry integration passed');

@@ -135,7 +135,8 @@ def parse(data):
                 tag=node.attrib.get('term') or node.text
                 if tag:tags.append(tag)
             elif node.text:values[key]=node.text
-        yield dict(title=html.unescape(values.get('title','')).strip(),url=values.get('link',''),published_at=date(values.get('pubDate') or values.get('published') or values.get('date')),text=plain(values.get('encoded') or values.get('content') or values.get('description') or values.get('summary') or ''),tags=tags)
+        source = 'rss_body' if values.get('encoded') or values.get('content') else 'rss_summary'
+        yield dict(search_source=source,title=html.unescape(values.get('title','')).strip(),url=values.get('link',''),published_at=date(values.get('pubDate') or values.get('published') or values.get('date')),text=plain(values.get('encoded') or values.get('content') or values.get('description') or values.get('summary') or ''),tags=tags)
 
 def fetch_feed(url, old, robots):
     host = urllib.parse.urlsplit(url).netloc
@@ -418,6 +419,10 @@ def feed_record(url, item, source, previous, editorial, classification, eligibil
         row['person_subjects'] = subjects
     else:
         row['person_subjects'] = previous['person_subjects']
+    from search_index import feed_evidence
+    evidence = feed_evidence(row, item, prior_metadata, ROOT)
+    if evidence:
+        row['search_evidence'] = evidence
     return row
 
 
