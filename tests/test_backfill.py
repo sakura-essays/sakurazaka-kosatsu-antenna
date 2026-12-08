@@ -60,6 +60,23 @@ class ArchiveTests(unittest.TestCase):
             self.assertEqual(records[HOME + '/entry/first']['published_at'], '2024-01-09')
             self.assertEqual(summary['example']['coverage_percent'], 100)
 
+    def test_archive_summary_updates_search_without_republishing_existing_article(self):
+        url = HOME + '/entry/first'
+        title = '日向坂46のライブ感想'
+        original = {'id': 'known', 'url': url, 'author_id': SOURCE['id'], 'title': title,
+                    'status': 'published', 'published_at': '2024-01-09', 'groups': ['日向坂46']}
+        records = {url: original.copy()}
+        collected = set()
+        rules = read(ROOT / 'config/rules.json', {})
+        with tempfile.TemporaryDirectory() as directory:
+            root = pathlib.Path(directory)
+            write(root / 'config/archive_sources.json', {})
+            run(root, records, [SOURCE.copy()], rules, {}, NOW, collected,
+                lambda url: page('first', '2024-01-09', title))
+        self.assertEqual(records[url].pop('search_evidence')['src'], 'archive_summary')
+        self.assertEqual(records[url], original)
+        self.assertFalse(collected)
+
     def test_known_missing_is_distinct_from_unresolved(self):
         current = [{'url': HOME + '/entry/posted', 'status': 'published', 'published_at': '2020-01-01'}]
         findings = [{'url': HOME + '/entry/confirmed', 'status': 'published', 'published_at': '2020-02-01'},

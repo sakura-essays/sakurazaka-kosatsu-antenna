@@ -394,7 +394,9 @@
  });
  document.addEventListener('click',event=>{
   const link=event.target.closest('.person-card-links a[href*="people/"]');
-  if(link)window.AntennaAnalytics?.track('person_navigation',{
+  if(!link)return;
+  window.AntennaAnalytics?.flushSearch();
+  window.AntennaAnalytics?.track('person_navigation',{
    destination:'search_person_page',target_person_id:link.getAttribute('href').split('/').at(-2)
   });
  });

@@ -62,7 +62,7 @@ jobs:
           archive=false
           if [ "$EVENT_NAME" = push ] && git cat-file -e "$PREVIOUS_SHA^{commit}" 2>/dev/null; then
             changed=$(git diff --name-only "$PREVIOUS_SHA" "$CURRENT_SHA")
-            if ! grep -Ev '^config/(archive_sources|search-people|search-programs|search-topics)\.json$' <<< "$changed" | grep -Eq '^(config/|scripts/(collect|admin|eligibility|recheck_history|review|review_articles)\.py$)'; then
+            if ! grep -Ev '^config/(archive_sources|search-people|search-programs|search-topics|search-review)\.json$' <<< "$changed" | grep -Eq '^(config/|scripts/(collect|admin|eligibility|recheck_history|review|review_articles)\.py$)'; then
               collect=false
               if grep -Eq '^(config/archive_sources\.json|scripts/(backfill|archive_pages)\.py)$' <<< "$changed"; then
                 archive=true

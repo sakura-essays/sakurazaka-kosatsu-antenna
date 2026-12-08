@@ -99,4 +99,6 @@ assert.ok(sushi&&!search('おすし').results.has(sushi.id));
 assert.equal(search('かりん').personNames.size,2);
 assert.equal(search('さくちゃん').personNames.size,2);
 assert.equal(search('非実在検索票あいうえお999').results.size,0);
+const lyrics=articles.find(a=>a.url.endsWith('/n22ad85bdf01e'));
+assert.ok(lyrics&&!search('乃木どこ').results.has(lyrics.id));
 console.log(JSON.stringify(report,null,2));

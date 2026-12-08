@@ -184,6 +184,7 @@ def observe(article, registry, *, text='', tags=(), headings=(), source=''):
     entity_map = defaultdict(lambda: defaultdict(lambda: [0, 0, False]))
     topic_map = defaultdict(int)
     token_counts = Counter()
+    token_flags = defaultdict(int)
     body_programs = defaultdict(set)
     intro_programs = registry.entities(text[:320], groups, BODY)[1] if text else set()
     for flag, texts in ((TITLE, [article['title']]), (HEADING, list(headings)[:16]),
@@ -214,19 +215,20 @@ def observe(article, registry, *, text='', tags=(), headings=(), source=''):
                 row[0] = max(row[0], SUBJECT if flag == TITLE else RELATED)
             for topic in registry.topics_in(value):
                 topic_map[topic] |= flag
-            if flag != TITLE and len(text) >= 120:
+            if flag in (TAG, HEADING) or flag == BODY and len(text) >= 120:
                 tags_and_headings = flag != BODY
                 for match in WORDS.finditer(unicodedata.normalize('NFKC', value)):
                     term = match[0]
                     if term in GENERIC or (term.isascii() and not tags_and_headings and len(term) < 5):
                         continue
                     token_counts[term] += 2 if tags_and_headings else 1
+                    token_flags[term] |= flag
     for program in intro_programs:
         if len(body_programs[program]) >= 2:
             entity_map['b'][program][0] = max(entity_map['b'][program][0], RELATED)
     for term in sorted(token_counts, key=lambda term: (-token_counts[term], -len(term), term))[:22]:
         if token_counts[term] >= 2:
-            topic_map.setdefault(term, BODY)
+            topic_map[term] = topic_map.get(term, 0) | token_flags[term]
     return {
         'e': {kind: {name: info for name, info in sorted(records.items())}
               for kind, records in sorted(entity_map.items()) if records},
@@ -259,7 +261,7 @@ def merge_evidence(target, other):
         target['t'][word] = target['t'].get(word, 0) | mask
 
 
-def build_index(articles, people, rules, historic, root):
+def build_index(articles, people, rules, historic, root, overrides=None):
     reg = Registry(rules, root)
     names = {row['id']: row for row in people}
     by_name = defaultdict(list)
@@ -267,6 +269,8 @@ def build_index(articles, people, rules, historic, root):
         by_name[row['name']].append(row)
         row['search_aliases'] = reg.aliases.get(row['name'], [])
     docs = {}
+    overrides = overrides or {}
+    reviews = read(root / 'config/search-review.json', {})
     stats = Counter()
     for article in articles:
         evidence = article.pop('search_evidence', None)
@@ -287,8 +291,21 @@ def build_index(articles, people, rules, historic, root):
         doc = observe(article, reg)
         merge_evidence(doc, evidence)
         merge_evidence(doc, archived)
+        review = reviews.get(article['url'], {})
+        if review.get('title') == article['title']:
+            for program in review.get('programs', []):
+                doc['e'].get('b', {}).pop(program, None)
+            for term in review.get('terms', []):
+                doc['t'].pop(term, None)
         matches = doc['e'].setdefault('p', {})
         previous_subjects = set(article['person_ids'])
+        subject_names = {names[ident]['name'] for ident in previous_subjects}
+        editorial = overrides.get(article['url'], {})
+        confirmed_subjects = 'members' in editorial and editorial.get('reviewed_title') == article['title']
+        if confirmed_subjects:
+            for name, info in matches.items():
+                if name not in subject_names and info[0] == SUBJECT:
+                    info[0] = RELATED
         for name in article.get('members', ()):
             if name not in matches and name in reg.groups:
                 matches[name] = [MENTION, META, False]

@@ -31,6 +31,12 @@ class SearchEvidence(unittest.TestCase):
         self.assertEqual(doc['e']['p']['藤吉夏鈴'][0], MENTION)
         self.assertEqual(doc['e']['p']['山﨑天'][0], RELATED)
 
+    def test_standalone_tag_and_heading_are_searchable_without_body(self):
+        doc = observe(self.article, self.reg, tags=['運営方針'], headings=['番組制作の転機'])
+        self.assertEqual(doc['t']['運営方針'], 4)
+        self.assertEqual(doc['t']['番組制作'], 2)
+        self.assertEqual(doc['src'], '')
+
     def test_nicknames_need_context(self):
         doc = observe(dict(self.article, groups=['日向坂46']), self.reg,
                       text='日向坂46を見て、おすしを食べる。天にも昇る。なお関係ありません。')

@@ -272,6 +272,10 @@ def run(root, records, sources, rules, overrides, now, collected, get, *, baseli
             old = records.get(url, {})
             saved = stored.get(url, {})
             if old.get('status') in RESOLVED:
+                if (old['status'] == 'published' and old['title'] == item['title']
+                        and item.get('text') and not old.get('search_evidence', {}).get('src')):
+                    from search_index import feed_evidence
+                    old['search_evidence'] = feed_evidence(old, item, {}, root)
                 if old['status'] == 'published' or editorials.get(url, {}).get('status') == 'excluded':
                     stored.pop(url, None)
                     continue

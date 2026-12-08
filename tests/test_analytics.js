@@ -5,7 +5,7 @@ const base='https://sakura-essays.github.io/sakurazaka-kosatsu-antenna/';
 function run(url=base,storage=new Map(),webdriver=false){
  const listeners={},scripts=[],timers=new Map();let clock=0,observer;
  const doc={readyState:'loading',visibilityState:'visible',title:'アンテナ',referrer:'https://note.com/?private=secret',body:null,head:{appendChild(s){scripts.push(s);}},createElement(){return {};},querySelectorAll(){return [];},addEventListener(k,f){(listeners[k]??=[]).push(f);}};
- const win={ANTENNA:{articles:[{id:'article1',url:'https://note.com/one/n/test',title:'元の記事',author_id:'one',groups:['櫻坂46']}],authors:[{id:'one',name:'書き手'}]}};
+ const win={addEventListener:doc.addEventListener,ANTENNA:{articles:[{id:'article1',url:'https://note.com/one/n/test',title:'元の記事',author_id:'one',groups:['櫻坂46']}],authors:[{id:'one',name:'書き手'}]}};
  const ctx={window:win,document:doc,location:new URL(url),localStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)},navigator:{webdriver},URL,Date,setTimeout(f){timers.set(++clock,f);return clock;},clearTimeout(id){timers.delete(id);},IntersectionObserver:class {constructor(f){observer=f;}disconnect(){}observe(){}}};
  vm.runInNewContext(source,ctx);
  return {api:win.AntennaAnalytics,win,scripts,storage,emit(k,e={}){for(const f of listeners[k]||[])f(e);},tick(){const t=[...timers.values()];timers.clear();t.forEach(f=>f());},intersect(link,visible=true){observer([{target:link,isIntersecting:visible,intersectionRatio:visible?1:0}]);}};
@@ -30,6 +30,22 @@ assert.ok(test.api.events.every(x=>!x.page_location.includes('private')),'raw UR
 test.api.update({view:'authors',sort:'new'},1,'user@example.com');test.api.flushSearch();assert.equal(test.api.events.at(-1).event,'writer_search');assert.equal(test.api.events.at(-1).search_term,'[redacted]');
 test.intersect(link);test.tick();test.intersect(link);test.tick();assert.equal(test.api.events.filter(x=>x.event==='article_impression').length,1,'impression counts once per visible context');
 test.emit('auxclick',{type:'auxclick',button:1,target:{closest:()=>link}});assert.equal(test.api.events.at(-1).open_method,'middle');
+const articleSearch=run(base+'?analytics=test');articleSearch.emit('DOMContentLoaded');
+articleSearch.api.update({view:'articles',q:'そこさく 運動会',sort:'relevance',
+ searchMeta:{kind:'program',alias:true,partial:2}},0);
+articleSearch.tick();
+const searchResult={...link,dataset:{searchResult:'partial'},closest(){return null;}};
+articleSearch.emit('click',{type:'click',button:0,target:{closest:()=>searchResult}});
+articleSearch.emit('pagehide');articleSearch.emit('pagehide');
+const queryEvents=articleSearch.api.events.filter(e=>['view_search_results','article_click','search_exit'].includes(e.event));
+assert.deepEqual(Array.from(queryEvents,e=>e.event),['view_search_results','article_click','search_exit']);
+assert.equal(queryEvents[0].result_count,0);
+assert.equal(queryEvents[0].partial_result_count,2);
+assert.equal(queryEvents[0].alias_used,'true');
+assert.equal(queryEvents[1].search_result_type,'partial');
+assert.equal(queryEvents[2].result_clicked,'true');
+assert.ok(queryEvents[0].search_id);
+assert.ok(queryEvents.every(e=>e.search_id===queryEvents[0].search_id));
 const storage=new Map();const off=run(base+'?analytics=off',storage);off.emit('DOMContentLoaded');assert.equal(off.scripts.length,0);assert.equal(run(base,storage).api.enabled,false,'opt out persists across pages');
 assert.equal(run(base+'?analytics=on',storage).api.enabled,true);
 for(const u of ['https://mirror.github.io/sakurazaka-kosatsu-antenna/','http://localhost:8000/','https://sakura-essays.github.io/other/']){const x=run(u);x.emit('DOMContentLoaded');assert.equal(x.scripts.length,0,'no production tag on '+u);}

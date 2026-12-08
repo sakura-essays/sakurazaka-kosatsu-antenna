@@ -129,7 +129,7 @@ def build(public=False):
  prior=read(person_state,{})
  people,by_name,ids=resolve_people(search_roster(rules,ROOT),prior.get('ids',{}),read(ROOT/'config/person-ids.json',{}))
  attach_subjects(articles,people,by_name,rules,overrides.get('articles',{}))
- search=build_index(articles,people,rules,read_archive(ROOT),ROOT)
+ search=build_index(articles,people,rules,read_archive(ROOT),ROOT,overrides.get('articles',{}))
  search_payload=json.dumps(search,ensure_ascii=False,separators=(',',':')).encode('utf-8')
  search_version=hashlib.sha256(search_payload).hexdigest()[:12]
  (out/'data').mkdir(exist_ok=True)
