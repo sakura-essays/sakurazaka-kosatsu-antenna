@@ -53,7 +53,7 @@
    const [entities,terms]=Object.hasOwn(pack.docs,article.id)?pack.docs[article.id]:[{},{}];
    const fields=[article.guide,article.publisher,article.byline,article.editorial_kind,
     authors[article.author_id]?.name,authors[article.author_id]?.id,
-    ...article.categories,...article.groups||[],...article.songs||[]].filter(Boolean).map(key);
+    ...article.categories,...article.groups||[],...article.members||[],...article.songs||[]].filter(Boolean).map(key);
    docs.set(article.id,{
     text:[key(article.title),fields], p:entities.p||{}, b:entities.b||{}, s:entities.s||{},
     terms:termsBySpelling(terms)

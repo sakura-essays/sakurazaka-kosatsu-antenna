@@ -16,6 +16,9 @@
  function cleanLocation(){const u=new URL(location.href);u.search='';u.hash='';for(const key of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term']){const value=page.searchParams.get(key);if(value)u.searchParams.set(key,cleanTerm(value));}return u.href;}
  function referrer(){try{const u=new URL(document.referrer);return u.origin+u.pathname;}catch{return '';}}
  let state={view:page.pathname.endsWith('/songs.html')?'song_index':page.pathname.endsWith('/contact.html')?'contact':'articles'},results=0,writerQuery='',searchTimer=null,lastSearch='',searchNumber=0,view='',filterSignature='',searchEngaged=false,exitNumber=0;
+ const pageKey=globalThis.crypto?.randomUUID?.()||
+  Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,10);
+ const searchEvents=new Set(['view_search_results','article_click','person_navigation','search_exit']);
  const records=[],seen=new Set(),timers=new Map();let observer=null;
  function context(){
   const person = document.body?.dataset;
@@ -27,7 +30,10 @@
   return {site_view:state.view||'articles',filter_group:state.group||'all',sort_order:state.sort||'new',search_active:String(Boolean(String((state.view==='authors'?writerQuery:state.q)||'').trim())),search_scope:state.view==='authors'?'authors':'articles',search_term:cleanTerm(state.view==='authors'?writerQuery:state.q),result_count:results,measurement_version:VERSION};}
  function track(name,params={}){
   if(!enabled&&!test)return;
-  const payload={...context(),...params,page_location:cleanLocation(),transport_type:'beacon'};
+  const dimensions=context();
+  const searchKey=state.searchMeta&&searchNumber&&dimensions.search_active==='true'&&searchEvents.has(name)?
+   {search_id:pageKey+'-'+searchNumber}:{};
+  const payload={...dimensions,...searchKey,...params,page_location:cleanLocation(),transport_type:'beacon'};
   if(test){records.push({event:name,...payload});showDebug();return;}
   window.gtag('event',name,payload);
  }
