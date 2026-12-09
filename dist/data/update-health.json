@@ -1,0 +1,27 @@
+{
+  "run_id": "48212440660",
+  "run_attempt": "1",
+  "trigger": "push",
+  "mode": "normal",
+  "planned_rss_at_estimate": null,
+  "workflow_created_at": "2026-12-09T02:22:00.558498+00:00",
+  "processing_started_at": "2026-12-09T02:22:00.558498+00:00",
+  "next_scheduled_rss_at": "2026-12-09T04:17:00+00:00",
+  "last_maintenance_at": null,
+  "phase_seconds": {
+    "tests": 5.4,
+    "rss": 594.69,
+    "release_guard": 0.59,
+    "generation": 5.52
+  },
+  "last_rss_success_at": "2026-12-09T02:32:01.006393+00:00",
+  "last_rss_started_at": "2026-12-09T02:22:06.600750+00:00",
+  "last_site_generation_success_at": "2026-12-09T02:32:07.621949+00:00",
+  "feed_counts": {
+    "ok": 495,
+    "paused": 3,
+    "unchanged": 9,
+    "error": 2
+  },
+  "new_public_articles_from_rss": 2
+}
