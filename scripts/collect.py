@@ -3,6 +3,7 @@ import argparse, datetime as dt, email.utils, hashlib, html, ipaddress, json, pa
 import urllib.request, urllib.error, urllib.parse, urllib.robotparser
 import xml.etree.ElementTree as ET
 from collections import Counter, defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 UTC=dt.timezone.utc
@@ -498,10 +499,57 @@ def archive_due(root, now):
     return not last_checked or now - dt.datetime.fromisoformat(last_checked) >= ARCHIVE_INTERVAL
 
 
-def run(cache_dir=None, source_ids=None):
+def probe_recent_feeds(feeds, state, cooldowns, deadline):
+    """Overlap independent publishers while keeping each publisher serial."""
+    publishers = defaultdict(list)
+    for index, (_, feed_id, url, _, _) in enumerate(feeds):
+        host = urllib.parse.urlsplit(url).hostname or ''
+        publisher = 'hatena' if host.endswith(('.hatenablog.com', '.hatenablog.jp', '.hateblo.jp')) else host
+        publishers[publisher].append(index)
+
+    def probe_publisher(indices):
+        robots = {}
+        hosts = {urllib.parse.urlsplit(feeds[index][2]).hostname for index in indices}
+        backoff = {host: cooldowns[host] for host in hosts if host in cooldowns}
+        results = {}
+        # Pick up longer-deferred feeds first on the next run. Apply feed records
+        # in the original order afterwards to keep classification deterministic.
+        indices.sort(key=lambda index: state.get(feeds[index][1], {}).get('budget_deferred_since', '9999'))
+        for index in indices:
+            _, feed_id, url, _, _ = feeds[index]
+            old = state.get(feed_id, {})
+            now = dt.datetime.now(UTC)
+            if time.monotonic() >= deadline:
+                since = old.get('budget_deferred_since', now.isoformat())
+                results[index] = (), old | {'budget_deferred_since': since}, {
+                    'status': 'deferred_budget', 'last_success': old.get('last_success'),
+                }
+                continue
+            items, health, log = probe_feed(url, old, robots, now, cooldowns=backoff)
+            health.pop('budget_deferred_since', None)
+            results[index] = items, health, log
+        return hosts, backoff, results
+
+    results, updates = {}, []
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        batches = sorted(publishers.values(), key=len, reverse=True)
+        for hosts, backoff, batch in pool.map(probe_publisher, batches):
+            # The workers read the same initial cooldown snapshot. Apply their
+            # results after all requests below have used that snapshot.
+            results.update(batch)
+            updates.append((hosts, backoff))
+    for hosts, backoff in updates:
+        for host in hosts:
+            cooldowns.pop(host, None)
+        cooldowns.update(backoff)
+    return results
+
+
+def run(cache_dir=None, source_ids=None, *, fresh_only=False):
     from eligibility import Eligibility, apply, retained_hold
     from recheck_history import REVISION as HISTORY_REVISION, recheck
 
+    started = time.monotonic()
     now=dt.datetime.now(UTC);stamp=now.isoformat();rules=read(ROOT/'config/rules.json',{})
     sources=read(ROOT/'config/sources.json',[]);overrides=read(ROOT/'config/overrides.json',{})
     allowed={s['id'] for s in sources if s.get('enabled') and s['id'] not in overrides.get('blocked_authors',[])}
@@ -511,7 +559,7 @@ def run(cache_dir=None, source_ids=None):
     prior=read(ROOT/'state/articles.json',[])
     records={canonical(a['url']):dict(a) for a in prior if a['author_id'] in allowed and canonical(a['url']) not in blocked}
     manual_items=read(ROOT/'config/manual_articles.json',[])
-    if cache_dir is None and not source_ids:
+    if not fresh_only and cache_dir is None and not source_ids:
         from publisher_feeds import collect_publisher_candidates
         collect_publisher_candidates(ROOT, (canonical(item['url']) for item in manual_items))
     editorials={}
@@ -550,11 +598,12 @@ def run(cache_dir=None, source_ids=None):
         host: deadline for host, deadline in read(cooldown_file, {}).items()
         if now < dt.datetime.fromisoformat(deadline)
     }
-    def collect_feed(source, feed_id, url, *, magazine=None, cached=None):
+    def collect_feed(source, feed_id, url, magazine, cached, fetched=None):
         sid = source['id']
         old = state.get(feed_id, {})
-        items, health, log = probe_feed(url, old, robots, dt.datetime.now(UTC), cached=cached,
-                                        force=bool(source_ids), cooldowns=cooldowns)
+        items, health, log = fetched if fetched is not None else probe_feed(
+            url, old, robots, dt.datetime.now(UTC), cached=cached,
+            force=bool(source_ids), cooldowns=cooldowns)
         if magazine is not None:
             log['feed_name'] = magazine.get('name', 'magazine RSS')
         if log['status'] == 'ok':
@@ -595,11 +644,12 @@ def run(cache_dir=None, source_ids=None):
         print(feed_id, log['status'], log.get('items', ''), log.get('error', ''),
               log.get('http_status', ''), log.get('retry_at', ''), flush=True)
 
+    feeds = []
     for source in sources:
         sid = source['id']
         if sid in selected and source.get('feed'):
             cached = pathlib.Path(cache_dir)/(sid+'.xml') if cache_dir else None
-            collect_feed(source, sid, source['feed'], cached=cached)
+            feeds.append((source, sid, source['feed'], None, cached))
 
     # Topic-specific note magazine feeds can recover essays missing from the
     # author's general recent-25 RSS window. Preserve the original author ID.
@@ -614,7 +664,11 @@ def run(cache_dir=None, source_ids=None):
         if not feed.startswith(prefix) or not feed.endswith('/rss'):
             raise ValueError('Magazine feed must be an RSS URL below its author profile')
         feed_id = 'magazine:'+sid+':'+feed.split('/m/', 1)[1].split('/', 1)[0]
-        collect_feed(source, feed_id, feed, magazine=magazine)
+        feeds.append((source, feed_id, feed, magazine, None))
+    fetched = (probe_recent_feeds(feeds, state, cooldowns, started + 13 * 60)
+               if fresh_only and cache_dir is None and not source_ids else {})
+    for index, feed in enumerate(feeds):
+        collect_feed(*feed, fetched=fetched.get(index))
     # Backfill curator-verified article metadata outside the limited RSS window.
     # RSS entries take precedence. Manual records persist without pretending
     # that their day-precision publication date is an exact timestamp.
@@ -683,7 +737,7 @@ def run(cache_dir=None, source_ids=None):
         if (CREATOR_CATEGORY in a['categories'] and not detect_groups(a['title'],'',rules)
                 and not (editor_title_matches and 'groups' in o)):
             a['groups']=[]
-    if cache_dir is None and not source_ids and (ROOT/'config/archive_sources.json').exists():
+    if not fresh_only and cache_dir is None and not source_ids and (ROOT/'config/archive_sources.json').exists():
         if not cooldowns and archive_due(ROOT, now):
             from backfill import FetchBudget, run as backfill
             source_count = len(sources)
@@ -707,6 +761,16 @@ def run(cache_dir=None, source_ids=None):
         previous_logs=read(ROOT/'state/status.json',{}).get('feeds',[])
         statuses=[f for f in previous_logs if f['id'] not in selected and f['id'] in allowed]+statuses
     report={'attempted_at':stamp,'successful_feeds':sum(f['status'] in ('ok','unchanged') for f in statuses),'total_feeds':len(statuses),'feeds':statuses,'counts':{s:sum(a['status']==s for a in articles) for s in ('published','pending','excluded','retry','unresolved')}}
+    if not source_ids:
+        previous = read(ROOT/'state/status.json', {})
+        report['last_successful_at'] = previous.get('last_successful_at')
+        if report['successful_feeds'] and cache_dir is None:
+            report['last_successful_at'] = dt.datetime.now(UTC).isoformat()
+        report['duration_seconds'] = round(time.monotonic() - started, 2)
+        report['feed_counts'] = dict(Counter(feed['status'] for feed in statuses))
+        previous_public = {canonical(a['url']) for a in prior if a['status'] == 'published'}
+        report['new_public_articles'] = sum(a['status'] == 'published' and a['url'] not in previous_public
+                                            for a in articles)
     if source_ids:report.update(scope='selected',refreshed_source_ids=sorted(selected))
     write(ROOT/'state/status.json',report)
     diagnostics=eligibility_report(prior,articles,collected,attempted_statuses,eligibility,now)
@@ -724,4 +788,9 @@ def run(cache_dir=None, source_ids=None):
     ) else 2
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--cache-dir',help='Development only: pre-fetched RSS files');p.add_argument('--source-id',action='append',help='Refresh selected sources; retain other records and last feed checks');a=p.parse_args();sys.exit(run(a.cache_dir,a.source_id))
+    p=argparse.ArgumentParser()
+    p.add_argument('--cache-dir',help='Development only: pre-fetched RSS files')
+    p.add_argument('--source-id',action='append',help='Refresh selected sources; retain other records and last feed checks')
+    p.add_argument('--fresh-only',action='store_true',help='Run RSS collection without network backfills')
+    a=p.parse_args()
+    sys.exit(run(a.cache_dir,a.source_id,fresh_only=a.fresh_only))

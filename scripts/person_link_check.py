@@ -14,7 +14,8 @@ from person_pages import publication_key, digest
 def verify_links(root, articles, read, write, safe_url, agent):
     path = root / 'state/person-link-checks.json'
     checked = read(path, {})
-    if os.environ.get('GITHUB_ACTIONS') != 'true' or os.environ.get('GITHUB_EVENT_NAME') != 'schedule':
+    if (os.environ.get('GITHUB_ACTIONS') != 'true' or os.environ.get('GITHUB_EVENT_NAME') != 'schedule'
+            or os.environ.get('ANTENNA_CHECK_LINKS') == 'false'):
         return {key for key, record in checked.items() if record.get('missing')}
     now = datetime.now(timezone.utc)
     seen = {}

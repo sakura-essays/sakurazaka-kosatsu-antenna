@@ -348,18 +348,27 @@
  }
  $('stats').innerHTML=`<span><strong>${D.articles.length}</strong>記事</span><span><strong>${D.authors.length}</strong>書き手</span>`;
  const errors=D.status.feeds.filter(f=>f.status==='error').length;
- $('notice').textContent=(D.settings.public_release?`RSSを原則${D.settings.interval_hours}時間ごとに確認します。実行状況により遅れる場合があります。`:'確認用サイトです。一般公開・定期更新はまだ開始していません。')+(errors?` 現在 ${errors} 件の取得エラーがあります。既存記事は保持しています。`:'')+(Date.now()-new Date(D.status.attempted_at).getTime()>86400000?' 最終取得から24時間以上経過しています。':'');
- $('updated').textContent=`最終取得：${date(D.status.attempted_at)} ${new Intl.DateTimeFormat('ja-JP',{timeZone:'Asia/Tokyo',hour:'2-digit',minute:'2-digit'}).format(new Date(D.status.attempted_at))} JST`;
+ const lastRss=D.status.last_successful_at||(D.status.successful_feeds?D.status.attempted_at:null);
+ const rssLabel=D.status.last_successful_at?'RSS収集完了':'RSS確認開始';
+ const rssTime=lastRss?new Intl.DateTimeFormat('ja-JP',{
+  timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'
+ }).format(new Date(lastRss))+' JST':'未確認';
+ const stale=lastRss&&Date.now()-new Date(lastRss).getTime()>4*60*60*1000;
+ $('notice').textContent=(D.settings.public_release?`RSSは原則${D.settings.interval_hours}時間ごとに確認します。`:'確認用サイトです。')+
+  (errors?` RSS取得エラー ${errors}件。掲載済みの記事情報は保持しています。`:'')+
+  (stale?' 公開データのRSS確認から4時間以上経過しています。':'');
+ $('updated').textContent=`公開データの${rssLabel} ${rssTime}`;
  renderAuthors();
  const contact=D.settings.contact_url;const repo=D.settings.repository_url;
  $('contact').innerHTML=contact?`<p><a href="${url(contact)}" target="_blank" rel="noopener">お問い合わせ・掲載取り下げ窓口 ↗</a></p>`:'<p>現在は確認用サイトのため、受付窓口は未開設です。一般公開前に運営者の連絡窓口を設定します。</p>';
  if(repo)$('contact').insertAdjacentHTML('beforeend',`<p><a href="${url(repo+'/issues/new/choose')}" target="_blank" rel="noopener">書き手の推薦・訂正を申請する ↗</a>（GitHubアカウントが必要です。個人情報は記載しないでください。）</p>`);
  const unavailable=D.status.feeds.filter(f=>['missing','paused'].includes(f.status)).length;
- const deferred=D.status.feeds.filter(f=>f.status==='deferred').length;
+ const deferred=D.status.feeds.filter(f=>['deferred','deferred_budget'].includes(f.status)).length;
  const feedStatus=f=>{
   if(f.status==='paused')return `RSS取得休止（HTTP ${esc(f.http_status)}、${date(f.next_probe_at)}以降に再確認）`;
   if(f.status==='missing')return `RSS取得不可（HTTP ${esc(f.http_status)}、次回更新時に再確認）`;
   if(f.status==='deferred')return '配信元の応答により再確認を延期中';
+  if(f.status==='deferred_budget')return '次回のRSS確認へ繰り越し';
   if(f.status==='error')return '取得失敗：'+esc(f.error);
   return '取得成功';
  };

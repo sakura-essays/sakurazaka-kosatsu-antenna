@@ -2,6 +2,8 @@ name: Collect and publish
 on:
   schedule:
     - cron: '17 */2 * * *'
+    # The recovery event only collects when the saved RSS index is stale.
+    - cron: '57 */2 * * *'
   push:
     branches: [main]
     paths: ['web/**', 'scripts/**', 'config/**', 'tests/**', 'state/search-archive.json.gz', '.github/workflows/update.yml']
@@ -21,7 +23,7 @@ on:
 permissions: {}
 concurrency:
   group: antenna-state
-  cancel-in-progress: false
+  queue: max
 jobs:
   build:
     if: github.ref == 'refs/heads/main'
@@ -30,7 +32,9 @@ jobs:
     permissions:
       contents: write
       pages: read
+      actions: read
     outputs:
+      publish: ${{ steps.plan.outputs.mode != 'skip' }}
       artifact_name: ${{ steps.release.outputs.artifact_name }}
       release_commit: ${{ steps.save.outputs.commit }}
       release_digests: ${{ steps.release.outputs.digests }}
@@ -38,20 +42,35 @@ jobs:
       - uses: actions/checkout@v6
         with:
           ref: main
-          fetch-depth: 0
+          fetch-depth: ${{ github.event_name == 'push' && '0' || '1' }}
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
+      - name: Check update freshness and choose work
+        id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          created=""
+          if [[ -n "$SCHEDULE" ]]; then
+            created=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq '.created_at') || created=""
+          fi
+          python scripts/update_health.py plan --schedule "$SCHEDULE" --created-at "$created"
       - uses: actions/configure-pages@v6
+        if: steps.plan.outputs.mode != 'skip'
       - name: Tests
-        run: python -m unittest discover -s tests -v
+        if: steps.plan.outputs.mode != 'skip'
+        run: python scripts/update_health.py phase tests python -m unittest discover -s tests -v
       - name: Apply administrator request
+        if: github.event_name == 'workflow_dispatch'
         env:
           ADMIN_ACTION: ${{ inputs.action || 'update' }}
           TARGET_URL: ${{ inputs.target_url }}
           SOURCE_ID: ${{ inputs.source_id }}
         run: python scripts/admin.py
       - name: Decide whether feed collection is needed
+        if: steps.plan.outputs.mode == 'normal' || steps.plan.outputs.mode == 'collect'
         id: changes
         env:
           EVENT_NAME: ${{ github.event_name }}
@@ -73,12 +92,12 @@ jobs:
           echo "archive=$archive" >> "$GITHUB_OUTPUT"
       - name: Apply archive updates
         if: steps.changes.outputs.archive == 'true'
-        run: python scripts/backfill.py
+        run: python scripts/update_health.py phase archive python scripts/backfill.py
       - name: Collect feeds and check collection health
         if: steps.changes.outputs.collect == 'true'
         run: |
           result=0
-          python scripts/collect.py || result=$?
+          python scripts/update_health.py phase rss python -u scripts/collect.py --fresh-only || result=$?
           if [ "$result" -ne 0 ] && [ "$result" -ne 2 ]; then
             echo "::error::The collector exited unexpectedly ($result)."
             exit "$result"
@@ -93,12 +112,14 @@ jobs:
           successful = report["successful_feeds"]
           total = report["total_feeds"]
           failed = [feed for feed in report["feeds"] if feed["status"] == "error"]
-          deferred = sum(feed["status"] == "deferred" for feed in report["feeds"])
+          deferred = sum(feed["status"] in ("deferred", "deferred_budget") for feed in report["feeds"])
           missing = [feed for feed in report["feeds"] if feed["status"] in ("missing", "paused")]
           with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
               summary.write(f"### RSS collection\n\nSuccessful or unchanged: {successful}/{total}\n\n")
               if deferred:
-                  summary.write(f"Deferred by publisher cooldown: {deferred}\n\n")
+                  summary.write(f"Deferred (publisher cooldown or time budget): {deferred}\n\n")
+              summary.write(f"Feeds failed: {len(failed)}; missing or paused: {len(missing)}\n\n")
+              summary.write(f"New public articles: {report['new_public_articles']}\n\n")
               summary.write("### Article eligibility\n\n")
               for key in ("collected_unique", "new_auto_published", "new_auto_excluded",
                           "rechecked_and_published", "retry_count", "unresolved_count",
@@ -126,14 +147,22 @@ jobs:
           if failed:
               print(f"::warning::{len(failed)} of {total} RSS feeds failed. Existing entries were retained. See the job summary.")
           PY
-      - name: Recover search metadata for previously indexed articles
-        if: github.event_name == 'schedule'
-        run: python scripts/search_backfill.py --feeds 12 --pages 18
+      - name: Refresh archive and search evidence during a healthy recovery slot
+        if: steps.plan.outputs.mode == 'maintenance'
+        timeout-minutes: 5
+        run: python scripts/update_health.py phase maintenance python scripts/update_health.py maintenance
       - name: Stop unexpected public article losses
-        run: python scripts/check_release.py
+        if: steps.plan.outputs.mode != 'skip'
+        run: python scripts/update_health.py phase release_guard python scripts/check_release.py
       - name: Build metadata-only public site
-        run: python scripts/build.py --public
+        if: steps.plan.outputs.mode != 'skip'
+        env:
+          ANTENNA_CHECK_LINKS: ${{ steps.plan.outputs.mode == 'maintenance' && 'true' || 'false' }}
+        run: |
+          python scripts/update_health.py phase generation python scripts/build.py --public
+          python scripts/update_health.py finish
       - name: Save cumulative records and moderation state
+        if: steps.plan.outputs.mode != 'skip'
         id: save
         run: |
           git config user.name 'github-actions[bot]'
@@ -168,17 +197,19 @@ jobs:
           fi
           echo "commit=$commit" >> "$GITHUB_OUTPUT"
       - name: Record public files to verify
+        if: steps.plan.outputs.mode != 'skip'
         id: release
         working-directory: dist
         run: |
           echo "artifact_name=github-pages-$GITHUB_RUN_ATTEMPT" >> "$GITHUB_OUTPUT"
           {
             echo 'digests<<SHA256'
-            sha256sum index.html data.js data/articles.json data/authors.json data/status.json \
+            sha256sum index.html data.js data/articles.json data/authors.json data/status.json data/update-health.json \
               app.js search.js data/search.json style.css analytics.js songs.html sitemap.xml robots.txt
             echo SHA256
           } >> "$GITHUB_OUTPUT"
       - name: Upload GitHub Pages artifact
+        if: steps.plan.outputs.mode != 'skip'
         uses: actions/upload-pages-artifact@v5
         with:
           name: ${{ steps.release.outputs.artifact_name }}
@@ -186,6 +217,7 @@ jobs:
           retention-days: 3
   deploy:
     needs: build
+    if: needs.build.outputs.publish == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:
@@ -233,6 +265,7 @@ jobs:
           PAGE_URL: ${{ steps.deploy.outputs.page_url || steps.retry_deploy.outputs.page_url }}
           RELEASE_DIGESTS: ${{ needs.build.outputs.release_digests }}
         run: |
+          verify_started=$SECONDS
           response=$(mktemp)
           trap 'rm -f "$response"' EXIT
           for attempt in {1..8}; do
@@ -250,6 +283,12 @@ jobs:
             done <<< "$RELEASE_DIGESTS"
             if [[ "$stale" == false && -n "$RELEASE_DIGESTS" ]]; then
               echo "Verified live homepage, article data, author data, frontend assets and SEO files."
+              {
+                echo "### Public Pages release (UTC)"
+                echo
+                echo "- Public file verification succeeded at $(date -u +%FT%TZ)"
+                echo "- Public verification took $((SECONDS - verify_started)) seconds"
+              } >> "$GITHUB_STEP_SUMMARY"
               exit 0
             fi
             if [[ "$attempt" != 8 ]]; then sleep 10; fi
