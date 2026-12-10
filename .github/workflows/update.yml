@@ -6,13 +6,13 @@ on:
     - cron: '57 */2 * * *'
   push:
     branches: [main]
-    paths: ['web/**', 'scripts/**', 'config/**', 'tests/**', 'state/search-archive.json.gz', '.github/workflows/update.yml']
+    paths: ['web/**', 'scripts/**', 'config/**', 'tests/**', 'state/search-archive.json.gz', '.github/workflows/update.yml', 'ops/rss-recovery.json']
   workflow_dispatch:
     inputs:
       action:
         description: '操作（通常は update）'
         type: choice
-        options: [update, add_candidate, approve_source, remove_source, approve_article, hold_article, remove_article]
+        options: [update, republish, add_candidate, approve_source, remove_source, approve_article, hold_article, remove_article]
         default: update
       target_url:
         description: '追加するブログURL、または対象の記事URL'
@@ -51,19 +51,29 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           SCHEDULE: ${{ github.event.schedule }}
+          EVENT_NAME: ${{ github.event_name }}
+          PREVIOUS_SHA: ${{ github.event.before }}
+          CURRENT_SHA: ${{ github.sha }}
+          ADMIN_ACTION: ${{ inputs.action }}
         run: |
           created=""
-          if [[ -n "$SCHEDULE" ]]; then
-            created=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq '.created_at') || created=""
+          options=()
+          if [[ "$EVENT_NAME" == schedule ]]; then
+            created=$(timeout 10s gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq '.created_at') || created=""
+          elif [[ "$EVENT_NAME" == push ]] && git cat-file -e "$PREVIOUS_SHA^{commit}" 2>/dev/null &&
+              [[ $(git diff --name-only "$PREVIOUS_SHA" "$CURRENT_SHA") == ops/rss-recovery.json ]]; then
+            options+=(--external-recovery)
+          elif [[ "$EVENT_NAME" == workflow_dispatch && "$ADMIN_ACTION" == republish ]]; then
+            options+=(--republish)
           fi
-          python scripts/update_health.py plan --schedule "$SCHEDULE" --created-at "$created"
+          python scripts/update_health.py plan --schedule "$SCHEDULE" --created-at "$created" "${options[@]}"
       - uses: actions/configure-pages@v6
         if: steps.plan.outputs.mode != 'skip'
       - name: Tests
         if: steps.plan.outputs.mode != 'skip'
         run: python scripts/update_health.py phase tests python -m unittest discover -s tests -v
       - name: Apply administrator request
-        if: github.event_name == 'workflow_dispatch'
+        if: github.event_name == 'workflow_dispatch' && inputs.action != 'republish'
         env:
           ADMIN_ACTION: ${{ inputs.action || 'update' }}
           TARGET_URL: ${{ inputs.target_url }}
@@ -74,12 +84,13 @@ jobs:
         id: changes
         env:
           EVENT_NAME: ${{ github.event_name }}
+          MODE: ${{ steps.plan.outputs.mode }}
           PREVIOUS_SHA: ${{ github.event.before }}
           CURRENT_SHA: ${{ github.sha }}
         run: |
           collect=true
           archive=false
-          if [ "$EVENT_NAME" = push ] && git cat-file -e "$PREVIOUS_SHA^{commit}" 2>/dev/null; then
+          if [[ "$EVENT_NAME" == push && "$MODE" == normal ]] && git cat-file -e "$PREVIOUS_SHA^{commit}" 2>/dev/null; then
             changed=$(git diff --name-only "$PREVIOUS_SHA" "$CURRENT_SHA")
             if ! grep -Ev '^config/(archive_sources|search-people|search-programs|search-topics|search-review)\.json$' <<< "$changed" | grep -Eq '^(config/|scripts/(collect|admin|eligibility|recheck_history|review|review_articles)\.py$)'; then
               collect=false
@@ -94,7 +105,11 @@ jobs:
         if: steps.changes.outputs.archive == 'true'
         run: python scripts/update_health.py phase archive python scripts/backfill.py
       - name: Collect feeds and check collection health
+        id: collect
         if: steps.changes.outputs.collect == 'true'
+        timeout-minutes: 16
+        env:
+          PYTHONPATH: scripts
         run: |
           result=0
           python scripts/update_health.py phase rss python -u scripts/collect.py --fresh-only || result=$?
@@ -106,6 +121,7 @@ jobs:
           import json
           import os
           from pathlib import Path
+          from collect import acceptable_coverage
 
           report = json.loads(Path("state/status.json").read_text())
           eligibility = json.loads(Path("state/eligibility.json").read_text())
@@ -142,11 +158,23 @@ jobs:
                   name = feed.get("feed_name", "author RSS")
                   schedule = feed.get("next_probe_at", "next collection")
                   summary.write(f"- {feed['id']} ({name}): HTTP {feed['http_status']}; next check {schedule}\n")
-          if not successful:
-              raise SystemExit("::error::No RSS feeds could be verified. Previous records are retained.")
+          if not acceptable_coverage(successful, total):
+              print(f"::error::RSS coverage was {successful}/{total}, below 50%. Previous published data is retained.")
+              raise SystemExit(1)
           if failed:
               print(f"::warning::{len(failed)} of {total} RSS feeds failed. Existing entries were retained. See the job summary.")
           PY
+      - name: Keep publisher backoff after rejected collection
+        if: failure() && steps.collect.outcome == 'failure'
+        run: |
+          if [[ ! -f state/rss_cooldowns.json ]]; then exit 0; fi
+          git add -- state/rss_cooldowns.json
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'Preserve RSS publisher backoff after failed collection'
+            git push origin HEAD:main
+          fi
       - name: Refresh archive and search evidence during a healthy recovery slot
         if: steps.plan.outputs.mode == 'maintenance'
         timeout-minutes: 5

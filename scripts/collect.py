@@ -184,6 +184,17 @@ def retry_deadline(value, now):
     return now + RATE_LIMIT_RECHECK
 
 
+def acceptable_coverage(successful, total):
+    return total > 0 and successful * 2 >= total
+
+
+def timed_probe(*args, **kwargs):
+    started = time.monotonic()
+    items, health, log = probe_feed(*args, **kwargs)
+    log['duration_seconds'] = round(time.monotonic() - started, 2)
+    return items, health, log
+
+
 def probe_feed(url, old, robots, now, *, cached=None, force=False, cooldowns=None):
     # A changed URL must be fetched immediately and without the old URL's validators.
     health = dict(old) if old.get('url', url) == url else {'last_success': old.get('last_success')}
@@ -525,7 +536,7 @@ def probe_recent_feeds(feeds, state, cooldowns, deadline):
                     'status': 'deferred_budget', 'last_success': old.get('last_success'),
                 }
                 continue
-            items, health, log = probe_feed(url, old, robots, now, cooldowns=backoff)
+            items, health, log = timed_probe(url, old, robots, now, cooldowns=backoff)
             health.pop('budget_deferred_since', None)
             results[index] = items, health, log
         return hosts, backoff, results
@@ -558,6 +569,7 @@ def run(cache_dir=None, source_ids=None, *, fresh_only=False):
     if not selected <= allowed:raise ValueError('Selected source is unknown, disabled or blocked')
     prior=read(ROOT/'state/articles.json',[])
     records={canonical(a['url']):dict(a) for a in prior if a['author_id'] in allowed and canonical(a['url']) not in blocked}
+    previous_urls = set(records)
     manual_items=read(ROOT/'config/manual_articles.json',[])
     if not fresh_only and cache_dir is None and not source_ids:
         from publisher_feeds import collect_publisher_candidates
@@ -601,7 +613,7 @@ def run(cache_dir=None, source_ids=None, *, fresh_only=False):
     def collect_feed(source, feed_id, url, magazine, cached, fetched=None):
         sid = source['id']
         old = state.get(feed_id, {})
-        items, health, log = fetched if fetched is not None else probe_feed(
+        items, health, log = fetched if fetched is not None else timed_probe(
             url, old, robots, dt.datetime.now(UTC), cached=cached,
             force=bool(source_ids), cooldowns=cooldowns)
         if magazine is not None:
@@ -642,7 +654,8 @@ def run(cache_dir=None, source_ids=None, *, fresh_only=False):
         state[feed_id] = health
         statuses.append({'id': sid, **log})
         print(feed_id, log['status'], log.get('items', ''), log.get('error', ''),
-              log.get('http_status', ''), log.get('retry_at', ''), flush=True)
+              log.get('http_status', ''), log.get('retry_at', ''),
+              f"{log.get('duration_seconds', 0):.2f}s", flush=True)
 
     feeds = []
     for source in sources:
@@ -669,6 +682,7 @@ def run(cache_dir=None, source_ids=None, *, fresh_only=False):
                if fresh_only and cache_dir is None and not source_ids else {})
     for index, feed in enumerate(feeds):
         collect_feed(*feed, fetched=fetched.get(index))
+    new_rss_articles = len(collected - previous_urls)
     # Backfill curator-verified article metadata outside the limited RSS window.
     # RSS entries take precedence. Manual records persist without pretending
     # that their day-precision publication date is an exact timestamp.
@@ -764,10 +778,12 @@ def run(cache_dir=None, source_ids=None, *, fresh_only=False):
     if not source_ids:
         previous = read(ROOT/'state/status.json', {})
         report['last_successful_at'] = previous.get('last_successful_at')
-        if report['successful_feeds'] and cache_dir is None:
+        coverage_ok = acceptable_coverage(report['successful_feeds'], report['total_feeds'])
+        if cache_dir is None and (coverage_ok if fresh_only else report['successful_feeds']):
             report['last_successful_at'] = dt.datetime.now(UTC).isoformat()
         report['duration_seconds'] = round(time.monotonic() - started, 2)
         report['feed_counts'] = dict(Counter(feed['status'] for feed in statuses))
+        report['new_rss_articles'] = new_rss_articles
         previous_public = {canonical(a['url']) for a in prior if a['status'] == 'published'}
         report['new_public_articles'] = sum(a['status'] == 'published' and a['url'] not in previous_public
                                             for a in articles)
