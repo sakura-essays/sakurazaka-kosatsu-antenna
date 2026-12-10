@@ -1,27 +1,48 @@
 {
-  "run_id": "48488174572",
+  "run_id": "48519472438",
   "run_attempt": "1",
-  "trigger": "schedule",
-  "mode": "collect",
-  "planned_rss_at_estimate": "2026-12-10T06:17:00+00:00",
-  "workflow_created_at": "2026-12-10T06:32:23+00:00",
-  "processing_started_at": "2026-12-10T06:32:33.824754+00:00",
-  "next_scheduled_rss_at": "2026-12-10T08:17:00+00:00",
+  "trigger": "push",
+  "mode": "normal",
+  "planned_rss_at_estimate": null,
+  "scheduled_trigger_at_estimate": null,
+  "schedule_expression": null,
+  "workflow_created_at": "2026-12-10T09:55:06.284586+00:00",
+  "processing_started_at": "2026-12-10T09:55:06.284586+00:00",
+  "next_scheduled_rss_at": "2026-12-10T10:17:00+00:00",
   "last_maintenance_at": null,
   "phase_seconds": {
-    "tests": 2.15,
-    "rss": 541.84,
-    "release_guard": 0.49,
-    "generation": 5.37
+    "tests": 2.94,
+    "rss": 625.88,
+    "release_guard": 0.6,
+    "generation": 5.89
   },
-  "last_rss_success_at": "2026-12-10T06:41:38.372049+00:00",
-  "last_rss_started_at": "2026-12-10T06:32:36.777605+00:00",
-  "last_site_generation_success_at": "2026-12-10T06:41:44.681066+00:00",
+  "last_site_publication_success_at": "2026-12-10T06:42:19Z",
+  "last_site_publication_verified_run": {
+    "run_id": "48488174572",
+    "run_attempt": "1"
+  },
+  "last_rss_failure_at": null,
+  "previous_consecutive_failed_runs": 0,
+  "last_major_error": null,
+  "schema_version": 2,
+  "last_rss_success_at": "2026-12-10T10:05:37.078443+00:00",
+  "last_rss_started_at": "2026-12-10T09:55:11.475661+00:00",
+  "last_site_generation_success_at": "2026-12-10T10:05:44.135236+00:00",
+  "publication_verification_jobs_url": "https://api.github.com/repos/sakura-essays/sakurazaka-kosatsu-antenna/actions/runs/48519472438/attempts/1/jobs",
   "feed_counts": {
     "ok": 496,
     "paused": 3,
     "unchanged": 8,
     "error": 2
   },
-  "new_public_articles_from_rss": 4
+  "target_feeds": 509,
+  "successful_feeds": 504,
+  "failed_feeds": 2,
+  "unavailable_feeds": 3,
+  "deferred_feeds": 0,
+  "new_rss_articles": 9,
+  "new_public_articles_from_rss": 3,
+  "rss_duration_seconds": 625.6,
+  "generation_elapsed_seconds": 637.85,
+  "rss_status": "degraded"
 }
