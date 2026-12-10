@@ -1,27 +1,27 @@
 {
-  "run_id": "48407620255",
+  "run_id": "48488174572",
   "run_attempt": "1",
   "trigger": "schedule",
   "mode": "collect",
-  "planned_rss_at_estimate": "2026-12-09T20:17:00+00:00",
-  "workflow_created_at": "2026-12-09T21:18:33+00:00",
-  "processing_started_at": "2026-12-09T21:18:41.751856+00:00",
-  "next_scheduled_rss_at": "2026-12-09T22:17:00+00:00",
+  "planned_rss_at_estimate": "2026-12-10T06:17:00+00:00",
+  "workflow_created_at": "2026-12-10T06:32:23+00:00",
+  "processing_started_at": "2026-12-10T06:32:33.824754+00:00",
+  "next_scheduled_rss_at": "2026-12-10T08:17:00+00:00",
   "last_maintenance_at": null,
   "phase_seconds": {
-    "tests": 2.5,
-    "rss": 588.6,
-    "release_guard": 0.6,
-    "generation": 5.94
+    "tests": 2.15,
+    "rss": 541.84,
+    "release_guard": 0.49,
+    "generation": 5.37
   },
-  "last_rss_success_at": "2026-12-09T21:28:33.447090+00:00",
-  "last_rss_started_at": "2026-12-09T21:18:45.123467+00:00",
-  "last_site_generation_success_at": "2026-12-09T21:28:40.493535+00:00",
+  "last_rss_success_at": "2026-12-10T06:41:38.372049+00:00",
+  "last_rss_started_at": "2026-12-10T06:32:36.777605+00:00",
+  "last_site_generation_success_at": "2026-12-10T06:41:44.681066+00:00",
   "feed_counts": {
-    "ok": 492,
+    "ok": 496,
     "paused": 3,
-    "error": 6,
-    "unchanged": 8
+    "unchanged": 8,
+    "error": 2
   },
-  "new_public_articles_from_rss": 0
+  "new_public_articles_from_rss": 4
 }
