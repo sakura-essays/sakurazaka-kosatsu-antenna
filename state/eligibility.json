@@ -1,37 +1,37 @@
 {
-  "updated_at": "2026-12-11T16:01:12.487257+00:00",
-  "collected_unique": 9393,
-  "new_auto_published": 4,
-  "new_auto_excluded": 6,
+  "updated_at": "2026-12-11T21:07:54.642995+00:00",
+  "collected_unique": 9447,
+  "new_auto_published": 20,
+  "new_auto_excluded": 0,
   "rechecked_and_published": 0,
-  "retry_count": 26,
-  "unresolved_count": 1395,
+  "retry_count": 24,
+  "unresolved_count": 1399,
   "manual_exceptions": 3,
-  "member_without_group_count": 163,
+  "member_without_group_count": 165,
   "member_without_group_by_decision": {
     "excluded: manual": 1,
     "excluded: other_topic": 53,
-    "retry: insufficient": 3,
+    "retry: insufficient": 5,
     "unresolved: fiction": 6,
     "unresolved: insufficient": 100
   },
   "overdue_in_retry": 0,
-  "fetch_failures": 2,
+  "fetch_failures": 0,
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 4,
+    "count": 20,
     "p50": 0.0,
     "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 4609,
-    "new -> excluded": 6,
-    "new -> published": 4,
-    "new -> retry": 3,
+    "excluded -> excluded": 4615,
+    "new -> published": 20,
+    "new -> retry": 2,
     "pending -> pending": 3,
-    "published -> published": 10295,
-    "retry -> retry": 23,
+    "published -> published": 10299,
+    "retry -> retry": 22,
+    "retry -> unresolved": 4,
     "unresolved -> unresolved": 1395
   },
   "decision_reasons": {
@@ -44,14 +44,14 @@
     "published: creator": 19,
     "published: editorial": 2200,
     "published: feed": 1164,
-    "published: member": 130,
+    "published: member": 139,
     "published: tag": 253,
-    "published: title": 4710,
+    "published: title": 4721,
     "published: work": 166,
     "retry: fiction": 1,
-    "retry: insufficient": 25,
+    "retry: insufficient": 23,
     "unresolved: fiction": 38,
-    "unresolved: insufficient": 1356,
+    "unresolved: insufficient": 1360,
     "unresolved: notice": 1
   },
   "authors": {
@@ -574,11 +574,11 @@
     },
     "bunko_x": {
       "collected": 25,
-      "collected_retry": 2,
-      "retry": 2,
-      "unresolved": 6,
+      "collected_retry": 1,
+      "retry": 1,
+      "unresolved": 7,
       "tier": "B",
-      "retry_rate_percent": 8.0
+      "retry_rate_percent": 4.0
     },
     "buridaikon": {
       "collected": 30,
@@ -1848,11 +1848,11 @@
     },
     "ni46": {
       "collected": 25,
-      "collected_retry": 3,
-      "retry": 3,
-      "unresolved": 10,
+      "collected_retry": 2,
+      "retry": 2,
+      "unresolved": 11,
       "tier": "B",
-      "retry_rate_percent": 12.0
+      "retry_rate_percent": 8.0
     },
     "nibunibutea2708": {
       "collected": 25,
@@ -1947,8 +1947,9 @@
       "retry_rate_percent": null
     },
     "nogizakaisbeautiful.seesaa.net": {
+      "collected": 14,
       "tier": "C",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "noidolnolife": {
       "collected": 30,
@@ -2239,8 +2240,11 @@
       "retry_rate_percent": 0.0
     },
     "sakamichiwatcher.seesaa.net": {
+      "collected": 15,
+      "collected_retry": 1,
+      "retry": 1,
       "tier": "C",
-      "retry_rate_percent": null
+      "retry_rate_percent": 6.67
     },
     "sakananosurimi": {
       "collected": 7,
@@ -2324,11 +2328,11 @@
     },
     "shiho_yofukashi": {
       "collected": 25,
-      "collected_retry": 3,
-      "retry": 3,
-      "unresolved": 23,
+      "collected_retry": 1,
+      "retry": 1,
+      "unresolved": 25,
       "tier": "B",
-      "retry_rate_percent": 12.0
+      "retry_rate_percent": 4.0
     },
     "shinigamidriver": {
       "collected": 8,
@@ -2358,9 +2362,10 @@
       "retry_rate_percent": 0.0
     },
     "shuminoblog.blogspot.com": {
+      "collected": 25,
       "unresolved": 2,
       "tier": "B",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "sibainu08": {
       "collected": 30,
@@ -2381,9 +2386,11 @@
     },
     "siragen": {
       "collected": 25,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 1,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 4.0
     },
     "skerok": {
       "collected": 25,
