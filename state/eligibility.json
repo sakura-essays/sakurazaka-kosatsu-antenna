@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-11T23:43:04.023864+00:00",
-  "collected_unique": 9418,
-  "new_auto_published": 1,
-  "new_auto_excluded": 2,
+  "updated_at": "2026-12-12T04:07:47.634244+00:00",
+  "collected_unique": 9426,
+  "new_auto_published": 3,
+  "new_auto_excluded": 7,
   "rechecked_and_published": 0,
   "retry_count": 24,
   "unresolved_count": 1399,
@@ -20,32 +20,32 @@
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 1,
+    "count": 3,
     "p50": 0.0,
     "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 4615,
-    "new -> excluded": 2,
-    "new -> published": 1,
+    "excluded -> excluded": 4617,
+    "new -> excluded": 7,
+    "new -> published": 3,
     "pending -> pending": 3,
-    "published -> published": 10319,
+    "published -> published": 10320,
     "retry -> retry": 24,
     "unresolved -> unresolved": 1399
   },
   "decision_reasons": {
     "excluded: feed": 10,
     "excluded: fiction": 18,
-    "excluded: notice": 8,
-    "excluded: other_topic": 4105,
+    "excluded: notice": 9,
+    "excluded: other_topic": 4111,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 19,
     "published: editorial": 2200,
-    "published: feed": 1164,
+    "published: feed": 1165,
     "published: member": 139,
     "published: tag": 253,
-    "published: title": 4722,
+    "published: title": 4724,
     "published: work": 166,
     "retry: fiction": 1,
     "retry: insufficient": 23,
@@ -1246,9 +1246,10 @@
       "retry_rate_percent": 0.0
     },
     "kazeno-yukue.com": {
+      "collected": 9,
       "unresolved": 3,
       "tier": "B",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "kazuhito_hinata": {
       "collected": 18,
@@ -1516,7 +1517,7 @@
       "retry_rate_percent": 0.0
     },
     "lively_fennel526": {
-      "collected": 56,
+      "collected": 55,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
