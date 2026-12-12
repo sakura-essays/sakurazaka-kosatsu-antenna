@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-12T04:07:47.634244+00:00",
-  "collected_unique": 9426,
-  "new_auto_published": 3,
-  "new_auto_excluded": 7,
+  "updated_at": "2026-12-12T08:34:37.777839+00:00",
+  "collected_unique": 9455,
+  "new_auto_published": 1,
+  "new_auto_excluded": 2,
   "rechecked_and_published": 0,
-  "retry_count": 24,
-  "unresolved_count": 1399,
+  "retry_count": 21,
+  "unresolved_count": 1403,
   "manual_exceptions": 3,
   "member_without_group_count": 165,
   "member_without_group_by_decision": {
@@ -16,28 +16,30 @@
     "unresolved: insufficient": 100
   },
   "overdue_in_retry": 0,
-  "fetch_failures": 2,
+  "fetch_failures": 0,
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 3,
+    "count": 1,
     "p50": 0.0,
     "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 4617,
-    "new -> excluded": 7,
-    "new -> published": 3,
+    "excluded -> excluded": 4624,
+    "new -> excluded": 2,
+    "new -> published": 1,
+    "new -> retry": 1,
     "pending -> pending": 3,
-    "published -> published": 10320,
-    "retry -> retry": 24,
+    "published -> published": 10323,
+    "retry -> retry": 20,
+    "retry -> unresolved": 4,
     "unresolved -> unresolved": 1399
   },
   "decision_reasons": {
     "excluded: feed": 10,
     "excluded: fiction": 18,
     "excluded: notice": 9,
-    "excluded: other_topic": 4111,
+    "excluded: other_topic": 4113,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 19,
@@ -45,12 +47,12 @@
     "published: feed": 1165,
     "published: member": 139,
     "published: tag": 253,
-    "published: title": 4724,
+    "published: title": 4725,
     "published: work": 166,
     "retry: fiction": 1,
-    "retry: insufficient": 23,
+    "retry: insufficient": 20,
     "unresolved: fiction": 38,
-    "unresolved: insufficient": 1360,
+    "unresolved: insufficient": 1364,
     "unresolved: notice": 1
   },
   "authors": {
@@ -1171,10 +1173,9 @@
     },
     "jellyfish_kaimii": {
       "collected": 25,
-      "collected_retry": 1,
-      "retry": 1,
+      "unresolved": 1,
       "tier": "B",
-      "retry_rate_percent": 4.0
+      "retry_rate_percent": 0.0
     },
     "jsapanexco": {
       "collected": 25,
@@ -1236,9 +1237,11 @@
     },
     "kawaya333": {
       "collected": 25,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 2,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 4.0
     },
     "kayn_0424": {
       "collected": 2,
@@ -1481,11 +1484,11 @@
     },
     "light_clover2567": {
       "collected": 34,
-      "collected_retry": 5,
-      "retry": 5,
-      "unresolved": 8,
+      "collected_retry": 4,
+      "retry": 4,
+      "unresolved": 9,
       "tier": "B",
-      "retry_rate_percent": 14.71
+      "retry_rate_percent": 11.76
     },
     "lightningrod46": {
       "collected": 30,
@@ -1848,11 +1851,11 @@
     },
     "ni46": {
       "collected": 25,
-      "collected_retry": 2,
-      "retry": 2,
-      "unresolved": 11,
+      "collected_retry": 1,
+      "retry": 1,
+      "unresolved": 12,
       "tier": "B",
-      "retry_rate_percent": 8.0
+      "retry_rate_percent": 4.0
     },
     "nibunibutea2708": {
       "collected": 25,
@@ -1947,8 +1950,9 @@
       "retry_rate_percent": null
     },
     "nogizakaisbeautiful.seesaa.net": {
+      "collected": 14,
       "tier": "A",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "noidolnolife": {
       "collected": 30,
@@ -2239,9 +2243,11 @@
       "retry_rate_percent": 0.0
     },
     "sakamichiwatcher.seesaa.net": {
+      "collected": 15,
+      "collected_retry": 1,
       "retry": 1,
       "tier": "A",
-      "retry_rate_percent": null
+      "retry_rate_percent": 6.67
     },
     "sakananosurimi": {
       "collected": 7,
@@ -2798,11 +2804,9 @@
     },
     "witty_yarrow2667": {
       "collected": 25,
-      "collected_retry": 1,
-      "retry": 1,
-      "unresolved": 5,
+      "unresolved": 6,
       "tier": "B",
-      "retry_rate_percent": 4.0
+      "retry_rate_percent": 0.0
     },
     "witty_zuuki": {
       "collected": 23,
