@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-12T13:08:26.815294+00:00",
-  "collected_unique": 9401,
-  "new_auto_published": 2,
-  "new_auto_excluded": 9,
+  "updated_at": "2026-12-12T14:54:35.827803+00:00",
+  "collected_unique": 9392,
+  "new_auto_published": 1,
+  "new_auto_excluded": 4,
   "rechecked_and_published": 0,
-  "retry_count": 24,
+  "retry_count": 25,
   "unresolved_count": 1403,
   "manual_exceptions": 3,
   "member_without_group_count": 166,
@@ -20,36 +20,36 @@
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 2,
+    "count": 1,
     "p50": 0.0,
     "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 4626,
-    "new -> excluded": 9,
-    "new -> published": 2,
-    "new -> retry": 3,
+    "excluded -> excluded": 4635,
+    "new -> excluded": 4,
+    "new -> published": 1,
+    "new -> retry": 1,
     "pending -> pending": 3,
-    "published -> published": 10324,
-    "retry -> retry": 21,
+    "published -> published": 10326,
+    "retry -> retry": 24,
     "unresolved -> unresolved": 1403
   },
   "decision_reasons": {
     "excluded: feed": 10,
     "excluded: fiction": 18,
     "excluded: notice": 9,
-    "excluded: other_topic": 4122,
+    "excluded: other_topic": 4126,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 19,
     "published: editorial": 2200,
-    "published: feed": 1166,
+    "published: feed": 1167,
     "published: member": 140,
     "published: tag": 253,
     "published: title": 4725,
     "published: work": 166,
     "retry: fiction": 2,
-    "retry: insufficient": 22,
+    "retry: insufficient": 23,
     "unresolved: fiction": 38,
     "unresolved: insufficient": 1364,
     "unresolved: notice": 1
@@ -1247,10 +1247,9 @@
       "retry_rate_percent": 0.0
     },
     "kazeno-yukue.com": {
-      "collected": 9,
       "unresolved": 3,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": null
     },
     "kazuhito_hinata": {
       "collected": 18,
@@ -2964,9 +2963,11 @@
     },
     "yuz_inu": {
       "collected": 25,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 6,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 4.0
     },
     "yuzunyank_0628": {
       "collected": 2,
