@@ -1,57 +1,60 @@
 {
-  "updated_at": "2026-12-13T05:07:46.747004+00:00",
-  "collected_unique": 9426,
-  "new_auto_published": 2,
+  "updated_at": "2026-12-13T10:07:49.493226+00:00",
+  "collected_unique": 9417,
+  "new_auto_published": 4,
   "new_auto_excluded": 4,
   "rechecked_and_published": 0,
   "retry_count": 26,
-  "unresolved_count": 1407,
+  "unresolved_count": 1410,
   "manual_exceptions": 3,
-  "member_without_group_count": 168,
+  "member_without_group_count": 169,
   "member_without_group_by_decision": {
     "excluded: manual": 1,
     "excluded: other_topic": 55,
-    "retry: insufficient": 5,
+    "retry: insufficient": 4,
+    "retry: sensitive": 1,
     "unresolved: fiction": 6,
-    "unresolved: insufficient": 101
+    "unresolved: insufficient": 102
   },
   "overdue_in_retry": 0,
   "fetch_failures": 2,
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 2,
+    "count": 4,
     "p50": 0.0,
     "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 4645,
+    "excluded -> excluded": 4649,
     "new -> excluded": 4,
-    "new -> published": 2,
-    "new -> retry": 2,
+    "new -> published": 4,
+    "new -> retry": 3,
     "pending -> pending": 3,
-    "published -> published": 10329,
-    "retry -> retry": 24,
+    "published -> published": 10331,
+    "retry -> retry": 23,
+    "retry -> unresolved": 3,
     "unresolved -> unresolved": 1407
   },
   "decision_reasons": {
     "excluded: feed": 10,
     "excluded: fiction": 18,
     "excluded: notice": 9,
-    "excluded: other_topic": 4136,
+    "excluded: other_topic": 4140,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 19,
     "published: editorial": 2200,
-    "published: feed": 1168,
-    "published: member": 140,
+    "published: feed": 1170,
+    "published: member": 141,
     "published: tag": 253,
-    "published: title": 4728,
+    "published: title": 4729,
     "published: work": 166,
     "retry: fiction": 2,
-    "retry: insufficient": 24,
+    "retry: insufficient": 23,
+    "retry: sensitive": 1,
     "unresolved: fiction": 38,
-    "unresolved: insufficient": 1368,
+    "unresolved: insufficient": 1371,
     "unresolved: notice": 1
   },
   "authors": {
@@ -951,9 +954,11 @@
     },
     "hattori823": {
       "collected": 25,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 20,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 4.0
     },
     "hayashi10": {
       "collected": 25,
@@ -1058,11 +1063,11 @@
     },
     "holy_oxalis1429": {
       "collected": 25,
-      "collected_retry": 1,
-      "retry": 1,
+      "collected_retry": 2,
+      "retry": 2,
       "unresolved": 10,
       "tier": "B",
-      "retry_rate_percent": 4.0
+      "retry_rate_percent": 8.0
     },
     "honoyuzu_skz46": {
       "collected": 2,
@@ -1250,10 +1255,9 @@
       "retry_rate_percent": 0.0
     },
     "kazeno-yukue.com": {
-      "collected": 9,
       "unresolved": 3,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": null
     },
     "kazuhito_hinata": {
       "collected": 18,
@@ -1456,11 +1460,9 @@
     },
     "legit_hare5977": {
       "collected": 25,
-      "collected_retry": 2,
-      "retry": 2,
-      "unresolved": 8,
+      "unresolved": 10,
       "tier": "B",
-      "retry_rate_percent": 8.0
+      "retry_rate_percent": 0.0
     },
     "leoc": {
       "collected": 23,
@@ -1485,11 +1487,11 @@
     },
     "light_clover2567": {
       "collected": 34,
-      "collected_retry": 5,
-      "retry": 5,
+      "collected_retry": 6,
+      "retry": 6,
       "unresolved": 10,
       "tier": "B",
-      "retry_rate_percent": 14.71
+      "retry_rate_percent": 17.65
     },
     "lightningrod46": {
       "collected": 30,
@@ -2219,11 +2221,9 @@
     },
     "safe_abelia4431": {
       "collected": 25,
-      "collected_retry": 1,
-      "retry": 1,
-      "unresolved": 11,
+      "unresolved": 12,
       "tier": "B",
-      "retry_rate_percent": 4.0
+      "retry_rate_percent": 0.0
     },
     "sailunet": {
       "collected": 20,
