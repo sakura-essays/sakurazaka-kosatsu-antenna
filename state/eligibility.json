@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-12T19:07:47.593783+00:00",
-  "collected_unique": 9392,
+  "updated_at": "2026-12-13T00:07:46.771125+00:00",
+  "collected_unique": 9446,
   "new_auto_published": 1,
-  "new_auto_excluded": 3,
+  "new_auto_excluded": 4,
   "rechecked_and_published": 0,
   "retry_count": 24,
-  "unresolved_count": 1406,
+  "unresolved_count": 1407,
   "manual_exceptions": 3,
   "member_without_group_count": 167,
   "member_without_group_by_decision": {
@@ -16,7 +16,7 @@
     "unresolved: insufficient": 101
   },
   "overdue_in_retry": 0,
-  "fetch_failures": 2,
+  "fetch_failures": 0,
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
@@ -25,22 +25,21 @@
     "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 4638,
-    "excluded -> unresolved": 1,
-    "new -> excluded": 3,
+    "excluded -> excluded": 4641,
+    "new -> excluded": 4,
     "new -> published": 1,
     "new -> retry": 1,
     "pending -> pending": 3,
-    "published -> published": 10327,
+    "published -> published": 10328,
     "retry -> retry": 23,
-    "retry -> unresolved": 2,
-    "unresolved -> unresolved": 1403
+    "retry -> unresolved": 1,
+    "unresolved -> unresolved": 1406
   },
   "decision_reasons": {
     "excluded: feed": 10,
     "excluded: fiction": 18,
     "excluded: notice": 9,
-    "excluded: other_topic": 4128,
+    "excluded: other_topic": 4132,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 19,
@@ -48,12 +47,12 @@
     "published: feed": 1167,
     "published: member": 140,
     "published: tag": 253,
-    "published: title": 4726,
+    "published: title": 4727,
     "published: work": 166,
     "retry: fiction": 2,
     "retry: insufficient": 22,
     "unresolved: fiction": 38,
-    "unresolved: insufficient": 1367,
+    "unresolved: insufficient": 1368,
     "unresolved: notice": 1
   },
   "authors": {
@@ -1952,8 +1951,9 @@
       "retry_rate_percent": null
     },
     "nogizakaisbeautiful.seesaa.net": {
+      "collected": 14,
       "tier": "A",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "noidolnolife": {
       "collected": 30,
@@ -2127,9 +2127,11 @@
     },
     "qururi_46": {
       "collected": 25,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 4,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 4.0
     },
     "r1242": {
       "collected": 6,
@@ -2244,9 +2246,11 @@
       "retry_rate_percent": 0.0
     },
     "sakamichiwatcher.seesaa.net": {
+      "collected": 15,
+      "collected_retry": 1,
       "retry": 1,
       "tier": "A",
-      "retry_rate_percent": null
+      "retry_rate_percent": 6.67
     },
     "sakananosurimi": {
       "collected": 7,
@@ -2330,11 +2334,11 @@
     },
     "shiho_yofukashi": {
       "collected": 25,
-      "collected_retry": 2,
-      "retry": 2,
-      "unresolved": 25,
+      "collected_retry": 1,
+      "retry": 1,
+      "unresolved": 26,
       "tier": "B",
-      "retry_rate_percent": 8.0
+      "retry_rate_percent": 4.0
     },
     "shinigamidriver": {
       "collected": 8,
@@ -2364,9 +2368,10 @@
       "retry_rate_percent": 0.0
     },
     "shuminoblog.blogspot.com": {
+      "collected": 25,
       "unresolved": 2,
       "tier": "B",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "sibainu08": {
       "collected": 30,
