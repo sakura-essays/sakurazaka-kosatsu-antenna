@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-13T19:07:47.649722+00:00",
-  "collected_unique": 9419,
+  "updated_at": "2026-12-13T23:53:32.612616+00:00",
+  "collected_unique": 9418,
   "new_auto_published": 2,
   "new_auto_excluded": 2,
   "rechecked_and_published": 0,
-  "retry_count": 28,
+  "retry_count": 30,
   "unresolved_count": 1415,
   "manual_exceptions": 3,
-  "member_without_group_count": 170,
+  "member_without_group_count": 171,
   "member_without_group_by_decision": {
     "excluded: manual": 1,
     "excluded: other_topic": 55,
     "retry: insufficient": 4,
-    "retry: sensitive": 1,
+    "retry: sensitive": 2,
     "unresolved: fiction": 6,
     "unresolved: insufficient": 103
   },
@@ -26,33 +26,32 @@
     "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 4658,
+    "excluded -> excluded": 4660,
     "new -> excluded": 2,
     "new -> published": 2,
-    "new -> retry": 3,
+    "new -> retry": 2,
     "pending -> pending": 3,
-    "published -> published": 10338,
-    "retry -> retry": 25,
-    "retry -> unresolved": 5,
-    "unresolved -> unresolved": 1410
+    "published -> published": 10340,
+    "retry -> retry": 28,
+    "unresolved -> unresolved": 1415
   },
   "decision_reasons": {
     "excluded: feed": 10,
     "excluded: fiction": 18,
     "excluded: notice": 9,
-    "excluded: other_topic": 4147,
+    "excluded: other_topic": 4149,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 19,
     "published: editorial": 2200,
-    "published: feed": 1172,
-    "published: member": 141,
+    "published: feed": 1173,
+    "published: member": 142,
     "published: tag": 253,
     "published: title": 4731,
     "published: work": 167,
     "retry: fiction": 3,
-    "retry: insufficient": 24,
-    "retry: sensitive": 1,
+    "retry: insufficient": 25,
+    "retry: sensitive": 2,
     "unresolved: fiction": 38,
     "unresolved: insufficient": 1376,
     "unresolved: notice": 1
@@ -891,9 +890,11 @@
     },
     "gold270001": {
       "collected": 30,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 2,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 3.33
     },
     "gomashio-salad.com": {
       "tier": "B",
@@ -2333,11 +2334,11 @@
     },
     "shiho_yofukashi": {
       "collected": 25,
-      "collected_retry": 1,
-      "retry": 1,
+      "collected_retry": 2,
+      "retry": 2,
       "unresolved": 26,
       "tier": "B",
-      "retry_rate_percent": 4.0
+      "retry_rate_percent": 8.0
     },
     "shinigamidriver": {
       "collected": 8,
@@ -2759,7 +2760,7 @@
       "retry_rate_percent": 0.0
     },
     "unique_ixora6392": {
-      "collected": 15,
+      "collected": 14,
       "unresolved": 1,
       "tier": "A",
       "retry_rate_percent": 0.0
