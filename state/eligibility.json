@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15T00:07:41.414798+00:00",
+  "updated_at": "2026-12-15T03:07:25.957668+00:00",
   "collected_unique": 9423,
-  "new_auto_published": 3,
-  "new_auto_excluded": 2,
+  "new_auto_published": 0,
+  "new_auto_excluded": 4,
   "rechecked_and_published": 0,
   "retry_count": 30,
   "unresolved_count": 1424,
@@ -17,29 +17,27 @@
     "unresolved: insufficient": 105
   },
   "overdue_in_retry": 0,
-  "fetch_failures": 8,
+  "fetch_failures": 2,
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 3,
-    "p50": 0.0,
-    "max": 0.0
+    "count": 0,
+    "p50": null,
+    "max": null
   },
   "transitions": {
-    "excluded -> excluded": 4678,
-    "new -> excluded": 2,
-    "new -> published": 3,
+    "excluded -> excluded": 4680,
+    "new -> excluded": 4,
     "pending -> pending": 3,
-    "published -> published": 10352,
+    "published -> published": 10355,
     "retry -> retry": 30,
-    "retry -> unresolved": 2,
-    "unresolved -> unresolved": 1422
+    "unresolved -> unresolved": 1424
   },
   "decision_reasons": {
     "excluded: feed": 10,
     "excluded: fiction": 18,
     "excluded: notice": 9,
-    "excluded: other_topic": 4167,
+    "excluded: other_topic": 4171,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 19,
