@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-15T03:07:25.957668+00:00",
-  "collected_unique": 9423,
-  "new_auto_published": 0,
-  "new_auto_excluded": 4,
+  "updated_at": "2026-12-15T08:08:19.002749+00:00",
+  "collected_unique": 9460,
+  "new_auto_published": 2,
+  "new_auto_excluded": 2,
   "rechecked_and_published": 0,
-  "retry_count": 30,
+  "retry_count": 31,
   "unresolved_count": 1424,
   "manual_exceptions": 3,
   "member_without_group_count": 174,
@@ -17,17 +17,19 @@
     "unresolved: insufficient": 105
   },
   "overdue_in_retry": 0,
-  "fetch_failures": 2,
+  "fetch_failures": 0,
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 0,
-    "p50": null,
-    "max": null
+    "count": 2,
+    "p50": 0.0,
+    "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 4680,
-    "new -> excluded": 4,
+    "excluded -> excluded": 4684,
+    "new -> excluded": 2,
+    "new -> published": 2,
+    "new -> retry": 1,
     "pending -> pending": 3,
     "published -> published": 10355,
     "retry -> retry": 30,
@@ -37,7 +39,7 @@
     "excluded: feed": 10,
     "excluded: fiction": 18,
     "excluded: notice": 9,
-    "excluded: other_topic": 4171,
+    "excluded: other_topic": 4173,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 19,
@@ -45,10 +47,10 @@
     "published: feed": 1176,
     "published: member": 144,
     "published: tag": 253,
-    "published: title": 4739,
+    "published: title": 4741,
     "published: work": 167,
     "retry: fiction": 3,
-    "retry: insufficient": 25,
+    "retry: insufficient": 26,
     "retry: sensitive": 2,
     "unresolved: fiction": 39,
     "unresolved: insufficient": 1384,
@@ -540,9 +542,10 @@
       "retry_rate_percent": 0.0
     },
     "blueroll.jp": {
+      "collected": 7,
       "unresolved": 2,
       "tier": "A",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "bluesuikun": {
       "collected": 25,
@@ -1081,9 +1084,11 @@
     },
     "hot_wolf3427": {
       "collected": 25,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 2,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 4.0
     },
     "hsj231od": {
       "collected": 25,
@@ -1958,8 +1963,9 @@
       "retry_rate_percent": null
     },
     "nogizakaisbeautiful.seesaa.net": {
+      "collected": 14,
       "tier": "A",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "noidolnolife": {
       "collected": 30,
@@ -2105,7 +2111,7 @@
       "retry_rate_percent": 0.0
     },
     "polyscore": {
-      "collected": 3,
+      "collected": 4,
       "tier": "C",
       "retry_rate_percent": 0.0
     },
@@ -2252,9 +2258,10 @@
       "retry_rate_percent": 0.0
     },
     "sakamichiwatcher.seesaa.net": {
+      "collected": 15,
       "unresolved": 1,
       "tier": "A",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "sakananosurimi": {
       "collected": 7,
