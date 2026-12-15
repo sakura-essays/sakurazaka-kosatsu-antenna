@@ -1,60 +1,59 @@
 {
-  "updated_at": "2026-12-14T19:08:13.746723+00:00",
+  "updated_at": "2026-12-15T00:07:41.414798+00:00",
   "collected_unique": 9423,
-  "new_auto_published": 2,
-  "new_auto_excluded": 1,
+  "new_auto_published": 3,
+  "new_auto_excluded": 2,
   "rechecked_and_published": 0,
-  "retry_count": 32,
-  "unresolved_count": 1422,
+  "retry_count": 30,
+  "unresolved_count": 1424,
   "manual_exceptions": 3,
   "member_without_group_count": 174,
   "member_without_group_by_decision": {
     "excluded: manual": 1,
     "excluded: other_topic": 56,
-    "retry: insufficient": 6,
+    "retry: insufficient": 4,
     "retry: sensitive": 2,
     "unresolved: fiction": 6,
-    "unresolved: insufficient": 103
+    "unresolved: insufficient": 105
   },
   "overdue_in_retry": 0,
-  "fetch_failures": 2,
+  "fetch_failures": 8,
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 2,
+    "count": 3,
     "p50": 0.0,
     "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 4677,
-    "new -> excluded": 1,
-    "new -> published": 2,
-    "new -> retry": 2,
+    "excluded -> excluded": 4678,
+    "new -> excluded": 2,
+    "new -> published": 3,
     "pending -> pending": 3,
-    "published -> published": 10350,
+    "published -> published": 10352,
     "retry -> retry": 30,
-    "retry -> unresolved": 3,
-    "unresolved -> unresolved": 1419
+    "retry -> unresolved": 2,
+    "unresolved -> unresolved": 1422
   },
   "decision_reasons": {
     "excluded: feed": 10,
     "excluded: fiction": 18,
     "excluded: notice": 9,
-    "excluded: other_topic": 4165,
+    "excluded: other_topic": 4167,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 19,
     "published: editorial": 2200,
-    "published: feed": 1175,
+    "published: feed": 1176,
     "published: member": 144,
     "published: tag": 253,
-    "published: title": 4737,
+    "published: title": 4739,
     "published: work": 167,
     "retry: fiction": 3,
-    "retry: insufficient": 27,
+    "retry: insufficient": 25,
     "retry: sensitive": 2,
     "unresolved: fiction": 39,
-    "unresolved: insufficient": 1382,
+    "unresolved: insufficient": 1384,
     "unresolved: notice": 1
   },
   "authors": {
@@ -2255,7 +2254,7 @@
       "retry_rate_percent": 0.0
     },
     "sakamichiwatcher.seesaa.net": {
-      "retry": 1,
+      "unresolved": 1,
       "tier": "A",
       "retry_rate_percent": null
     },
@@ -2399,11 +2398,9 @@
     },
     "siragen": {
       "collected": 25,
-      "collected_retry": 1,
-      "retry": 1,
-      "unresolved": 1,
+      "unresolved": 2,
       "tier": "B",
-      "retry_rate_percent": 4.0
+      "retry_rate_percent": 0.0
     },
     "skerok": {
       "collected": 25,
