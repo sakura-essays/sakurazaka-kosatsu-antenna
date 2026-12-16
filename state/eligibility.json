@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-16T18:59:16.646394+00:00",
-  "collected_unique": 9419,
+  "updated_at": "2026-12-16T21:29:46.491570+00:00",
+  "collected_unique": 9444,
   "new_auto_published": 0,
-  "new_auto_excluded": 0,
+  "new_auto_excluded": 2,
   "rechecked_and_published": 0,
-  "retry_count": 30,
-  "unresolved_count": 1440,
+  "retry_count": 27,
+  "unresolved_count": 1443,
   "manual_exceptions": 3,
   "member_without_group_count": 177,
   "member_without_group_by_decision": {
@@ -28,16 +28,18 @@
   },
   "transitions": {
     "excluded -> excluded": 4719,
+    "new -> excluded": 2,
     "pending -> pending": 3,
     "published -> published": 10365,
-    "retry -> retry": 30,
+    "retry -> retry": 27,
+    "retry -> unresolved": 3,
     "unresolved -> unresolved": 1440
   },
   "decision_reasons": {
     "excluded: feed": 10,
     "excluded: fiction": 18,
     "excluded: notice": 10,
-    "excluded: other_topic": 4205,
+    "excluded: other_topic": 4207,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 19,
@@ -48,10 +50,10 @@
     "published: title": 4746,
     "published: work": 167,
     "retry: fiction": 3,
-    "retry: insufficient": 26,
+    "retry: insufficient": 23,
     "retry: sensitive": 1,
     "unresolved: fiction": 41,
-    "unresolved: insufficient": 1397,
+    "unresolved: insufficient": 1400,
     "unresolved: notice": 1,
     "unresolved: sensitive": 1
   },
@@ -951,11 +953,9 @@
     },
     "hattori823": {
       "collected": 25,
-      "collected_retry": 1,
-      "retry": 1,
-      "unresolved": 21,
+      "unresolved": 22,
       "tier": "B",
-      "retry_rate_percent": 4.0
+      "retry_rate_percent": 0.0
     },
     "hayashi10": {
       "collected": 25,
@@ -1220,11 +1220,9 @@
     },
     "kakkysan_4g46": {
       "collected": 25,
-      "collected_retry": 1,
-      "retry": 1,
-      "unresolved": 9,
+      "unresolved": 10,
       "tier": "B",
-      "retry_rate_percent": 4.0
+      "retry_rate_percent": 0.0
     },
     "kansou-blog.jp": {
       "collected": 30,
@@ -1959,9 +1957,10 @@
       "retry_rate_percent": 5.0
     },
     "nogizaka64.blogspot.com": {
+      "collected": 25,
       "unresolved": 4,
       "tier": "B",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "nogizakaisbeautiful.seesaa.net": {
       "tier": "A",
@@ -2983,11 +2982,9 @@
     },
     "yuz_inu": {
       "collected": 25,
-      "collected_retry": 1,
-      "retry": 1,
-      "unresolved": 7,
+      "unresolved": 8,
       "tier": "B",
-      "retry_rate_percent": 4.0
+      "retry_rate_percent": 0.0
     },
     "yuzunyank_0628": {
       "collected": 2,
