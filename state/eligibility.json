@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16T05:07:52.114801+00:00",
+  "updated_at": "2026-12-16T07:02:00.468943+00:00",
   "collected_unique": 9444,
   "new_auto_published": 1,
-  "new_auto_excluded": 4,
+  "new_auto_excluded": 0,
   "rechecked_and_published": 0,
   "retry_count": 31,
   "unresolved_count": 1433,
@@ -26,14 +26,12 @@
     "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 4704,
-    "new -> excluded": 4,
+    "excluded -> excluded": 4708,
     "new -> published": 1,
     "pending -> pending": 3,
-    "published -> published": 10362,
+    "published -> published": 10363,
     "retry -> retry": 31,
-    "retry -> unresolved": 2,
-    "unresolved -> unresolved": 1431
+    "unresolved -> unresolved": 1433
   },
   "decision_reasons": {
     "excluded: feed": 10,
@@ -44,7 +42,7 @@
     "published: author_context": 12,
     "published: creator": 19,
     "published: editorial": 2200,
-    "published: feed": 1177,
+    "published: feed": 1178,
     "published: member": 144,
     "published: tag": 253,
     "published: title": 4746,
