@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16T17:08:05.148777+00:00",
-  "collected_unique": 9448,
+  "updated_at": "2026-12-16T18:59:16.646394+00:00",
+  "collected_unique": 9419,
   "new_auto_published": 0,
-  "new_auto_excluded": 6,
+  "new_auto_excluded": 0,
   "rechecked_and_published": 0,
   "retry_count": 30,
   "unresolved_count": 1440,
@@ -18,7 +18,7 @@
     "unresolved: sensitive": 1
   },
   "overdue_in_retry": 0,
-  "fetch_failures": 0,
+  "fetch_failures": 2,
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
@@ -27,14 +27,11 @@
     "max": null
   },
   "transitions": {
-    "excluded -> excluded": 4713,
-    "new -> excluded": 6,
-    "new -> retry": 2,
+    "excluded -> excluded": 4719,
     "pending -> pending": 3,
     "published -> published": 10365,
-    "retry -> retry": 28,
-    "retry -> unresolved": 4,
-    "unresolved -> unresolved": 1436
+    "retry -> retry": 30,
+    "unresolved -> unresolved": 1440
   },
   "decision_reasons": {
     "excluded: feed": 10,
@@ -1967,9 +1964,8 @@
       "retry_rate_percent": null
     },
     "nogizakaisbeautiful.seesaa.net": {
-      "collected": 14,
       "tier": "A",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": null
     },
     "noidolnolife": {
       "collected": 30,
@@ -2260,10 +2256,9 @@
       "retry_rate_percent": 0.0
     },
     "sakamichiwatcher.seesaa.net": {
-      "collected": 15,
       "unresolved": 1,
       "tier": "A",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": null
     },
     "sakananosurimi": {
       "collected": 7,
