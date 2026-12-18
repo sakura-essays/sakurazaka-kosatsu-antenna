@@ -292,6 +292,449 @@
       "seeded": true,
       "next": "2027-02-16T04:20:37.952794+00:00",
       "reason": "公開一覧の終端を確認できない。公開経路の再確認を待つ"
+    },
+    "akabaneouji.blogspot.com": {
+      "home": "https://akabaneouji.blogspot.com",
+      "pages": {
+        "https://akabaneouji.blogspot.com": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
+        "https://akabaneouji.blogspot.com/sitemap.xml": {},
+        "https://akabaneouji.blogspot.com/search?updated-max=2026-11-20T12%3A00%3A00%2B09%3A00&max-results=12": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-18T14:26:32.403445+00:00",
+      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "ameblo-1012a5": {
+      "home": "https://ameblo.jp/1012a5",
+      "pages": {
+        "https://ameblo.jp/1012a5/entrylist.html": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
+        "https://ameblo.jp/1012a5": {},
+        "https://ameblo.jp/1012a5/entrylist-2.html": {},
+        "https://ameblo.jp/1012a5/archive-202612.html": {},
+        "https://ameblo.jp/1012a5/theme-10083710027.html": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-18T14:26:32.403445+00:00",
+      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "ameblo-5151-555666": {
+      "home": "https://ameblo.jp/5151-555666",
+      "pages": {
+        "https://ameblo.jp/5151-555666/entrylist.html": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
+        "https://ameblo.jp/5151-555666": {},
+        "https://ameblo.jp/5151-555666/entrylist-2.html": {},
+        "https://ameblo.jp/5151-555666/archive-202612.html": {},
+        "https://ameblo.jp/5151-555666/theme-10105713301.html": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-18T14:26:32.403445+00:00",
+      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "ameblo-982274": {
+      "home": "https://ameblo.jp/982274",
+      "pages": {
+        "https://ameblo.jp/982274/entrylist.html": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
+        "https://ameblo.jp/982274": {},
+        "https://ameblo.jp/982274/entrylist-2.html": {},
+        "https://ameblo.jp/982274/archive-202612.html": {},
+        "https://ameblo.jp/982274/theme-10102777550.html": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-18T14:26:32.403445+00:00",
+      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "ameblo-allsunday55": {
+      "home": "https://ameblo.jp/allsunday55",
+      "pages": {
+        "https://ameblo.jp/allsunday55/entrylist.html": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
+        "https://ameblo.jp/allsunday55": {},
+        "https://ameblo.jp/allsunday55/entrylist-2.html": {},
+        "https://ameblo.jp/allsunday55/archive-202612.html": {},
+        "https://ameblo.jp/allsunday55/theme-10112009124.html": {},
+        "https://ameblo.jp/allsunday55/entrylist-3.html": {},
+        "https://ameblo.jp/allsunday55/entrylist-4.html": {},
+        "https://ameblo.jp/allsunday55/entrylist-5.html": {},
+        "https://ameblo.jp/allsunday55/entrylist-35.html": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-18T14:26:32.403445+00:00",
+      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "ameblo-anbro-dairy": {
+      "home": "https://ameblo.jp/anbro-dairy",
+      "pages": {
+        "https://ameblo.jp/anbro-dairy/entrylist.html": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
+        "https://ameblo.jp/anbro-dairy": {},
+        "https://ameblo.jp/anbro-dairy/entrylist-2.html": {},
+        "https://ameblo.jp/anbro-dairy/archive-202612.html": {},
+        "https://ameblo.jp/anbro-dairy/theme-10109291019.html": {},
+        "https://ameblo.jp/anbro-dairy/entrylist-3.html": {},
+        "https://ameblo.jp/anbro-dairy/entrylist-4.html": {},
+        "https://ameblo.jp/anbro-dairy/entrylist-5.html": {},
+        "https://ameblo.jp/anbro-dairy/entrylist-24.html": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-18T14:26:32.403445+00:00",
+      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "ameblo-collection-moto-0717": {
+      "home": "https://ameblo.jp/collection-moto-0717",
+      "pages": {
+        "https://ameblo.jp/collection-moto-0717/entrylist.html": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
+        "https://ameblo.jp/collection-moto-0717": {},
+        "https://ameblo.jp/collection-moto-0717/entrylist-2.html": {},
+        "https://ameblo.jp/collection-moto-0717/archive-202612.html": {},
+        "https://ameblo.jp/collection-moto-0717/theme-10099701656.html": {},
+        "https://ameblo.jp/collection-moto-0717/entrylist-3.html": {},
+        "https://ameblo.jp/collection-moto-0717/entrylist-4.html": {},
+        "https://ameblo.jp/collection-moto-0717/entrylist-5.html": {},
+        "https://ameblo.jp/collection-moto-0717/entrylist-100.html": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-18T14:26:32.403445+00:00",
+      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "ameblo-eg98": {
+      "home": "https://ameblo.jp/eg98",
+      "pages": {
+        "https://ameblo.jp/eg98/entrylist.html": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
+        "https://ameblo.jp/eg98": {},
+        "https://ameblo.jp/eg98/entrylist-2.html": {},
+        "https://ameblo.jp/eg98/archive-202612.html": {},
+        "https://ameblo.jp/eg98/theme-10110622717.html": {},
+        "https://ameblo.jp/eg98/entrylist-3.html": {},
+        "https://ameblo.jp/eg98/entrylist-4.html": {},
+        "https://ameblo.jp/eg98/entrylist-5.html": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-18T14:26:32.403445+00:00",
+      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "ameblo-eteponge-stew": {
+      "home": "https://ameblo.jp/eteponge-stew",
+      "pages": {
+        "https://ameblo.jp/eteponge-stew/entrylist.html": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
+        "https://ameblo.jp/eteponge-stew": {},
+        "https://ameblo.jp/eteponge-stew/entrylist-2.html": {},
+        "https://ameblo.jp/eteponge-stew/archive-202612.html": {},
+        "https://ameblo.jp/eteponge-stew/theme-10022031880.html": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-18T14:26:32.403445+00:00",
+      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "ameblo-fencer-of-thunder": {
+      "home": "https://ameblo.jp/fencer-of-thunder",
+      "pages": {
+        "https://ameblo.jp/fencer-of-thunder/entrylist.html": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
+        "https://ameblo.jp/fencer-of-thunder": {},
+        "https://ameblo.jp/fencer-of-thunder/entrylist-2.html": {},
+        "https://ameblo.jp/fencer-of-thunder/archive-202612.html": {},
+        "https://ameblo.jp/fencer-of-thunder/theme-10024847332.html": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-18T14:26:32.403445+00:00",
+      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "ameblo-flaredrive": {
+      "home": "https://ameblo.jp/flaredrive",
+      "pages": {
+        "https://ameblo.jp/flaredrive/entrylist.html": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
+        "https://ameblo.jp/flaredrive": {},
+        "https://ameblo.jp/flaredrive/entrylist-2.html": {},
+        "https://ameblo.jp/flaredrive/archive-202612.html": {},
+        "https://ameblo.jp/flaredrive/theme-10111885028.html": {},
+        "https://ameblo.jp/flaredrive/entrylist-3.html": {},
+        "https://ameblo.jp/flaredrive/entrylist-4.html": {},
+        "https://ameblo.jp/flaredrive/entrylist-5.html": {},
+        "https://ameblo.jp/flaredrive/entrylist-25.html": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-18T14:26:32.403445+00:00",
+      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "ameblo-hang2he2": {
+      "home": "https://ameblo.jp/hang2he2",
+      "pages": {
+        "https://ameblo.jp/hang2he2/entrylist.html": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
+        "https://ameblo.jp/hang2he2": {},
+        "https://ameblo.jp/hang2he2/entrylist-2.html": {},
+        "https://ameblo.jp/hang2he2/archive-202612.html": {},
+        "https://ameblo.jp/hang2he2/theme-10108538913.html": {},
+        "https://ameblo.jp/hang2he2/entrylist-3.html": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-18T14:26:32.403445+00:00",
+      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "ameblo-heysaytenjump09211128": {
+      "home": "https://ameblo.jp/heysaytenjump09211128",
+      "pages": {
+        "https://ameblo.jp/heysaytenjump09211128/entrylist.html": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
+        "https://ameblo.jp/heysaytenjump09211128": {},
+        "https://ameblo.jp/heysaytenjump09211128/entrylist-2.html": {},
+        "https://ameblo.jp/heysaytenjump09211128/archive-202612.html": {},
+        "https://ameblo.jp/heysaytenjump09211128/theme-10043025603.html": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-18T14:26:32.403445+00:00",
+      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "ameblo-ingrecord": {
+      "home": "https://ameblo.jp/ingrecord",
+      "pages": {
+        "https://ameblo.jp/ingrecord/entrylist.html": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
+        "https://ameblo.jp/ingrecord": {},
+        "https://ameblo.jp/ingrecord/entrylist-2.html": {},
+        "https://ameblo.jp/ingrecord/archive-202612.html": {},
+        "https://ameblo.jp/ingrecord/theme-10043231105.html": {},
+        "https://ameblo.jp/ingrecord/entrylist-3.html": {},
+        "https://ameblo.jp/ingrecord/entrylist-4.html": {},
+        "https://ameblo.jp/ingrecord/entrylist-5.html": {},
+        "https://ameblo.jp/ingrecord/entrylist-74.html": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-18T14:26:32.403445+00:00",
+      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "ameblo-kablogkun": {
+      "home": "https://ameblo.jp/kablogkun",
+      "pages": {
+        "https://ameblo.jp/kablogkun/entrylist.html": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
+        "https://ameblo.jp/kablogkun": {},
+        "https://ameblo.jp/kablogkun/entrylist-2.html": {},
+        "https://ameblo.jp/kablogkun/archive-202612.html": {},
+        "https://ameblo.jp/kablogkun/theme-10117742395.html": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-18T14:26:32.403445+00:00",
+      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "ameblo-kakki-only": {
+      "home": "https://ameblo.jp/kakki-only",
+      "pages": {
+        "https://ameblo.jp/kakki-only/entrylist.html": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
+        "https://ameblo.jp/kakki-only": {},
+        "https://ameblo.jp/kakki-only/archive-202612.html": {},
+        "https://ameblo.jp/kakki-only/theme-10111910026.html": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-18T14:26:32.403445+00:00",
+      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "asloop-itidai.blog.jp": {
+      "home": "https://asloop-itidai.blog.jp",
+      "pages": {
+        "https://asloop-itidai.blog.jp": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
+        "https://asloop-itidai.blog.jp/sitemap.xml": {},
+        "https://asloop-itidai.blog.jp/?p=2": {},
+        "https://asloop-itidai.blog.jp/archives/cat_277772.html": {},
+        "https://asloop-itidai.blog.jp/archives/cat_277773.html": {},
+        "https://asloop-itidai.blog.jp/archives/2022-02.html": {},
+        "https://asloop-itidai.blog.jp/archives/cat_277771.html": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-18T14:26:32.403445+00:00",
+      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "burning.doorblog.jp": {
+      "home": "https://burning.doorblog.jp",
+      "pages": {
+        "https://burning.doorblog.jp": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
+        "https://burning.doorblog.jp/sitemap.xml": {},
+        "https://burning.doorblog.jp/?p=2": {},
+        "https://burning.doorblog.jp/?p=3": {},
+        "https://burning.doorblog.jp/?p=4": {},
+        "https://burning.doorblog.jp/?p=5": {},
+        "https://burning.doorblog.jp/?p=638": {},
+        "https://burning.doorblog.jp/archives/cat_1263606.html": {},
+        "https://burning.doorblog.jp/archives/cat_1268014.html": {},
+        "https://burning.doorblog.jp/archives/cat_1272546.html": {},
+        "https://burning.doorblog.jp/archives/cat_1301283.html": {},
+        "https://burning.doorblog.jp/archives/cat_1287499.html": {},
+        "https://burning.doorblog.jp/archives/cat_1287500.html": {},
+        "https://burning.doorblog.jp/archives/cat_1116152.html": {},
+        "https://burning.doorblog.jp/archives/cat_1278089.html": {},
+        "https://burning.doorblog.jp/archives/cat_1299491.html": {},
+        "https://burning.doorblog.jp/archives/cat_1326748.html": {},
+        "https://burning.doorblog.jp/archives/cat_1278090.html": {},
+        "https://burning.doorblog.jp/archives/cat_1274139.html": {},
+        "https://burning.doorblog.jp/archives/cat_1294269.html": {},
+        "https://burning.doorblog.jp/archives/cat_1274142.html": {},
+        "https://burning.doorblog.jp/archives/cat_1274140.html": {},
+        "https://burning.doorblog.jp/archives/cat_1287501.html": {},
+        "https://burning.doorblog.jp/archives/cat_1332426.html": {},
+        "https://burning.doorblog.jp/archives/cat_1301284.html": {},
+        "https://burning.doorblog.jp/archives/cat_1287502.html": {},
+        "https://burning.doorblog.jp/archives/cat_1324165.html": {},
+        "https://burning.doorblog.jp/archives/cat_1324167.html": {},
+        "https://burning.doorblog.jp/archives/cat_1345613.html": {},
+        "https://burning.doorblog.jp/archives/cat_1324168.html": {},
+        "https://burning.doorblog.jp/archives/cat_1324169.html": {},
+        "https://burning.doorblog.jp/archives/cat_1324170.html": {},
+        "https://burning.doorblog.jp/archives/cat_1268016.html": {},
+        "https://burning.doorblog.jp/archives/cat_1268015.html": {},
+        "https://burning.doorblog.jp/archives/cat_1116272.html": {},
+        "https://burning.doorblog.jp/archives/cat_1118741.html": {},
+        "https://burning.doorblog.jp/archives/cat_1118740.html": {},
+        "https://burning.doorblog.jp/archives/cat_1118743.html": {},
+        "https://burning.doorblog.jp/archives/cat_1278092.html": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-18T14:26:32.403445+00:00",
+      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "gomashio-salad.com": {
+      "home": "https://gomashio-salad.com",
+      "pages": {
+        "https://gomashio-salad.com": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
+        "https://gomashio-salad.com/sitemap.xml": {},
+        "https://gomashio-salad.com/wp-sitemap.xml": {},
+        "https://gomashio-salad.com/page/2/": {},
+        "https://gomashio-salad.com/page/3/": {},
+        "https://gomashio-salad.com/page/4/": {},
+        "https://gomashio-salad.com/page/5/": {},
+        "https://gomashio-salad.com/page/10/": {},
+        "https://gomashio-salad.com/category/life/page/2/": {},
+        "https://gomashio-salad.com/category/earn/page/2/": {},
+        "https://gomashio-salad.com/category/life/": {},
+        "https://gomashio-salad.com/category/earn/": {},
+        "https://gomashio-salad.com/category/my-life/": {},
+        "https://gomashio-salad.com/category/pick-up/": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-18T14:26:32.403445+00:00",
+      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "hachon_mainichi": {
+      "home": "https://note.com/hachon_mainichi",
+      "pages": {
+        "https://note.com/hachon_mainichi/all": {
+          "failures": 1,
+          "error": "HTTP 404",
+          "next": "2026-12-18T20:26:32.403445+00:00",
+          "done": true
+        }
+      },
+      "status": "limited",
+      "last": "2026-12-18T14:26:32.403445+00:00",
+      "seeded": true,
+      "next": "2027-02-16T14:26:32.403445+00:00",
+      "reason": "公開一覧の終端を確認できない。公開経路の再確認を待つ"
     }
   },
   "cooldowns": {}
