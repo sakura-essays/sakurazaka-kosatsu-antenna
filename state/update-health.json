@@ -1,24 +1,24 @@
 {
-  "run_id": "50336972022",
+  "run_id": "50339761450",
   "run_attempt": "1",
   "trigger": "schedule",
-  "mode": "collect",
+  "mode": "maintenance",
   "planned_rss_at_estimate": "2026-12-18T16:17:00+00:00",
-  "scheduled_trigger_at_estimate": "2026-12-18T16:17:00+00:00",
-  "schedule_expression": "17 */2 * * *",
-  "workflow_created_at": "2026-12-18T16:21:26+00:00",
-  "processing_started_at": "2026-12-18T16:21:40.164419+00:00",
+  "scheduled_trigger_at_estimate": "2026-12-18T14:57:00+00:00",
+  "schedule_expression": "57 */2 * * *",
+  "workflow_created_at": "2026-12-18T16:35:49+00:00",
+  "processing_started_at": "2026-12-18T16:36:02.824335+00:00",
   "next_scheduled_rss_at": "2026-12-18T18:17:00+00:00",
-  "last_maintenance_at": "2026-12-18T09:06:06.621253+00:00",
+  "last_maintenance_at": "2026-12-18T16:36:36.364056+00:00",
   "phase_seconds": {
-    "tests": 2.72,
-    "rss": 585.66,
-    "release_guard": 0.58,
-    "generation": 6.06
+    "tests": 2.91,
+    "maintenance": 17.78,
+    "release_guard": 0.59,
+    "generation": 9.47
   },
-  "last_site_publication_success_at": "2026-12-18T14:29:00Z",
+  "last_site_publication_success_at": "2026-12-18T16:32:11Z",
   "last_site_publication_verified_run": {
-    "run_id": "50315546835",
+    "run_id": "50336972022",
     "run_attempt": "1"
   },
   "last_rss_failure_at": null,
@@ -32,8 +32,8 @@
   "schema_version": 2,
   "last_rss_success_at": "2026-12-18T16:31:30.197057+00:00",
   "last_rss_started_at": "2026-12-18T16:21:44.822056+00:00",
-  "last_site_generation_success_at": "2026-12-18T16:31:38.789639+00:00",
-  "publication_verification_jobs_url": "https://api.github.com/repos/sakura-essays/sakurazaka-kosatsu-antenna/actions/runs/50336972022/attempts/1/jobs",
+  "last_site_generation_success_at": "2026-12-18T16:36:36.364056+00:00",
+  "publication_verification_jobs_url": "https://api.github.com/repos/sakura-essays/sakurazaka-kosatsu-antenna/actions/runs/50339761450/attempts/1/jobs",
   "feed_counts": {
     "ok": 497,
     "paused": 3,
@@ -48,6 +48,6 @@
   "new_rss_articles": 6,
   "new_public_articles_from_rss": 2,
   "rss_duration_seconds": 585.38,
-  "generation_elapsed_seconds": 598.63,
+  "generation_elapsed_seconds": 33.54,
   "rss_status": "degraded"
 }
