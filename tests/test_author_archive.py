@@ -57,6 +57,17 @@ class RoutesTest(unittest.TestCase):
         self.assertEqual(len(dirs), 1)
         self.assertIn(wp['url'] + '/wp-sitemap.xml', seeds(wp))
 
+    def test_ameba_months_and_categories_only_as_listings(self):
+        home = 'https://ameblo.jp/writer'
+        day = home + '/archive-201911.html'
+        theme = home + '/theme-123.html'
+        entry = home + '/entry-123.html'
+        response = '<a href="archive-201911.html">月別</a><a href="theme-123.html">分類</a>' \
+                   '<a href="imagelist.html">画像</a><a href="entry-123.html">本文</a>'
+        self.assertEqual(listing(writer(home=home, platform='Amebaブログ'),
+                                 home + '/entrylist.html', response.encode()),
+                         ([{'url': entry}], [day, theme], False))
+
     def test_note_public_pagination_and_robots(self):
         home = 'https://note.com/writer'
         fragment = '{"pageInfo":{"__typename":"PageInfo","hasNextPage":true}}'
@@ -144,6 +155,14 @@ class ArchiveTest(unittest.TestCase):
         self.assertEqual(stored['status'], 'published')
         self.assertIn('archived_at', stored)
 
+    def test_git_snapshot_round_trip(self):
+        self.crawl({HOME + '/archive': f'<a href="{FIRST}">記事</a>'.encode(), FIRST: article()})
+        original = archive.load(self.path)
+        snapshot = self.root / 'snapshot'
+        archive.export_checkpoint(self.path, snapshot)
+        self.assertEqual(archive.load(snapshot), original)
+        self.assertEqual(len(list((snapshot / 'articles').glob('*.jsonl'))), 1)
+
     def test_retry_after_and_duplicate(self):
         error = HTTPError(HOME + '/archive', 429, 'Rate limit', {'Retry-After': '86400'}, None)
         result, calls = self.crawl({HOME + '/archive': error}, bodies=0)
@@ -165,6 +184,21 @@ class ArchiveTest(unittest.TestCase):
         self.crawl({HOME + '/archive': html, FIRST: article()})
         self.put('config/overrides.json', {'blocked_urls': [FIRST, SECOND]})
         self.assertEqual(archive.integrate(self.root, self.path)['published'], 0)
+
+    def test_fc2_body_and_rdf_date(self):
+        url = 'https://writer.blog.fc2.com/blog-entry-2.html'
+        raw = f'''
+          <meta property="og:url" content="{url}">
+          <meta property="og:title" content="{TITLE}">
+          <div class="entry_body">{BODY}</div>
+          <!-- <rdf:RDF><rdf:Description dc:identifier="{url}" dc:title="{TITLE}"
+                     dc:date="2022-01-01T12:00:00+09:00"></rdf:Description></rdf:RDF> -->
+        '''.encode()
+        source = writer(home='https://writer.blog.fc2.com', platform='FC2ブログ')
+        outcome, _, row = archive.verify(url, {}, source, {}, {}, self.rules,
+                                         Eligibility(self.rules, [], {}), NOW, raw)
+        self.assertEqual(outcome, 'published')
+        self.assertEqual(row['published_at'], '2022-01-01T03:00:00+00:00')
 
     def test_canonical_alias_and_unrelated_long_article(self):
         eligibility = Eligibility(self.rules, [], {})

@@ -10,7 +10,7 @@ from collect import date, plain
 VOID = set('area base br col embed hr img input link meta param source track wbr'.split())
 LINES = set('p div li section h1 h2 h3 h4 br blockquote tr'.split())
 NO_CONTENT = set('style script noscript nav aside footer svg form iframe button template'.split())
-BODY_CLASSES = set('entry-content entryContent entry-body article-body articleBody article__body post-content post-body e-content entryBody blogbody blogBody skin-entryBody post__body article-content articleText blog_entry_body'.split())
+BODY_CLASSES = set('entry-content entryContent entry-body entry_body article-body articleBody article__body post-content post-body e-content entryBody blogbody blogBody skin-entryBody post__body article-content articleText blog_entry_body'.split())
 
 
 class Page(HTMLParser):
@@ -43,7 +43,7 @@ class Page(HTMLParser):
         is_body = (identifier in {'note-body', 'entryBody', 'entry-body', 'article-body', 'articleBody'}
                    or attr.get('itemprop') == 'articleBody' or attr.get('data-entry-body') is not None
                    or bool(classes & BODY_CLASSES))
-        excluded = (tag in NO_CONTENT or bool(classes & {'advertisement', 'entry-footer', 'hatena-module', 'related-articles', 'blogcard', 'embed-card'})
+        excluded = (tag in NO_CONTENT or bool(classes & {'advertisement', 'entry-footer', 'entry_footer', 'hatena-module', 'relate_dl', 'fc2relate_entry_thumbnail_off', 'related-articles', 'blogcard', 'embed-card'})
                     or attr.get('aria-hidden') == 'true'
                     or (self.exclude_quotations and (tag in {'blockquote', 'q'} or 'quote' in classes)))
         if tag not in VOID:

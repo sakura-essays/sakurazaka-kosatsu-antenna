@@ -13,7 +13,7 @@ import time
 from urllib.error import HTTPError
 from urllib.parse import urlsplit
 
-from archive_pages import PublicPages, publisher
+from archive_pages import Fc2Archive, PublicPages, publisher
 from archive_routes import article_key, listing, name_key, owns, recognizable, seeds, same_site
 from article_page import Page
 from backfill import FAILURES, error_label, load_checkpoint
@@ -55,10 +55,35 @@ def checkpoint(path, state):
 
 
 def load(path):
+    if path.is_dir():
+        meta = path / 'state.json'
+        if not meta.exists():
+            return load(path / 'archive.json.gz')
+        state = read(meta, {})
+        state['articles'] = {}
+        for shard in sorted((path / 'articles').glob('*.jsonl')):
+            with shard.open(encoding='utf-8') as stream:
+                state['articles'].update(json.loads(line) for line in stream)
+        return state
     if not path.exists():
         return {}
     with gzip.open(path, 'rt', encoding='utf-8') as stream:
         return json.load(stream)
+
+
+def export_checkpoint(path, destination):
+    """Store stable per-URL records so Git can delta-compress the growing catalog."""
+    state = load(path)
+    articles = state.pop('articles', {})
+    destination.mkdir(parents=True, exist_ok=False)
+    write(destination / 'state.json', state)
+    shards = defaultdict(list)
+    for key, row in sorted(articles.items()):
+        shard = hashlib.sha256(key.encode()).hexdigest()[:2]
+        shards[shard].append(json.dumps((key, row), ensure_ascii=False, separators=(',', ':')))
+    (destination / 'articles').mkdir()
+    for shard, lines in shards.items():
+        (destination / 'articles' / (shard + '.jsonl')).write_text('\n'.join(lines) + '\n', encoding='utf-8')
 
 
 def database(root):
@@ -116,11 +141,17 @@ def verify(url, task, source, previous, editorial, rules, eligibility, now, raw)
     title = (meta.get('og:title') or meta.get('headline') or task.get('title') or '').strip()
     byline = meta.get('author') or meta.get('article:author')
     for node in page.structured:
-        objects = node if isinstance(node, list) else [node, *(node.get('@graph', []) if isinstance(node, dict) else [])]
+        if isinstance(node, dict):
+            graph = node.get('@graph')
+            objects = [node, *(graph if isinstance(graph, list) else [])]
+        else:
+            objects = node if isinstance(node, list) else []
         for fields in objects:
             if not isinstance(fields, dict) or not any(k in str(fields.get('@type')) for k in ('Article', 'BlogPosting')):
                 continue
-            title = (fields.get('headline') or title).strip()
+            headline = fields.get('headline')
+            if isinstance(headline, str) and headline.strip():
+                title = headline.strip()
             authors = fields.get('author', [])
             authors = authors if isinstance(authors, list) else [authors]
             names = [a.get('name') if isinstance(a, dict) else a for a in authors]
@@ -132,6 +163,14 @@ def verify(url, task, source, previous, editorial, rules, eligibility, now, raw)
         if name_key(byline) not in {name_key(s) for s in [source['name'], *source.get('archive_bylines', [])]}:
             return 'excluded', '登録済み書き手と署名が異なる', None
     published = published or task.get('published_at')
+    if not (title and published) and source['platform'] == 'FC2ブログ':
+        archive_metadata = Fc2Archive()
+        archive_metadata.feed(raw.decode('utf-8', errors='replace'))
+        for item in archive_metadata.items:
+            if article_key(item['url']) == url:
+                title = title or item['title']
+                published = published or item['published_at']
+                break
     day = instant(published)
     if not (title and body and day) or day > now + dt.timedelta(minutes=10):
         raise ValueError('元記事のタイトル・公開日・公開本文を確認できない')
@@ -296,10 +335,19 @@ class Crawl:
         retained = 0
         queue = Counter()
         for url, task in self.articles.items():
-            if task['author'] not in self.sources or url in self.published or self.blocked_url(url):
+            source = self.sources.get(task['author'])
+            if not source or url in self.published or self.blocked_url(url):
                 task.pop('row', None)
-            if (task.get('row') and task.get('version') != self.version
-                    and not self.current.get(url, {}).get('archive_review')):
+                continue
+            if not recognizable(url, source, indexed=True):
+                if task['stage'] in WORK or task.get('row'):
+                    task.pop('row', None)
+                    task.update(stage='excluded', version=self.version, checked=self.stamp, reason='記事ではない公開経路')
+                    self.report['excluded'] += 1
+                continue
+            if ((task.get('row') and not self.current.get(url, {}).get('archive_review')
+                 or task.get('stage') == 'retry' and task.get('error', '').startswith('元記事のタイトル'))
+                    and task.get('version') != self.version):
                 task.update(stage='queued', next='')
                 task.pop('row', None)
             if task['stage'] in WORK:
@@ -342,12 +390,12 @@ class Crawl:
 
         checkpoint(self.path, self.state)
         groups = defaultdict(deque)
-        for url, task in self.articles.items():
-            if (task['stage'] in WORK and task.get('next', '') <= self.stamp and task['author'] in self.sources
-                    and url not in self.published and not self.blocked_url(url)
-                    and (not target_ids or task['author'] in target_ids)
-                    and (not recheck or url in recheck)):
-                groups[task['author']].append((url, task))
+        due_articles = [(url, task) for url, task in self.articles.items()
+                        if task['stage'] in WORK and task.get('next', '') <= self.stamp
+                        and task['author'] in self.sources and url not in self.published and not self.blocked_url(url)
+                        and (not target_ids or task['author'] in target_ids) and (not recheck or url in recheck)]
+        for url, task in sorted(due_articles, key=lambda entry: (entry[1]['found'], entry[0])):
+            groups[task['author']].append((url, task))
         review = deque(groups[sid] for sid in sorted(groups, key=lambda sid: (groups[sid][0][1]['found'], sid)))
         max_articles = min(8, self.args.bodies) if pending >= PENDING_LIMIT else self.args.bodies
         while review and self.report['body_requests'] < max_articles and time.monotonic() + 10 < self.end:
@@ -395,8 +443,9 @@ def integrate(root, path, *, dry_run=False):
     now = dt.datetime.now(UTC).isoformat()
     updates = {}
     counts = Counter()
-    for key, task in tasks.items():
-        row = task.get('row')
+    candidates = [(key, task) for key, task in tasks.items() if task.get('row')]
+    for key, task in sorted(candidates, key=lambda entry: (entry[1]['found'], entry[0])):
+        row = task['row']
         if not row or task.get('version') != version:
             continue
         source = sources.get(row['author_id'])
@@ -450,14 +499,23 @@ def bounded(maximum):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('action', choices=('crawl', 'integrate', 'preview'))
+    parser.add_argument('action', choices=('crawl', 'integrate', 'preview', 'restore', 'export'))
     parser.add_argument('--state', required=True, type=Path)
+    parser.add_argument('--snapshot', type=Path)
     parser.add_argument('--source', action='append', default=[])
     parser.add_argument('--recheck-url', action='append', default=[])
     parser.add_argument('--sources', type=bounded(20), default=20)
     parser.add_argument('--bodies', type=bounded(200), default=55)
     parser.add_argument('--seconds', type=bounded(650), default=360)
     args = parser.parse_args()
+    if args.action in ('restore', 'export'):
+        if not args.snapshot:
+            parser.error('--snapshot is required for restore or export')
+        if args.action == 'restore':
+            checkpoint(args.state, load(args.snapshot))
+        else:
+            export_checkpoint(args.state, args.snapshot)
+        return
     if args.action == 'crawl':
         network = PublicPages(timeout=8, deadline=time.monotonic() + args.seconds)
         result = Crawl(ROOT, args.state, dt.datetime.now(UTC), network, args).run()

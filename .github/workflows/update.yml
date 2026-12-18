@@ -186,8 +186,9 @@ jobs:
         run: |
           if git ls-remote --exit-code origin refs/heads/author-archive-state; then
             git fetch --no-tags --depth=1 origin refs/heads/author-archive-state
-            git show FETCH_HEAD:archive.json.gz > "$RUNNER_TEMP/archive.json.gz"
-            python scripts/author_archive.py integrate --state "$RUNNER_TEMP/archive.json.gz"
+            mkdir "$RUNNER_TEMP/archive-import"
+            git archive FETCH_HEAD | tar -x -C "$RUNNER_TEMP/archive-import"
+            python scripts/author_archive.py integrate --state "$RUNNER_TEMP/archive-import"
           else
             result=$?
             if [[ "$result" != 2 ]]; then exit "$result"; fi

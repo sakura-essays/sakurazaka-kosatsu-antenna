@@ -11,6 +11,7 @@ MAP = re.compile(r'/(?:[^/]*sitemap[^/]*\.xml(?:\.gz)?|sitemaps?/[^/]+\.xml(?:\.
 LIST = re.compile(
     r'/(?:archive(?:/(?:category/[^/]+|\d{4}(?:/\d{1,2}){0,2}))?|archives/(?:\d{4}-\d{1,2}|cat_\d+)\.html'
     r'|category/[^/]+|author/[^/]+|page/\d+|articles|entrylist(?:-\d+)?\.html|page-\d+\.html'
+    r'|(?:archive|theme)-\d+(?:-\d+)?\.html'
     r'|blog-(?:date|category)-\d+(?:-\d+)?\.html|\d{4}/\d{1,2}/?(?:index\.html)?)/*$', re.I)
 ARTICLE = re.compile(r'/entry(?:/[^/]+|[-/]\d+\.html)|/blog-entry-\d+\.html$|/archives/\d+\.html$|'
                      r'/\d{4}/\d{1,2}/[^/]+|/(?:blog|post|posts|articles?|column|journal|story|review)/[^/]+|'
@@ -56,6 +57,8 @@ def recognizable(url, source, *, indexed=False):
         return False
     if source['platform'] in ('note', 'はてなブログ', 'FC2ブログ'):
         return bool(article_url(source['url'], url))
+    if source['platform'] == 'Amebaブログ':
+        return bool(re.search(r'/entry-\d+\.html$', path))
     if ARTICLE.search(path) or parse_qs(parts.query).get('p', [''])[0].isdigit():
         return True
     if source.get('publisher_hosts'):
@@ -163,7 +166,9 @@ def listing(source, url, data):
     if bulletin:
         next_links = [u for u in next_links if urlsplit(u).path.rstrip('/') == path
                       or urlsplit(u).path.rstrip('/').startswith(path + '/')]
-    following = [u for u in dict.fromkeys(next_links) if u != url]
+    following = [u for u in dict.fromkeys(next_links)
+                 if u != url and not recognizable(u, source)
+                 and (platform != 'Amebaブログ' or owns(u, source))]
     if not (items or following or platform == 'note' and not limited):
         raise ValueError('公開一覧に記事または次のページを確認できない')
     return list(items.values()), following, limited

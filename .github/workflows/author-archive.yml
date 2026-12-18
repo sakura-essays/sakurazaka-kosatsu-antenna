@@ -37,7 +37,10 @@ jobs:
           if git ls-remote --exit-code origin refs/heads/author-archive-state; then
             git fetch --no-tags --depth=1 origin refs/heads/author-archive-state
             git rev-parse FETCH_HEAD > "$RUNNER_TEMP/archive-parent"
-            git show FETCH_HEAD:archive.json.gz > "$RUNNER_TEMP/archive.json.gz"
+            mkdir "$RUNNER_TEMP/archive-restore"
+            git archive FETCH_HEAD | tar -x -C "$RUNNER_TEMP/archive-restore"
+            python scripts/author_archive.py restore --state "$RUNNER_TEMP/archive.json.gz" \
+              --snapshot "$RUNNER_TEMP/archive-restore"
           else
             result=$?
             if [[ "$result" != 2 ]]; then exit "$result"; fi
@@ -65,8 +68,11 @@ jobs:
           checkpoint="$RUNNER_TEMP/archive.json.gz"
           if [[ ! -s "$checkpoint" ]]; then exit 0; fi
           gzip -t "$checkpoint"
-          blob=$(git hash-object -w "$checkpoint")
-          tree=$(printf '100644 blob %s\tarchive.json.gz\n' "$blob" | git mktree)
+          snapshot="$RUNNER_TEMP/archive-export"
+          python scripts/author_archive.py export --state "$checkpoint" --snapshot "$snapshot"
+          export GIT_INDEX_FILE="$RUNNER_TEMP/archive-index"
+          git -c core.sparseCheckout=false -C "$snapshot" --git-dir "$GITHUB_WORKSPACE/.git" --work-tree "$snapshot" add -A
+          tree=$(git write-tree)
           parent=()
           if [[ -f "$RUNNER_TEMP/archive-parent" ]]; then
             head=$(cat "$RUNNER_TEMP/archive-parent")
