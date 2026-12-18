@@ -1,0 +1,87 @@
+name: Discover registered writers' archives
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/author-archive.yml']
+  schedule:
+    - cron: '43 1,7,13,19 * * *'
+  workflow_dispatch:
+    inputs:
+      pilot:
+        description: 'Run a small representative batch'
+        type: boolean
+        default: false
+      recheck_url:
+        description: 'Reassess one already discovered URL under the current rules'
+        type: string
+        required: false
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: sakamichi-author-archive
+  queue: max
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Restore archive progress
+        run: |
+          if git ls-remote --exit-code origin refs/heads/author-archive-state; then
+            git fetch --no-tags --depth=1 origin refs/heads/author-archive-state
+            git rev-parse FETCH_HEAD > "$RUNNER_TEMP/archive-parent"
+            git show FETCH_HEAD:archive.json.gz > "$RUNNER_TEMP/archive.json.gz"
+          else
+            result=$?
+            if [[ "$result" != 2 ]]; then exit "$result"; fi
+          fi
+      - name: Visit archives and assess public articles
+        id: crawl
+        timeout-minutes: 11
+        env:
+          PILOT: ${{ github.event_name == 'push' || inputs.pilot }}
+          RECHECK_URL: ${{ inputs.recheck_url }}
+        run: |
+          args=()
+          if [[ -n "$RECHECK_URL" ]]; then
+            args+=(--recheck-url "$RECHECK_URL" --bodies 1)
+          elif [[ "$PILOT" == true ]]; then
+            for writer in sonkami lively_fennel526 rush283 hitbit2009 blueroll.jp ameblo-0908ellie; do
+              args+=(--source "$writer")
+            done
+            args+=(--sources 6 --bodies 28 --seconds 180)
+          fi
+          python -u scripts/author_archive.py crawl --state "$RUNNER_TEMP/archive.json.gz" "${args[@]}"
+      - name: Save archive progress
+        if: steps.crawl.outcome == 'success' || steps.crawl.outcome == 'failure'
+        run: |
+          checkpoint="$RUNNER_TEMP/archive.json.gz"
+          if [[ ! -s "$checkpoint" ]]; then exit 0; fi
+          gzip -t "$checkpoint"
+          blob=$(git hash-object -w "$checkpoint")
+          tree=$(printf '100644 blob %s\tarchive.json.gz\n' "$blob" | git mktree)
+          parent=()
+          if [[ -f "$RUNNER_TEMP/archive-parent" ]]; then
+            head=$(cat "$RUNNER_TEMP/archive-parent")
+            if [[ "$tree" == "$(git rev-parse "$head^{tree}")" ]]; then exit 0; fi
+            parent=(-p "$head")
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          commit=$(git commit-tree "$tree" "${parent[@]}" -m "Checkpoint registered writer archives")
+          git push origin "$commit:refs/heads/author-archive-state"
+      - name: Check whether a Pages update is needed
+        id: preview
+        run: python scripts/author_archive.py preview --state "$RUNNER_TEMP/archive.json.gz"
+      - name: Publish through the existing Pages workflow
+        if: steps.preview.outputs.has_updates == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run update.yml --ref main -f action=republish

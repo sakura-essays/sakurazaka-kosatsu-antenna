@@ -179,6 +179,19 @@ jobs:
         if: steps.plan.outputs.mode == 'maintenance'
         timeout-minutes: 5
         run: python scripts/update_health.py phase maintenance python scripts/update_health.py maintenance
+      - name: Import reviewed archive metadata
+        if: steps.plan.outputs.mode != 'skip'
+        continue-on-error: true
+        timeout-minutes: 1
+        run: |
+          if git ls-remote --exit-code origin refs/heads/author-archive-state; then
+            git fetch --no-tags --depth=1 origin refs/heads/author-archive-state
+            git show FETCH_HEAD:archive.json.gz > "$RUNNER_TEMP/archive.json.gz"
+            python scripts/author_archive.py integrate --state "$RUNNER_TEMP/archive.json.gz"
+          else
+            result=$?
+            if [[ "$result" != 2 ]]; then exit "$result"; fi
+          fi
       - name: Stop unexpected public article losses
         if: steps.plan.outputs.mode != 'skip'
         run: python scripts/update_health.py phase release_guard python scripts/check_release.py

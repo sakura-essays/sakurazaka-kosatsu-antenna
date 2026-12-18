@@ -416,6 +416,11 @@ def feed_record(url, item, source, previous, editorial, classification, eligibil
     for name in ('decision_code', 'retry_until'):
         if name in prior_metadata:
             row[name] = prior_metadata[name]
+    for name in ('archive_origin', 'archived_at'):
+        if name in previous:
+            row[name] = previous[name]
+    if same_title and previous.get('archive_review'):
+        row['archive_review'] = True
     warning = fiction_guard(title, body)
     if not warning and same_title:
         warning = previous.get('content_warning')

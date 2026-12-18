@@ -310,13 +310,10 @@ def finish():
 
 
 def maintenance():
-    from collect import archive_due, canonical
+    from collect import canonical
     from publisher_feeds import collect_publisher_candidates
     from search_backfill import run as search_backfill
 
-    now = datetime.now(UTC)
-    if (ROOT / 'config/archive_sources.json').exists() and archive_due(ROOT, now):
-        subprocess.run(['python', 'scripts/backfill.py', '--requests', '28', '--seconds', '75'], check=True)
     manual = read(ROOT / 'config/manual_articles.json', [])
     collect_publisher_candidates(ROOT, (canonical(article['url']) for article in manual))
     search_backfill(ROOT, 12, 18)

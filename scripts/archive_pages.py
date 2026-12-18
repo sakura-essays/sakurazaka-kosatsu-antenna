@@ -7,17 +7,68 @@ import re
 import time
 import urllib.error
 import urllib.parse
-import urllib.robotparser
 import urllib.request
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
+from urllib.parse import urlsplit
 
 from collect import LIMIT, UA, canonical, date, safe_url
 
 
+class Robots:
+    def __init__(self, raw):
+        groups = []
+        agents, rules, delay = [], [], 0
+        for line in raw.splitlines():
+            key, separator, value = line.split('#', 1)[0].partition(':')
+            if not separator:
+                continue
+            key, value = key.strip().lower(), value.strip()
+            if key == 'user-agent':
+                if rules or delay:
+                    groups.append((agents, rules, delay))
+                    agents, rules, delay = [], [], 0
+                agents.append(value.lower())
+            elif agents and key in ('allow', 'disallow') and value:
+                pattern = re.escape(value.removesuffix('$')).replace(r'\*', '.*')
+                if value.endswith('$'):
+                    pattern += '$'
+                rules.append((len(value.replace('*', '').removesuffix('$')), key == 'allow', re.compile('^' + pattern)))
+            elif agents and key == 'crawl-delay':
+                try:
+                    delay = max(0, float(value))
+                except ValueError:
+                    pass
+        groups.append((agents, rules, delay))
+        agent = UA.split('/', 1)[0].lower()
+        matching = [(max((len(a) if a != '*' else 0 for a in agents if a == '*' or a == agent), default=-1), rules, delay)
+                    for agents, rules, delay in groups]
+        priority = max((row[0] for row in matching), default=-1)
+        self.rules = [rule for rank, rules, _ in matching if rank == priority >= 0 for rule in rules]
+        self.delay = max((delay for rank, _, delay in matching if rank == priority >= 0), default=0)
+
+    def allows(self, url):
+        parts = urlsplit(url)
+        path = (parts.path or '/') + ('?' + parts.query if parts.query else '')
+        return max(((n, allow) for n, allow, pattern in self.rules if pattern.search(path)),
+                   default=(0, True))[1]
+
+
+def publisher(host):
+    for suffix in ('note.com', 'hatenablog.com', 'hatenablog.jp', 'hateblo.jp', 'hatenadiary.jp',
+                   'hatenadiary.com', 'ameba.jp', 'ameblo.jp', 'livedoor.blog', 'livedoor.jp', 'blog.jp', 'blog.fc2.com', 'wordpress.com'):
+        if host == suffix or host.endswith('.' + suffix):
+            return suffix
+    if host.endswith(('.blogspot.com', '.blogspot.jp')):
+        return 'blogspot.com'
+    return host
+
+
 class PublicPages(urllib.request.HTTPRedirectHandler):
-    def __init__(self, timeout=10):
+    def __init__(self, timeout=10, deadline=None):
         self.timeout = timeout
+        self.deadline = deadline
+        self.cooldowns = {}
         self.robots = {}
         self.next_request = {}
         self.paused = set()
@@ -25,18 +76,17 @@ class PublicPages(urllib.request.HTTPRedirectHandler):
 
     def allowed(self, url):
         host = urllib.parse.urlsplit(url).netloc
-        if host in self.paused:
+        if publisher(urllib.parse.urlsplit(url).hostname) in self.paused:
             raise ValueError('この実行ではアクセス制限を受けたため再試行を延期')
         if host not in self.robots:
-            parser = urllib.robotparser.RobotFileParser()
             try:
-                parser.parse(self.request('https://' + host + '/robots.txt').decode().splitlines())
+                parser = Robots(self.request('https://' + host + '/robots.txt').decode('utf-8-sig'))
             except urllib.error.HTTPError as error:
-                if error.code != 404:
+                if error.code not in (404, 410):
                     raise
-                parser.parse([])
+                parser = Robots('')
             self.robots[host] = parser
-        if not self.robots[host].can_fetch(UA, url):
+        if not self.robots[host].allows(url):
             raise ValueError('robots.txt により取得対象外')
 
     def redirect_request(self, req, fp, code, msg, headers, newurl):
@@ -50,11 +100,16 @@ class PublicPages(urllib.request.HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
     def wait(self, url):
-        host = urllib.parse.urlsplit(url).netloc
-        parser = self.robots.get(host)
-        delay = max(1, parser.crawl_delay(UA) or 0) if parser else 1
-        time.sleep(max(0, self.next_request.get(host, 0) - time.monotonic()))
-        self.next_request[host] = time.monotonic() + delay
+        parts = urllib.parse.urlsplit(url)
+        service = publisher(parts.hostname)
+        parser = self.robots.get(parts.netloc)
+        delay = max(1, parser.delay if parser else 0)
+        now = time.monotonic()
+        ready = max(now, self.next_request.get(service, now))
+        if self.deadline and ready + self.timeout >= self.deadline:
+            raise TimeoutError('巡回の時間上限')
+        time.sleep(ready - now)
+        self.next_request[service] = time.monotonic() + delay
 
     def request(self, url):
         safe_url(url)
@@ -64,8 +119,10 @@ class PublicPages(urllib.request.HTTPRedirectHandler):
             with self.opener.open(req, timeout=self.timeout) as response:
                 data = response.read(LIMIT + 1)
         except urllib.error.HTTPError as error:
-            if error.code in (429, 503) or error.headers.get('Retry-After'):
-                self.paused.add(urllib.parse.urlsplit(url).netloc)
+            if error.code in (429, 503) or (error.headers or {}).get('Retry-After'):
+                service = publisher(urllib.parse.urlsplit(url).hostname)
+                self.paused.add(service)
+                self.cooldowns[service] = (error.headers or {}).get('Retry-After')
             raise
         if len(data) > LIMIT:
             raise ValueError('取得サイズ上限を超過')

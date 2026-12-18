@@ -311,6 +311,8 @@ def apply(record, eligibility, editorial, previous, now, *, body='', tags=(), wa
         return
     elif editorial.get('status') == 'published' and not warning:
         verdict, code, groups = 'published', 'editorial', editorial.get('groups', record.get('groups', []))
+    elif record.get('archive_review'):
+        return
     else:
         verdict, code, groups = eligibility.decide(record['title'], body, tags, record['author_id'], editorial, warning)
     categories = editorial.get('categories', record.get('categories', []))
@@ -330,4 +332,6 @@ def apply(record, eligibility, editorial, previous, now, *, body='', tags=(), wa
         record.pop('retry_until', None)
     record.update(status=verdict, decision_code=code, reason=REASONS.get(code, '管理者による記事単位の判定'))
     if verdict == 'published':
+        if record.pop('archive_review', False):
+            record.setdefault('archived_at', now.isoformat())
         record['groups'] = groups
