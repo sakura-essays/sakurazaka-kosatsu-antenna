@@ -2369,6 +2369,321 @@
       "last_success": "2026-12-19T06:59:01.740543+00:00",
       "seeded": true,
       "next": ""
+    },
+    "vegetableceiyrs.blogspot.com": {
+      "home": "https://vegetableceiyrs.blogspot.com",
+      "pages": {
+        "https://vegetableceiyrs.blogspot.com": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
+        "https://vegetableceiyrs.blogspot.com/sitemap.xml": {},
+        "https://vegetableceiyrs.blogspot.com/search?updated-max=2023-01-20T18%3A57%3A00-08%3A00&max-results=7": {},
+        "https://vegetableceiyrs.blogspot.com/2023/01/": {},
+        "https://vegetableceiyrs.blogspot.com/2022/12/": {},
+        "https://vegetableceiyrs.blogspot.com/2022/11/": {},
+        "https://vegetableceiyrs.blogspot.com/2022/10/": {},
+        "https://vegetableceiyrs.blogspot.com/2022/09/": {},
+        "https://vegetableceiyrs.blogspot.com/2022/08/": {},
+        "https://vegetableceiyrs.blogspot.com/2022/07/": {},
+        "https://vegetableceiyrs.blogspot.com/2022/06/": {},
+        "https://vegetableceiyrs.blogspot.com/2022/05/": {},
+        "https://vegetableceiyrs.blogspot.com/2022/04/": {},
+        "https://vegetableceiyrs.blogspot.com/2022/03/": {},
+        "https://vegetableceiyrs.blogspot.com/2022/02/": {},
+        "https://vegetableceiyrs.blogspot.com/2022/01/": {},
+        "https://vegetableceiyrs.blogspot.com/2021/12/": {},
+        "https://vegetableceiyrs.blogspot.com/2021/11/": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-19T13:36:59.733832+00:00",
+      "last_success": "2026-12-19T13:36:59.733832+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "writer-042123e22ceedee1": {
+      "home": "https://realsound.jp/tag/%e6%9c%ac-%e6%89%8b",
+      "pages": {
+        "https://realsound.jp/tag/%e6%9c%ac-%e6%89%8b": {
+          "failures": 1,
+          "error": "'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte",
+          "next": "2026-12-19T19:36:59.733832+00:00"
+        }
+      },
+      "status": "in_progress",
+      "last": "2026-12-19T13:36:59.733832+00:00",
+      "seeded": true,
+      "next": "2026-12-19T19:36:59.733832+00:00"
+    },
+    "writer-18b3ae02c98be896": {
+      "home": "https://www.cinra.net/contributor/608",
+      "pages": {
+        "https://www.cinra.net/contributor/608": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-19T13:36:59.733832+00:00",
+      "last_success": "2026-12-19T13:36:59.733832+00:00",
+      "seeded": true,
+      "next": "2027-02-17T13:36:59.733832+00:00"
+    },
+    "writer-1982c461ed5747c3": {
+      "home": "https://qjweb.jp/contributor/14601",
+      "pages": {
+        "https://qjweb.jp/contributor/14601": {
+          "failures": 1,
+          "error": "HTTP 403",
+          "next": "2026-12-19T19:36:59.733832+00:00"
+        }
+      },
+      "status": "in_progress",
+      "last": "2026-12-19T13:36:59.733832+00:00",
+      "seeded": true,
+      "next": "2026-12-19T19:36:59.733832+00:00"
+    },
+    "writer-3e7eae9023bbf91e": {
+      "home": "https://encount.press/archives/660555/",
+      "pages": {
+        "https://encount.press/archives/660555": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
+        "https://encount.press/archives/660555/2/": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-19T13:36:59.733832+00:00",
+      "last_success": "2026-12-19T13:36:59.733832+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "writer-4cf1452ec75ae6f2": {
+      "home": "https://qjweb.jp/contributor/73006/",
+      "pages": {
+        "https://qjweb.jp/contributor/73006": {
+          "failures": 1,
+          "error": "HTTP 403",
+          "next": "2026-12-19T19:36:59.733832+00:00"
+        }
+      },
+      "status": "in_progress",
+      "last": "2026-12-19T13:36:59.733832+00:00",
+      "seeded": true,
+      "next": "2026-12-19T19:36:59.733832+00:00"
+    },
+    "writer-548be0f466722b2f": {
+      "home": "https://www.nikkansports.com/entertainment/column/hayashi/",
+      "pages": {
+        "https://www.nikkansports.com/entertainment/column/hayashi": {
+          "failures": 1,
+          "error": "HTTPS public endpoints only",
+          "next": "2026-12-19T19:36:59.733832+00:00"
+        }
+      },
+      "status": "in_progress",
+      "last": "2026-12-19T13:36:59.733832+00:00",
+      "seeded": true,
+      "next": "2026-12-19T19:36:59.733832+00:00"
+    },
+    "writer-5a37d16f2a4f6f94": {
+      "home": "https://realsound.jp/tag/%e8%8d%bb%e5%8e%9f%e6%a2%93",
+      "pages": {
+        "https://realsound.jp/tag/%e8%8d%bb%e5%8e%9f%e6%a2%93": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-19T13:36:59.733832+00:00",
+      "last_success": "2026-12-19T13:36:59.733832+00:00",
+      "seeded": true,
+      "next": "2027-02-17T13:36:59.733832+00:00"
+    },
+    "writer-5cbfc7ffd7e924db": {
+      "home": "https://www.cinra.net/article/202511-unhappybirthday_hrtkzm",
+      "pages": {
+        "https://www.cinra.net/article/202511-unhappybirthday_hrtkzm": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-19T13:36:59.733832+00:00",
+      "last_success": "2026-12-19T13:36:59.733832+00:00",
+      "seeded": true,
+      "next": "2027-02-17T13:36:59.733832+00:00"
+    },
+    "writer-67ea8f60f9f019b8": {
+      "home": "https://realsound.jp/tag/%e5%86%86%e5%a0%82%e9%83%bd%e5%8f%b8%e6%98%ad",
+      "pages": {
+        "https://realsound.jp/tag/%e5%86%86%e5%a0%82%e9%83%bd%e5%8f%b8%e6%98%ad": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-19T13:36:59.733832+00:00",
+      "last_success": "2026-12-19T13:36:59.733832+00:00",
+      "seeded": true,
+      "next": "2027-02-17T13:36:59.733832+00:00"
+    },
+    "writer-83c47333a3cd7b28": {
+      "home": "https://realsound.jp/tag/%e5%ae%ae%e5%b7%9d%e7%bf%94",
+      "pages": {
+        "https://realsound.jp/tag/%e5%ae%ae%e5%b7%9d%e7%bf%94": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-19T13:36:59.733832+00:00",
+      "last_success": "2026-12-19T13:36:59.733832+00:00",
+      "seeded": true,
+      "next": "2027-02-17T13:36:59.733832+00:00"
+    },
+    "writer-af392a9e877315a3": {
+      "home": "https://press.moviewalker.jp/news/author/isogai/",
+      "pages": {
+        "https://press.moviewalker.jp/news/author/isogai": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-19T13:36:59.733832+00:00",
+      "last_success": "2026-12-19T13:36:59.733832+00:00",
+      "seeded": true,
+      "next": "2027-02-17T13:36:59.733832+00:00"
+    },
+    "writer-ca2407cea94062c9": {
+      "home": "https://realsound.jp/tag/%e8%a5%bf%e5%bb%a3%e6%99%ba%e4%b8%80",
+      "pages": {
+        "https://realsound.jp/tag/%e8%a5%bf%e5%bb%a3%e6%99%ba%e4%b8%80": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-19T13:36:59.733832+00:00",
+      "last_success": "2026-12-19T13:36:59.733832+00:00",
+      "seeded": true,
+      "next": "2027-02-17T13:36:59.733832+00:00"
+    },
+    "writer-d55b96361218af1c": {
+      "home": "https://mikiki.tokyo.jp/list/author/%E7%A7%81%E3%81%AF%E3%81%93%E3%83%BC%E3%81%B8",
+      "pages": {
+        "https://mikiki.tokyo.jp/list/author/%E7%A7%81%E3%81%AF%E3%81%93%E3%83%BC%E3%81%B8": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-19T13:36:59.733832+00:00",
+      "last_success": "2026-12-19T13:36:59.733832+00:00",
+      "seeded": true,
+      "next": "2027-02-17T13:36:59.733832+00:00"
+    },
+    "writer-d5e1ace8aa176ae0": {
+      "home": "https://realsound.jp/tag/%e3%82%8f%e3%81%9f%e3%81%97%e3%81%8c%e3%83%ac%e3%82%a4%e3%83%81%e3%82%a7%e3%83%ab",
+      "pages": {
+        "https://realsound.jp/tag/%e3%82%8f%e3%81%9f%e3%81%97%e3%81%8c%e3%83%ac%e3%82%a4%e3%83%81%e3%82%a7%e3%83%ab": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-19T13:36:59.733832+00:00",
+      "last_success": "2026-12-19T13:36:59.733832+00:00",
+      "seeded": true,
+      "next": "2027-02-17T13:36:59.733832+00:00"
+    },
+    "writer-da29f21801a80665": {
+      "home": "https://rockinon.com/disc/detail/195586",
+      "pages": {
+        "https://rockinon.com/disc/detail/195586": {
+          "failures": 1,
+          "error": "HTTP 403",
+          "next": "2026-12-19T19:36:59.733832+00:00"
+        }
+      },
+      "status": "in_progress",
+      "last": "2026-12-19T13:36:59.733832+00:00",
+      "seeded": true,
+      "next": "2026-12-19T19:36:59.733832+00:00"
+    },
+    "writer-fa9b14e0f8601e37": {
+      "home": "https://realsound.jp/tag/%e6%b8%a1%e8%be%ba%e5%bd%b0%e6%b5%a9",
+      "pages": {
+        "https://realsound.jp/tag/%e6%b8%a1%e8%be%ba%e5%bd%b0%e6%b5%a9": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-19T13:36:59.733832+00:00",
+      "last_success": "2026-12-19T13:36:59.733832+00:00",
+      "seeded": true,
+      "next": "2027-02-17T13:36:59.733832+00:00"
+    },
+    "1000_hakusai": {
+      "home": "https://note.com/1000_hakusai",
+      "pages": {
+        "https://note.com/1000_hakusai/all": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-19T13:36:59.733832+00:00",
+      "last_success": "2026-12-19T13:36:59.733832+00:00",
+      "seeded": true,
+      "next": "2027-02-17T13:36:59.733832+00:00"
+    },
+    "124578": {
+      "home": "https://note.com/124578",
+      "pages": {
+        "https://note.com/124578/all": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-19T13:36:59.733832+00:00",
+      "last_success": "2026-12-19T13:36:59.733832+00:00",
+      "seeded": true,
+      "next": "2027-02-17T13:36:59.733832+00:00"
+    },
+    "1421191035": {
+      "home": "https://note.com/1421191035",
+      "pages": {
+        "https://note.com/1421191035/all": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
+        "https://note.com/1421191035/m/ma4153aab930c": {},
+        "https://note.com/1421191035/m/mc39c1e3ab98d": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-19T13:36:59.733832+00:00",
+      "last_success": "2026-12-19T13:36:59.733832+00:00",
+      "seeded": true,
+      "next": ""
     }
   },
   "cooldowns": {}
