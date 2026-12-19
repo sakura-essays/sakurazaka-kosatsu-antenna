@@ -30969,6 +30969,494 @@
       "reviewed_at": "2026-11-25",
       "review_method": "public_article_body",
       "evidence_url": "https://liquidmaniacs.hatenablog.com/entry/20160104/1451913857"
+    },
+    "https://note.com/skl46/n/n6577edb997af": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "乃木坂46メンバーでサッカーチームをつくってみたよ！な話 2023",
+      "reviewed_at": "2026-12-19",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/skl46/n/n6577edb997af",
+      "reason": "既存掲載基準による公開本文の機械判定（サンプル検証済み）: title",
+      "groups": [
+        "乃木坂46"
+      ],
+      "categories": [
+        "楽曲・歌詞考察",
+        "ダンス・パフォーマンス考察",
+        "ライブ・コンサート",
+        "グループ運営・アイドル論",
+        "ファンダム・ファン文化",
+        "乃木坂工事中"
+      ],
+      "members": [
+        "平手友梨奈",
+        "齋藤飛鳥",
+        "秋元真夏",
+        "山下美月",
+        "久保史緒里",
+        "梅澤美波",
+        "阪口珠美",
+        "吉田綾乃クリスティー",
+        "遠藤さくら",
+        "筒井あやめ",
+        "田村真佑",
+        "金川紗耶",
+        "林瑠奈",
+        "松尾美佑",
+        "黒見明香",
+        "清宮レイ",
+        "早川聖来",
+        "井上和",
+        "菅原咲月",
+        "中西アルノ",
+        "池田瑛紗",
+        "五百城茉央",
+        "一ノ瀬美空",
+        "小川彩",
+        "川﨑桜",
+        "岡本姫奈",
+        "奥田いろは",
+        "正源司陽子"
+      ]
+    },
+    "https://note.com/siragen/n/ne1ada6f0e0db": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "大園玲ちゃんが彩った１週間",
+      "reviewed_at": "2026-12-19",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/siragen/n/ne1ada6f0e0db",
+      "reason": "公開本文の抜粋審査: EXPRESSION_OBSERVATION",
+      "groups": [
+        "櫻坂46"
+      ],
+      "categories": [
+        "メンバー考察・人物論"
+      ],
+      "members": [
+        "大園玲"
+      ]
+    },
+    "https://note.com/kitoka_/n/n3e00e66365a7": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "Where there is a will, there is a way | 小田倉麗奈",
+      "reviewed_at": "2026-12-19",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/kitoka_/n/n3e00e66365a7",
+      "reason": "公開本文の抜粋審査: PERSON_INTERPRETATION",
+      "groups": [
+        "櫻坂46"
+      ],
+      "categories": [
+        "メンバー考察・人物論",
+        "ライブ・コンサート"
+      ],
+      "members": [
+        "小田倉麗奈"
+      ]
+    },
+    "https://ameblo.jp/5151-555666/entry-12983197103.html": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "正解",
+      "reviewed_at": "2026-12-19",
+      "review_method": "public_article_body",
+      "evidence_url": "https://ameblo.jp/5151-555666/entry-12983197103.html",
+      "reason": "公開本文の抜粋審査: CAREER_COMPARISON",
+      "groups": [
+        "乃木坂46"
+      ],
+      "categories": [
+        "楽曲・歌詞考察",
+        "ライブ・コンサート",
+        "グループ運営・アイドル論"
+      ],
+      "members": [
+        "橋本奈々未",
+        "深川麻衣",
+        "伊藤万理華",
+        "星野みなみ",
+        "堀未央奈",
+        "伊藤理々杏",
+        "冨里奈央"
+      ]
+    },
+    "https://note.com/oozonomomoko/n/n5268dff53516": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "星野みなみの覚醒~天才の自覚~",
+      "reviewed_at": "2026-12-19",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/oozonomomoko/n/n5268dff53516",
+      "reason": "既存掲載基準による公開本文の機械判定（サンプル検証済み）: member",
+      "groups": [
+        "乃木坂46"
+      ],
+      "categories": [
+        "メンバー考察・人物論",
+        "ダンス・パフォーマンス考察",
+        "ライブ・コンサート",
+        "グループ運営・アイドル論",
+        "乃木坂工事中"
+      ],
+      "members": [
+        "星野みなみ"
+      ]
+    },
+    "https://ameblo.jp/5151-555666/entry-12981984972.html": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "背中",
+      "reviewed_at": "2026-12-19",
+      "review_method": "public_article_body",
+      "evidence_url": "https://ameblo.jp/5151-555666/entry-12981984972.html",
+      "reason": "公開本文の抜粋審査: GENERATION_ANALYSIS",
+      "groups": [
+        "乃木坂46"
+      ],
+      "categories": [
+        "楽曲・歌詞考察",
+        "ダンス・パフォーマンス考察",
+        "ライブ・コンサート",
+        "グループ運営・アイドル論"
+      ],
+      "members": [
+        "齋藤飛鳥",
+        "鈴木絢音",
+        "岩本蓮加",
+        "伊藤理々杏",
+        "筒井あやめ",
+        "井上和",
+        "小川彩",
+        "冨里奈央",
+        "岡本姫奈",
+        "奥田いろは",
+        "矢田萌華",
+        "瀬戸口心月",
+        "海邉朱莉",
+        "鈴木佑捺",
+        "森平麗心",
+        "大越ひなの",
+        "愛宕心響"
+      ]
+    },
+    "https://rush283.hatenablog.com/entry/2020/04/22/201836": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "コロナのせいで死にそうなオタク",
+      "reviewed_at": "2026-12-19",
+      "review_method": "public_article_body",
+      "evidence_url": "https://rush283.hatenablog.com/entry/2020/04/22/201836",
+      "reason": "公開本文の抜粋審査: FAN_CULTURE",
+      "groups": [
+        "乃木坂46",
+        "日向坂46"
+      ],
+      "categories": [
+        "ライブ・コンサート",
+        "ファンダム・ファン文化"
+      ],
+      "members": [
+        "高山一実",
+        "堀未央奈"
+      ]
+    },
+    "https://note.com/eagle131/n/n68559ecabda0": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "紅白のセンターを予想する",
+      "reviewed_at": "2026-12-19",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/eagle131/n/n68559ecabda0",
+      "reason": "既存掲載基準による公開本文の機械判定（サンプル検証済み）: feed",
+      "groups": [
+        "乃木坂46"
+      ],
+      "categories": [
+        "ライブ・コンサート",
+        "グループ運営・アイドル論"
+      ],
+      "members": [
+        "白石麻衣",
+        "久保史緒里",
+        "梅澤美波",
+        "賀喜遥香",
+        "井上和",
+        "菅原咲月",
+        "矢田萌華",
+        "大越ひなの"
+      ]
+    },
+    "https://ameblo.jp/kyz46-ozk/entry-12444930882.html": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "【乃木坂46】3/5(火)めざましライブin国技館参戦レポ",
+      "reviewed_at": "2026-12-19",
+      "review_method": "public_article_body",
+      "evidence_url": "https://ameblo.jp/kyz46-ozk/entry-12444930882.html",
+      "reason": "公開本文の抜粋審査: LIVE_OBSERVATION",
+      "groups": [
+        "乃木坂46"
+      ],
+      "categories": [
+        "ダンス・パフォーマンス考察",
+        "ライブ・コンサート",
+        "グループ運営・アイドル論"
+      ],
+      "members": [
+        "白石麻衣",
+        "齋藤飛鳥",
+        "生田絵梨花",
+        "桜井玲香",
+        "秋元真夏",
+        "井上小百合",
+        "星野みなみ",
+        "堀未央奈",
+        "新内眞衣",
+        "渡辺みり愛",
+        "与田祐希",
+        "久保史緒里",
+        "梅澤美波",
+        "大園桃子",
+        "伊藤理々杏",
+        "佐藤楓"
+      ]
+    },
+    "https://note.com/holy_oxalis1429/n/n604cf6ad01ac": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "なぜ紅白の曲は「シンクロニシティ」になったのか",
+      "reviewed_at": "2026-12-19",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/holy_oxalis1429/n/n604cf6ad01ac",
+      "reason": "公開本文の抜粋審査: SONG_SELECTION_ANALYSIS",
+      "groups": [
+        "乃木坂46"
+      ],
+      "categories": [
+        "楽曲・歌詞考察",
+        "グループ運営・アイドル論"
+      ],
+      "members": []
+    },
+    "https://ameblo.jp/collection-moto-0717/entry-12885559394.html": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "乃木坂6期生　始まりましたね",
+      "reviewed_at": "2026-12-19",
+      "review_method": "public_article_body",
+      "evidence_url": "https://ameblo.jp/collection-moto-0717/entry-12885559394.html",
+      "reason": "公開本文の抜粋審査: MEMBER_OBSERVATION",
+      "groups": [
+        "乃木坂46"
+      ],
+      "categories": [
+        "楽曲・歌詞考察",
+        "ダンス・パフォーマンス考察",
+        "グループ運営・アイドル論"
+      ],
+      "members": [
+        "矢田萌華",
+        "瀬戸口心月",
+        "海邉朱莉",
+        "長嶋凛桜",
+        "鈴木佑捺",
+        "森平麗心",
+        "大越ひなの",
+        "小津玲奈",
+        "愛宕心響",
+        "増田三莉音",
+        "川端晃菜",
+        "金村美玖"
+      ]
+    },
+    "https://note.com/tgmmcbg/n/n7e3e217bfd16": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "お誕生日お姉さんひなの",
+      "reviewed_at": "2026-12-19",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/tgmmcbg/n/n7e3e217bfd16",
+      "reason": "既存掲載基準による公開本文の機械判定（サンプル検証済み）: feed",
+      "groups": [
+        "乃木坂46"
+      ],
+      "categories": [
+        "ダンス・パフォーマンス考察",
+        "ライブ・コンサート",
+        "グループ運営・アイドル論",
+        "メンバー考察・人物論"
+      ],
+      "members": [
+        "大越ひなの"
+      ]
+    },
+    "https://ameblo.jp/fencer-of-thunder/entry-12651541697.html": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "ひらがな推し#7～8「春日に挑戦　特技バトル」～薄幸の美少女おすし覚醒の時～",
+      "reviewed_at": "2026-12-19",
+      "review_method": "public_article_body",
+      "evidence_url": "https://ameblo.jp/fencer-of-thunder/entry-12651541697.html",
+      "reason": "公開本文の抜粋審査: PROGRAM_ANALYSIS",
+      "groups": [
+        "日向坂46"
+      ],
+      "categories": [
+        "その他の感想・批評"
+      ],
+      "members": [
+        "齊藤京子",
+        "金村美玖"
+      ]
+    },
+    "https://note.com/hinata0514/n/na1ca4e08d934": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "平尾先生強すぎ",
+      "reviewed_at": "2026-12-19",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/hinata0514/n/na1ca4e08d934",
+      "reason": "公開本文の抜粋審査: PROGRAM_COMPARISON",
+      "groups": [
+        "櫻坂46",
+        "日向坂46"
+      ],
+      "categories": [
+        "ライブ・コンサート",
+        "グループ運営・アイドル論"
+      ],
+      "members": [
+        "平尾帆夏",
+        "松田里奈"
+      ]
+    },
+    "https://note.com/hinata0514/n/n8194c4bb414e": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "そもそも始まってもいない",
+      "reviewed_at": "2026-12-19",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/hinata0514/n/n8194c4bb414e",
+      "reason": "既存掲載基準による公開本文の機械判定（サンプル検証済み）: feed",
+      "groups": [
+        "日向坂46"
+      ],
+      "categories": [
+        "ダンス・パフォーマンス考察",
+        "ライブ・コンサート",
+        "グループ運営・アイドル論",
+        "ファンダム・ファン文化",
+        "日向坂で会いましょう"
+      ],
+      "members": [
+        "齊藤京子",
+        "富田鈴花",
+        "下田衣珠季"
+      ]
+    },
+    "https://note.com/nogizaka46suki/n/n4258f291aad0": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "彼女なら叶えてくれると信じていた。――奥田いろはさんの活動自粛を受けて",
+      "reviewed_at": "2026-12-19",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/nogizaka46suki/n/n4258f291aad0",
+      "reason": "公開本文の抜粋審査: FAN_SELF_REFLECTION",
+      "groups": [
+        "乃木坂46"
+      ],
+      "categories": [
+        "ファンダム・ファン文化"
+      ],
+      "members": [
+        "奥田いろは"
+      ]
+    },
+    "https://ameblo.jp/collection-moto-0717/entry-12892997087.html": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "6回目のひな誕祭",
+      "reviewed_at": "2026-12-19",
+      "review_method": "public_article_body",
+      "evidence_url": "https://ameblo.jp/collection-moto-0717/entry-12892997087.html",
+      "reason": "公開本文の抜粋審査: LIVE_OBSERVATION",
+      "groups": [
+        "日向坂46"
+      ],
+      "categories": [
+        "楽曲・歌詞考察",
+        "ダンス・パフォーマンス考察",
+        "ライブ・コンサート",
+        "グループ運営・アイドル論",
+        "ファンダム・ファン文化"
+      ],
+      "members": [
+        "長濱ねる",
+        "平手友梨奈",
+        "井口眞緒",
+        "潮紗理菜",
+        "影山優佳",
+        "加藤史帆",
+        "柿崎芽実",
+        "齊藤京子",
+        "佐々木久美",
+        "佐々木美玲",
+        "高本彩花",
+        "東村芽依",
+        "小坂菜緒"
+      ]
+    },
+    "https://note.com/modern_willet231/n/n316beb714b2f": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "そこ櫻坂？ 細かすぎるMVP#21【小料理  天  1214】",
+      "reviewed_at": "2026-12-19",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/modern_willet231/n/n316beb714b2f",
+      "reason": "公開本文の抜粋審査: PROGRAM_OBSERVATION",
+      "groups": [
+        "櫻坂46"
+      ],
+      "categories": [
+        "楽曲・歌詞考察",
+        "そこ曲がったら、櫻坂？"
+      ],
+      "members": []
+    },
+    "https://ameblo.jp/kablogkun/entry-12954963764.html": {
+      "status": "excluded",
+      "reviewed_title": "長濱ねるとＨＯＫＡ ＪＡＰＡＮ",
+      "reviewed_at": "2026-12-19",
+      "review_method": "public_article_body",
+      "evidence_url": "https://ameblo.jp/kablogkun/entry-12954963764.html",
+      "reason": "公開本文の抜粋審査: PRODUCT_MAIN_TOPIC"
+    },
+    "https://ameblo.jp/eteponge-stew/entry-12945532267.html": {
+      "status": "excluded",
+      "reviewed_title": "袖ケ浦海浜公園",
+      "reviewed_at": "2026-12-19",
+      "review_method": "public_article_body",
+      "evidence_url": "https://ameblo.jp/eteponge-stew/entry-12945532267.html",
+      "reason": "公開本文の抜粋審査: TRAVEL_MAIN_TOPIC"
+    },
+    "https://note.com/ni46/n/n896a2001700d": {
+      "status": "excluded",
+      "reviewed_title": "「乃木坂46 SFファンタジー」銀河坂から来ました-ep14- 新参者",
+      "reviewed_at": "2026-12-19",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/ni46/n/n896a2001700d",
+      "reason": "公開本文の抜粋審査: FICTION"
+    },
+    "https://note.com/jsapanexco/n/nabd17b6936d1": {
+      "status": "excluded",
+      "reviewed_title": "【櫻坂note・ジャンル別まとめ！】",
+      "reviewed_at": "2026-12-19",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/jsapanexco/n/nabd17b6936d1",
+      "reason": "公開本文の抜粋審査: LINK_DIRECTORY"
     }
   },
   "blocked_urls": [
