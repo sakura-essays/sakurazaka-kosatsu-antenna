@@ -6465,25 +6465,6 @@
     "person_subjects": []
   },
   {
-    "id": "7c6ed49cdca0c10606fb",
-    "url": "https://ameblo.jp/motokar/entry-12986581417.html",
-    "title": "決定権は本人ではなく他人の側にある",
-    "author_id": "ameblo-motokar",
-    "published_at": "2026-12-07T22:51:00+00:00",
-    "first_seen_at": "2026-12-08T02:09:25.372082+00:00",
-    "last_seen_at": "2026-12-17T22:09:07.126330+00:00",
-    "status": "excluded",
-    "reason": "取得できた情報では坂道を主題とする記述がない",
-    "categories": [
-      "その他の感想・批評"
-    ],
-    "members": [],
-    "songs": [],
-    "groups": [],
-    "decision_code": "other_topic",
-    "person_subjects": []
-  },
-  {
     "id": "a7f8439c2c8cc357d3c2",
     "url": "https://note.com/siragen/n/n6c6f87b50d1b",
     "title": "アンコンシャスバイアス研修のライオンをそろそろサバンナに還してあげよう",
@@ -77494,6 +77475,57 @@
     "person_subjects": []
   },
   {
+    "id": "9c927e98a0d78840c4ef",
+    "url": "https://ameblo.jp/collection-moto-0717/entry-12894424727.html",
+    "title": "”乃木坂6期生　工事中初登場",
+    "author_id": "ameblo-collection-moto-0717",
+    "published_at": "2025-04-17T18:20:41+00:00",
+    "first_seen_at": "2026-12-19T17:55:50.029734+00:00",
+    "last_seen_at": "2026-12-19T17:55:50.029734+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
+    "categories": [
+      "日向坂で会いましょう"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "decision_code": "title",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {
+        "b": {
+          "ganapushi": [
+            1,
+            8,
+            false
+          ],
+          "hinaai": [
+            1,
+            8,
+            false
+          ],
+          "keyakake": [
+            1,
+            8,
+            false
+          ]
+        }
+      },
+      "t": {
+        "保存": 8,
+        "日向坂": 8,
+        "期生": 8,
+        "櫻坂": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archive_review": true
+  },
+  {
     "id": "9b556953bf961675566e",
     "url": "https://note.com/lc_ai7/n/nd7fa97878671",
     "title": "【小説】人魚に恋したモンキー　EP10",
@@ -77817,25 +77849,6 @@
     "songs": [],
     "groups": [],
     "decision_code": "other_topic",
-    "person_subjects": []
-  },
-  {
-    "id": "f3f17af931b266e8f343",
-    "url": "https://note.com/1000_hakusai/n/n116f34ba3a6e",
-    "title": "キラキラアイドル亡霊オタク、推しの手によってちょっと成仏する",
-    "author_id": "1000_hakusai",
-    "published_at": "2025-04-07T13:21:32+00:00",
-    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
-    "last_seen_at": "2026-12-19T17:29:21.379329+00:00",
-    "status": "unresolved",
-    "reason": "坂道との関係や記事の種類を確定する情報が不足",
-    "categories": [
-      "ファンダム・ファン文化"
-    ],
-    "members": [],
-    "songs": [],
-    "groups": [],
-    "decision_code": "insufficient",
     "person_subjects": []
   },
   {
@@ -96748,6 +96761,58 @@
     "groups": [],
     "decision_code": "other_topic",
     "person_subjects": []
+  },
+  {
+    "id": "5c89735c448b731d26b2",
+    "url": "https://ameblo.jp/small-god999/entry-12789901633.html",
+    "title": "【ドラマ】リバーサルオーケストラ（鈴木絢音出演）",
+    "author_id": "ameblo-small-god999",
+    "published_at": "2023-02-18T10:34:59+00:00",
+    "first_seen_at": "2026-12-19T17:55:50.029734+00:00",
+    "last_seen_at": "2026-12-19T17:55:50.029734+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
+    "categories": [
+      "メンバー考察・人物論",
+      "楽曲・歌詞考察"
+    ],
+    "members": [
+      "鈴木絢音"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "decision_code": "member",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {
+        "p": {
+          "鈴木絢音": [
+            2,
+            9,
+            false
+          ]
+        }
+      },
+      "t": {
+        "シーン": 8,
+        "ドラマ": 8,
+        "マエストロ": 8,
+        "元気": 8,
+        "演奏": 8,
+        "演技": 8,
+        "素晴": 8,
+        "表現": 8,
+        "過去": 8,
+        "面白": 8,
+        "音楽": 8,
+        "頑張": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archive_review": true
   },
   {
     "id": "419204ab395c8a567401",
@@ -119485,6 +119550,51 @@
     ],
     "decision_code": "other_topic",
     "person_subjects": []
+  },
+  {
+    "id": "346f38f9c059974f2096",
+    "url": "https://ameblo.jp/zoku-sakamichi/entry-12507339443.html",
+    "title": "欅坂の永遠のテーマ",
+    "author_id": "ameblo-zoku-sakamichi",
+    "published_at": "2019-08-16T02:09:08+00:00",
+    "first_seen_at": "2026-12-19T17:55:50.029734+00:00",
+    "last_seen_at": "2026-12-19T17:55:50.029734+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
+    "categories": [
+      "ライブ・コンサート",
+      "グループ運営・アイドル論"
+    ],
+    "members": [
+      "平手友梨奈"
+    ],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "decision_code": "title",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {
+        "p": {
+          "平手友梨奈": [
+            1,
+            8,
+            true
+          ]
+        }
+      },
+      "t": {
+        "センター": 8,
+        "ライブ": 8,
+        "二人": 8,
+        "平手": 8,
+        "心配": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archive_review": true
   },
   {
     "id": "419a6fa4fa19e8a6e33e",
