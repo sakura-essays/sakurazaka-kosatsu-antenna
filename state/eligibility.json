@@ -1,22 +1,23 @@
 {
-  "updated_at": "2026-12-19T00:10:46.455886+00:00",
-  "collected_unique": 9400,
+  "updated_at": "2026-12-19T05:07:41.185265+00:00",
+  "collected_unique": 9425,
   "new_auto_published": 2,
-  "new_auto_excluded": 2,
+  "new_auto_excluded": 6,
   "rechecked_and_published": 0,
-  "retry_count": 17,
+  "retry_count": 21,
   "unresolved_count": 1463,
   "manual_exceptions": 13,
-  "member_without_group_count": 177,
+  "member_without_group_count": 179,
   "member_without_group_by_decision": {
     "excluded: manual": 1,
     "excluded: other_topic": 60,
+    "retry: insufficient": 2,
     "unresolved: fiction": 6,
     "unresolved: insufficient": 108,
     "unresolved: sensitive": 2
   },
   "overdue_in_retry": 0,
-  "fetch_failures": 6,
+  "fetch_failures": 2,
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
@@ -25,11 +26,12 @@
     "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 4756,
-    "new -> excluded": 2,
+    "excluded -> excluded": 4758,
+    "new -> excluded": 6,
     "new -> published": 2,
+    "new -> retry": 4,
     "pending -> pending": 13,
-    "published -> published": 10424,
+    "published -> published": 10426,
     "retry -> retry": 17,
     "unresolved -> unresolved": 1463
   },
@@ -37,7 +39,7 @@
     "excluded: feed": 10,
     "excluded: fiction": 18,
     "excluded: notice": 11,
-    "excluded: other_topic": 4243,
+    "excluded: other_topic": 4249,
     "pending: feed": 8,
     "pending: title": 2,
     "published: alias": 3,
@@ -47,10 +49,10 @@
     "published: feed": 1204,
     "published: member": 155,
     "published: tag": 254,
-    "published: title": 4771,
+    "published: title": 4773,
     "published: work": 167,
     "retry: fiction": 3,
-    "retry: insufficient": 14,
+    "retry: insufficient": 18,
     "unresolved: fiction": 43,
     "unresolved: insufficient": 1417,
     "unresolved: notice": 1,
@@ -76,9 +78,11 @@
     },
     "169kurage": {
       "collected": 25,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 9,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 4.0
     },
     "24maal": {
       "collected": 25,
@@ -457,9 +461,11 @@
     },
     "armi": {
       "collected": 25,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 2,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 4.0
     },
     "asakusabashi": {
       "collected": 25,
@@ -1045,8 +1051,9 @@
       "retry_rate_percent": 0.0
     },
     "hitbit2009": {
+      "collected": 5,
       "tier": "B",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "hiyo_parumi": {
       "collected": 9,
@@ -1176,9 +1183,11 @@
     },
     "jellyfish_kaimii": {
       "collected": 25,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 1,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 4.0
     },
     "jsapanexco": {
       "collected": 25,
@@ -1311,8 +1320,10 @@
     },
     "kitoka_": {
       "collected": 25,
+      "collected_retry": 1,
+      "retry": 1,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 4.0
     },
     "kkwus_nmomo": {
       "collected": 25,
@@ -1747,9 +1758,10 @@
       "retry_rate_percent": 0.0
     },
     "mosmome": {
+      "collected": 10,
       "unresolved": 1,
       "tier": "B",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "motomoto_kz": {
       "collected": 25,
@@ -2227,8 +2239,9 @@
       "retry_rate_percent": 0.0
     },
     "sakagumi46": {
+      "collected": 5,
       "tier": "C",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "sakamichi_lover": {
       "collected": 25,
@@ -2619,8 +2632,9 @@
       "retry_rate_percent": 0.0
     },
     "tieckp": {
+      "collected": 5,
       "tier": "C",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "tizy": {
       "collected": 3,
