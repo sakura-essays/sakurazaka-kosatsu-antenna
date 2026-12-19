@@ -1,23 +1,24 @@
 {
-  "run_id": "50457384910",
+  "run_id": "50463024257",
   "run_attempt": "1",
-  "trigger": "workflow_dispatch",
-  "mode": "publish",
-  "planned_rss_at_estimate": null,
-  "scheduled_trigger_at_estimate": null,
-  "schedule_expression": null,
-  "workflow_created_at": "2026-12-19T07:00:50.645566+00:00",
-  "processing_started_at": "2026-12-19T07:00:50.645566+00:00",
+  "trigger": "schedule",
+  "mode": "collect",
+  "planned_rss_at_estimate": "2026-12-19T06:17:00+00:00",
+  "scheduled_trigger_at_estimate": "2026-12-19T06:17:00+00:00",
+  "schedule_expression": "17 */2 * * *",
+  "workflow_created_at": "2026-12-19T08:03:03+00:00",
+  "processing_started_at": "2026-12-19T08:03:38.713904+00:00",
   "next_scheduled_rss_at": "2026-12-19T08:17:00+00:00",
   "last_maintenance_at": "2026-12-18T16:36:36.364056+00:00",
   "phase_seconds": {
-    "tests": 2.13,
-    "release_guard": 0.39,
-    "generation": 3.67
+    "tests": 4.96,
+    "rss": 545.16,
+    "release_guard": 0.41,
+    "generation": 4.21
   },
-  "last_site_publication_success_at": "2026-12-19T05:17:03Z",
+  "last_site_publication_success_at": "2026-12-19T07:01:27Z",
   "last_site_publication_verified_run": {
-    "run_id": "50447039174",
+    "run_id": "50457384910",
     "run_attempt": "1"
   },
   "last_rss_failure_at": null,
@@ -29,24 +30,23 @@
     "result": "failure"
   },
   "schema_version": 2,
-  "last_rss_success_at": "2026-12-19T05:16:32.585840+00:00",
-  "last_rss_started_at": "2026-12-19T05:07:41.185265+00:00",
-  "last_site_generation_success_at": "2026-12-19T07:01:01.387333+00:00",
-  "publication_verification_jobs_url": "https://api.github.com/repos/sakura-essays/sakurazaka-kosatsu-antenna/actions/runs/50457384910/attempts/1/jobs",
+  "last_rss_success_at": "2026-12-19T08:12:50.302689+00:00",
+  "last_rss_started_at": "2026-12-19T08:03:45.338759+00:00",
+  "last_site_generation_success_at": "2026-12-19T08:12:56.421279+00:00",
+  "publication_verification_jobs_url": "https://api.github.com/repos/sakura-essays/sakurazaka-kosatsu-antenna/actions/runs/50463024257/attempts/1/jobs",
   "feed_counts": {
-    "ok": 496,
+    "ok": 498,
     "paused": 3,
-    "unchanged": 8,
-    "error": 2
+    "unchanged": 8
   },
   "target_feeds": 509,
-  "successful_feeds": 504,
-  "failed_feeds": 2,
+  "successful_feeds": 506,
+  "failed_feeds": 0,
   "unavailable_feeds": 3,
   "deferred_feeds": 0,
-  "new_rss_articles": 12,
-  "new_public_articles_from_rss": 2,
-  "rss_duration_seconds": 531.4,
-  "generation_elapsed_seconds": 10.74,
-  "rss_status": "degraded"
+  "new_rss_articles": 4,
+  "new_public_articles_from_rss": 1,
+  "rss_duration_seconds": 544.96,
+  "generation_elapsed_seconds": 557.71,
+  "rss_status": "healthy"
 }
