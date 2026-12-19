@@ -8578,25 +8578,6 @@
     "person_subjects": []
   },
   {
-    "id": "4e0b7c0426b429254e8b",
-    "url": "https://ameblo.jp/motokar/entry-12986415155.html",
-    "title": "やはり坂道ファミリー強し！！(≧▽≦)",
-    "author_id": "ameblo-motokar",
-    "published_at": "2026-12-03T22:52:00+00:00",
-    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
-    "last_seen_at": "2026-12-13T19:07:47.649722+00:00",
-    "status": "excluded",
-    "reason": "取得できた情報では坂道を主題とする記述がない",
-    "categories": [
-      "その他の感想・批評"
-    ],
-    "members": [],
-    "songs": [],
-    "groups": [],
-    "decision_code": "other_topic",
-    "person_subjects": []
-  },
-  {
     "id": "9b7dfdd13cf99e584d0b",
     "url": "https://gold270001.hatenablog.com/entry/2026/12/04/062953",
     "title": "『M-1グランプリ2026』決勝進出者決定　たくろう、バッテリィズの姿に重なる、波乱候補は空前メテオ",
@@ -112608,6 +112589,31 @@
     "person_subjects": []
   },
   {
+    "id": "9b38b050bf7d7ba6de6b",
+    "url": "https://ameblo.jp/fencer-of-thunder/entry-12651541697.html",
+    "title": "ひらがな推し#7～8「春日に挑戦　特技バトル」～薄幸の美少女おすし覚醒の時～",
+    "author_id": "ameblo-fencer-of-thunder",
+    "published_at": "2021-01-20T15:01:48+00:00",
+    "first_seen_at": "2026-12-19T13:36:59.733832+00:00",
+    "last_seen_at": "2026-12-19T13:36:59.733832+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
+    "categories": [
+      "その他の感想・批評"
+    ],
+    "members": [
+      "齊藤京子"
+    ],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "decision_code": "insufficient",
+    "person_subjects": [],
+    "archive_origin": "author_archive",
+    "archive_review": true
+  },
+  {
     "id": "b63b850b36de85416d0f",
     "url": "https://hiroo-a744.hatenablog.com/entry/2021/01/18/092954",
     "title": "建築情報学へ / 建築情報学会 /",
@@ -120391,6 +120397,49 @@
     "person_subjects": []
   },
   {
+    "id": "07ce223279bb5c4cd5e9",
+    "url": "https://ameblo.jp/zoku-sakamichi/entry-12506803102.html",
+    "title": "まさかの…中止でやけ酒ｗ？",
+    "author_id": "ameblo-zoku-sakamichi",
+    "published_at": "2019-08-15T03:57:53+00:00",
+    "first_seen_at": "2026-12-19T13:36:59.733832+00:00",
+    "last_seen_at": "2026-12-19T13:36:59.733832+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
+    "categories": [
+      "ライブ・コンサート"
+    ],
+    "members": [
+      "秋元真夏"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "decision_code": "feed",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {
+        "p": {
+          "秋元真夏": [
+            1,
+            8,
+            false
+          ]
+        }
+      },
+      "t": {
+        "キャプテン": 8,
+        "ライブ": 8,
+        "乃木坂": 8,
+        "本日": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archive_review": true
+  },
+  {
     "id": "4ddf4dc83ac89589162f",
     "url": "https://note.com/mukielesta/n/ndf03775c5db2",
     "title": "待ち望んでいた。プレミアリーグ開幕を振り返る。小ネタとスタッツ中心。",
@@ -122044,6 +122093,174 @@
     ],
     "decision_code": "insufficient",
     "person_subjects": []
+  },
+  {
+    "id": "59da9ecb86d2f37ebe3a",
+    "url": "https://ameblo.jp/kyz46-ozk/entry-12444930882.html",
+    "title": "【乃木坂46】3/5(火)めざましライブin国技館参戦レポ",
+    "author_id": "ameblo-kyz46-ozk",
+    "published_at": "2019-03-07T17:55:27+00:00",
+    "first_seen_at": "2026-12-19T13:36:59.733832+00:00",
+    "last_seen_at": "2026-12-19T13:36:59.733832+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
+    "categories": [
+      "ダンス・パフォーマンス考察",
+      "ライブ・コンサート",
+      "グループ運営・アイドル論"
+    ],
+    "members": [
+      "白石麻衣",
+      "齋藤飛鳥",
+      "生田絵梨花",
+      "桜井玲香",
+      "秋元真夏",
+      "井上小百合",
+      "星野みなみ",
+      "堀未央奈",
+      "新内眞衣",
+      "渡辺みり愛",
+      "与田祐希",
+      "久保史緒里",
+      "梅澤美波",
+      "大園桃子",
+      "伊藤理々杏",
+      "佐藤楓"
+    ],
+    "songs": [
+      "シンクロニシティ",
+      "何度目の青空か？",
+      "制服のマネキン",
+      "君の名は希望",
+      "ガールズルール"
+    ],
+    "groups": [
+      "乃木坂46"
+    ],
+    "decision_code": "title",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {
+        "p": {
+          "与田祐希": [
+            1,
+            8,
+            false
+          ],
+          "久保史緒里": [
+            1,
+            8,
+            false
+          ],
+          "井上小百合": [
+            1,
+            8,
+            false
+          ],
+          "伊藤理々杏": [
+            1,
+            8,
+            false
+          ],
+          "佐藤楓": [
+            1,
+            8,
+            false
+          ],
+          "堀未央奈": [
+            1,
+            8,
+            false
+          ],
+          "大園桃子": [
+            1,
+            8,
+            false
+          ],
+          "斉藤優里": [
+            1,
+            8,
+            true
+          ],
+          "新内眞衣": [
+            1,
+            8,
+            false
+          ],
+          "星野みなみ": [
+            1,
+            8,
+            false
+          ],
+          "桜井玲香": [
+            1,
+            8,
+            false
+          ],
+          "梅澤美波": [
+            1,
+            8,
+            false
+          ],
+          "渡辺みり愛": [
+            1,
+            8,
+            false
+          ],
+          "生田絵梨花": [
+            1,
+            8,
+            true
+          ],
+          "白石麻衣": [
+            1,
+            8,
+            true
+          ],
+          "秋元真夏": [
+            1,
+            8,
+            false
+          ],
+          "齋藤飛鳥": [
+            1,
+            8,
+            false
+          ]
+        }
+      },
+      "t": {
+        "OVERTURE": 8,
+        "Summer": 8,
+        "アフタートーク": 8,
+        "カンパニー": 8,
+        "ガールズルール": 8,
+        "コール": 8,
+        "シャンプー": 8,
+        "シンクロニシティ": 8,
+        "ジコチュー": 8,
+        "セトリ": 8,
+        "センター": 8,
+        "バンイベント": 8,
+        "フォーメーション": 8,
+        "マネキン": 8,
+        "ライブ": 9,
+        "レミゼカンパニー": 8,
+        "乃木坂": 8,
+        "何度目": 8,
+        "国技館": 8,
+        "大好": 8,
+        "岡崎体育": 8,
+        "希望": 8,
+        "登場": 8,
+        "衣装": 8,
+        "表現": 8,
+        "超特急": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archive_review": true
   },
   {
     "id": "b2756b12904c73374be7",
@@ -128184,6 +128401,65 @@
     "groups": [],
     "decision_code": "other_topic",
     "person_subjects": []
+  },
+  {
+    "id": "02e67151febcc8a482ce",
+    "url": "https://ameblo.jp/heysaytenjump09211128/entry-12049549403.html",
+    "title": "乃木坂４６舞台挨拶",
+    "author_id": "ameblo-heysaytenjump09211128",
+    "published_at": "2015-07-12T05:11:33+00:00",
+    "first_seen_at": "2026-12-19T13:36:59.733832+00:00",
+    "last_seen_at": "2026-12-19T13:36:59.733832+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
+    "categories": [
+      "その他の感想・批評"
+    ],
+    "members": [
+      "生駒里奈",
+      "高山一実",
+      "星野みなみ"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "decision_code": "title",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {
+        "p": {
+          "星野みなみ": [
+            1,
+            8,
+            false
+          ],
+          "生駒里奈": [
+            1,
+            8,
+            false
+          ],
+          "高山一実": [
+            1,
+            8,
+            false
+          ]
+        }
+      },
+      "t": {
+        "キレイ": 8,
+        "バラエティ": 8,
+        "ライヴ": 8,
+        "乃木坂": 8,
+        "映画": 8,
+        "生駒": 8,
+        "神宮": 8,
+        "秋田": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archive_review": true
   },
   {
     "id": "fbe00fceb8e2bd26ae8e",
