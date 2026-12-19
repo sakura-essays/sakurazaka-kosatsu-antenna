@@ -14469,25 +14469,6 @@
     "person_subjects": []
   },
   {
-    "id": "0d279987d145650af624",
-    "url": "https://ameblo.jp/5151-555666/entry-12985326956.html",
-    "title": "トゥイッター",
-    "author_id": "ameblo-5151-555666",
-    "published_at": "2026-11-22T10:30:17+00:00",
-    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
-    "last_seen_at": "2026-12-19T21:51:12.672873+00:00",
-    "status": "excluded",
-    "reason": "取得できた情報では坂道を主題とする記述がない",
-    "categories": [
-      "その他の感想・批評"
-    ],
-    "members": [],
-    "songs": [],
-    "groups": [],
-    "decision_code": "other_topic",
-    "person_subjects": []
-  },
-  {
     "id": "e0a645743646b66d268b",
     "url": "https://note.com/archie_archiee/n/nab7250fb90cc",
     "title": "認識できない不健康は、本当に不健康なのか",
@@ -119489,6 +119470,38 @@
     "person_subjects": []
   },
   {
+    "id": "2278f218afeb1b2390b4",
+    "url": "https://ameblo.jp/zoku-sakamichi/entry-12508778654.html",
+    "title": "迷いなく快進撃を続ける日向坂",
+    "author_id": "ameblo-zoku-sakamichi",
+    "published_at": "2019-08-19T00:28:45+00:00",
+    "first_seen_at": "2026-12-19T22:33:50.786948+00:00",
+    "last_seen_at": "2026-12-19T22:33:50.786948+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
+    "categories": [
+      "ライブ・コンサート"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "decision_code": "title",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {},
+      "t": {
+        "ユニット": 8,
+        "ライブ": 8,
+        "日向坂": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archive_review": true
+  },
+  {
     "id": "6d586f5aef8cffba1578",
     "url": "https://note.com/_yatu_hasyi/n/n2e1a1fa7570a",
     "title": "見どころしかなかった今日の試合",
@@ -126987,6 +127000,79 @@
     "groups": [],
     "decision_code": "other_topic",
     "person_subjects": []
+  },
+  {
+    "id": "511908240f4d3292255b",
+    "url": "https://ameblo.jp/heysaytenjump09211128/entry-12131023671.html",
+    "title": "乃木坂46時間TV in秋田",
+    "author_id": "ameblo-heysaytenjump09211128",
+    "published_at": "2016-02-20T14:13:00+00:00",
+    "first_seen_at": "2026-12-19T22:33:50.786948+00:00",
+    "last_seen_at": "2026-12-19T22:33:50.786948+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
+    "categories": [
+      "その他の感想・批評"
+    ],
+    "members": [
+      "斎藤ちはる",
+      "生駒里奈",
+      "高山一実",
+      "星野みなみ",
+      "鈴木絢音"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "decision_code": "title",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {
+        "p": {
+          "伊藤かりん": [
+            1,
+            8,
+            false
+          ],
+          "斎藤ちはる": [
+            1,
+            8,
+            false
+          ],
+          "星野みなみ": [
+            1,
+            8,
+            false
+          ],
+          "生駒里奈": [
+            1,
+            8,
+            false
+          ],
+          "鈴木絢音": [
+            1,
+            8,
+            false
+          ],
+          "高山一実": [
+            1,
+            8,
+            false
+          ]
+        }
+      },
+      "t": {
+        "乃木坂": 8,
+        "乃木坂46時間TV": 9,
+        "手振": 8,
+        "秋田": 8,
+        "絢音": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archive_review": true
   },
   {
     "id": "415a2fb569f737e453aa",
