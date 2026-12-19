@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T19:52:50.071497+00:00",
-  "collected_unique": 9453,
-  "new_auto_published": 0,
-  "new_auto_excluded": 0,
+  "updated_at": "2026-12-19T21:51:12.672873+00:00",
+  "collected_unique": 9482,
+  "new_auto_published": 3,
+  "new_auto_excluded": 1,
   "rechecked_and_published": 0,
   "retry_count": 21,
   "unresolved_count": 1452,
@@ -18,16 +18,18 @@
     "unresolved: sensitive": 2
   },
   "overdue_in_retry": 0,
-  "fetch_failures": 7,
+  "fetch_failures": 0,
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 0,
-    "p50": null,
-    "max": null
+    "count": 3,
+    "p50": 0.0,
+    "max": 0.0
   },
   "transitions": {
     "excluded -> excluded": 4777,
+    "new -> excluded": 1,
+    "new -> published": 3,
     "pending -> pending": 11,
     "published -> published": 10491,
     "retry -> retry": 21,
@@ -38,7 +40,7 @@
     "excluded: fiction": 18,
     "excluded: insufficient": 4,
     "excluded: notice": 11,
-    "excluded: other_topic": 4255,
+    "excluded: other_topic": 4256,
     "excluded: title": 1,
     "pending: feed": 4,
     "pending: member": 1,
@@ -47,10 +49,10 @@
     "published: author_context": 12,
     "published: creator": 19,
     "published: editorial": 2224,
-    "published: feed": 1216,
-    "published: member": 161,
+    "published: feed": 1217,
+    "published: member": 162,
     "published: tag": 255,
-    "published: title": 4792,
+    "published: title": 4793,
     "published: work": 167,
     "retry: fiction": 3,
     "retry: insufficient": 18,
@@ -1960,8 +1962,9 @@
       "retry_rate_percent": 0.0
     },
     "nogizakaisbeautiful.seesaa.net": {
+      "collected": 14,
       "tier": "A",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "noidolnolife": {
       "collected": 30,
@@ -2255,9 +2258,10 @@
       "retry_rate_percent": 0.0
     },
     "sakamichiwatcher.seesaa.net": {
+      "collected": 15,
       "unresolved": 1,
       "tier": "A",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "sakananosurimi": {
       "collected": 7,
