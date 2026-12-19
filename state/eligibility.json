@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-19T17:29:21.379329+00:00",
+  "updated_at": "2026-12-19T19:52:50.071497+00:00",
   "collected_unique": 9453,
-  "new_auto_published": 1,
-  "new_auto_excluded": 3,
+  "new_auto_published": 0,
+  "new_auto_excluded": 0,
   "rechecked_and_published": 0,
   "retry_count": 21,
-  "unresolved_count": 1453,
-  "manual_exceptions": 8,
+  "unresolved_count": 1452,
+  "manual_exceptions": 11,
   "member_without_group_count": 168,
   "member_without_group_by_decision": {
     "excluded: insufficient": 3,
@@ -18,23 +18,19 @@
     "unresolved: sensitive": 2
   },
   "overdue_in_retry": 0,
-  "fetch_failures": 2,
+  "fetch_failures": 7,
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 1,
-    "p50": 0.0,
-    "max": 0.0
+    "count": 0,
+    "p50": null,
+    "max": null
   },
   "transitions": {
-    "excluded -> excluded": 4775,
-    "new -> excluded": 3,
-    "new -> published": 1,
-    "new -> retry": 2,
-    "pending -> pending": 8,
-    "published -> published": 10477,
-    "retry -> retry": 19,
-    "retry -> unresolved": 1,
+    "excluded -> excluded": 4777,
+    "pending -> pending": 11,
+    "published -> published": 10491,
+    "retry -> retry": 21,
     "unresolved -> unresolved": 1452
   },
   "decision_reasons": {
@@ -42,30 +38,31 @@
     "excluded: fiction": 18,
     "excluded: insufficient": 4,
     "excluded: notice": 11,
-    "excluded: other_topic": 4256,
+    "excluded: other_topic": 4255,
     "excluded: title": 1,
     "pending: feed": 4,
-    "pending: title": 1,
+    "pending: member": 1,
+    "pending: title": 3,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 19,
     "published: editorial": 2224,
-    "published: feed": 1211,
-    "published: member": 160,
-    "published: tag": 254,
-    "published: title": 4786,
+    "published: feed": 1216,
+    "published: member": 161,
+    "published: tag": 255,
+    "published: title": 4792,
     "published: work": 167,
     "retry: fiction": 3,
     "retry: insufficient": 18,
     "unresolved: fiction": 44,
-    "unresolved: insufficient": 1406,
+    "unresolved: insufficient": 1405,
     "unresolved: notice": 1,
     "unresolved: sensitive": 2
   },
   "authors": {
     "1000_hakusai": {
       "collected": 8,
-      "unresolved": 6,
+      "unresolved": 5,
       "tier": "C",
       "retry_rate_percent": 0.0
     },
@@ -249,7 +246,8 @@
     "ameblo-collection-moto-0717": {
       "collected": 10,
       "unresolved": 1,
-      "tier": "A",
+      "pending": 1,
+      "tier": "B",
       "retry_rate_percent": 0.0
     },
     "ameblo-eg98": {
@@ -387,6 +385,7 @@
     },
     "ameblo-small-god999": {
       "collected": 10,
+      "pending": 1,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
@@ -427,7 +426,7 @@
     "ameblo-zoku-sakamichi": {
       "collected": 10,
       "unresolved": 2,
-      "pending": 1,
+      "pending": 2,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
