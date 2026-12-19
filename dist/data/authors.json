@@ -292,9 +292,11 @@
     "name": "Moepoly",
     "url": "https://note.com/biryanist",
     "platform": "note",
-    "count": 1,
+    "count": 2,
     "themes": [
-      "その他の感想・批評"
+      "その他の感想・批評",
+      "メンバー考察・人物論",
+      "楽曲・歌詞考察"
     ]
   },
   {
@@ -1264,11 +1266,11 @@
     "name": "⊿853評論雑記⊿",
     "url": "https://note.com/oozonomomoko",
     "platform": "note",
-    "count": 18,
+    "count": 22,
     "themes": [
       "メンバー考察・人物論",
       "グループ運営・アイドル論",
-      "ダンス・パフォーマンス考察"
+      "ファンダム・ファン文化"
     ]
   },
   {
@@ -4581,10 +4583,11 @@
     "name": "千円の白菜",
     "url": "https://note.com/1000_hakusai",
     "platform": "note",
-    "count": 1,
+    "count": 2,
     "themes": [
       "メンバー考察・人物論",
-      "ファンダム・ファン文化"
+      "ファンダム・ファン文化",
+      "ダンス・パフォーマンス考察"
     ]
   },
   {
@@ -5261,7 +5264,7 @@
     "name": "欅坂考察記録",
     "url": "https://ameblo.jp/raita0914",
     "platform": "Amebaブログ",
-    "count": 7,
+    "count": 8,
     "themes": [
       "ライブ・コンサート",
       "グループ運営・アイドル論",

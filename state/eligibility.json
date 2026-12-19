@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-19T14:22:28.151245+00:00",
-  "collected_unique": 9452,
+  "updated_at": "2026-12-19T14:33:47.078750+00:00",
+  "collected_unique": 9459,
   "new_auto_published": 0,
-  "new_auto_excluded": 1,
-  "rechecked_and_published": 18,
+  "new_auto_excluded": 0,
+  "rechecked_and_published": 7,
   "retry_count": 20,
-  "unresolved_count": 1460,
-  "manual_exceptions": 10,
-  "member_without_group_count": 174,
+  "unresolved_count": 1452,
+  "manual_exceptions": 8,
+  "member_without_group_count": 168,
   "member_without_group_by_decision": {
-    "excluded: insufficient": 1,
+    "excluded: insufficient": 3,
     "excluded: manual": 1,
     "excluded: other_topic": 61,
     "retry: insufficient": 2,
     "unresolved: fiction": 6,
-    "unresolved: insufficient": 101,
+    "unresolved: insufficient": 93,
     "unresolved: sensitive": 2
   },
   "overdue_in_retry": 0,
@@ -22,37 +22,34 @@
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 18,
-    "p50": 916.6,
-    "max": 26269.9
+    "count": 7,
+    "p50": 19223.5,
+    "max": 19223.5
   },
   "transitions": {
-    "excluded -> excluded": 4767,
-    "new -> excluded": 1,
-    "new -> retry": 1,
-    "pending -> excluded": 2,
-    "pending -> pending": 10,
-    "pending -> published": 7,
-    "published -> published": 10452,
-    "retry -> excluded": 1,
-    "retry -> published": 5,
-    "retry -> retry": 19,
-    "unresolved -> excluded": 1,
+    "excluded -> excluded": 4772,
+    "pending -> excluded": 1,
+    "pending -> pending": 8,
+    "pending -> published": 1,
+    "published -> published": 10470,
+    "retry -> retry": 20,
+    "unresolved -> excluded": 2,
     "unresolved -> published": 6,
-    "unresolved -> unresolved": 1460
+    "unresolved -> unresolved": 1452
   },
   "decision_reasons": {
     "excluded: feed": 12,
     "excluded: fiction": 18,
-    "excluded: insufficient": 2,
+    "excluded: insufficient": 4,
     "excluded: notice": 11,
     "excluded: other_topic": 4253,
-    "pending: feed": 5,
-    "pending: title": 2,
+    "excluded: title": 1,
+    "pending: feed": 4,
+    "pending: title": 1,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 19,
-    "published: editorial": 2217,
+    "published: editorial": 2224,
     "published: feed": 1211,
     "published: member": 159,
     "published: tag": 254,
@@ -61,14 +58,14 @@
     "retry: fiction": 3,
     "retry: insufficient": 17,
     "unresolved: fiction": 44,
-    "unresolved: insufficient": 1413,
+    "unresolved: insufficient": 1405,
     "unresolved: notice": 1,
     "unresolved: sensitive": 2
   },
   "authors": {
     "1000_hakusai": {
       "collected": 8,
-      "unresolved": 7,
+      "unresolved": 6,
       "tier": "C",
       "retry_rate_percent": 0.0
     },
@@ -252,8 +249,7 @@
     "ameblo-collection-moto-0717": {
       "collected": 10,
       "unresolved": 1,
-      "pending": 1,
-      "tier": "B",
+      "tier": "A",
       "retry_rate_percent": 0.0
     },
     "ameblo-eg98": {
@@ -310,7 +306,7 @@
     },
     "ameblo-kyz46-ozk": {
       "collected": 9,
-      "tier": "B",
+      "tier": "A",
       "retry_rate_percent": 0.0
     },
     "ameblo-ma7360": {
@@ -356,7 +352,6 @@
     "ameblo-raita0914": {
       "collected": 10,
       "unresolved": 1,
-      "pending": 1,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
@@ -535,7 +530,7 @@
     },
     "biryanist": {
       "collected": 4,
-      "unresolved": 3,
+      "unresolved": 2,
       "tier": "C",
       "retry_rate_percent": 0.0
     },
@@ -556,9 +551,10 @@
       "retry_rate_percent": 0.0
     },
     "blueroll.jp": {
+      "collected": 7,
       "unresolved": 2,
       "tier": "A",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "bluesuikun": {
       "collected": 25,
@@ -1475,7 +1471,7 @@
       "collected": 25,
       "collected_retry": 1,
       "retry": 1,
-      "unresolved": 11,
+      "unresolved": 9,
       "tier": "B",
       "retry_rate_percent": 4.0
     },
@@ -2041,7 +2037,7 @@
     },
     "oozonomomoko": {
       "collected": 25,
-      "unresolved": 7,
+      "unresolved": 3,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
