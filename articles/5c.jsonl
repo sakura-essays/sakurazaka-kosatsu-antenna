@@ -23,4 +23,5 @@
 ["https://note.com/cheeeehan/n/n373c303fb9b7",{"author":"cheeeehan","found":"2026-12-20T13:48:06.611673+00:00","stage":"queued","title":"東急ハンズ渋谷店が11月15日（日）で営業終了","published_at":"2026-11-04T05:43:06+00:00"}]
 ["https://note.com/choumiryou/n/n4985f381a4a6",{"author":"choumiryou","found":"2026-12-20T13:48:06.611673+00:00","stage":"queued","title":"月報：2026/07","published_at":"2026-07-30T14:37:54+00:00"}]
 ["https://note.com/cozy_poppy3166/n/n10753cd93278",{"author":"cozy_poppy3166","found":"2026-12-20T13:48:06.611673+00:00","stage":"queued","title":"【考察】「過去を美化するのは悪いこと」なんて誰が言った？この歌詞の本当の意味を考える","published_at":"2024-12-31T09:42:04+00:00"}]
-["https://realsound.jp/2026/03/post-2345093.html",{"author":"writer-ca2407cea94062c9","found":"2026-12-19T13:36:59.733832+00:00","stage":"queued"}]
+["https://note.com/eternalpush_nr/n/n91ba54045089",{"author":"eternalpush_nr","found":"2026-12-20T22:51:56.901081+00:00","stage":"queued","title":"#1自己紹介","published_at":"2024-03-31T08:23:32+00:00"}]
+["https://realsound.jp/2026/03/post-2345093.html",{"author":"writer-ca2407cea94062c9","found":"2026-12-19T13:36:59.733832+00:00","stage":"retry","failures":1,"error":"'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte","next":"2026-12-21T04:51:56.901081+00:00","checked":"2026-12-20T22:51:56.901081+00:00","version":"1c8c12cb212ea6be"}]
