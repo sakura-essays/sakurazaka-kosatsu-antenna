@@ -63807,17 +63807,49 @@
     "author_id": "ameblo-eteponge-stew",
     "published_at": "2026-01-22T09:00:03+00:00",
     "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
-    "last_seen_at": "2026-12-20T12:34:41.401859+00:00",
-    "status": "excluded",
-    "reason": "取得できた情報では坂道を主題とする記述がない",
+    "last_seen_at": "2026-12-20T13:48:06.611673+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
     "categories": [
-      "その他の感想・批評"
+      "ライブ・コンサート"
     ],
     "members": [],
     "songs": [],
-    "groups": [],
-    "decision_code": "other_topic",
-    "person_subjects": []
+    "groups": [
+      "日向坂46"
+    ],
+    "decision_code": "feed",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {},
+      "t": {
+        "アクアマリン": 8,
+        "ガラス": 8,
+        "グルメ": 8,
+        "スカイデッキ": 8,
+        "スポット": 8,
+        "マリンタワー": 8,
+        "ミュウ": 8,
+        "ライブ": 8,
+        "三崎公園": 8,
+        "京浜東北線": 8,
+        "今年": 8,
+        "停電": 8,
+        "小名浜": 8,
+        "小名浜港": 8,
+        "屋上": 8,
+        "展望台": 8,
+        "山手線": 8,
+        "時半頃": 8,
+        "景色": 8,
+        "東日本大震災展": 8,
+        "海鮮": 8,
+        "潮見台": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archive_review": true
   },
   {
     "id": "241ccbb62a5e041976a7",
@@ -85121,25 +85153,6 @@
     "person_subjects": []
   },
   {
-    "id": "3f60bb4b355b8f0ecee1",
-    "url": "https://note.com/1000_hakusai/n/nc8efd0fc7e28",
-    "title": "ここらが辞め時と思っていたのに気づいたら宮崎に行っていた謎のオタク",
-    "author_id": "1000_hakusai",
-    "published_at": "2024-09-10T12:30:23+00:00",
-    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
-    "last_seen_at": "2026-12-20T12:34:41.401859+00:00",
-    "status": "unresolved",
-    "reason": "坂道との関係や記事の種類を確定する情報が不足",
-    "categories": [
-      "ファンダム・ファン文化"
-    ],
-    "members": [],
-    "songs": [],
-    "groups": [],
-    "decision_code": "insufficient",
-    "person_subjects": []
-  },
-  {
     "id": "6bc304585722054cd3fa",
     "url": "https://note.com/tomslife/n/n15618abd6015",
     "title": "まるで実写版プリキュア【イコラブ7周年コンサート感想】",
@@ -101373,6 +101386,79 @@
     "groups": [],
     "decision_code": "other_topic",
     "person_subjects": []
+  },
+  {
+    "id": "fa9b18dec3bc9d52c543",
+    "url": "https://ameblo.jp/sayuri-inoue-fu/entry-12806298700.html",
+    "title": "乃木坂46 真夏の全国ツアー2022 大阪城ホール 2022/7/20",
+    "author_id": "ameblo-sayuri-inoue-fu",
+    "published_at": "2022-08-09T11:50:42+00:00",
+    "first_seen_at": "2026-12-20T13:48:06.611673+00:00",
+    "last_seen_at": "2026-12-20T13:48:06.611673+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
+    "categories": [
+      "ライブ・コンサート",
+      "ファンダム・ファン文化"
+    ],
+    "members": [
+      "生田絵梨花",
+      "冨里奈央"
+    ],
+    "songs": [
+      "君の名は希望",
+      "Actually...",
+      "絶望の一秒前",
+      "ガールズルール"
+    ],
+    "groups": [
+      "乃木坂46"
+    ],
+    "decision_code": "title",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {
+        "p": {
+          "中西アルノ": [
+            1,
+            8,
+            true
+          ],
+          "冨里奈央": [
+            1,
+            8,
+            false
+          ],
+          "生田絵梨花": [
+            1,
+            8,
+            false
+          ]
+        }
+      },
+      "t": {
+        "アルノ": 8,
+        "セトリ": 8,
+        "バンドエイド": 8,
+        "ファン": 8,
+        "ミーグリ": 8,
+        "モチベ": 8,
+        "ライト": 8,
+        "ライブ": 8,
+        "一周回": 8,
+        "乃木坂": 8,
+        "名義": 8,
+        "太陽": 8,
+        "彼方": 8,
+        "気持": 8,
+        "真夏の全国ツアー": 9,
+        "自由": 8,
+        "過去": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archive_review": true
   },
   {
     "id": "d37c3ca19bb3c00d1e7b",
@@ -126631,6 +126717,77 @@
     "groups": [],
     "decision_code": "other_topic",
     "person_subjects": []
+  },
+  {
+    "id": "6ac6866bc926ed2e0604",
+    "url": "https://ameblo.jp/raita0914/entry-12265598626.html",
+    "title": "今泉佑唯",
+    "author_id": "ameblo-raita0914",
+    "published_at": "2017-04-14T08:44:33+00:00",
+    "first_seen_at": "2026-12-20T13:48:06.611673+00:00",
+    "last_seen_at": "2026-12-20T13:48:06.611673+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
+    "categories": [
+      "メンバー考察・人物論",
+      "ダンス・パフォーマンス考察",
+      "ライブ・コンサート",
+      "グループ運営・アイドル論"
+    ],
+    "members": [
+      "今泉佑唯",
+      "小林由依"
+    ],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "decision_code": "member",
+    "person_subjects": [
+      "今泉佑唯"
+    ],
+    "search_evidence": {
+      "e": {
+        "p": {
+          "今泉佑唯": [
+            3,
+            9,
+            false
+          ],
+          "小林由依": [
+            1,
+            8,
+            false
+          ],
+          "平手友梨奈": [
+            1,
+            8,
+            true
+          ]
+        }
+      },
+      "t": {
+        "センター": 8,
+        "ダンス": 8,
+        "バラエティ": 8,
+        "フェス": 8,
+        "フロント": 8,
+        "ライブ": 8,
+        "今泉": 8,
+        "今泉佑唯": 8,
+        "卒業": 8,
+        "周年": 8,
+        "変化": 8,
+        "平手": 8,
+        "担当": 8,
+        "欅坂": 8,
+        "歌唱": 8,
+        "表現": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archive_review": true
   },
   {
     "id": "6e89351f66849d576528",
