@@ -73094,6 +73094,51 @@
     "person_subjects": []
   },
   {
+    "id": "95f4209b74f911af8d85",
+    "url": "https://ameblo.jp/collection-moto-0717/entry-12922603904.html",
+    "title": "富田鈴花",
+    "author_id": "ameblo-collection-moto-0717",
+    "published_at": "2025-08-12T12:32:13+00:00",
+    "first_seen_at": "2026-12-20T07:06:51.688171+00:00",
+    "last_seen_at": "2026-12-20T07:06:51.688171+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
+    "categories": [
+      "メンバー考察・人物論"
+    ],
+    "members": [
+      "富田鈴花"
+    ],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "decision_code": "member",
+    "person_subjects": [
+      "富田鈴花"
+    ],
+    "search_evidence": {
+      "e": {
+        "p": {
+          "富田鈴花": [
+            3,
+            9,
+            false
+          ]
+        }
+      },
+      "t": {
+        "アイドル": 8,
+        "富田鈴花": 8,
+        "改名": 8,
+        "日向坂": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archive_review": true
+  },
+  {
     "id": "b88382011eab779d9756",
     "url": "https://www.kansou-blog.jp/entry/2025/08/12/173448",
     "title": "もしアイドルグループSixTONESが、大学の激ヤバサークルだったら",
@@ -81838,26 +81883,6 @@
     "songs": [],
     "groups": [],
     "decision_code": "other_topic",
-    "person_subjects": []
-  },
-  {
-    "id": "57b503b2993c53d0278b",
-    "url": "https://note.com/1000_hakusai/n/nc71c34c28cda",
-    "title": "同世代のアイドルが次々卒業していくオタク、人生を見つめ直す",
-    "author_id": "1000_hakusai",
-    "published_at": "2025-01-04T12:38:04+00:00",
-    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
-    "last_seen_at": "2026-12-20T05:15:38.394545+00:00",
-    "status": "unresolved",
-    "reason": "坂道との関係や記事の種類を確定する情報が不足",
-    "categories": [
-      "グループ運営・アイドル論",
-      "ファンダム・ファン文化"
-    ],
-    "members": [],
-    "songs": [],
-    "groups": [],
-    "decision_code": "insufficient",
     "person_subjects": []
   },
   {
@@ -110822,6 +110847,76 @@
     "person_subjects": []
   },
   {
+    "id": "79b3dfebd0645711885a",
+    "url": "https://ameblo.jp/n110justice/entry-12669886113.html",
+    "title": "日向坂46　5thシングル「君しか勝たん」フォーメーションの感想と考察",
+    "author_id": "ameblo-n110justice",
+    "published_at": "2021-04-21T10:00:00+00:00",
+    "first_seen_at": "2026-12-20T07:06:51.688171+00:00",
+    "last_seen_at": "2026-12-20T07:06:51.688171+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
+    "categories": [
+      "グループ運営・アイドル論",
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [
+      "ドレミソラシド",
+      "アザトカワイイ",
+      "君しか勝たん"
+    ],
+    "groups": [
+      "日向坂46"
+    ],
+    "decision_code": "title",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {
+        "p": {
+          "丹生明里": [
+            1,
+            8,
+            true
+          ],
+          "加藤史帆": [
+            1,
+            8,
+            true
+          ],
+          "小坂菜緒": [
+            1,
+            8,
+            true
+          ],
+          "齊藤京子": [
+            1,
+            8,
+            true
+          ]
+        },
+        "s": {
+          "君しか勝たん": [
+            3,
+            1,
+            false
+          ]
+        }
+      },
+      "t": {
+        "センター": 8,
+        "フォーメーション": 9,
+        "二列目": 8,
+        "感想": 8,
+        "考察": 8,
+        "選抜": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archive_review": true
+  },
+  {
     "id": "c4778d00cd20fa869afd",
     "url": "https://note.com/earphone_half/n/n819973761031",
     "title": "櫻坂46『BAN』スタッフクレジット",
@@ -119608,6 +119703,59 @@
     ],
     "decision_code": "other_topic",
     "person_subjects": []
+  },
+  {
+    "id": "4a60e9f5b889477850f0",
+    "url": "https://ameblo.jp/zoku-sakamichi/entry-12512053867.html",
+    "title": "小坂菜緒が心配・・・。",
+    "author_id": "ameblo-zoku-sakamichi",
+    "published_at": "2019-08-26T02:50:22+00:00",
+    "first_seen_at": "2026-12-20T07:06:51.688171+00:00",
+    "last_seen_at": "2026-12-20T07:06:51.688171+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
+    "categories": [
+      "メンバー考察・人物論",
+      "グループ運営・アイドル論",
+      "日向坂で会いましょう"
+    ],
+    "members": [
+      "小坂菜緒"
+    ],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "decision_code": "member",
+    "person_subjects": [
+      "小坂菜緒"
+    ],
+    "search_evidence": {
+      "e": {
+        "b": {
+          "hinaai": [
+            1,
+            8,
+            false
+          ]
+        },
+        "p": {
+          "小坂菜緒": [
+            3,
+            9,
+            true
+          ]
+        }
+      },
+      "t": {
+        "インタビュー": 8,
+        "センター": 8,
+        "小坂菜緒": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archive_review": true
   },
   {
     "id": "fab8861b976a760fcae2",
