@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T08:58:11.769808+00:00",
-  "collected_unique": 9429,
-  "new_auto_published": 1,
-  "new_auto_excluded": 1,
+  "updated_at": "2026-12-20T10:20:28.847636+00:00",
+  "collected_unique": 9436,
+  "new_auto_published": 2,
+  "new_auto_excluded": 3,
   "rechecked_and_published": 0,
-  "retry_count": 22,
+  "retry_count": 23,
   "unresolved_count": 1454,
   "manual_exceptions": 16,
   "member_without_group_count": 168,
@@ -22,27 +22,26 @@
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 1,
+    "count": 2,
     "p50": 0.0,
     "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 4789,
-    "new -> excluded": 1,
-    "new -> published": 1,
-    "new -> retry": 2,
+    "excluded -> excluded": 4790,
+    "new -> excluded": 3,
+    "new -> published": 2,
+    "new -> retry": 1,
     "pending -> pending": 16,
-    "published -> published": 10517,
-    "retry -> retry": 20,
-    "retry -> unresolved": 1,
-    "unresolved -> unresolved": 1453
+    "published -> published": 10518,
+    "retry -> retry": 22,
+    "unresolved -> unresolved": 1454
   },
   "decision_reasons": {
     "excluded: feed": 12,
     "excluded: fiction": 18,
     "excluded: insufficient": 4,
     "excluded: notice": 11,
-    "excluded: other_topic": 4268,
+    "excluded: other_topic": 4271,
     "excluded: title": 1,
     "pending: feed": 4,
     "pending: member": 3,
@@ -51,13 +50,13 @@
     "published: author_context": 12,
     "published: creator": 19,
     "published: editorial": 2223,
-    "published: feed": 1228,
+    "published: feed": 1229,
     "published: member": 162,
     "published: tag": 255,
-    "published: title": 4807,
+    "published: title": 4808,
     "published: work": 167,
     "retry: fiction": 3,
-    "retry: insufficient": 19,
+    "retry: insufficient": 20,
     "unresolved: fiction": 44,
     "unresolved: insufficient": 1407,
     "unresolved: notice": 1,
@@ -555,9 +554,10 @@
       "retry_rate_percent": 0.0
     },
     "blueroll.jp": {
+      "collected": 7,
       "unresolved": 2,
       "tier": "A",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "bluesuikun": {
       "collected": 25,
@@ -940,8 +940,10 @@
     },
     "hahifuhehox": {
       "collected": 25,
+      "collected_retry": 1,
+      "retry": 1,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 4.0
     },
     "halu1023": {
       "collected": 2,
