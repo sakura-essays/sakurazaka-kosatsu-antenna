@@ -1,24 +1,24 @@
 {
-  "run_id": "50663897179",
+  "run_id": "50675613663",
   "run_attempt": "1",
   "trigger": "schedule",
   "mode": "collect",
-  "planned_rss_at_estimate": "2026-12-20T18:17:00+00:00",
-  "scheduled_trigger_at_estimate": "2026-12-20T18:17:00+00:00",
-  "schedule_expression": "17 */2 * * *",
-  "workflow_created_at": "2026-12-20T18:34:16+00:00",
-  "processing_started_at": "2026-12-20T18:34:29.820052+00:00",
-  "next_scheduled_rss_at": "2026-12-20T20:17:00+00:00",
+  "planned_rss_at_estimate": "2026-12-20T20:17:00+00:00",
+  "scheduled_trigger_at_estimate": "2026-12-20T18:57:00+00:00",
+  "schedule_expression": "57 */2 * * *",
+  "workflow_created_at": "2026-12-20T20:25:02+00:00",
+  "processing_started_at": "2026-12-20T20:25:16.748122+00:00",
+  "next_scheduled_rss_at": "2026-12-20T22:17:00+00:00",
   "last_maintenance_at": "2026-12-18T16:36:36.364056+00:00",
   "phase_seconds": {
-    "tests": 2.96,
-    "rss": 600.18,
-    "release_guard": 0.6,
-    "generation": 5.65
+    "tests": 3.86,
+    "rss": 546.81,
+    "release_guard": 0.59,
+    "generation": 5.94
   },
-  "last_site_publication_success_at": "2026-12-20T16:06:50Z",
+  "last_site_publication_success_at": "2026-12-20T18:45:09Z",
   "last_site_publication_verified_run": {
-    "run_id": "50646889753",
+    "run_id": "50663897179",
     "run_attempt": "1"
   },
   "last_rss_failure_at": null,
@@ -30,14 +30,14 @@
     "result": "failure"
   },
   "schema_version": 2,
-  "last_rss_success_at": "2026-12-20T18:44:34.618288+00:00",
-  "last_rss_started_at": "2026-12-20T18:34:34.713175+00:00",
-  "last_site_generation_success_at": "2026-12-20T18:44:43.184320+00:00",
-  "publication_verification_jobs_url": "https://api.github.com/repos/sakura-essays/sakurazaka-kosatsu-antenna/actions/runs/50663897179/attempts/1/jobs",
+  "last_rss_success_at": "2026-12-20T20:34:28.852113+00:00",
+  "last_rss_started_at": "2026-12-20T20:25:22.323075+00:00",
+  "last_site_generation_success_at": "2026-12-20T20:34:37.587819+00:00",
+  "publication_verification_jobs_url": "https://api.github.com/repos/sakura-essays/sakurazaka-kosatsu-antenna/actions/runs/50675613663/attempts/1/jobs",
   "feed_counts": {
-    "ok": 497,
+    "ok": 498,
     "paused": 3,
-    "unchanged": 7,
+    "unchanged": 6,
     "error": 2
   },
   "target_feeds": 509,
@@ -45,9 +45,9 @@
   "failed_feeds": 2,
   "unavailable_feeds": 3,
   "deferred_feeds": 0,
-  "new_rss_articles": 3,
-  "new_public_articles_from_rss": 1,
-  "rss_duration_seconds": 599.91,
-  "generation_elapsed_seconds": 613.36,
+  "new_rss_articles": 1,
+  "new_public_articles_from_rss": 0,
+  "rss_duration_seconds": 546.53,
+  "generation_elapsed_seconds": 560.84,
   "rss_status": "degraded"
 }
