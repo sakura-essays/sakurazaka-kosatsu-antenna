@@ -10855,27 +10855,6 @@
     "person_subjects": []
   },
   {
-    "id": "a86da5c777a71618a5b9",
-    "url": "https://ameblo.jp/5151-555666/entry-12986142050.html",
-    "title": "風",
-    "author_id": "ameblo-5151-555666",
-    "published_at": "2026-11-30T13:22:18+00:00",
-    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
-    "last_seen_at": "2026-12-20T20:25:22.323075+00:00",
-    "status": "excluded",
-    "reason": "取得できた情報では坂道を主題とする記述がない",
-    "categories": [
-      "楽曲・歌詞考察"
-    ],
-    "members": [
-      "鈴木佑捺"
-    ],
-    "songs": [],
-    "groups": [],
-    "decision_code": "other_topic",
-    "person_subjects": []
-  },
-  {
     "id": "f4b0a98415860b2ee750",
     "url": "https://note.com/givemeyour/n/ne8ea98d75dc6",
     "title": "2026年11月30日の雑記",
@@ -51670,6 +51649,93 @@
     "person_subjects": []
   },
   {
+    "id": "ab9240c54842c7e973a6",
+    "url": "https://note.com/sonkami/n/n855db5b41805",
+    "title": "#178 WHAT's \"KAZOKU\"? MV初見リアクション",
+    "author_id": "sonkami",
+    "published_at": "2026-06-10T07:49:44+00:00",
+    "first_seen_at": "2026-12-20T22:51:56.901081+00:00",
+    "last_seen_at": "2026-12-20T22:51:56.901081+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
+    "categories": [
+      "楽曲・歌詞考察",
+      "ダンス・パフォーマンス考察",
+      "ライブ・コンサート",
+      "グループ運営・アイドル論",
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [
+      "Lonesome rabbit",
+      "二人セゾン"
+    ],
+    "groups": [
+      "櫻坂46"
+    ],
+    "decision_code": "feed",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {
+        "p": {
+          "大園玲": [
+            1,
+            8,
+            true
+          ],
+          "山﨑天": [
+            1,
+            8,
+            true
+          ],
+          "森田ひかる": [
+            1,
+            8,
+            true
+          ],
+          "藤吉夏鈴": [
+            1,
+            8,
+            true
+          ]
+        }
+      },
+      "t": {
+        "special": 8,
+        "ゲーム": 8,
+        "サッカーゲーム": 8,
+        "シュール": 8,
+        "シーン": 8,
+        "セゾン": 8,
+        "センター": 8,
+        "ダンス": 8,
+        "ダンスシーン": 8,
+        "ツアー": 8,
+        "バラエティ": 9,
+        "パフォーマンス": 8,
+        "ファン": 8,
+        "フォーメーション": 8,
+        "プレイ": 8,
+        "ミュージックビデオ": 8,
+        "リサイタル": 8,
+        "中嶋": 8,
+        "二人": 8,
+        "撮影": 8,
+        "普段": 8,
+        "村山": 8,
+        "櫻坂": 8,
+        "異世界": 8,
+        "藤吉": 8,
+        "衣装": 8,
+        "表現": 8,
+        "過去": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archive_review": true
+  },
+  {
     "id": "455c248e015e63636b0f",
     "url": "https://ameblo.jp/vyc13162/entry-12969176534.html",
     "title": "台湾問題の解決策を考える",
@@ -62001,25 +62067,6 @@
     "groups": [
       "櫻坂46"
     ],
-    "decision_code": "other_topic",
-    "person_subjects": []
-  },
-  {
-    "id": "eeb5b7f89883b972c04b",
-    "url": "https://ameblo.jp/eteponge-stew/entry-12956260591.html",
-    "title": "那須旅行～前編～",
-    "author_id": "ameblo-eteponge-stew",
-    "published_at": "2026-02-19T09:00:03+00:00",
-    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
-    "last_seen_at": "2026-12-20T20:25:22.323075+00:00",
-    "status": "excluded",
-    "reason": "取得できた情報では坂道を主題とする記述がない",
-    "categories": [
-      "その他の感想・批評"
-    ],
-    "members": [],
-    "songs": [],
-    "groups": [],
     "decision_code": "other_topic",
     "person_subjects": []
   },
@@ -91141,26 +91188,6 @@
     "groups": [
       "櫻坂46"
     ],
-    "decision_code": "other_topic",
-    "person_subjects": []
-  },
-  {
-    "id": "6269cc1ff827082d321a",
-    "url": "https://ameblo.jp/hang2he2/entry-12833224924.html",
-    "title": "2023〜ベッドの中で〜",
-    "author_id": "ameblo-hang2he2",
-    "published_at": "2023-12-25T14:06:47+00:00",
-    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
-    "last_seen_at": "2026-12-20T20:25:22.323075+00:00",
-    "status": "excluded",
-    "reason": "取得できた情報では坂道を主題とする記述がない",
-    "categories": [
-      "グループ運営・アイドル論",
-      "ファンダム・ファン文化"
-    ],
-    "members": [],
-    "songs": [],
-    "groups": [],
     "decision_code": "other_topic",
     "person_subjects": []
   },
@@ -128385,6 +128412,29 @@
     "groups": [],
     "decision_code": "other_topic",
     "person_subjects": []
+  },
+  {
+    "id": "5f1c562f379383a3e9a9",
+    "url": "https://ameblo.jp/saylove32125/entry-12060210527.html",
+    "title": "乃木坂工事中#17,のの#124♪806",
+    "author_id": "ameblo-saylove32125",
+    "published_at": "2015-08-17T07:21:21+00:00",
+    "first_seen_at": "2026-12-20T22:51:56.901081+00:00",
+    "last_seen_at": "2026-12-20T22:51:56.901081+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
+    "categories": [
+      "乃木坂工事中"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "decision_code": "insufficient",
+    "person_subjects": [],
+    "archive_origin": "author_archive",
+    "archive_review": true
   },
   {
     "id": "fdb851a9dc251afdaaf2",
