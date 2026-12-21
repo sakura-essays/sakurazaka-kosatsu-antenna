@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-21T04:08:07.127895+00:00",
+  "updated_at": "2026-12-21T05:52:17.627867+00:00",
   "collected_unique": 9454,
-  "new_auto_published": 1,
-  "new_auto_excluded": 4,
+  "new_auto_published": 0,
+  "new_auto_excluded": 0,
   "rechecked_and_published": 0,
-  "retry_count": 29,
-  "unresolved_count": 1456,
+  "retry_count": 28,
+  "unresolved_count": 1457,
   "manual_exceptions": 21,
   "member_without_group_count": 167,
   "member_without_group_by_decision": {
@@ -18,21 +18,20 @@
     "unresolved: sensitive": 2
   },
   "overdue_in_retry": 0,
-  "fetch_failures": 2,
+  "fetch_failures": 3,
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 1,
-    "p50": 0.0,
-    "max": 0.0
+    "count": 0,
+    "p50": null,
+    "max": null
   },
   "transitions": {
-    "excluded -> excluded": 4800,
-    "new -> excluded": 4,
-    "new -> published": 1,
+    "excluded -> excluded": 4804,
     "pending -> pending": 21,
-    "published -> published": 10540,
-    "retry -> retry": 29,
+    "published -> published": 10541,
+    "retry -> retry": 28,
+    "retry -> unresolved": 1,
     "unresolved -> unresolved": 1456
   },
   "decision_reasons": {
@@ -56,9 +55,9 @@
     "published: title": 4815,
     "published: work": 167,
     "retry: fiction": 3,
-    "retry: insufficient": 26,
+    "retry: insufficient": 25,
     "unresolved: fiction": 45,
-    "unresolved: insufficient": 1408,
+    "unresolved: insufficient": 1409,
     "unresolved: notice": 1,
     "unresolved: sensitive": 2
   },
@@ -1487,11 +1486,9 @@
     },
     "legit_hare5977": {
       "collected": 25,
-      "collected_retry": 1,
-      "retry": 1,
-      "unresolved": 9,
+      "unresolved": 10,
       "tier": "B",
-      "retry_rate_percent": 4.0
+      "retry_rate_percent": 0.0
     },
     "leoc": {
       "collected": 23,
