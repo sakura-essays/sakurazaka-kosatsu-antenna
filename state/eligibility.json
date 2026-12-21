@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20T23:40:25.917108+00:00",
+  "updated_at": "2026-12-21T04:08:07.127895+00:00",
   "collected_unique": 9454,
-  "new_auto_published": 0,
-  "new_auto_excluded": 2,
+  "new_auto_published": 1,
+  "new_auto_excluded": 4,
   "rechecked_and_published": 0,
   "retry_count": 29,
   "unresolved_count": 1456,
@@ -22,26 +22,25 @@
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 0,
-    "p50": null,
-    "max": null
+    "count": 1,
+    "p50": 0.0,
+    "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 4798,
-    "new -> excluded": 2,
-    "new -> retry": 3,
+    "excluded -> excluded": 4800,
+    "new -> excluded": 4,
+    "new -> published": 1,
     "pending -> pending": 21,
     "published -> published": 10540,
-    "retry -> retry": 26,
-    "retry -> unresolved": 1,
-    "unresolved -> unresolved": 1455
+    "retry -> retry": 29,
+    "unresolved -> unresolved": 1456
   },
   "decision_reasons": {
     "excluded: feed": 12,
     "excluded: fiction": 18,
     "excluded: insufficient": 4,
     "excluded: notice": 11,
-    "excluded: other_topic": 4278,
+    "excluded: other_topic": 4282,
     "excluded: title": 1,
     "pending: feed": 6,
     "pending: insufficient": 1,
@@ -52,7 +51,7 @@
     "published: creator": 19,
     "published: editorial": 2223,
     "published: feed": 1240,
-    "published: member": 164,
+    "published: member": 165,
     "published: tag": 255,
     "published: title": 4815,
     "published: work": 167,
