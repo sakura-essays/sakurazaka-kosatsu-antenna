@@ -4810,29 +4810,6 @@
     "person_subjects": []
   },
   {
-    "id": "644f78fffe052992ae77",
-    "url": "https://ameblo.jp/5151-555666/entry-12987360828.html",
-    "title": "冬",
-    "author_id": "ameblo-5151-555666",
-    "published_at": "2026-12-13T04:25:52+00:00",
-    "first_seen_at": "2026-12-13T05:07:46.747004+00:00",
-    "last_seen_at": "2026-12-21T20:07:52.789289+00:00",
-    "status": "unresolved",
-    "reason": "坂道との関係や記事の種類を確定する情報が不足",
-    "categories": [
-      "その他の感想・批評"
-    ],
-    "members": [
-      "西野七瀬",
-      "能條愛未",
-      "奥田いろは"
-    ],
-    "songs": [],
-    "groups": [],
-    "decision_code": "insufficient",
-    "person_subjects": []
-  },
-  {
     "id": "b517b4f347a76b6dc8af",
     "url": "https://note.com/light_clover2567/n/n0f31b430c4ce",
     "title": "「負けないで」を書いた人は、立ち止まることも書いていた。",
@@ -40594,25 +40571,6 @@
     "person_subjects": []
   },
   {
-    "id": "0771b210a1a73830ecc3",
-    "url": "https://ameblo.jp/ojun501/entry-12978165018.html",
-    "title": "Do As Infinity 27th Anniversary LIVE TOUR",
-    "author_id": "ameblo-ojun501",
-    "published_at": "2026-09-08T13:51:35+00:00",
-    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
-    "last_seen_at": "2026-12-15T12:47:47.351810+00:00",
-    "status": "unresolved",
-    "reason": "坂道との関係や記事の種類を確定する情報が不足",
-    "categories": [
-      "ライブ・コンサート"
-    ],
-    "members": [],
-    "songs": [],
-    "groups": [],
-    "decision_code": "insufficient",
-    "person_subjects": []
-  },
-  {
     "id": "6e9c9ce5396ebd22a8b0",
     "url": "https://note.com/senkan_sakablog/n/naae7330124f1",
     "title": "こんなぎミーグリ 攻略法（仮）",
@@ -44909,19 +44867,49 @@
     "author_id": "3kumo0ka",
     "published_at": "2026-08-14T10:59:34+00:00",
     "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
-    "last_seen_at": "2026-12-21T20:07:52.789289+00:00",
-    "status": "excluded",
-    "reason": "取得できた情報では坂道を主題とする記述がない",
+    "last_seen_at": "2026-12-21T21:51:41.615092+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
     "categories": [
-      "その他の感想・批評"
+      "ライブ・コンサート"
     ],
     "members": [],
     "songs": [],
     "groups": [
       "櫻坂46"
     ],
-    "decision_code": "other_topic",
-    "person_subjects": []
+    "decision_code": "feed",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {},
+      "t": {
+        "クリア": 8,
+        "ネイル": 8,
+        "バイト": 8,
+        "フットネイル": 8,
+        "ライブ": 8,
+        "一応": 8,
+        "一昨日": 8,
+        "三雲": 8,
+        "今年": 8,
+        "今日": 8,
+        "周辺": 8,
+        "夕方": 8,
+        "指先": 8,
+        "映画": 8,
+        "昨日": 8,
+        "普段": 8,
+        "最近": 8,
+        "期間": 8,
+        "構想": 8,
+        "気持": 8,
+        "流血": 8,
+        "皮膚": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archive_review": true
   },
   {
     "id": "e73a0228de5336d8301e",
@@ -120624,6 +120612,46 @@
     ]
   },
   {
+    "id": "bc888fbbf60825c97f28",
+    "url": "https://ameblo.jp/zoku-sakamichi/entry-12518431346.html",
+    "title": "やはり「曲調」変えてきましたね♡",
+    "author_id": "ameblo-zoku-sakamichi",
+    "published_at": "2019-09-02T09:25:47+00:00",
+    "first_seen_at": "2026-12-21T21:51:41.615092+00:00",
+    "last_seen_at": "2026-12-21T21:51:41.615092+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
+    "categories": [
+      "その他の感想・批評"
+    ],
+    "members": [
+      "小坂菜緒"
+    ],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "decision_code": "feed",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {
+        "p": {
+          "小坂菜緒": [
+            1,
+            8,
+            false
+          ]
+        }
+      },
+      "t": {
+        "ピッタリ": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archive_review": true
+  },
+  {
     "id": "5391aa70e77197b5135d",
     "url": "https://note.com/footballista_lab/n/nec140e8559ea",
     "title": "ソフトウェアの教科書を使ってサッカーを理解する",
@@ -123687,25 +123715,6 @@
     "author_id": "emma-33",
     "published_at": "2019-01-04T04:37:10+00:00",
     "first_seen_at": "2026-11-29T02:33:56.966743+00:00",
-    "last_seen_at": "2026-12-21T20:07:52.789289+00:00",
-    "status": "excluded",
-    "reason": "取得できた情報では坂道を主題とする記述がない",
-    "categories": [
-      "その他の感想・批評"
-    ],
-    "members": [],
-    "songs": [],
-    "groups": [],
-    "decision_code": "other_topic",
-    "person_subjects": []
-  },
-  {
-    "id": "b7db3b32a77081e6f4d5",
-    "url": "https://ameblo.jp/nmbnogi4846/entry-12430400536.html",
-    "title": "あけましておめでとうございます。",
-    "author_id": "ameblo-nmbnogi4846",
-    "published_at": "2019-01-03T08:48:27+00:00",
-    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
     "last_seen_at": "2026-12-21T20:07:52.789289+00:00",
     "status": "excluded",
     "reason": "取得できた情報では坂道を主題とする記述がない",
@@ -127736,17 +127745,38 @@
     "author_id": "ameblo-heysaytenjump09211128",
     "published_at": "2017-02-12T14:06:58+00:00",
     "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
-    "last_seen_at": "2026-12-21T20:07:52.789289+00:00",
-    "status": "unresolved",
-    "reason": "坂道との関係や記事の種類を確定する情報が不足",
+    "last_seen_at": "2026-12-21T21:51:41.615092+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
     "categories": [
       "その他の感想・批評"
     ],
     "members": [],
     "songs": [],
-    "groups": [],
-    "decision_code": "insufficient",
-    "person_subjects": []
+    "groups": [
+      "乃木坂46"
+    ],
+    "decision_code": "feed",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {
+        "p": {
+          "秋元真夏": [
+            1,
+            8,
+            true
+          ]
+        }
+      },
+      "t": {
+        "乃木坂": 8,
+        "二人": 8,
+        "生駒": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archive_review": true
   },
   {
     "id": "fc65d084b010b9a19997",

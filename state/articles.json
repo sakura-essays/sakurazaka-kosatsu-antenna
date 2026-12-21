@@ -8078,21 +8078,101 @@
     "author_id": "ameblo-5151-555666",
     "published_at": "2026-12-13T04:25:52+00:00",
     "first_seen_at": "2026-12-13T05:07:46.747004+00:00",
-    "last_seen_at": "2026-12-21T20:07:52.789289+00:00",
-    "status": "unresolved",
-    "reason": "坂道との関係や記事の種類を確定する情報が不足",
+    "last_seen_at": "2026-12-21T21:51:41.615092+00:00",
+    "status": "published",
+    "reason": "公開RSSで確認できる坂道の対象と論評・活動",
     "categories": [
-      "その他の感想・批評"
+      "ライブ・コンサート",
+      "グループ運営・アイドル論"
     ],
     "members": [
       "西野七瀬",
       "能條愛未",
+      "梅澤美波",
+      "岩本蓮加",
+      "佐藤璃果",
+      "岡本姫奈",
       "奥田いろは"
     ],
-    "songs": [],
-    "groups": [],
-    "decision_code": "insufficient",
-    "person_subjects": []
+    "songs": [
+      "自業自得"
+    ],
+    "groups": [
+      "乃木坂46"
+    ],
+    "decision_code": "feed",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {
+        "p": {
+          "佐藤璃果": [
+            1,
+            8,
+            false
+          ],
+          "奥田いろは": [
+            1,
+            8,
+            false
+          ],
+          "岡本姫奈": [
+            1,
+            8,
+            false
+          ],
+          "岩本蓮加": [
+            1,
+            8,
+            false
+          ],
+          "梅澤美波": [
+            1,
+            8,
+            false
+          ],
+          "能條愛未": [
+            1,
+            8,
+            false
+          ],
+          "西野七瀬": [
+            1,
+            8,
+            false
+          ]
+        }
+      },
+      "t": {
+        "アイドル": 8,
+        "デート": 8,
+        "ファン": 8,
+        "プライバシー": 8,
+        "ベビーブーム": 8,
+        "世代": 8,
+        "世界": 8,
+        "乃木坂": 8,
+        "事実": 8,
+        "人間": 8,
+        "今日": 8,
+        "卒業": 8,
+        "合同会社": 8,
+        "奥田": 8,
+        "文藝春秋": 8,
+        "明確": 8,
+        "昨日": 8,
+        "期生": 8,
+        "皆様": 8,
+        "第二次": 8,
+        "芸能人": 8,
+        "西野七瀬": 8,
+        "誹謗中傷": 8,
+        "逆効果": 8,
+        "過去": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archived_at": "2026-12-21T21:53:41.469894+00:00"
   },
   {
     "id": "b517b4f347a76b6dc8af",
@@ -86985,17 +87065,70 @@
     "author_id": "ameblo-ojun501",
     "published_at": "2026-09-08T13:51:35+00:00",
     "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
-    "last_seen_at": "2026-12-15T12:47:47.351810+00:00",
-    "status": "unresolved",
-    "reason": "坂道との関係や記事の種類を確定する情報が不足",
+    "last_seen_at": "2026-12-21T21:51:41.615092+00:00",
+    "status": "published",
+    "reason": "公開RSSで確認できる坂道の対象と論評・活動",
     "categories": [
+      "ダンス・パフォーマンス考察",
       "ライブ・コンサート"
     ],
     "members": [],
     "songs": [],
-    "groups": [],
-    "decision_code": "insufficient",
-    "person_subjects": []
+    "groups": [
+      "乃木坂46"
+    ],
+    "decision_code": "feed",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {
+        "b": {
+          "nogi-star": [
+            1,
+            8,
+            false
+          ]
+        },
+        "p": {
+          "生田絵梨花": [
+            1,
+            8,
+            true
+          ]
+        }
+      },
+      "t": {
+        "Abyss": 8,
+        "Anniversary": 8,
+        "FIRST": 8,
+        "Infinity": 8,
+        "MUSIC": 8,
+        "アニラ": 8,
+        "アンコール": 8,
+        "イントロ": 8,
+        "シングル": 8,
+        "タイアップ": 8,
+        "ダンス": 8,
+        "ファン": 8,
+        "ライダー": 8,
+        "ライブ": 8,
+        "乃木坂": 8,
+        "代表曲": 8,
+        "仮面": 8,
+        "参戦": 8,
+        "坂道": 8,
+        "新曲": 8,
+        "曲目": 8,
+        "最近": 8,
+        "期生": 8,
+        "歌唱": 8,
+        "空想旅団": 8,
+        "表現": 8,
+        "過去": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archived_at": "2026-12-21T21:53:41.469894+00:00"
   },
   {
     "id": "6e9c9ce5396ebd22a8b0",
@@ -101137,19 +101270,49 @@
     "author_id": "3kumo0ka",
     "published_at": "2026-08-14T10:59:34+00:00",
     "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
-    "last_seen_at": "2026-12-21T20:07:52.789289+00:00",
-    "status": "excluded",
-    "reason": "取得できた情報では坂道を主題とする記述がない",
+    "last_seen_at": "2026-12-21T21:51:41.615092+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
     "categories": [
-      "その他の感想・批評"
+      "ライブ・コンサート"
     ],
     "members": [],
     "songs": [],
     "groups": [
       "櫻坂46"
     ],
-    "decision_code": "other_topic",
-    "person_subjects": []
+    "decision_code": "feed",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {},
+      "t": {
+        "クリア": 8,
+        "ネイル": 8,
+        "バイト": 8,
+        "フットネイル": 8,
+        "ライブ": 8,
+        "一応": 8,
+        "一昨日": 8,
+        "三雲": 8,
+        "今年": 8,
+        "今日": 8,
+        "周辺": 8,
+        "夕方": 8,
+        "指先": 8,
+        "映画": 8,
+        "昨日": 8,
+        "普段": 8,
+        "最近": 8,
+        "期間": 8,
+        "構想": 8,
+        "気持": 8,
+        "流血": 8,
+        "皮膚": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archive_review": true
   },
   {
     "id": "6230cfeb30a624a02815",
@@ -126668,6 +126831,81 @@
       },
       "src": "rss_summary"
     }
+  },
+  {
+    "id": "4cbb58a60cffc60a6173",
+    "url": "https://note.com/sonkami/n/na1b97263a3b7",
+    "title": "#170 CDTVで見たそれぞれの存在感と成長",
+    "author_id": "sonkami",
+    "published_at": "2026-06-02T07:21:12+00:00",
+    "first_seen_at": "2026-12-21T21:51:41.615092+00:00",
+    "last_seen_at": "2026-12-21T21:51:41.615092+00:00",
+    "status": "published",
+    "reason": "公開RSSで確認できる坂道の対象と論評・活動",
+    "categories": [
+      "楽曲・歌詞考察",
+      "ダンス・パフォーマンス考察",
+      "ライブ・コンサート",
+      "グループ運営・アイドル論"
+    ],
+    "members": [
+      "森田ひかる"
+    ],
+    "songs": [
+      "ドライフルーツ"
+    ],
+    "groups": [
+      "櫻坂46"
+    ],
+    "decision_code": "feed",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {
+        "p": {
+          "森田ひかる": [
+            1,
+            8,
+            false
+          ],
+          "的野美青": [
+            1,
+            8,
+            true
+          ]
+        }
+      },
+      "t": {
+        "kojimanagisa": 4,
+        "nakashimayuzuki": 4,
+        "nightmare": 4,
+        "sakurazaka46": 4,
+        "tiktok": 4,
+        "udagawa": 4,
+        "カッコ": 8,
+        "クール": 8,
+        "コンビ": 8,
+        "ダンス": 8,
+        "ドライフルーツ": 8,
+        "パフォーマンス": 8,
+        "ミュージックビデオ": 8,
+        "ライブ": 8,
+        "ロンサム": 8,
+        "三期生": 8,
+        "向井": 8,
+        "四期生": 8,
+        "小島": 8,
+        "山下": 8,
+        "櫻坂": 12,
+        "的野": 8,
+        "表現": 8,
+        "谷口": 8,
+        "選抜": 8
+      },
+      "src": "page_body",
+      "tags": true
+    },
+    "archive_origin": "author_archive",
+    "archived_at": "2026-12-21T21:53:41.469894+00:00"
   },
   {
     "id": "058efa20a1aa6fce3010",
@@ -327583,6 +327821,128 @@
     "person_subjects": []
   },
   {
+    "id": "f3a0fdfbb97dcc222807",
+    "url": "https://ameblo.jp/tamakyu7102/entry-12763588306.html",
+    "title": "9/10  ありがとう､まなも先生｡  ～君がくれたもの～",
+    "author_id": "ameblo-tamakyu7102",
+    "published_at": "2022-09-10T06:30:00+00:00",
+    "first_seen_at": "2026-12-21T21:51:41.615092+00:00",
+    "last_seen_at": "2026-12-21T21:51:41.615092+00:00",
+    "status": "published",
+    "reason": "公開RSSで確認できる坂道の対象と論評・活動",
+    "categories": [
+      "楽曲・歌詞考察",
+      "ライブ・コンサート",
+      "グループ運営・アイドル論",
+      "ファンダム・ファン文化",
+      "日向坂で会いましょう"
+    ],
+    "members": [
+      "佐々木琴子",
+      "久保史緒里",
+      "加藤史帆",
+      "齊藤京子",
+      "小坂菜緒",
+      "宮田愛萌",
+      "森本茉莉"
+    ],
+    "songs": [
+      "アザトカワイイ"
+    ],
+    "groups": [
+      "日向坂46"
+    ],
+    "decision_code": "feed",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {
+        "b": {
+          "hinaai": [
+            1,
+            8,
+            false
+          ],
+          "hinatano-hi": [
+            1,
+            8,
+            false
+          ]
+        },
+        "p": {
+          "久保史緒里": [
+            1,
+            8,
+            true
+          ],
+          "佐々木琴子": [
+            1,
+            8,
+            false
+          ],
+          "加藤史帆": [
+            1,
+            8,
+            false
+          ],
+          "宮田愛萌": [
+            1,
+            8,
+            false
+          ],
+          "小坂菜緒": [
+            1,
+            8,
+            false
+          ],
+          "森本茉莉": [
+            1,
+            8,
+            false
+          ],
+          "齊藤京子": [
+            1,
+            8,
+            false
+          ]
+        }
+      },
+      "t": {
+        "Instagram": 8,
+        "ひな誕祭": 8,
+        "アイドル": 8,
+        "アカウント": 8,
+        "インスタ": 8,
+        "キャリア": 8,
+        "チェック": 8,
+        "バラエティ": 8,
+        "ファン": 8,
+        "ミーグリ": 8,
+        "ライブ": 8,
+        "ラジオ": 8,
+        "今年": 8,
+        "先生": 8,
+        "出会": 8,
+        "卒業": 8,
+        "名前": 8,
+        "声優": 8,
+        "夏川椎菜": 8,
+        "大好": 8,
+        "宮田愛萌": 8,
+        "年半": 8,
+        "愛萌": 8,
+        "日向坂": 8,
+        "時間": 8,
+        "期生": 8,
+        "活動": 8,
+        "石原夏織": 8,
+        "衣装": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archived_at": "2026-12-21T21:53:41.469894+00:00"
+  },
+  {
     "id": "4dedcc5a6c0224a2c192",
     "url": "https://platanus0524.hatenablog.com/entry/2022/09/10/141300",
     "title": "ある意味で、ドーム以上にー日向坂46全ツにおける、敢えての注目ポイント　2022年9月10日付",
@@ -386712,6 +387072,64 @@
     }
   },
   {
+    "id": "91bfca8a27ba27791f58",
+    "url": "https://ameblo.jp/misaki9674/entry-12610781464.html",
+    "title": "日向坂46 影山優佳、『日向坂で会いましょう』に華麗に登場！m(_ _)m",
+    "author_id": "ameblo-misaki9674",
+    "published_at": "2020-07-13T09:53:32+00:00",
+    "first_seen_at": "2026-12-21T21:51:41.615092+00:00",
+    "last_seen_at": "2026-12-21T21:51:41.615092+00:00",
+    "status": "published",
+    "reason": "見出しで主題となる正式氏名・活動名と、考察・感想・実活動の文脈",
+    "categories": [
+      "メンバー考察・人物論",
+      "日向坂で会いましょう"
+    ],
+    "members": [
+      "影山優佳"
+    ],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "decision_code": "member",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {
+        "b": {
+          "hinaai": [
+            3,
+            9,
+            false
+          ]
+        },
+        "p": {
+          "影山優佳": [
+            2,
+            9,
+            false
+          ]
+        }
+      },
+      "t": {
+        "グループ": 8,
+        "サッカー": 8,
+        "タイプ": 8,
+        "バラエティ": 8,
+        "ファン": 8,
+        "上手": 8,
+        "坂道": 8,
+        "影山": 8,
+        "日向坂": 8,
+        "活躍": 8,
+        "演技": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archived_at": "2026-12-21T21:53:41.469894+00:00"
+  },
+  {
     "id": "5caf31d1e182fcd6a0d0",
     "url": "https://note.com/naoyuki007/n/n3853252beeeb",
     "title": "JYPの「虹プロジェクト」に見る企業面接の在り方",
@@ -404479,6 +404897,46 @@
       "乃木坂46"
     ],
     "decision_code": "title"
+  },
+  {
+    "id": "bc888fbbf60825c97f28",
+    "url": "https://ameblo.jp/zoku-sakamichi/entry-12518431346.html",
+    "title": "やはり「曲調」変えてきましたね♡",
+    "author_id": "ameblo-zoku-sakamichi",
+    "published_at": "2019-09-02T09:25:47+00:00",
+    "first_seen_at": "2026-12-21T21:51:41.615092+00:00",
+    "last_seen_at": "2026-12-21T21:51:41.615092+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
+    "categories": [
+      "その他の感想・批評"
+    ],
+    "members": [
+      "小坂菜緒"
+    ],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "decision_code": "feed",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {
+        "p": {
+          "小坂菜緒": [
+            1,
+            8,
+            false
+          ]
+        }
+      },
+      "t": {
+        "ピッタリ": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archive_review": true
   },
   {
     "id": "95257660acfb28444224",
@@ -422938,17 +423396,86 @@
     "author_id": "ameblo-nmbnogi4846",
     "published_at": "2019-01-03T08:48:27+00:00",
     "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
-    "last_seen_at": "2026-12-21T20:07:52.789289+00:00",
-    "status": "excluded",
-    "reason": "取得できた情報では坂道を主題とする記述がない",
+    "last_seen_at": "2026-12-21T21:51:41.615092+00:00",
+    "status": "published",
+    "reason": "公開RSSで確認できる坂道の対象と論評・活動",
     "categories": [
-      "その他の感想・批評"
+      "楽曲・歌詞考察",
+      "ダンス・パフォーマンス考察",
+      "グループ運営・アイドル論"
     ],
-    "members": [],
-    "songs": [],
-    "groups": [],
-    "decision_code": "other_topic",
-    "person_subjects": []
+    "members": [
+      "小林由依",
+      "菅井友香",
+      "佐々木美玲"
+    ],
+    "songs": [
+      "ガラスを割れ！",
+      "帰り道は遠回りしたくなる"
+    ],
+    "groups": [
+      "乃木坂46",
+      "櫻坂46",
+      "日向坂46"
+    ],
+    "decision_code": "feed",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {
+        "p": {
+          "佐々木美玲": [
+            1,
+            8,
+            false
+          ],
+          "小林由依": [
+            1,
+            8,
+            false
+          ],
+          "菅井友香": [
+            1,
+            8,
+            false
+          ]
+        }
+      },
+      "t": {
+        "Aimer": 8,
+        "ステージ": 8,
+        "センター": 8,
+        "チーム": 8,
+        "ニュース": 8,
+        "パフォーマンス": 8,
+        "ファン": 8,
+        "ミュージックビデオ": 8,
+        "ライブ": 8,
+        "乃木坂": 8,
+        "今年": 8,
+        "佐々木美玲": 8,
+        "小林由依": 8,
+        "彼女": 8,
+        "応援": 8,
+        "村瀬紗英": 8,
+        "楽曲": 8,
+        "欅坂": 8,
+        "歌詞": 8,
+        "気持": 8,
+        "演技": 8,
+        "生誕祭": 8,
+        "皆様": 8,
+        "笑顔": 8,
+        "紅白": 8,
+        "紅白歌合戦": 8,
+        "素敵": 8,
+        "素晴": 8,
+        "表情": 8,
+        "表現": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archived_at": "2026-12-21T21:53:41.469894+00:00"
   },
   {
     "id": "47a6f4c3a76504e3e820",
@@ -451944,17 +452471,38 @@
     "author_id": "ameblo-heysaytenjump09211128",
     "published_at": "2017-02-12T14:06:58+00:00",
     "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
-    "last_seen_at": "2026-12-21T20:07:52.789289+00:00",
-    "status": "unresolved",
-    "reason": "坂道との関係や記事の種類を確定する情報が不足",
+    "last_seen_at": "2026-12-21T21:51:41.615092+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
     "categories": [
       "その他の感想・批評"
     ],
     "members": [],
     "songs": [],
-    "groups": [],
-    "decision_code": "insufficient",
-    "person_subjects": []
+    "groups": [
+      "乃木坂46"
+    ],
+    "decision_code": "feed",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {
+        "p": {
+          "秋元真夏": [
+            1,
+            8,
+            true
+          ]
+        }
+      },
+      "t": {
+        "乃木坂": 8,
+        "二人": 8,
+        "生駒": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archive_review": true
   },
   {
     "id": "01563d76a34a98a97b04",
