@@ -980,7 +980,7 @@
     "name": "noname",
     "url": "https://note.com/noname_dareka",
     "platform": "note",
-    "count": 15,
+    "count": 16,
     "themes": [
       "グループ運営・アイドル論",
       "楽曲・歌詞考察",
@@ -1421,7 +1421,7 @@
     "name": "うえの(へだたらないふたり)",
     "url": "https://note.com/8823film",
     "platform": "note",
-    "count": 511,
+    "count": 512,
     "themes": [
       "楽曲・歌詞考察",
       "グループ運営・アイドル論",
@@ -1479,11 +1479,11 @@
     "name": "うーろん（烏龍）",
     "url": "https://note.com/oolong2321",
     "platform": "note",
-    "count": 9,
+    "count": 10,
     "themes": [
       "楽曲・歌詞考察",
       "グループ運営・アイドル論",
-      "ダンス・パフォーマンス考察"
+      "ファンダム・ファン文化"
     ]
   },
   {
@@ -1920,11 +1920,11 @@
     "name": "しとのメモ",
     "url": "https://note.com/sktalk",
     "platform": "note",
-    "count": 14,
+    "count": 15,
     "themes": [
+      "ファンダム・ファン文化",
       "ライブ・コンサート",
-      "楽曲・歌詞考察",
-      "ファンダム・ファン文化"
+      "楽曲・歌詞考察"
     ]
   },
   {
@@ -2452,11 +2452,11 @@
     "name": "のむヨー",
     "url": "https://note.com/nomuyo_gurt",
     "platform": "note",
-    "count": 19,
+    "count": 20,
     "themes": [
       "楽曲・歌詞考察",
       "その他の感想・批評",
-      "ダンス・パフォーマンス考察"
+      "メンバー考察・人物論"
     ]
   },
   {
@@ -2910,7 +2910,7 @@
     "name": "むらさぎ",
     "url": "https://note.com/murasagi",
     "platform": "note",
-    "count": 7,
+    "count": 8,
     "themes": [
       "その他の感想・批評",
       "グループ運営・アイドル論",
@@ -3511,7 +3511,7 @@
     "name": "コウ",
     "url": "https://note.com/eagle131",
     "platform": "note",
-    "count": 29,
+    "count": 30,
     "themes": [
       "グループ運営・アイドル論",
       "乃木坂工事中",
@@ -3901,7 +3901,7 @@
     "name": "パタグラフ",
     "url": "https://note.com/pata_gent46",
     "platform": "note",
-    "count": 12,
+    "count": 13,
     "themes": [
       "ライブ・コンサート",
       "その他の感想・批評",
@@ -4497,7 +4497,7 @@
     "name": "何年目の坂道か",
     "url": "https://haru46g.hatenablog.com",
     "platform": "はてなブログ",
-    "count": 20,
+    "count": 21,
     "themes": [
       "ライブ・コンサート",
       "グループ運営・アイドル論",
@@ -4658,10 +4658,10 @@
     "name": "坂道ウォッチャーズファイル",
     "url": "https://sakamichiwatcher.seesaa.net",
     "platform": "Seesaaブログ",
-    "count": 15,
+    "count": 16,
     "themes": [
-      "乃木坂工事中",
       "メンバー考察・人物論",
+      "乃木坂工事中",
       "ライブ・コンサート"
     ]
   },
@@ -4749,11 +4749,11 @@
     "name": "宿",
     "url": "https://note.com/yado___kari",
     "platform": "note",
-    "count": 13,
+    "count": 16,
     "themes": [
       "ライブ・コンサート",
-      "ダンス・パフォーマンス考察",
-      "ファンダム・ファン文化"
+      "楽曲・歌詞考察",
+      "メンバー考察・人物論"
     ]
   },
   {
@@ -4797,10 +4797,10 @@
     "name": "尾結 ころり",
     "url": "https://note.com/korori_omusubi",
     "platform": "note",
-    "count": 18,
+    "count": 19,
     "themes": [
-      "その他の感想・批評",
       "ファンダム・ファン文化",
+      "その他の感想・批評",
       "グループ運営・アイドル論"
     ]
   },
@@ -4901,7 +4901,7 @@
     "name": "推しのおはなし。",
     "url": "https://pirukurukurip.hatenablog.com",
     "platform": "はてなブログ",
-    "count": 21,
+    "count": 22,
     "themes": [
       "ライブ・コンサート",
       "グループ運営・アイドル論",
@@ -5283,7 +5283,7 @@
     "name": "歌うラーメンマイスターのブログ",
     "url": "https://ameblo.jp/small-god999",
     "platform": "Amebaブログ",
-    "count": 17,
+    "count": 18,
     "themes": [
       "グループ運営・アイドル論",
       "楽曲・歌詞考察",
@@ -5379,7 +5379,7 @@
     "name": "渡邉 清文",
     "url": "https://note.com/milia639",
     "platform": "note",
-    "count": 9,
+    "count": 10,
     "themes": [
       "楽曲・歌詞考察",
       "ファンダム・ファン文化",
@@ -5602,10 +5602,11 @@
     "name": "藤井　久",
     "url": "https://note.com/willfq",
     "platform": "note",
-    "count": 3,
+    "count": 5,
     "themes": [
-      "ライブ・コンサート",
-      "楽曲・歌詞考察"
+      "楽曲・歌詞考察",
+      "ダンス・パフォーマンス考察",
+      "ライブ・コンサート"
     ]
   },
   {
