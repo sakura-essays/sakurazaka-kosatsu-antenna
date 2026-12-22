@@ -13587,9 +13587,19 @@
       "reviewed_at": "2026-11-18"
     },
     "https://note.com/ni46/n/n210c5235188a": {
-      "status": "pending",
-      "reason": "乃木坂46『君に贈る花がない』の楽曲解釈と推測できる見出しだが公開本文取得不可。創作混在の書き手のため記事単位の確認待ち",
-      "reviewed_at": "2026-11-18"
+      "status": "published",
+      "reason": "冒頭の風景と複数人の感情のずれを手がかりに歌詞の関係性を読む",
+      "reviewed_at": "2026-12-22",
+      "verified_nonfiction": true,
+      "reviewed_title": "恋を諦めれば、そばにいられる。               乃木坂46『君に贈る花がない』の切なすぎる恋愛事情",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/ni46/n/n210c5235188a",
+      "groups": [
+        "乃木坂46"
+      ],
+      "categories": [
+        "楽曲・歌詞考察"
+      ]
     },
     "https://note.com/sakurahinata04/n/n67ab900df6b4": {
       "status": "published",
@@ -15308,10 +15318,19 @@
       "reviewed_at": "2026-11-18"
     },
     "https://note.com/qururi_46/n/nb57e85dba65f": {
-      "status": "pending",
-      "reason": "本文を取得できず、番組のどの内容に対する感想か確認できない。",
+      "status": "published",
+      "reason": "本編の演技企画とオードリー不在の配信企画を、宮地すみれの役柄などを例に比較",
       "reviewed_title": "大問題作　まだまだ日向坂で",
-      "reviewed_at": "2026-11-18"
+      "reviewed_at": "2026-12-22",
+      "verified_nonfiction": true,
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/qururi_46/n/nb57e85dba65f",
+      "groups": [
+        "日向坂46"
+      ],
+      "categories": [
+        "日向坂で会いましょう"
+      ]
     },
     "https://note.com/cloudy_1110/n/n140f1a5b0401": {
       "status": "excluded",
@@ -31642,6 +31661,378 @@
       "review_method": "public_article_body",
       "evidence_url": "https://note.com/legit_hare5977/n/n2a70beecf09b",
       "reason": "公開本文の抜粋審査: FICTION"
+    },
+    "https://ameblo.jp/sayuri-inoue-fu/entry-12806298700.html": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "乃木坂46 真夏の全国ツアー2022 大阪城ホール 2022/7/20",
+      "reviewed_at": "2026-12-22",
+      "review_method": "public_article_body",
+      "evidence_url": "https://ameblo.jp/sayuri-inoue-fu/entry-12806298700.html",
+      "reason": "セットリストの定型化を指摘し、現地で見た企画やファンとしての参加の変化を記録",
+      "groups": [
+        "乃木坂46"
+      ],
+      "categories": [
+        "ライブ・コンサート",
+        "ファンダム・ファン文化"
+      ]
+    },
+    "https://ameblo.jp/heysaytenjump09211128/entry-12131023671.html": {
+      "status": "excluded",
+      "reviewed_title": "乃木坂46時間TV in秋田",
+      "reviewed_at": "2026-12-22",
+      "review_method": "public_article_body",
+      "evidence_url": "https://ameblo.jp/heysaytenjump09211128/entry-12131023671.html",
+      "reason": "REPORT_ONLY"
+    },
+    "https://ameblo.jp/n110justice/entry-12669886113.html": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "日向坂46　5thシングル「君しか勝たん」フォーメーションの感想と考察",
+      "reviewed_at": "2026-12-22",
+      "review_method": "public_article_body",
+      "evidence_url": "https://ameblo.jp/n110justice/entry-12669886113.html",
+      "reason": "全員選抜と列の配置を比較し、センター交代や次作の起用を考察",
+      "groups": [
+        "日向坂46"
+      ],
+      "categories": [
+        "グループ運営・アイドル論"
+      ]
+    },
+    "https://ameblo.jp/saylove32125/entry-12060210527.html": {
+      "status": "excluded",
+      "reviewed_title": "乃木坂工事中#17,のの#124♪806",
+      "reviewed_at": "2026-12-22",
+      "review_method": "public_article_body",
+      "evidence_url": "https://ameblo.jp/saylove32125/entry-12060210527.html",
+      "reason": "LISTING_ONLY"
+    },
+    "https://ameblo.jp/raita0914/entry-12265598626.html": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "今泉佑唯",
+      "reviewed_at": "2026-12-22",
+      "review_method": "public_article_body",
+      "evidence_url": "https://ameblo.jp/raita0914/entry-12265598626.html",
+      "reason": "今泉佑唯の歌唱と体格を生かした表現から、休演が楽曲の再現に及ぼす影響を考察",
+      "groups": [
+        "櫻坂46"
+      ],
+      "categories": [
+        "メンバー考察・人物論",
+        "ダンス・パフォーマンス考察"
+      ]
+    },
+    "https://ameblo.jp/collection-moto-0717/entry-12922603904.html": {
+      "status": "excluded",
+      "reviewed_title": "富田鈴花",
+      "reviewed_at": "2026-12-22",
+      "review_method": "public_article_body",
+      "evidence_url": "https://ameblo.jp/collection-moto-0717/entry-12922603904.html",
+      "reason": "NEWS_ONLY"
+    },
+    "https://note.com/hahifuhehox/n/nb71cbe5f0a4a": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "Where there’s a will, …｜櫻坂46 16th Single BACKS LIVE!! Day 1",
+      "reviewed_at": "2026-12-22",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/hahifuhehox/n/nb71cbe5f0a4a",
+      "reason": "歴代BACKS公演の選曲を比較し、低音ソロと振付の違いを具体的に論評",
+      "groups": [
+        "櫻坂46"
+      ],
+      "categories": [
+        "ライブ・コンサート",
+        "ダンス・パフォーマンス考察",
+        "楽曲・歌詞考察"
+      ]
+    },
+    "https://note.com/ni46/n/n3c62e864c96b": {
+      "status": "excluded",
+      "reviewed_title": "〖乃木坂46SFコメディ〗銀河坂から来ました。-ep08- 選抜総選挙",
+      "reviewed_at": "2026-12-22",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/ni46/n/n3c62e864c96b",
+      "reason": "FICTION"
+    },
+    "https://note.com/miona_mizuki/n/nec29795ba6eb": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "乃木坂46 大感謝祭2026 現地",
+      "reviewed_at": "2026-12-22",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/miona_mizuki/n/nec29795ba6eb",
+      "reason": "君ロスのフル尺で菅原咲月が2番に立つ位置を観察し、3列目センターの役割を考察",
+      "groups": [
+        "乃木坂46"
+      ],
+      "categories": [
+        "ライブ・コンサート",
+        "ダンス・パフォーマンス考察"
+      ]
+    },
+    "https://note.com/ni46/n/n0b4130650ff5": {
+      "status": "excluded",
+      "reviewed_title": "〖乃木坂46SFコメディ〗銀河坂から来ました。-ep09- 夜明けまで強がらなくてもいい",
+      "reviewed_at": "2026-12-22",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/ni46/n/n0b4130650ff5",
+      "reason": "FICTION"
+    },
+    "https://note.com/modern_willet231/n/n8dd288780df0": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "そこ櫻坂？ 細かすぎるMVP#19【冬の大運動会❷ 1130】",
+      "reviewed_at": "2026-12-22",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/modern_willet231/n/n8dd288780df0",
+      "reason": "競技ごとの個性の出方を比較し、村井優の食べる場面を独自の視点で選評",
+      "groups": [
+        "櫻坂46"
+      ],
+      "categories": [
+        "そこ曲がったら、櫻坂？"
+      ]
+    },
+    "https://note.com/modern_willet231/n/n7d39e5d8d42d": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "そこ櫻坂？ 細かすぎるMVP#20【冬の大運動会❸ 1207】",
+      "reviewed_at": "2026-12-22",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/modern_willet231/n/n7d39e5d8d42d",
+      "reason": "石森璃花の競技上の発想と身体表現を、加入初期の体力測定と比較",
+      "groups": [
+        "櫻坂46"
+      ],
+      "categories": [
+        "そこ曲がったら、櫻坂？",
+        "ダンス・パフォーマンス考察"
+      ]
+    },
+    "https://ameblo.jp/zoku-sakamichi/entry-12506803102.html": {
+      "status": "excluded",
+      "reviewed_title": "まさかの…中止でやけ酒ｗ？",
+      "reviewed_at": "2026-12-22",
+      "review_method": "public_article_body",
+      "evidence_url": "https://ameblo.jp/zoku-sakamichi/entry-12506803102.html",
+      "reason": "REPORT_ONLY"
+    },
+    "https://nishimaal.hatenablog.jp/entry/2019/11/13/144221": {
+      "status": "excluded",
+      "reviewed_title": "日向坂46関連ワードによる昔話「桃太郎」",
+      "reviewed_at": "2026-12-22",
+      "review_method": "public_article_body",
+      "evidence_url": "https://nishimaal.hatenablog.jp/entry/2019/11/13/144221",
+      "reason": "FICTION"
+    },
+    "https://note.com/large_zephyr846/n/nf33db7e41fda": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "青葉坂46〜改めて、坂道グループを弄ぶ者達に言いたい",
+      "reviewed_at": "2026-12-22",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/large_zephyr846/n/nf33db7e41fda",
+      "reason": "1年間の活動と三坂道への配属制度が、人気競争やファンの購買に与える影響を論じる",
+      "groups": [
+        "青葉坂46",
+        "乃木坂46",
+        "櫻坂46",
+        "日向坂46"
+      ],
+      "categories": [
+        "グループ運営・アイドル論",
+        "ファンダム・ファン文化"
+      ]
+    },
+    "https://note.com/hearty_iris9009/n/n3d689bb5a6e8": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "\"脱ミーグリ選抜\"のその先に待ち受けるもの",
+      "reviewed_at": "2026-12-22",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/hearty_iris9009/n/n3d689bb5a6e8",
+      "reason": "ミーグリと物販・SNSの指標を比較し、ファン参加と選抜を結ぶ仕組みを論じる",
+      "groups": [
+        "櫻坂46"
+      ],
+      "categories": [
+        "グループ運営・アイドル論",
+        "ファンダム・ファン文化"
+      ]
+    },
+    "https://note.com/sonkami/n/ncab9e4e9ffa8": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "#239 オンラインミーグリレポ――四期生ドキュメンタリーの“あの時”を本人たちに聞いてみた",
+      "reviewed_at": "2026-12-22",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/sonkami/n/ncab9e4e9ffa8",
+      "reason": "四期生ドキュメンタリーのリアクションに着目し、本人から聞けた回答と自身の読みを照合",
+      "groups": [
+        "櫻坂46"
+      ],
+      "categories": [
+        "メンバー考察・人物論",
+        "ファンダム・ファン文化"
+      ]
+    },
+    "https://note.com/springisintokyo/n/nb116013392ec": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "「4つ目の坂道グループ」について",
+      "reviewed_at": "2026-12-22",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/springisintokyo/n/nb116013392ec",
+      "reason": "青葉坂立ち上げの予測を、2018年の合同オーディション後の研修生配属と比較",
+      "groups": [
+        "青葉坂46",
+        "乃木坂46",
+        "櫻坂46",
+        "日向坂46"
+      ],
+      "categories": [
+        "グループ運営・アイドル論"
+      ]
+    },
+    "https://note.com/status_123456ak/n/n352e6415be8c": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "おひさま大学生のひとりごと 2018年ライブ編",
+      "reviewed_at": "2026-12-22",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/status_123456ak/n/n352e6415be8c",
+      "reason": "ひらがなけやき期の会場規模・観客参加・上村ひなの初登壇の具体的な現地観察",
+      "groups": [
+        "日向坂46"
+      ],
+      "categories": [
+        "ライブ・コンサート",
+        "ファンダム・ファン文化"
+      ]
+    },
+    "https://note.com/forest_bulky/n/n9bb6527f808c": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "アイドルソングの真価を知る ──アイドル嫌いだった52歳のおじさんが、突然 “おひさま” になった話 ⑥",
+      "reviewed_at": "2026-12-22",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/forest_bulky/n/n9bb6527f808c",
+      "reason": "クリフハンガーのバンドサウンドと転調を、アイドル楽曲に対する自身の聴き方の変化と結び付ける",
+      "groups": [
+        "日向坂46"
+      ],
+      "categories": [
+        "楽曲・歌詞考察",
+        "ファンダム・ファン文化"
+      ]
+    },
+    "https://note.com/pokapokarin/n/ncb10f9eeb45b": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "ミーグリ販促について思うこと。",
+      "reviewed_at": "2026-12-22",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/pokapokarin/n/ncb10f9eeb45b",
+      "reason": "小西夏菜実らの完売目標の出し方を例に、直接的な販促とファンの受け止め方を考察",
+      "groups": [
+        "日向坂46"
+      ],
+      "categories": [
+        "ファンダム・ファン文化",
+        "グループ運営・アイドル論"
+      ]
+    },
+    "https://note.com/_yatu_hasyi/n/n64e52e5562ce": {
+      "status": "excluded",
+      "reviewed_title": "元おひさまが≠MEのライブを見に行った話",
+      "reviewed_at": "2026-12-22",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/_yatu_hasyi/n/n64e52e5562ce",
+      "reason": "OTHER_TOPIC"
+    },
+    "https://note.com/oolong2321/n/n41f26bf1aeef": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "坂道グループの歴代センターの生まれ順を調べたらわかったこと",
+      "reviewed_at": "2026-12-22",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/oolong2321/n/n41f26bf1aeef",
+      "reason": "三坂道の歴代センターと全体のきょうだい順の集計を比較",
+      "groups": [
+        "乃木坂46",
+        "櫻坂46",
+        "日向坂46"
+      ],
+      "categories": [
+        "グループ運営・アイドル論"
+      ]
+    },
+    "https://note.com/hearty_iris9009/n/naf2bdd9f57c1": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "完売速度は選抜の指標たりうるのか？～激化するミーグリ販促と15thシングルフォーメーションの矛盾～",
+      "reviewed_at": "2026-12-22",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/hearty_iris9009/n/naf2bdd9f57c1",
+      "reason": "15thフォーメーションと申込完売の速度を突き合わせ、選抜指標としての限界を検討",
+      "groups": [
+        "日向坂46"
+      ],
+      "categories": [
+        "グループ運営・アイドル論",
+        "ファンダム・ファン文化"
+      ]
+    },
+    "https://note.com/akirasatoru/n/n57819ef48e6a": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "渋谷おひさま化計画の感想",
+      "reviewed_at": "2026-12-22",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/akirasatoru/n/n57819ef48e6a",
+      "reason": "芸人のトークイベントを通じ、参加者が選んだMVの場面と筆者自身の曲・表情の見方を記録",
+      "groups": [
+        "日向坂46"
+      ],
+      "categories": [
+        "ファンダム・ファン文化",
+        "楽曲・歌詞考察"
+      ]
+    },
+    "https://note.com/mc_joem/n/ndd336a5c72df": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "隠れおひさまのネット上の推し活（Ｘ、note）再考",
+      "reviewed_at": "2026-12-22",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/mc_joem/n/ndd336a5c72df",
+      "reason": "匿名の推し活で交流と身元の秘匿を両立する難しさを自身の行動とともに分析",
+      "groups": [
+        "日向坂46"
+      ],
+      "categories": [
+        "ファンダム・ファン文化"
+      ]
+    },
+    "https://note.com/firm_mint8850/n/n98db54917f57": {
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "#254 わたしと乃木坂46のオールナイトニッポン",
+      "reviewed_at": "2026-12-22",
+      "review_method": "public_article_body",
+      "evidence_url": "https://note.com/firm_mint8850/n/n98db54917f57",
+      "reason": "新内眞衣と久保史緒里のラジオ用語が日常の自己嫌悪を笑いに変える働きを考察",
+      "groups": [
+        "乃木坂46"
+      ],
+      "categories": [
+        "その他の感想・批評",
+        "ファンダム・ファン文化"
+      ]
     }
   },
   "blocked_urls": [
