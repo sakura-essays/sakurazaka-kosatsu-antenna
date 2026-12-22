@@ -1,5 +1,27 @@
 [
   {
+    "id": "0755ee5f02a0e3845538",
+    "url": "https://akabaneouji.blogspot.com/2026/12/2.html",
+    "title": "小川彩「波うららかに、めおと日和」シーズン2",
+    "author_id": "akabaneouji.blogspot.com",
+    "published_at": "2026-12-22T03:00:00+00:00",
+    "first_seen_at": "2026-12-22T04:07:59.330679+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [
+      "小川彩"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-426505090d29f7db6f"
+    ]
+  },
+  {
     "id": "5d6666506c1ed8087be6",
     "url": "https://note.com/keiichi_kaneko/n/n9d4d577fbf59",
     "title": "文脈を超えて―乃木坂46 6期生全国ツアー2026 FINAL!に行ってきた！",
@@ -36,6 +58,24 @@
     "person_ids": [
       "p-c0da7e6c591c7a68a7"
     ]
+  },
+  {
+    "id": "2364cb5fe92bcd574757",
+    "url": "https://note.com/light_clover2567/n/n9828bc2c93f8",
+    "title": "うちの足には移転のお知らせが届かない｜私情につき、櫻坂46。『条件反射で泣けて来る』第10話",
+    "author_id": "light_clover2567",
+    "published_at": "2026-12-21T11:45:33+00:00",
+    "first_seen_at": "2026-12-21T15:08:02.591861+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "ライブ・コンサート"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
   },
   {
     "id": "6ffc9981fe41d49f8adb",
@@ -201,6 +241,25 @@
     ],
     "members": [],
     "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "088ecabf6e34ff4edf6f",
+    "url": "https://note.com/light_clover2567/n/n63539e8ff4ea",
+    "title": "次の偶然を予約する｜私情につき、櫻坂46。『偶然の答え』第9話",
+    "author_id": "light_clover2567",
+    "published_at": "2026-12-20T12:02:58+00:00",
+    "first_seen_at": "2026-12-20T12:34:41.401859+00:00",
+    "categories": [
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [
+      "偶然の答え"
+    ],
     "groups": [
       "櫻坂46"
     ],
@@ -461,6 +520,43 @@
     "person_ids": []
   },
   {
+    "id": "a18f609faf7c4b0f906a",
+    "url": "https://note.com/light_clover2567/n/n2dd72277b835",
+    "title": "注文だけは流暢だった｜私情につき、櫻坂46。『美しきNervous』第8話",
+    "author_id": "light_clover2567",
+    "published_at": "2026-12-19T11:01:59+00:00",
+    "first_seen_at": "2026-12-19T12:55:13.846699+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "ff7fb9f643d8512c1e34",
+    "url": "https://note.com/jsapanexco/n/nc703ea4cb081",
+    "title": "487. お隣の村を見ながら",
+    "author_id": "jsapanexco",
+    "published_at": "2026-12-19T10:24:55+00:00",
+    "first_seen_at": "2026-12-19T12:55:13.846699+00:00",
+    "categories": [
+      "グループ運営・アイドル論",
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46",
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "60c92f3a279d19d69ec0",
     "url": "https://note.com/holy_oxalis1429/n/n604cf6ad01ac",
     "title": "なぜ紅白の曲は「シンクロニシティ」になったのか",
@@ -621,6 +717,24 @@
     "person_ids": []
   },
   {
+    "id": "c5b22724e2607866ee5e",
+    "url": "https://note.com/169kurage/n/n2109350e72e5",
+    "title": "12月14日のまだひなを見たよ。",
+    "author_id": "169kurage",
+    "published_at": "2026-12-19T00:19:58+00:00",
+    "first_seen_at": "2026-12-19T05:07:41.185265+00:00",
+    "categories": [
+      "日向坂で会いましょう",
+      "メンバー考察・人物論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "0e6610d7fdb48832576e",
     "url": "https://note.com/kitoka_/n/n3e00e66365a7",
     "title": "Where there is a will, there is a way | 小田倉麗奈",
@@ -752,6 +866,25 @@
     "songs": [],
     "groups": [
       "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "a06a0ffe0a5e9647406c",
+    "url": "https://note.com/light_clover2567/n/n876418e68dce",
+    "title": "上映中はお静かに、恋愛中はお早めに？｜私情につき、櫻坂46。『なぜ　恋をして来なかったんだろう？』第7話",
+    "author_id": "light_clover2567",
+    "published_at": "2026-12-18T11:17:10+00:00",
+    "first_seen_at": "2026-12-18T13:08:09.436295+00:00",
+    "categories": [
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [
+      "なぜ 恋をして来なかったんだろう？"
+    ],
+    "groups": [
+      "櫻坂46"
     ],
     "person_ids": []
   },
@@ -1097,6 +1230,41 @@
     "person_ids": []
   },
   {
+    "id": "69a991150c2c679edb99",
+    "url": "https://note.com/nobihodai/n/nb8773e89aa34",
+    "title": "乃木フラ キミプロ#33 備忘録〜乃木恋,乃木フェス,乃木フラ走ってみて〜",
+    "author_id": "nobihodai",
+    "published_at": "2026-12-16T12:02:32+00:00",
+    "first_seen_at": "2026-12-16T12:06:55.164988+00:00",
+    "categories": [
+      "ファンダム・ファン文化",
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "d8b19868a9ca76e7865d",
+    "url": "https://note.com/light_clover2567/n/nd54ea09679f5",
+    "title": "月は共犯者にしてくれない｜私情につき、櫻坂46。『ブルームーンキス』第5話",
+    "author_id": "light_clover2567",
+    "published_at": "2026-12-16T10:58:59+00:00",
+    "first_seen_at": "2026-12-16T12:06:55.164988+00:00",
+    "categories": [
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "18ed4470fc77fcc980f0",
     "url": "https://ryo-kng.hatenablog.com/entry/2026/12/16/165507",
     "title": "6期全ツFinal武道館着",
@@ -1223,6 +1391,28 @@
     "person_ids": []
   },
   {
+    "id": "796e50ae4e9e9de32392",
+    "url": "https://note.com/takiyan_slope/n/n9a982b69345a",
+    "title": "アイドルの恋愛禁止、『疑似恋愛』だけが理由？",
+    "author_id": "takiyan_slope",
+    "published_at": "2026-12-15T14:33:29+00:00",
+    "first_seen_at": "2026-12-15T17:07:47.935787+00:00",
+    "categories": [
+      "その他の感想・批評",
+      "ファンダム・ファン文化"
+    ],
+    "members": [
+      "齊藤京子"
+    ],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": [
+      "p-02cf4089bba005c697"
+    ]
+  },
+  {
     "id": "71e114011b2070b60249",
     "url": "https://note.com/firm_fennel8957/n/n01adce94a176",
     "title": "2026推し活家計簿　櫻坂ファンの収支",
@@ -1235,6 +1425,25 @@
     ],
     "members": [],
     "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "78fe1f58ebea31327807",
+    "url": "https://note.com/light_clover2567/n/n64487a6e8e28",
+    "title": "無音の通話料｜私情につき、櫻坂46。『無言の宇宙』第4話",
+    "author_id": "light_clover2567",
+    "published_at": "2026-12-15T11:03:14+00:00",
+    "first_seen_at": "2026-12-15T12:47:47.351810+00:00",
+    "categories": [
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [
+      "無言の宇宙"
+    ],
     "groups": [
       "櫻坂46"
     ],
@@ -1346,6 +1555,24 @@
     "first_seen_at": "2026-12-14T19:08:13.746723+00:00",
     "categories": [
       "その他の感想・批評"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "5d2f7ce6d01359073e6f",
+    "url": "https://note.com/witty_yarrow2667/n/n5141a275c171",
+    "title": "「乃木坂工事中」# 594",
+    "author_id": "witty_yarrow2667",
+    "published_at": "2026-12-14T18:04:59+00:00",
+    "first_seen_at": "2026-12-14T19:08:13.746723+00:00",
+    "categories": [
+      "乃木坂工事中",
+      "メンバー考察・人物論"
     ],
     "members": [],
     "songs": [],
@@ -1488,6 +1715,28 @@
     ]
   },
   {
+    "id": "4d462b006de7b4ac386a",
+    "url": "https://akabaneouji.blogspot.com/2026/12/2026_01565611249.html",
+    "title": "齋藤飛鳥「まめとむぎ」（2026）",
+    "author_id": "akabaneouji.blogspot.com",
+    "published_at": "2026-12-14T03:00:00+00:00",
+    "first_seen_at": "2026-12-14T04:07:58.260814+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [
+      "齋藤飛鳥"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-1bef5dda4caf118571"
+    ]
+  },
+  {
     "id": "e4e75ea6f1c85729d5e3",
     "url": "https://note.com/polyscore/n/nec51f6c8c38b",
     "title": "櫻坂46 国立競技場ライブDAY2を語る【対談】 ─part 3─",
@@ -1566,6 +1815,45 @@
     "person_ids": []
   },
   {
+    "id": "4cd72d36eff610b98480",
+    "url": "https://note.com/yuz_inu/n/nf0192b3dfdac",
+    "title": "【第40回】アンタッチャブルの山崎さん(ザキヤマさん)と弓木さんの類似性【アイドルとお笑い論】",
+    "author_id": "yuz_inu",
+    "published_at": "2026-12-13T17:36:49+00:00",
+    "first_seen_at": "2026-12-13T19:07:47.649722+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "その他の感想・批評"
+    ],
+    "members": [
+      "弓木奈於"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-529b127521674e55e4"
+    ]
+  },
+  {
+    "id": "82ff2c7b09adae3b2f24",
+    "url": "https://note.com/kakkysan_4g46/n/nccf8bec88231",
+    "title": "【2026年】乃木坂46個人的“ええ曲”ベストテン",
+    "author_id": "kakkysan_4g46",
+    "published_at": "2026-12-13T16:13:07+00:00",
+    "first_seen_at": "2026-12-13T19:07:47.649722+00:00",
+    "categories": [
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "2735204c54c34c739673",
     "url": "https://note.com/sola4959/n/nffe730383d16",
     "title": "～What's \"Buddies\"?～Reportage of「6th YEAR ANNIVERSARY LIVE」",
@@ -1617,6 +1905,26 @@
       "その他の感想・批評"
     ],
     "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "585b9950b17ae6c2ffdf",
+    "url": "https://note.com/babuchi/n/nd38cf0497f6c",
+    "title": "アイドルの幸福追求権について",
+    "author_id": "babuchi",
+    "published_at": "2026-12-13T12:59:54+00:00",
+    "first_seen_at": "2026-12-13T14:05:14.062912+00:00",
+    "categories": [
+      "ファンダム・ファン文化",
+      "グループ運営・アイドル論"
+    ],
+    "members": [
+      "川﨑桜"
+    ],
     "songs": [],
     "groups": [
       "乃木坂46"
@@ -1818,6 +2126,24 @@
     "person_ids": []
   },
   {
+    "id": "9562d48821298d608d28",
+    "url": "https://note.com/yuz_inu/n/n49874d15e9b2",
+    "title": "【第39回】矢田さんに興味があった話と、大越さんに興味がある話【アイドルとお笑い論】",
+    "author_id": "yuz_inu",
+    "published_at": "2026-12-12T14:28:56+00:00",
+    "first_seen_at": "2026-12-12T14:54:35.827803+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "乃木坂工事中"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "4ce7c2e1c23863f4b45d",
     "url": "https://note.com/asakusabashi/n/nff717b89e48d",
     "title": "「編集」について",
@@ -1894,6 +2220,24 @@
     "songs": [],
     "groups": [
       "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "cbbd35d4056b95b25585",
+    "url": "https://note.com/kawaya333/n/nf0dc1684c8a5",
+    "title": "6期生楽曲『一度好きになった人』MVと6期生のこと#訂正版",
+    "author_id": "kawaya333",
+    "published_at": "2026-12-12T05:59:40+00:00",
+    "first_seen_at": "2026-12-12T08:34:37.777839+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
     ],
     "person_ids": []
   },
@@ -2130,6 +2474,25 @@
     ]
   },
   {
+    "id": "7da3597b43ea936561c5",
+    "url": "https://note.com/light_clover2567/n/n296f1ff190af",
+    "title": "改札を抜けたあとも改札がある｜私情につき、櫻坂46。『僕のジレンマ』第2話",
+    "author_id": "light_clover2567",
+    "published_at": "2026-12-11T03:35:37+00:00",
+    "first_seen_at": "2026-12-13T14:05:14.062912+00:00",
+    "categories": [
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [
+      "僕のジレンマ"
+    ],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "f8edbc6462fa63e98cfa",
     "url": "https://ameblo.jp/motokar/entry-12985503100.html",
     "title": "櫻坂46配信ミニライブ観覧レポ（12／10）",
@@ -2270,6 +2633,32 @@
     ],
     "person_ids": [
       "p-a943fcba1e0011039b"
+    ]
+  },
+  {
+    "id": "33c0a08be6d35e1277ec",
+    "url": "https://note.com/light_clover2567/n/n0c15488b8f7c",
+    "title": "逸材とは何か。",
+    "author_id": "light_clover2567",
+    "published_at": "2026-12-10T11:28:58+00:00",
+    "first_seen_at": "2026-12-10T14:07:46.852621+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "グループ運営・アイドル論",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [
+      "平手友梨奈",
+      "大野愛実"
+    ],
+    "songs": [],
+    "groups": [
+      "櫻坂46",
+      "日向坂46"
+    ],
+    "person_ids": [
+      "p-0899a351f2b801b63e",
+      "p-bee5ead3e17d5ea646"
     ]
   },
   {
@@ -2499,6 +2888,23 @@
     "person_ids": []
   },
   {
+    "id": "54c8168afa036f08a81a",
+    "url": "https://note.com/witty_yarrow2667/n/n3059b8ae26e9",
+    "title": "「乃木坂工事中」# 593",
+    "author_id": "witty_yarrow2667",
+    "published_at": "2026-12-09T04:55:55+00:00",
+    "first_seen_at": "2026-12-09T04:52:37.186356+00:00",
+    "categories": [
+      "乃木坂工事中"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "57e108bcebffe1b73ac5",
     "url": "https://note.com/legit_hare5977/n/n0191ceadd810",
     "title": "恐怖小説：noteのなかの重い愛",
@@ -2655,6 +3061,50 @@
     "person_ids": []
   },
   {
+    "id": "628584aa54e2125cde2c",
+    "url": "https://note.com/naoyuki007/n/n7f1d50e91366",
+    "title": "シンガー・中西アルノ論（後編）",
+    "author_id": "naoyuki007",
+    "published_at": "2026-12-08T03:19:01+00:00",
+    "first_seen_at": "2026-12-08T05:08:33.865107+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [
+      "中西アルノ"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-fb6a81c18c2d807ed0"
+    ]
+  },
+  {
+    "id": "c0bf3ac9fb07945633a5",
+    "url": "https://note.com/naoyuki007/n/n801dcdc60567",
+    "title": "シンガー・中西アルノ論（前編）",
+    "author_id": "naoyuki007",
+    "published_at": "2026-12-08T03:18:02+00:00",
+    "first_seen_at": "2026-12-08T05:08:33.865107+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [
+      "中西アルノ"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-fb6a81c18c2d807ed0"
+    ]
+  },
+  {
     "id": "6a9cc360f1f6ee55a086",
     "url": "https://note.com/169kurage/n/n1efb48632861",
     "title": "12月7日のひなあいを見たよ。",
@@ -2717,6 +3167,28 @@
       "日向坂46"
     ],
     "person_ids": []
+  },
+  {
+    "id": "3beb909f6943b01ecc4c",
+    "url": "https://note.com/yuz_inu/n/n1f206d4ff8a3",
+    "title": "【第37回】弓木さんのエピソードトークが無限に湧き出て、おもしろい理由の分析【アイドルとお笑い論】",
+    "author_id": "yuz_inu",
+    "published_at": "2026-12-07T16:21:19+00:00",
+    "first_seen_at": "2026-12-08T02:09:25.372082+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "その他の感想・批評"
+    ],
+    "members": [
+      "弓木奈於"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-529b127521674e55e4"
+    ]
   },
   {
     "id": "242d7fbf8d2f513e362e",
@@ -2859,6 +3331,23 @@
     "person_ids": []
   },
   {
+    "id": "e9d8e338ebac36fa31a5",
+    "url": "https://note.com/siragen/n/n9a993fc550d6",
+    "title": "推しを公言したら気持ち働きやすくなった",
+    "author_id": "siragen",
+    "published_at": "2026-12-06T21:04:38+00:00",
+    "first_seen_at": "2026-12-07T03:35:29.127176+00:00",
+    "categories": [
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "36f7e58cc22e7307c899",
     "url": "https://note.com/shirokuma1112/n/n362338ddc8e4",
     "title": "ひなた坂46がアツい",
@@ -2973,6 +3462,28 @@
       "櫻坂46"
     ],
     "person_ids": []
+  },
+  {
+    "id": "488b6c9d3459bc00dfd0",
+    "url": "https://note.com/holy_oxalis1429/n/ne0b7a8d3c8c0",
+    "title": "理々杏ちゃんの活動期間延長について",
+    "author_id": "holy_oxalis1429",
+    "published_at": "2026-12-06T06:00:09+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "グループ運営・アイドル論"
+    ],
+    "members": [
+      "伊藤理々杏"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-a0f1bf09e9778d82e5"
+    ]
   },
   {
     "id": "dce2951350276b3ac027",
@@ -3150,6 +3661,24 @@
     "person_ids": []
   },
   {
+    "id": "dce244ebf9d465c3e249",
+    "url": "https://note.com/gentle_tern772/n/ndc9f579b97ad",
+    "title": "19th「アーカイブ」フォーメーション",
+    "author_id": "gentle_tern772",
+    "published_at": "2026-12-05T05:42:01+00:00",
+    "first_seen_at": "2026-12-05T07:37:56.168346+00:00",
+    "categories": [
+      "グループ運営・アイドル論",
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "fe1d98eec217b7fd45df",
     "url": "https://note.com/like_dill7264/n/na9f96de8617d",
     "title": "谷口愛季さん、地元凱旋",
@@ -3302,6 +3831,28 @@
     ]
   },
   {
+    "id": "fe3a8c9bad12f0a914e8",
+    "url": "https://note.com/witty_yarrow2667/n/n8cb1fb636e3c",
+    "title": "アルノさんのバラエティでの立ち回りについて",
+    "author_id": "witty_yarrow2667",
+    "published_at": "2026-12-04T18:27:57+00:00",
+    "first_seen_at": "2026-12-04T19:30:03.609151+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "乃木坂工事中"
+    ],
+    "members": [
+      "中西アルノ"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-fb6a81c18c2d807ed0"
+    ]
+  },
+  {
     "id": "ec437114168a393c7ced",
     "url": "https://note.com/modern_willet231/n/n8dd288780df0",
     "title": "そこ櫻坂？ 細かすぎるMVP#19【冬の大運動会❷ 1130】",
@@ -3433,6 +3984,28 @@
       "乃木坂46"
     ],
     "person_ids": []
+  },
+  {
+    "id": "4017e12cfc615aa0cf76",
+    "url": "https://note.com/witty_yarrow2667/n/n2066d8bce6d7",
+    "title": "黒沢さんが語る中西アルノ｜ラジオログ",
+    "author_id": "witty_yarrow2667",
+    "published_at": "2026-12-04T06:55:39+00:00",
+    "first_seen_at": "2026-12-04T07:49:01.779526+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [
+      "中西アルノ"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-fb6a81c18c2d807ed0"
+    ]
   },
   {
     "id": "210228210cc57d1ec053",
@@ -3582,6 +4155,24 @@
     "person_ids": []
   },
   {
+    "id": "ee95b0f5b2eefcf00ccb",
+    "url": "https://note.com/jsapanexco/n/n9cec7a0506b0",
+    "title": "485. 欅と櫻を繋ぎとめていたい",
+    "author_id": "jsapanexco",
+    "published_at": "2026-12-03T16:02:28+00:00",
+    "first_seen_at": "2026-12-03T18:18:03.052793+00:00",
+    "categories": [
+      "グループ運営・アイドル論",
+      "その他の感想・批評"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "796862a92e8d5cbbc0f7",
     "url": "https://note.com/alone46fan/n/n3d7c72e50e2a",
     "title": "櫻坂46とOGのファンクラブ、全部入ってみたらいくらかかる？",
@@ -3597,6 +4188,24 @@
     "songs": [],
     "groups": [
       "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "bf55956e2f42401e11ae",
+    "url": "https://note.com/fullinning/n/n1928d21d71bc",
+    "title": "【乃木坂46】個人的まだ知られていない神曲を熱く語らせてくれ",
+    "author_id": "fullinning",
+    "published_at": "2026-12-03T12:36:41+00:00",
+    "first_seen_at": "2026-12-03T14:43:41.461326+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
     ],
     "person_ids": []
   },
@@ -3844,6 +4453,23 @@
     "person_ids": [
       "p-1c1c4451d428778cf8"
     ]
+  },
+  {
+    "id": "ff62b8d2f7b6a74109fd",
+    "url": "https://note.com/holy_oxalis1429/n/n9ad53e7c29af",
+    "title": "【一度好きになった人】の歌詞考察〜隠された真実〜",
+    "author_id": "holy_oxalis1429",
+    "published_at": "2026-12-02T09:24:18+00:00",
+    "first_seen_at": "2026-12-02T14:19:20.997054+00:00",
+    "categories": [
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
   },
   {
     "id": "98428e2401e38ac9f08d",
@@ -4291,6 +4917,24 @@
     "person_ids": []
   },
   {
+    "id": "12a024d7dbf9b778c860",
+    "url": "https://note.com/shirokuma1112/n/n56da3ae016e3",
+    "title": "19thシングル『アーカイブ』フォーメーションの感想",
+    "author_id": "shirokuma1112",
+    "published_at": "2026-11-30T17:06:20+00:00",
+    "first_seen_at": "2026-11-30T19:15:25.181346+00:00",
+    "categories": [
+      "グループ運営・アイドル論",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "b76f4713f14ba1ef50a0",
     "url": "https://note.com/sonkami/n/ncce0790eab57",
     "title": "#259 祝20歳ということで佐藤愛桜の魅力をあらためて語る――圧倒的表現者、ふわふわ、おしゃべり、そしてうっかりクイーン",
@@ -4306,6 +4950,25 @@
     "songs": [],
     "groups": [
       "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "c9d584dca3667b6a2102",
+    "url": "https://note.com/noghin46/n/nff2d7dd8791c",
+    "title": "GIFT 感想(乃木・日向オタク視点）",
+    "author_id": "noghin46",
+    "published_at": "2026-11-30T14:24:31+00:00",
+    "first_seen_at": "2026-11-30T19:15:25.181346+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46",
+      "日向坂46"
     ],
     "person_ids": []
   },
@@ -4834,6 +5497,47 @@
     ]
   },
   {
+    "id": "db6eaae333f86bfb02b6",
+    "url": "https://note.com/kakkysan_4g46/n/n6985f600ca59",
+    "title": "【6期ラ大阪公演2日目】魂は11人！　タフなライブやったでホンマに",
+    "author_id": "kakkysan_4g46",
+    "published_at": "2026-11-28T14:55:22+00:00",
+    "first_seen_at": "2026-11-28T18:58:45.755449+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "ダンス・パフォーマンス考察",
+      "メンバー考察・人物論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "27c234cf18124becb175",
+    "url": "https://note.com/yuz_inu/n/n8bfac1a3871c",
+    "title": "【第36回】弓木さんインタビューと、初めてXにコメントした顛末【アイドルとお笑い論】",
+    "author_id": "yuz_inu",
+    "published_at": "2026-11-28T14:04:28+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "その他の感想・批評"
+    ],
+    "members": [
+      "弓木奈於"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-529b127521674e55e4"
+    ]
+  },
+  {
     "id": "e19edcfc6a439338da6c",
     "url": "https://note.com/novel_oxalis6466/n/n353fd9dfff9b",
     "title": "いつも強い。それでも、この演出が好きだった——櫻坂46のライブ、曲ごとのベスト演出",
@@ -4971,6 +5675,23 @@
     "person_ids": [
       "p-6c139f253cef347a97"
     ]
+  },
+  {
+    "id": "66fa160edf503c06632f",
+    "url": "https://note.com/hearty_iris9009/n/nd7677aff7754",
+    "title": "データから考える選抜予想",
+    "author_id": "hearty_iris9009",
+    "published_at": "2026-11-28T00:41:18+00:00",
+    "first_seen_at": "2026-11-28T01:22:41.136414+00:00",
+    "categories": [
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
   },
   {
     "id": "4d0c1bed224c3eb774f8",
@@ -5267,6 +5988,30 @@
     "person_ids": []
   },
   {
+    "id": "7aec4f1bedb0aa1bcfdd",
+    "url": "https://ameblo.jp/motokar/entry-12984763201.html",
+    "title": "演技は才能と鍛錬を必要とする”芸”だということ",
+    "author_id": "ameblo-motokar",
+    "published_at": "2026-11-26T22:42:42+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [
+      "伊藤万理華",
+      "久保史緒里",
+      "齊藤京子"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46",
+      "櫻坂46",
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "0621413b20ed7fc189ea",
     "url": "https://note.com/tgmmcbg/n/naf25aabdee16",
     "title": "推しの卒業から一年",
@@ -5409,6 +6154,49 @@
     "songs": [],
     "groups": [
       "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "06fdee1a582c06f3a4e7",
+    "url": "https://note.com/holy_oxalis1429/n/n0143474a0a90",
+    "title": "みんごがNPBアワードで批判されてた件について",
+    "author_id": "holy_oxalis1429",
+    "published_at": "2026-11-26T10:52:19+00:00",
+    "first_seen_at": "2026-11-26T13:28:52.237600+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "その他の感想・批評"
+    ],
+    "members": [
+      "黒見明香"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-789f571c61e8389dcd"
+    ]
+  },
+  {
+    "id": "9a084cc0517c02c1e648",
+    "url": "https://note.com/archie_archiee/n/na4e79ad4160b",
+    "title": "アイドルがライブで急に口悪くなると、ちょっと冷める",
+    "author_id": "archie_archiee",
+    "published_at": "2026-11-26T10:10:14+00:00",
+    "first_seen_at": "2026-11-26T13:28:52.237600+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "メンバー考察・人物論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46",
+      "櫻坂46",
+      "日向坂46",
+      "青葉坂46"
     ],
     "person_ids": []
   },
@@ -5686,6 +6474,26 @@
     "person_ids": []
   },
   {
+    "id": "5cb1407f3cbe1c32e81d",
+    "url": "https://note.com/yuz_inu/n/n4985df478a6c",
+    "title": "【第35回】女性の体重とアンチがキモい話【アイドルとお笑い論】",
+    "author_id": "yuz_inu",
+    "published_at": "2026-11-24T13:38:10+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "ファンダム・ファン文化",
+      "グループ運営・アイドル論"
+    ],
+    "members": [
+      "田村真佑"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "942c13f121feef657114",
     "url": "https://note.com/169kurage/n/nb5dbcc364cb9",
     "title": "11月23日のひなあいを見たよ。",
@@ -5716,6 +6524,24 @@
     "songs": [],
     "groups": [
       "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "3cc96b34a4fd5c5c32f0",
+    "url": "https://note.com/eagle131/n/nbb168a2cd688",
+    "title": "揚げたらうまいもん選手権",
+    "author_id": "eagle131",
+    "published_at": "2026-11-24T12:18:13+00:00",
+    "first_seen_at": "2026-11-24T13:24:36.711452+00:00",
+    "categories": [
+      "乃木坂工事中",
+      "メンバー考察・人物論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
     ],
     "person_ids": []
   },
@@ -6103,6 +6929,45 @@
       "乃木坂46"
     ],
     "person_ids": []
+  },
+  {
+    "id": "a13379c3678c13ec33f6",
+    "url": "https://note.com/hinata0514/n/n933650d693b0",
+    "title": "19thのフォーメーション予想",
+    "author_id": "hinata0514",
+    "published_at": "2026-11-22T06:38:55+00:00",
+    "first_seen_at": "2026-11-22T07:17:21.271237+00:00",
+    "categories": [
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "c21604b71b95ece83c74",
+    "url": "https://note.com/naoyuki007/n/n073c62b05393",
+    "title": "俳優・齋藤飛鳥論",
+    "author_id": "naoyuki007",
+    "published_at": "2026-11-22T05:06:51+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [
+      "齋藤飛鳥"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-1bef5dda4caf118571"
+    ]
   },
   {
     "id": "c25b83a64fcd8f037664",
@@ -6593,6 +7458,28 @@
     "person_ids": []
   },
   {
+    "id": "f7f3e5a9f037792e21f6",
+    "url": "https://note.com/jsapanexco/n/n47de1a6761a3",
+    "title": "482. 6thアニラ IN ZOZOマリンスタジアム 感想！④ END",
+    "author_id": "jsapanexco",
+    "published_at": "2026-11-20T09:50:19+00:00",
+    "first_seen_at": "2026-11-20T13:19:38.380808+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "メンバー考察・人物論"
+    ],
+    "members": [
+      "山﨑天"
+    ],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": [
+      "yamazaki-ten"
+    ]
+  },
+  {
     "id": "5faa97b2dcec9cd5e073",
     "url": "https://note.com/malymo_rinne/n/nc0e1b5c82afe",
     "title": "119.「紋白蝶が確か飛んでた」が二期生の代表曲へと育つまで―戸惑いから卒業セレモニーに至る1年半の軌跡―",
@@ -6674,6 +7561,50 @@
     "person_ids": []
   },
   {
+    "id": "96069f378269adca11c2",
+    "url": "https://note.com/yuz_inu/n/nd00bec906073",
+    "title": "【第34回】あなたがおもしろいとおもうアイドルを教えてもらえませんか【アイドルとお笑い論】",
+    "author_id": "yuz_inu",
+    "published_at": "2026-11-20T00:25:08+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "その他の感想・批評"
+    ],
+    "members": [
+      "弓木奈於",
+      "増本綺良"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46",
+      "櫻坂46",
+      "日向坂46"
+    ],
+    "person_ids": [
+      "p-529b127521674e55e4",
+      "p-96050692d4f6e11bcf"
+    ]
+  },
+  {
+    "id": "a970fd2b7c54fe27fbd8",
+    "url": "https://note.com/jsapanexco/n/n7e04adf41d98",
+    "title": "481. 【ボヤキ】アニラをフィルターにして自分を見る",
+    "author_id": "jsapanexco",
+    "published_at": "2026-11-19T16:19:52+00:00",
+    "first_seen_at": "2026-11-19T19:06:23.851649+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "89a1e145b76dbf5fff9a",
     "url": "https://note.com/legit_hare5977/n/nc34c804762f8",
     "title": "『誰よりも高く跳べ！』――「誰より」の本当の意味とは？ 境界線を飛び越える魂の跳躍",
@@ -6682,6 +7613,24 @@
     "first_seen_at": "2026-11-19T19:06:23.851649+00:00",
     "categories": [
       "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "b0033194bb801d25d0dc",
+    "url": "https://note.com/shack_46/n/na5211233b059",
+    "title": "泣かないで 君が費やしたすべてが意味を持つその時まで",
+    "author_id": "shack_46",
+    "published_at": "2026-11-19T14:38:05+00:00",
+    "first_seen_at": "2026-11-19T19:06:23.851649+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "グループ運営・アイドル論"
     ],
     "members": [],
     "songs": [],
@@ -6796,6 +7745,29 @@
       "乃木坂46"
     ],
     "person_ids": []
+  },
+  {
+    "id": "393e674132dc0a117fcd",
+    "url": "https://note.com/jsapanexco/n/n785fda0281da",
+    "title": "480. 6thアニラ IN ZOZOマリンスタジアム 感想！③",
+    "author_id": "jsapanexco",
+    "published_at": "2026-11-19T07:15:53+00:00",
+    "first_seen_at": "2026-11-19T07:26:08.854100+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "メンバー考察・人物論",
+      "その他の感想・批評"
+    ],
+    "members": [
+      "松田里奈"
+    ],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": [
+      "p-210c5d6ea2aa5b72fb"
+    ]
   },
   {
     "id": "f79d2c61ebc9fbda01f2",
@@ -6914,6 +7886,24 @@
     "person_ids": []
   },
   {
+    "id": "682c67c96614da9b8555",
+    "url": "https://note.com/jsapanexco/n/ncc49b2a1e161",
+    "title": "479.  6thアニラ IN ZOZOマリンスタジアム 感想！②",
+    "author_id": "jsapanexco",
+    "published_at": "2026-11-18T14:48:31+00:00",
+    "first_seen_at": "2026-11-18T19:02:00.495472+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "6a6391c2b43f26bbdf23",
     "url": "https://note.com/sktalk/n/nab398a051bf1",
     "title": "ひなくり楽しみ記",
@@ -6988,6 +7978,24 @@
     "songs": [],
     "groups": [
       "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "d1f8e9c52cfeb7776629",
+    "url": "https://note.com/jsapanexco/n/ne508f953903c",
+    "title": "478. 6thアニラ IN ZOZOマリンスタジアム 感想！①",
+    "author_id": "jsapanexco",
+    "published_at": "2026-11-18T10:15:40+00:00",
+    "first_seen_at": "2026-11-18T13:21:24.318608+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "その他の感想・批評"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
     ],
     "person_ids": []
   },
@@ -8577,6 +9585,30 @@
     "person_ids": []
   },
   {
+    "id": "07e79badaf22da8e362c",
+    "url": "https://note.com/n7_ycs/n/n05f16f7308dd",
+    "title": "これからもマモリビトを愛していたいから",
+    "author_id": "n7_ycs",
+    "published_at": "2026-11-12T11:04:42+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "メンバー考察・人物論"
+    ],
+    "members": [
+      "小島凪紗"
+    ],
+    "songs": [
+      "マモリビト"
+    ],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": [
+      "p-0391eb0c8225e9a5a9"
+    ]
+  },
+  {
     "id": "eac8fc07b0494daa5749",
     "url": "https://note.com/reru1003/n/na715986cb633",
     "title": "【配信ライブレポート#28】日向坂46 全国ツアー「Happy Train Tour 2023」　追加神奈川公演 1日目＋潮紗理菜卒業セレモニー",
@@ -9228,6 +10260,27 @@
     "members": [],
     "songs": [],
     "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "fbcbc5dfa5d789391cfb",
+    "url": "https://ameblo.jp/kablogkun/entry-12984051354.html",
+    "title": "坂道グループ学力ランキングⅧ",
+    "author_id": "ameblo-kablogkun",
+    "published_at": "2026-11-09T13:30:00+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "乃木坂工事中",
+      "日向坂で会いましょう",
+      "そこ曲がったら、櫻坂？"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46",
+      "櫻坂46",
       "日向坂46"
     ],
     "person_ids": []
@@ -9988,6 +11041,24 @@
     "person_ids": []
   },
   {
+    "id": "9c1626c3704eafb09237",
+    "url": "https://note.com/169kurage/n/n08a8478cfde7",
+    "title": "11月2日のまだひなを見たよ。",
+    "author_id": "169kurage",
+    "published_at": "2026-11-06T04:21:08+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "日向坂で会いましょう",
+      "メンバー考察・人物論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "e02a400cb369d1ce61cb",
     "url": "https://akabaneouji.blogspot.com/2026/11/blog-post_06.html",
     "title": "八ヶ岳・清里",
@@ -10569,6 +11640,26 @@
       "イチャイチャ虫"
     ],
     "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "f289644544b9f71bfec1",
+    "url": "https://ameblo.jp/kablogkun/entry-12983448782.html",
+    "title": "坂道ＧインスタランキングⅥ",
+    "author_id": "ameblo-kablogkun",
+    "published_at": "2026-11-03T13:30:00+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "グループ運営・アイドル論",
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46",
+      "櫻坂46",
       "日向坂46"
     ],
     "person_ids": []
@@ -11178,6 +12269,24 @@
     "person_ids": []
   },
   {
+    "id": "3326581ec554d454b457",
+    "url": "https://note.com/choumiryou/n/ne370272d17ee",
+    "title": "mirage vol.3 『櫻坂46のワンダー』",
+    "author_id": "choumiryou",
+    "published_at": "2026-11-01T06:38:39+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "ファンダム・ファン文化",
+      "その他の感想・批評"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "0f9af27eb973ec4ad3a9",
     "url": "https://note.com/kitoka_/n/n2ed3974a5db1",
     "title": "『元凶』の「蚊帳の外に行かせてくれ」を深掘りしてみる｜櫻坂46 元凶",
@@ -11726,6 +12835,28 @@
       "日向坂46"
     ],
     "person_ids": []
+  },
+  {
+    "id": "30038c11e4a1b5767504",
+    "url": "https://note.com/169kurage/n/n04b503a8cf36",
+    "title": "10月26日のまだひなを見たよ。",
+    "author_id": "169kurage",
+    "published_at": "2026-10-29T04:02:18+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "日向坂で会いましょう",
+      "メンバー考察・人物論"
+    ],
+    "members": [
+      "正源司陽子"
+    ],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": [
+      "p-3abac146dd8f5a09a8"
+    ]
   },
   {
     "id": "6e909f25cdcd4fbd4be9",
@@ -13056,6 +14187,28 @@
     "person_ids": []
   },
   {
+    "id": "ebc1f3cd4021af3f99f2",
+    "url": "https://note.com/nogi_vector46/n/nc51d18df16d7",
+    "title": "#103 43rdシングル選抜の振り返り＋etc…",
+    "author_id": "nogi_vector46",
+    "published_at": "2026-10-23T15:09:24+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "グループ運営・アイドル論"
+    ],
+    "members": [
+      "冨里奈央"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-55d8d70cc88f4df88c"
+    ]
+  },
+  {
     "id": "5a7213db9942833e459d",
     "url": "https://note.com/kakkysan_4g46/n/n62bc4bc7a869",
     "title": "【乃木坂全曲感想】多様な音楽性と、代表曲　2ndアルバム「それぞれの椅子」",
@@ -13067,6 +14220,25 @@
     ],
     "members": [],
     "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "ab4258e215dd89f74003",
+    "url": "https://note.com/kawaya333/n/ned649e36639b",
+    "title": "選抜とアンダーの行き来とポジションの関係",
+    "author_id": "kawaya333",
+    "published_at": "2026-10-23T14:57:49+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [
+      "君ロス"
+    ],
     "groups": [
       "乃木坂46"
     ],
@@ -13191,6 +14363,23 @@
     ],
     "groups": [
       "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "7d8579c77d736ed9f664",
+    "url": "https://note.com/169kurage/n/n08c9c093453b",
+    "title": "10月19日のまだひなを見たよ。",
+    "author_id": "169kurage",
+    "published_at": "2026-10-23T11:48:22+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "日向坂で会いましょう"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
     ],
     "person_ids": []
   },
@@ -14023,6 +15212,24 @@
     "person_ids": []
   },
   {
+    "id": "5c2bd5ec6f8212477fbb",
+    "url": "https://note.com/witty_yarrow2667/n/nb0ac2c637d2b",
+    "title": "43rdシングル選抜発表  個人的所感",
+    "author_id": "witty_yarrow2667",
+    "published_at": "2026-10-19T16:40:56+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "グループ運営・アイドル論",
+      "メンバー考察・人物論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "b970d2822666a961e98a",
     "url": "https://note.com/fullinning/n/nb2d4e45ff33b",
     "title": "【乃木坂46】43rdシングルのフォーメーションで思うこと。【♪君ロス】",
@@ -14832,6 +16039,23 @@
     ]
   },
   {
+    "id": "ac4c0829b7c2ae303f46",
+    "url": "https://note.com/nogi_vector46/n/n762cdcfb124a",
+    "title": "#101 43rd選抜を前にして",
+    "author_id": "nogi_vector46",
+    "published_at": "2026-10-17T19:58:17+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "5d3b86bfc83de3655e2e",
     "url": "https://note.com/modern_willet231/n/ne4ecd397aaf1",
     "title": "アンチの皆様に『自分が元凶』と気付いて欲しい",
@@ -15524,6 +16748,24 @@
     "person_ids": []
   },
   {
+    "id": "a7ade7c2656565abb6eb",
+    "url": "https://note.com/large_zephyr846/n/nfa0295a0b540",
+    "title": "オールスター感謝祭雑感〜汗をかくアイドル、かかないアイドル",
+    "author_id": "large_zephyr846",
+    "published_at": "2026-10-14T10:56:44+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "グループ運営・アイドル論",
+      "その他の感想・批評"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "99e1b7c147db21387cc6",
     "url": "https://note.com/tsukagirei/n/nd0d626a2bf90",
     "title": "通過儀礼日記(うたコンの櫻坂がきちい・井上さん卒業後の活動復帰から二期生を考えるなど)",
@@ -15733,6 +16975,23 @@
     ],
     "groups": [
       "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "a4c328a65acf8adf2077",
+    "url": "https://note.com/tgmmcbg/n/n4f3741a96a1b",
+    "title": "43枚目シングル選抜予想",
+    "author_id": "tgmmcbg",
+    "published_at": "2026-10-13T10:23:58+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
     ],
     "person_ids": []
   },
@@ -16081,6 +17340,25 @@
     ]
   },
   {
+    "id": "d13cc5cb6ac5115d9806",
+    "url": "https://note.com/holy_oxalis1429/n/naf0a25319c7e",
+    "title": "43rdの選抜予想〜5期で始まり、終わる1年〜",
+    "author_id": "holy_oxalis1429",
+    "published_at": "2026-10-12T05:45:13+00:00",
+    "first_seen_at": "2026-11-10T03:43:44.398851+00:00",
+    "categories": [
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [
+      "君ロス"
+    ],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "4f9c07a249767cf54f36",
     "url": "https://note.com/forest_bulky/n/nbbde9cc2bbed",
     "title": "「コール」の謎 ──アイドル嫌いだった52歳のおじさんが、突然 “おひさま” になった話 ㉓",
@@ -16174,6 +17452,24 @@
       "ライブ・コンサート",
       "グループ運営・アイドル論",
       "日向坂で会いましょう"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "1fbc568e9f3992d0d6e7",
+    "url": "https://note.com/kazuki_mmr/n/n66f4dca17768",
+    "title": "宮崎旅行記",
+    "author_id": "kazuki_mmr",
+    "published_at": "2026-10-11T11:24:13+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "ファンダム・ファン文化",
+      "その他の感想・批評"
     ],
     "members": [],
     "songs": [],
@@ -16289,6 +17585,27 @@
     "songs": [],
     "groups": [
       "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "a4113cf025bfd8b0242e",
+    "url": "https://note.com/keiichi_kaneko/n/n3ddc88e539ca",
+    "title": "共同性を捨てよ、書を読もう―坂道について何を書かざるべきか（近況報告として）",
+    "author_id": "keiichi_kaneko",
+    "published_at": "2026-10-10T16:06:18+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "ファンダム・ファン文化",
+      "その他の感想・批評"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46",
+      "櫻坂46",
+      "日向坂46",
+      "青葉坂46"
     ],
     "person_ids": []
   },
@@ -16530,6 +17847,23 @@
     "person_ids": []
   },
   {
+    "id": "a448b55fe5210dd8c27d",
+    "url": "https://note.com/holy_oxalis1429/n/nbb7dc8d6287b",
+    "title": "「誰にもバレずに」〜ファンじゃなくても絶対に聴いてほしい1曲〜",
+    "author_id": "holy_oxalis1429",
+    "published_at": "2026-10-09T14:03:47+00:00",
+    "first_seen_at": "2026-11-10T03:43:44.398851+00:00",
+    "categories": [
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "77b7d2d1054912f04791",
     "url": "https://note.com/reru1003/n/nf469862397ce",
     "title": "【配信ライブレポート#XX】櫻坂46 15th Single BACKS LIVE!! 2日目＋増本綺良卒業セレモニー",
@@ -16563,6 +17897,26 @@
     "songs": [],
     "groups": [
       "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "032289c9cedac0b8fa79",
+    "url": "https://note.com/sakurahinata04/n/ne60c9a69cdb8",
+    "title": "#60　フォーメーションの話【坂道選抜『Audition』】",
+    "author_id": "sakurahinata04",
+    "published_at": "2026-10-09T06:29:28+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "グループ運営・アイドル論",
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46",
+      "櫻坂46",
+      "日向坂46"
     ],
     "person_ids": []
   },
@@ -18763,6 +20117,28 @@
     ]
   },
   {
+    "id": "2669c22211af6ad6bbbe",
+    "url": "https://note.com/witty_yarrow2667/n/n0f2a8b669f5c",
+    "title": "綺良ちゃんの卒業に寄せて",
+    "author_id": "witty_yarrow2667",
+    "published_at": "2026-09-30T17:55:54+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ファンダム・ファン文化"
+    ],
+    "members": [
+      "増本綺良"
+    ],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": [
+      "p-96050692d4f6e11bcf"
+    ]
+  },
+  {
     "id": "088005e98923063a69bc",
     "url": "https://note.com/yuz_inu/n/ndf5e822daa28",
     "title": "【第25回】学ばないアンチについて【アイドルとお笑い論】",
@@ -18822,6 +20198,24 @@
     ],
     "groups": [
       "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "4476bfcb9cf113cfff47",
+    "url": "https://note.com/holy_oxalis1429/n/n88efaded0515",
+    "title": "「センターが消えた曲」の後継者を考える【リクエスト企画④】",
+    "author_id": "holy_oxalis1429",
+    "published_at": "2026-09-30T14:04:18+00:00",
+    "first_seen_at": "2026-11-10T03:43:44.398851+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
     ],
     "person_ids": []
   },
@@ -19260,6 +20654,30 @@
     "person_ids": []
   },
   {
+    "id": "a4a772ca1bdffc401128",
+    "url": "https://note.com/witty_yarrow2667/n/ne00606c46c47",
+    "title": "満天☆青空レストラン",
+    "author_id": "witty_yarrow2667",
+    "published_at": "2026-09-28T12:37:09+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "その他の感想・批評"
+    ],
+    "members": [
+      "井上和",
+      "中西アルノ"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-7ad5c88d1d9bec0c9c",
+      "p-fb6a81c18c2d807ed0"
+    ]
+  },
+  {
     "id": "a9dd0f4b6fd774315c16",
     "url": "https://ameblo.jp/5151-555666/entry-12980051521.html",
     "title": "べったべた虫",
@@ -19439,6 +20857,27 @@
     "person_ids": []
   },
   {
+    "id": "768eecf962e8a2e9f657",
+    "url": "https://note.com/unique_sheep9947/n/ncb2282f2eaef",
+    "title": "坂道選抜「Audition」――成功者の物語を疑った先に残ったもの",
+    "author_id": "unique_sheep9947",
+    "published_at": "2026-09-27T15:07:42+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46",
+      "櫻坂46",
+      "日向坂46",
+      "青葉坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "9c55e8625f7aef7816d4",
     "url": "https://note.com/8823film/n/n9915e5644fd2",
     "title": "オリエンタルラジオとらじらーサンデー",
@@ -19490,6 +20929,26 @@
       "賀喜遥香",
       "正源司陽子"
     ],
+    "songs": [],
+    "groups": [
+      "乃木坂46",
+      "櫻坂46",
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "a45885869359c78fe7d9",
+    "url": "https://note.com/modern_willet231/n/nec7207693522",
+    "title": "◢坂道選抜に、決め顔の『破壊力』ヤバい人いましたね",
+    "author_id": "modern_willet231",
+    "published_at": "2026-09-27T09:32:59+00:00",
+    "first_seen_at": "2026-11-06T06:15:34.715423+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
     "songs": [],
     "groups": [
       "乃木坂46",
@@ -19827,6 +21286,26 @@
     "person_ids": []
   },
   {
+    "id": "8ed78964169e686cae12",
+    "url": "https://note.com/tsukagirei/n/n45efa3df8bc9",
+    "title": "おい！本当にオーディション内容を歌詞にしてどうするんだよ！「Audition」【楽曲MVレビュー】",
+    "author_id": "tsukagirei",
+    "published_at": "2026-09-25T23:08:24+00:00",
+    "first_seen_at": "2026-11-06T06:15:34.715423+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46",
+      "櫻坂46",
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "d9c6a6e143f1e8c52037",
     "url": "https://note.com/echoyamabikosan/n/nb3741d2da3ac",
     "title": "青葉坂46に絡めた坂道選抜テーマソング『Audition』は結局何がしたかったのか？",
@@ -19926,6 +21405,27 @@
     ],
     "groups": [
       "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "e2115f553a0a01e66aab",
+    "url": "https://note.com/fleuves_64/n/nc5c43184b8f8",
+    "title": "意外と坂道選抜に懐疑的な意見が多くてびっくり【雑記】",
+    "author_id": "fleuves_64",
+    "published_at": "2026-09-25T15:23:18+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46",
+      "櫻坂46",
+      "日向坂46",
+      "青葉坂46"
     ],
     "person_ids": []
   },
@@ -22488,6 +23988,23 @@
     "person_ids": []
   },
   {
+    "id": "873eec05f0d0604620fa",
+    "url": "https://note.com/qururi_46/n/n50b6d03c8479",
+    "title": "推しに似る",
+    "author_id": "qururi_46",
+    "published_at": "2026-09-15T13:44:26+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "d57cd55214403960e92d",
     "url": "https://ameblo.jp/kablogkun/entry-12978779947.html",
     "title": "谷口愛季初センター",
@@ -23949,6 +25466,26 @@
     "person_ids": []
   },
   {
+    "id": "301033fcca8a821ab7ad",
+    "url": "https://note.com/gentle_elk1411/n/nd3a20ce1125e",
+    "title": "【考察】坂道シリーズの15年。女性アイドルの覇権と流行の本質は「〇〇」だった説",
+    "author_id": "gentle_elk1411",
+    "published_at": "2026-09-09T16:46:22+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "グループ運営・アイドル論",
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46",
+      "櫻坂46",
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "b8cf41d3b56e336959b7",
     "url": "https://note.com/ddmaru_saku/n/ndb2b9637712b",
     "title": "櫻坂46キャプテン松田里奈",
@@ -24016,6 +25553,24 @@
     ]
   },
   {
+    "id": "d016faac082364495eb3",
+    "url": "https://note.com/tamuraharuki/n/ndb63366bebc8",
+    "title": "ひなたフェス2026  夢のあとに来るもの",
+    "author_id": "tamuraharuki",
+    "published_at": "2026-09-09T13:58:25+00:00",
+    "first_seen_at": "2026-11-08T14:46:56.130076+00:00",
+    "categories": [
+      "ファンダム・ファン文化",
+      "ライブ・コンサート"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "45fc8bb55891315b8624",
     "url": "https://note.com/8823film/n/n5d7a92ca5209",
     "title": "永遠の一秒",
@@ -24048,6 +25603,27 @@
     "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
     "categories": [
       "メンバー考察・人物論",
+      "グループ運営・アイドル論"
+    ],
+    "members": [
+      "森本茉莉"
+    ],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": [
+      "p-9fcf1e7ac926455337"
+    ]
+  },
+  {
+    "id": "2d383ab7e43dcce42bef",
+    "url": "https://note.com/hinata0514/n/nc6d65ffe6100",
+    "title": "実は想定内だったりする。",
+    "author_id": "hinata0514",
+    "published_at": "2026-09-09T08:44:02+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
       "グループ運営・アイドル論"
     ],
     "members": [
@@ -24933,6 +26509,25 @@
     "songs": [],
     "groups": [
       "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "fda7aa656223a8ba1773",
+    "url": "https://note.com/for_tmgwa_shako/n/n3f2ca911b41c",
+    "title": "#57  多摩川車庫ラム Vol.8 ～最近の雑記～",
+    "author_id": "for_tmgwa_shako",
+    "published_at": "2026-09-05T17:50:47+00:00",
+    "first_seen_at": "2026-11-12T10:32:16.928052+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46",
+      "日向坂46"
     ],
     "person_ids": []
   },
@@ -25941,6 +27536,25 @@
     ]
   },
   {
+    "id": "1a643885ff80fa4331f3",
+    "url": "https://note.com/rich_echium506/n/n1bdef2b4707a",
+    "title": "イチャイチャ虫が平成だった。(追記あり)",
+    "author_id": "rich_echium506",
+    "published_at": "2026-08-31T19:02:04+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [
+      "イチャイチャ虫"
+    ],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "5bb959ea16a60c18e9bd",
     "url": "https://note.com/hiragana1/n/n1b0d13c874e3",
     "title": "よーこの魅力が全開！『イチャイチャ虫』MV感想",
@@ -26583,6 +28197,26 @@
     "person_ids": []
   },
   {
+    "id": "d8c8667ba1b84b736e54",
+    "url": "https://ameblo.jp/rsn48/entry-11871795541.html",
+    "title": "アイドルダンスの振付師をまとめてみた【AKB48G・坂道編】",
+    "author_id": "ameblo-rsn48",
+    "published_at": "2026-08-29T05:39:45+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "ダンス・パフォーマンス考察",
+      "制作者・クリエイター論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46",
+      "櫻坂46",
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "db25b2868356ede6a498",
     "url": "https://note.com/korokke_da_yo/n/nb6196668e52c",
     "title": "〜変わってく 世界が七色に〜 日向坂46×名探偵コナン楽曲",
@@ -26662,6 +28296,24 @@
     "person_ids": [
       "p-a943fcba1e0011039b"
     ]
+  },
+  {
+    "id": "571bb99e8f3ee88c7389",
+    "url": "https://note.com/yado___kari/n/n3e44e46e05a4",
+    "title": "ステージとスポットライト",
+    "author_id": "yado___kari",
+    "published_at": "2026-08-28T14:18:28+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
   },
   {
     "id": "4dd94ab085289422d64e",
@@ -26928,6 +28580,24 @@
     "members": [
       "岩本蓮加"
     ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "79457a4be0e5f1139052",
+    "url": "https://note.com/2boshiwa_082/n/n28d83644ed35",
+    "title": "2026年 全ツ in神宮(Day3) ☔☔☔",
+    "author_id": "2boshiwa_082",
+    "published_at": "2026-08-26T12:36:51+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "メンバー考察・人物論"
+    ],
+    "members": [],
     "songs": [],
     "groups": [
       "乃木坂46"
@@ -27383,6 +29053,24 @@
     "person_ids": [
       "p-ba1c0c1468f33b96a5"
     ]
+  },
+  {
+    "id": "096bf39754d52f06f1bc",
+    "url": "https://note.com/miona_mizuki/n/n9e2325abb949",
+    "title": "真夏の全国ツアー2026 神宮 DAY4 現地",
+    "author_id": "miona_mizuki",
+    "published_at": "2026-08-23T14:49:39+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "メンバー考察・人物論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
   },
   {
     "id": "4afbf1c173c66b81883f",
@@ -27996,6 +29684,23 @@
     "person_ids": []
   },
   {
+    "id": "a64e6256bacd7a5b0f5a",
+    "url": "https://note.com/nogi_vector46/n/n48f71084a5cb",
+    "title": "#83₋b 神宮公演1日目感想",
+    "author_id": "nogi_vector46",
+    "published_at": "2026-08-20T18:04:24+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "ライブ・コンサート"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "33a34a05702ab775a58f",
     "url": "https://note.com/modern_willet231/n/n7581220521d8",
     "title": "◢第10回    勝手にそこさくMVP【0817│夏メシ前】",
@@ -28430,6 +30135,23 @@
     "songs": [],
     "groups": [
       "青葉坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "c00278568abd7d12b98f",
+    "url": "https://note.com/eagle131/n/n599b09b788cd",
+    "title": "【新キャプテンと一致団結　後編】",
+    "author_id": "eagle131",
+    "published_at": "2026-08-19T00:23:48+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "乃木坂工事中"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
     ],
     "person_ids": []
   },
@@ -29779,6 +31501,28 @@
     "person_ids": []
   },
   {
+    "id": "4f1995939f11d01b8cb8",
+    "url": "https://note.com/eagle131/n/n96248f29a187",
+    "title": "【新キャプテンと一致団結】",
+    "author_id": "eagle131",
+    "published_at": "2026-08-13T14:43:59+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "乃木坂工事中",
+      "メンバー考察・人物論"
+    ],
+    "members": [
+      "菅原咲月"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-278c718eb2781eebf6"
+    ]
+  },
+  {
     "id": "dcefbd6107edb6272189",
     "url": "https://note.com/lively_fennel526/n/nba3a1fe388be",
     "title": "違う声が、違うまま重なる――『UDAGAWA GENERATION』を声と音だけで聴いてみた",
@@ -29794,6 +31538,26 @@
     ],
     "groups": [
       "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "23e9a2784641b8b83e38",
+    "url": "https://note.com/hiragana1/n/n5dc15266e04d",
+    "title": "18thフォーメーション発表後、心に残ったメンバーの言葉",
+    "author_id": "hiragana1",
+    "published_at": "2026-08-13T10:44:16+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [
+      "イチャイチャ虫"
+    ],
+    "groups": [
+      "日向坂46"
     ],
     "person_ids": []
   },
@@ -32615,6 +34379,25 @@
     "person_ids": []
   },
   {
+    "id": "cbc143a770c97db8a7bb",
+    "url": "https://ameblo.jp/kablogkun/entry-12973572940.html",
+    "title": "秋元系タレントパワーランキング２０２６",
+    "author_id": "ameblo-kablogkun",
+    "published_at": "2026-07-23T22:00:00+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46",
+      "櫻坂46",
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "7813aa7a8fdc30eff4ec",
     "url": "https://note.com/keiichi_kaneko/n/n9168f6e649ae",
     "title": "「乃木坂46は衰退している」と書くとアテンションが集まりやすい問題について",
@@ -32925,6 +34708,24 @@
     "songs": [],
     "groups": [
       "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "9c297807270210b5c699",
+    "url": "https://note.com/kakkysan_4g46/n/nc618c8ed43b3",
+    "title": "【ライブ感想】真夏の全国ツアー2026広島公演Day1",
+    "author_id": "kakkysan_4g46",
+    "published_at": "2026-07-20T14:32:56+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
     ],
     "person_ids": []
   },
@@ -33728,6 +35529,24 @@
     "person_ids": []
   },
   {
+    "id": "d4af26b49028ea03d034",
+    "url": "https://note.com/idle_kenkyu/n/n5243a3290e1b",
+    "title": "5期生ライブ、アンコール前ラストのあの曲は必然だった #24",
+    "author_id": "idle_kenkyu",
+    "published_at": "2026-07-16T00:56:16+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "5ae74c7268698b7ba3f8",
     "url": "https://note.com/modern_willet231/n/n8d1c6e7c09c5",
     "title": "◢第5回    勝手にそこさくMVP【0713│あざとクイーン後半  】",
@@ -33854,6 +35673,29 @@
     "songs": [],
     "groups": [
       "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "0954b7d18cb7d1947c64",
+    "url": "https://sougoutekinichijyou.hatenablog.com/entry/2026/07/14/233424",
+    "title": "1707km",
+    "author_id": "sougoutekinichijyou",
+    "published_at": "2026-07-14T14:34:24+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [
+      "岩本蓮加",
+      "遠藤さくら",
+      "井上和",
+      "鈴木佑捺"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
     ],
     "person_ids": []
   },
@@ -34636,6 +36478,24 @@
     "person_ids": []
   },
   {
+    "id": "e9060055cd99d05d830e",
+    "url": "https://note.com/mendel0102/n/na0c9bc521cfd",
+    "title": "目指せハッピーエンド -Anime Expo in LA 遠征記(後編)-",
+    "author_id": "mendel0102",
+    "published_at": "2026-07-09T13:04:56+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "9d866273e66331ce48d2",
     "url": "https://note.com/wise_yarrow1996/n/nfc973d37635f",
     "title": "櫻坂46の近未来 −山下瞳月は森田ひかるを超えていく覚悟を",
@@ -35309,6 +37169,24 @@
     "person_ids": []
   },
   {
+    "id": "2e9aca525fce228a644f",
+    "url": "https://note.com/large_zephyr846/n/nb4b63716603e",
+    "title": "中途半端な「是非に及ばず」のプロモーションから見る乃木坂46の「凋落」",
+    "author_id": "large_zephyr846",
+    "published_at": "2026-07-03T10:59:38+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "グループ運営・アイドル論",
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "fa790c5870c080c74920",
     "url": "https://note.com/firm_fennel8957/n/n92fd90fe5493",
     "title": "乃木坂46〜是非に及ばず〜既視感を調べる",
@@ -35666,6 +37544,24 @@
     "person_ids": []
   },
   {
+    "id": "2bc5d8ba8160bb5e2900",
+    "url": "https://note.com/kakkysan_4g46/n/n362ccfdb68ee",
+    "title": "【全曲感想】夏、神宮、交換留学　9thシングル「夏のFree&Easy」",
+    "author_id": "kakkysan_4g46",
+    "published_at": "2026-07-01T14:12:59+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "d0928c61d30c97ca34cc",
     "url": "https://note.com/hachon_mainichi/n/n8164df3efd3f",
     "title": "乃木坂46の42ndリアルミーグリが幕張のみ開催である理由の考察",
@@ -35837,6 +37733,24 @@
     "person_ids": []
   },
   {
+    "id": "190d903598daa7f6f799",
+    "url": "https://note.com/noname_dareka/n/n253950f0ea2d",
+    "title": "百聞は一見にしかず",
+    "author_id": "noname_dareka",
+    "published_at": "2026-07-01T01:13:48+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "b60998851372b4755577",
     "url": "https://note.com/noghin46/n/n918c2406f72a",
     "title": "真夏の全国ツアー2026 神奈川公演　感想",
@@ -35959,6 +37873,26 @@
     "person_ids": []
   },
   {
+    "id": "8c2ceee838ac03c52d06",
+    "url": "https://note.com/nogikeyaksh/n/n154e81eb2e41",
+    "title": "坂道シリーズのペンライトに関するいくつかの事柄",
+    "author_id": "nogikeyaksh",
+    "published_at": "2026-06-29T16:18:15+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "ファンダム・ファン文化",
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46",
+      "櫻坂46",
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "d87f9d97c7cee26e483d",
     "url": "https://note.com/kawaya333/n/n93075a4c6333",
     "title": "『是非に及ばず』MVの感想＋乃木坂の最近の傾向",
@@ -36022,6 +37956,24 @@
     "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
     "categories": [
       "ライブ・コンサート"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "e59c09bda312581f878f",
+    "url": "https://note.com/atheos007/n/n4a04e7226d71",
+    "title": "『是非に及ばず』MVとテレビ初披露（テレ東音楽祭）を観て",
+    "author_id": "atheos007",
+    "published_at": "2026-06-28T14:18:43+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "ダンス・パフォーマンス考察"
     ],
     "members": [],
     "songs": [],
@@ -36124,6 +38076,25 @@
     "songs": [],
     "groups": [
       "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "c96268d8af46c54ceff6",
+    "url": "https://note.com/yuuki_1001/n/n41ea9e689da7",
+    "title": "17thひなた坂ライブ",
+    "author_id": "yuuki_1001",
+    "published_at": "2026-06-28T06:32:30+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "メンバー考察・人物論",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
     ],
     "person_ids": []
   },
@@ -36399,6 +38370,24 @@
       "乃木坂46",
       "櫻坂46",
       "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "6081f35e60677a0a0941",
+    "url": "https://note.com/yado___kari/n/n33b86e664dfb",
+    "title": "その光で照らした海原をゆけ",
+    "author_id": "yado___kari",
+    "published_at": "2026-06-26T12:42:33+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
     ],
     "person_ids": []
   },
@@ -36910,6 +38899,24 @@
     "songs": [
       "絶望の一秒前"
     ],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "a48e6b3d9a20e9e7ed35",
+    "url": "https://note.com/kakkysan_4g46/n/n39286e620d53",
+    "title": "【全曲感想】絶対的エースの到来　8thシングル「気づいたら片想い」",
+    "author_id": "kakkysan_4g46",
+    "published_at": "2026-06-21T12:33:17+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "メンバー考察・人物論"
+    ],
+    "members": [],
+    "songs": [],
     "groups": [
       "乃木坂46"
     ],
@@ -37694,6 +39701,23 @@
     "person_ids": []
   },
   {
+    "id": "f09ac729813896559567",
+    "url": "https://note.com/nitan__cuag/n/n9af4ebf8d382",
+    "title": "リアルミーグリ",
+    "author_id": "nitan__cuag",
+    "published_at": "2026-06-14T00:41:22+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "28bc617d638d37860687",
     "url": "https://note.com/shirokuma1112/n/nf259fd2b07c8",
     "title": "【つぶやき】7回目のひな誕祭円盤リリース！",
@@ -37710,6 +39734,28 @@
       "日向坂46"
     ],
     "person_ids": []
+  },
+  {
+    "id": "bfca98bd03821903d58e",
+    "url": "https://note.com/asakusabashi/n/n4b96089d7f13",
+    "title": "どこでもれんか",
+    "author_id": "asakusabashi",
+    "published_at": "2026-06-13T13:56:49+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [
+      "岩本蓮加"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-76307b0104096006ef"
+    ]
   },
   {
     "id": "88131af6cae443841f1b",
@@ -38008,6 +40054,28 @@
     "person_ids": []
   },
   {
+    "id": "aeee0c6f8ea103ccca7d",
+    "url": "https://ameblo.jp/kablogkun/entry-12969333581.html",
+    "title": "坂道Ｇインスタ３０万人クラブⅢ",
+    "author_id": "ameblo-kablogkun",
+    "published_at": "2026-06-11T14:20:00+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "グループ運営・アイドル論",
+      "ファンダム・ファン文化"
+    ],
+    "members": [
+      "長濱ねる"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46",
+      "櫻坂46",
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "0f0410e4f68f2cdf1c3e",
     "url": "https://note.com/8823film/n/nbbace68a5ed8",
     "title": "強がる蕾について考える",
@@ -38156,6 +40224,24 @@
     ]
   },
   {
+    "id": "b53f6f1ffde90ab525cb",
+    "url": "https://note.com/kakkysan_4g46/n/n18ce89d9515e",
+    "title": "【全曲感想】元祖・新世代到来　7thシングル「バレッタ」",
+    "author_id": "kakkysan_4g46",
+    "published_at": "2026-06-10T08:25:16+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "e8e1dd77bb70017a16ed",
     "url": "https://note.com/jsapanexco/n/nbddbe9784092",
     "title": "472. 【櫻坂46】特別な存在ではなく一人の人間として",
@@ -38170,6 +40256,29 @@
     "groups": [
       "櫻坂46"
     ],
+    "person_ids": []
+  },
+  {
+    "id": "ab9240c54842c7e973a6",
+    "url": "https://note.com/sonkami/n/n855db5b41805",
+    "title": "#178 WHAT's \"KAZOKU\"? MV初見リアクション",
+    "author_id": "sonkami",
+    "published_at": "2026-06-10T07:49:44+00:00",
+    "first_seen_at": "2026-12-20T22:51:56.901081+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [
+      "Lonesome rabbit",
+      "二人セゾン"
+    ],
+    "groups": [
+      "櫻坂46"
+    ],
+    "archive_origin": "author_archive",
+    "archived_at": "2026-12-22T06:56:53.724047+00:00",
     "person_ids": []
   },
   {
@@ -38912,6 +41021,24 @@
     "songs": [],
     "groups": [
       "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "6cfc0da32a3db65065c5",
+    "url": "https://note.com/kakkysan_4g46/n/n97071872944d",
+    "title": "アイドルを“ちゃんと”名前で呼べなくなった話【純粋とは何か】",
+    "author_id": "kakkysan_4g46",
+    "published_at": "2026-06-04T12:46:09+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "ファンダム・ファン文化",
+      "メンバー考察・人物論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
     ],
     "person_ids": []
   },
@@ -39710,6 +41837,24 @@
     "person_ids": []
   },
   {
+    "id": "35e6b36b3ffc636a3b7d",
+    "url": "https://note.com/noname_dareka/n/n7656a6cb0208",
+    "title": "声が聴こえるということ",
+    "author_id": "noname_dareka",
+    "published_at": "2026-05-27T11:10:03+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "25ef59c1d59e2ec9da4a",
     "url": "https://note.com/fleuves_64/n/n436a66fd6893",
     "title": "今更「ゼンブ・オブ・トーキョー」を見たし、なんか「勉強の哲学」とリンクした。【感想・レビュー】",
@@ -39718,6 +41863,24 @@
     "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
     "categories": [
       "その他の感想・批評"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "9dc3ed241c975b364275",
+    "url": "https://note.com/idle_kenkyu/n/n3e4ee6a86817",
+    "title": "ひなのん・さとうゆ・桜ちゃん 個人PV超短文感想 #22",
+    "author_id": "idle_kenkyu",
+    "published_at": "2026-05-27T08:47:48+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "ダンス・パフォーマンス考察"
     ],
     "members": [],
     "songs": [],
@@ -40160,6 +42323,28 @@
     ],
     "person_ids": [
       "kosaka-nao"
+    ]
+  },
+  {
+    "id": "f4721e0049e2417b088a",
+    "url": "https://note.com/sakurahinata04/n/n2b199e2220b9",
+    "title": "#49　【ぐんまちゃんバ！】顔も体もダンスも要らない仕事",
+    "author_id": "sakurahinata04",
+    "published_at": "2026-05-24T08:02:05+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "グループ運営・アイドル論"
+    ],
+    "members": [
+      "石森璃花"
+    ],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": [
+      "p-5055887e4b3fc5baf3"
     ]
   },
   {
@@ -42583,6 +44768,23 @@
     "person_ids": []
   },
   {
+    "id": "b631d2a3d15be52db4bf",
+    "url": "https://note.com/kakkysan_4g46/n/n919a49f953c8",
+    "title": "【全曲感想】初期の名曲が詰まったCP！　3rdシングル「走れ！Bicycle」",
+    "author_id": "kakkysan_4g46",
+    "published_at": "2026-05-06T05:20:19+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "a6b80c4afb743a595c22",
     "url": "https://note.com/8823film/n/nd0e7c47bb439",
     "title": "命の冒涜について考える",
@@ -42753,6 +44955,23 @@
     "songs": [],
     "groups": [
       "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "a354481c798c61ef525f",
+    "url": "https://note.com/kakkysan_4g46/n/ne6e6dabc90d0",
+    "title": "【全曲感想】2ndシングル「おいでシャンプー」",
+    "author_id": "kakkysan_4g46",
+    "published_at": "2026-05-04T14:41:25+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
     ],
     "person_ids": []
   },
@@ -43429,6 +45648,26 @@
     ],
     "groups": [
       "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "8cc5629bd182e3e6fbfd",
+    "url": "https://note.com/nogikeyaksh/n/n2a2549ade128",
+    "title": "坂道シリーズ・データベース検索サイト「Sakamichi Universe」更新情報（2026年4月）",
+    "author_id": "nogikeyaksh",
+    "published_at": "2026-04-26T09:01:36+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "その他の感想・批評",
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46",
+      "櫻坂46",
+      "日向坂46"
     ],
     "person_ids": []
   },
@@ -44198,6 +46437,24 @@
     ],
     "groups": [
       "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "0c0ef46b11f2e133284f",
+    "url": "https://note.com/yado___kari/n/n45d6b66feab6",
+    "title": "5thアニラを経て考えた「象徴」と「期待」について",
+    "author_id": "yado___kari",
+    "published_at": "2026-04-19T14:22:37+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
     ],
     "person_ids": []
   },
@@ -45007,6 +47264,24 @@
     "songs": [
       "The growing up train"
     ],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "84004c1312551fade92f",
+    "url": "https://note.com/safe_abelia4431/n/n834ed7b8cf16",
+    "title": "櫻坂46 5th YEAR ANNIVERSARY LIVE",
+    "author_id": "safe_abelia4431",
+    "published_at": "2026-04-14T08:34:07+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [],
     "groups": [
       "櫻坂46"
     ],
@@ -46094,6 +48369,25 @@
     "person_ids": []
   },
   {
+    "id": "b7df9928b45a4d60376d",
+    "url": "https://note.com/safe_abelia4431/n/n7be041ba24d6",
+    "title": "ひな誕祭とか櫻坂の国立とか",
+    "author_id": "safe_abelia4431",
+    "published_at": "2026-04-06T00:51:43+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46",
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "bdb52ca9e90afba5ceff",
     "url": "https://mikiki.tokyo.jp/articles/-/44524",
     "title": "欅坂46“サイレントマジョリティー”は10年前、何を歌っていたのか? 平手友梨奈という器を生んだ蜂起の歌を批評する",
@@ -46621,6 +48915,24 @@
     "person_ids": []
   },
   {
+    "id": "87ce9b6809c2d65d81af",
+    "url": "https://note.com/biryanist/n/n9bab41fbbccf",
+    "title": "夜明け前",
+    "author_id": "biryanist",
+    "published_at": "2026-03-31T12:41:47+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "ファンダム・ファン文化",
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "cf22a8f7578820cb2a64",
     "url": "https://note.com/shou_4846/n/n7e7c1a4f88db",
     "title": "日向坂で会いましょう#357",
@@ -46636,6 +48948,31 @@
       "日向坂46"
     ],
     "person_ids": []
+  },
+  {
+    "id": "0c0cee8d22221c678e8e",
+    "url": "https://note.com/hearty_iris9009/n/n7c4d0969b685",
+    "title": "「錆つかない剣を持て！」披露全史",
+    "author_id": "hearty_iris9009",
+    "published_at": "2026-03-31T10:49:35+00:00",
+    "first_seen_at": "2026-11-08T14:46:56.130076+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "ダンス・パフォーマンス考察",
+      "楽曲・歌詞考察"
+    ],
+    "members": [
+      "髙橋未来虹"
+    ],
+    "songs": [
+      "錆つかない剣を持て！"
+    ],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": [
+      "p-939fbbeaffc07db4e9"
+    ]
   },
   {
     "id": "afe74b39b62ee43e1273",
@@ -49035,6 +51372,27 @@
     "person_ids": []
   },
   {
+    "id": "758e09d7e3373146ebdd",
+    "url": "https://note.com/noname_dareka/n/n0b844230c974",
+    "title": "戦友＞＞友達",
+    "author_id": "noname_dareka",
+    "published_at": "2026-03-04T05:30:59+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "グループ運営・アイドル論"
+    ],
+    "members": [
+      "橋本奈々未",
+      "林瑠奈"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "785239c7cbf626dc473f",
     "url": "https://note.com/8823film/n/n0a0b7402a078",
     "title": "チートデイのMVの良さを分かち合いたい",
@@ -51366,6 +53724,23 @@
     "person_ids": []
   },
   {
+    "id": "26f50b39a5decee7575e",
+    "url": "https://note.com/nogi_thinker/n/n82b2dc356c5c",
+    "title": "41stシングル選抜予想",
+    "author_id": "nogi_thinker",
+    "published_at": "2026-02-13T22:50:08+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "f5f3d6da19ccc8fdef26",
     "url": "https://note.com/takebuchan/n/n76ae858a6d2e",
     "title": "【16th Single ひなた坂46 LIVE】開催直前にメンバー14人全員を推してみる会",
@@ -52227,6 +54602,24 @@
     ]
   },
   {
+    "id": "023896499eb467919bbd",
+    "url": "https://note.com/kurikintom/n/n66772853a690",
+    "title": "【技術論】なぜ彼女たちのダンスは「不揃い」なのか？ TAKAHIRO氏が植え付けた「生存本能」という美学",
+    "author_id": "kurikintom",
+    "published_at": "2026-02-06T16:42:56+00:00",
+    "first_seen_at": "2026-11-06T06:15:34.715423+00:00",
+    "categories": [
+      "ダンス・パフォーマンス考察",
+      "制作者・クリエイター論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "8ab15ff1da249d1009d2",
     "url": "https://note.com/wise_yarrow1996/n/n9d14626e3b8a",
     "title": "ありがとう。でも、寂しいよ。（櫻坂46・武元唯衣の卒業発表に寄せて）",
@@ -52348,6 +54741,29 @@
     ],
     "person_ids": [
       "p-78be3481132667d3e7"
+    ]
+  },
+  {
+    "id": "ab56bccec6dff06dc255",
+    "url": "https://note.com/safe_abelia4431/n/n0f8126f932bd",
+    "title": "櫻坂46の話題がてんこ盛り",
+    "author_id": "safe_abelia4431",
+    "published_at": "2026-02-05T21:35:56+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ダンス・パフォーマンス考察",
+      "グループ運営・アイドル論"
+    ],
+    "members": [
+      "武元唯衣"
+    ],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": [
+      "p-93522f7ae5429d282c"
     ]
   },
   {
@@ -52506,6 +54922,24 @@
     "person_ids": []
   },
   {
+    "id": "42f55741710f7b45e2c5",
+    "url": "https://note.com/hearty_iris9009/n/nc1c73d08a641",
+    "title": "曲数偏り過ぎ問題",
+    "author_id": "hearty_iris9009",
+    "published_at": "2026-02-04T10:08:37+00:00",
+    "first_seen_at": "2026-11-08T14:46:56.130076+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "e3da4c6d386c7dc0bc31",
     "url": "https://note.com/tgmmcbg/n/n1d3c7fdf3d49",
     "title": "熱い女弓木奈於",
@@ -52568,6 +55002,23 @@
     ],
     "groups": [
       "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "a0c0a38fc7153675eef4",
+    "url": "https://note.com/miona_mizuki/n/n467bd2ffac38",
+    "title": "41枚目シングル 選抜予想",
+    "author_id": "miona_mizuki",
+    "published_at": "2026-02-03T14:10:38+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
     ],
     "person_ids": []
   },
@@ -53698,6 +56149,25 @@
     "person_ids": []
   },
   {
+    "id": "12e8338ba42b917c387a",
+    "url": "https://note.com/masamk2/n/n431bcbc8c083",
+    "title": "「櫻と日向、どっちも最高やんけ！」って叫びたかった合同ライブ。やっぱり現場は愛に溢れてた。",
+    "author_id": "masamk2",
+    "published_at": "2026-01-26T02:24:04+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46",
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "2b0f771533a91822904e",
     "url": "https://note.com/takebuchan/n/n2b165b2216b5",
     "title": "【LAWSON 50th Anniversary presents Special LIVE ～ 櫻坂46 / 日向坂46 ～】自身初の櫻坂46ライブ、最高でした… そして初「クリフハンガー」も",
@@ -53894,6 +56364,28 @@
       "日向坂46"
     ],
     "person_ids": []
+  },
+  {
+    "id": "b410f9e4d30b5a541e83",
+    "url": "https://note.com/yuz_inu/n/n118ff53e4c80",
+    "title": "【第15回】アイドルと後輩と少しだけ梅澤さん【アイドルとお笑い論】",
+    "author_id": "yuz_inu",
+    "published_at": "2026-01-23T13:23:12+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "乃木坂工事中"
+    ],
+    "members": [
+      "弓木奈於"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-529b127521674e55e4"
+    ]
   },
   {
     "id": "eb36d491d6dc70a67337",
@@ -54185,6 +56677,24 @@
     "person_ids": []
   },
   {
+    "id": "adf6e5a46abc25ea537a",
+    "url": "https://note.com/hearty_iris9009/n/nb9f52822fd01",
+    "title": "今だからこそ３期生ライブの実現に向けて考える",
+    "author_id": "hearty_iris9009",
+    "published_at": "2026-01-19T12:23:01+00:00",
+    "first_seen_at": "2026-11-08T14:46:56.130076+00:00",
+    "categories": [
+      "グループ運営・アイドル論",
+      "ライブ・コンサート"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "018246fffb59aa88ee7b",
     "url": "https://note.com/pata_gent46/n/n74a86307324c",
     "title": "初心者向け最新日向坂楽曲10選＋個人的オススメ5選【ローソンライブ直前対策】",
@@ -54419,6 +56929,28 @@
       "日向坂46"
     ],
     "person_ids": []
+  },
+  {
+    "id": "22829845a7b0d13ba908",
+    "url": "https://note.com/yuz_inu/n/nf51a92eaff52",
+    "title": "【第13回】弓木さんとブランドとプラダ【アイドルとお笑い論】",
+    "author_id": "yuz_inu",
+    "published_at": "2026-01-16T10:58:26+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "乃木坂工事中"
+    ],
+    "members": [
+      "弓木奈於"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-529b127521674e55e4"
+    ]
   },
   {
     "id": "6ef8c324507fa8b201dc",
@@ -55139,6 +57671,24 @@
     "songs": [],
     "groups": [
       "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "94f4ec5ab06caaff4bd0",
+    "url": "https://note.com/tsuyopongram_/n/n4607b6a57443",
+    "title": "2025年、Xに投稿した計193本のライブ評や映画評を一つにまとめました。",
+    "author_id": "tsuyopongram_",
+    "published_at": "2026-01-10T09:30:11+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "その他の感想・批評"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
     ],
     "person_ids": []
   },
@@ -56778,6 +59328,23 @@
     "person_ids": []
   },
   {
+    "id": "815cae771d4bef7ec12e",
+    "url": "https://note.com/ohichantik/n/n031e7b18becb",
+    "title": "私のオタク活動2025",
+    "author_id": "ohichantik",
+    "published_at": "2025-12-28T12:56:00+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "7b3d37b1562ca9e8b658",
     "url": "https://note.com/sakura_hinata46/n/n5dc21f394b07",
     "title": "【毎日note #096】アイドルを続けてくれることは、本当に奇跡なんだー「サクラミーツ」井上梨名卒業SP",
@@ -57015,6 +59582,25 @@
     ],
     "songs": [],
     "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "1f255813e14b7aa970fb",
+    "url": "https://note.com/hearty_iris9009/n/n45c14af1aeab",
+    "title": "歌番組で\"見つかる\"とは何なのか？",
+    "author_id": "hearty_iris9009",
+    "published_at": "2025-12-26T21:34:04+00:00",
+    "first_seen_at": "2026-11-08T14:46:56.130076+00:00",
+    "categories": [
+      "グループ運営・アイドル論",
+      "その他の感想・批評"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46",
       "乃木坂46"
     ],
     "person_ids": []
@@ -58926,6 +61512,28 @@
     "person_ids": []
   },
   {
+    "id": "905b34d1332ed2c8bb9c",
+    "url": "https://note.com/pokapokarin/n/nef66ccce7cce",
+    "title": "クリフハンガーフォーメーション発表。～覚悟がんぎまなみんぃ～",
+    "author_id": "pokapokarin",
+    "published_at": "2025-12-10T07:57:54+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "グループ運営・アイドル論",
+      "メンバー考察・人物論"
+    ],
+    "members": [
+      "大野愛実"
+    ],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": [
+      "p-bee5ead3e17d5ea646"
+    ]
+  },
+  {
     "id": "fc4ceacfd2454dca4456",
     "url": "https://note.com/alone46fan/n/nea1c91c560c0",
     "title": "櫻坂46、デビュー5周年…欅坂46を越えられたか？",
@@ -59407,6 +62015,24 @@
       "ライブ・コンサート",
       "グループ運営・アイドル論",
       "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "e63b308187c90cd7e987",
+    "url": "https://note.com/murasagi/n/nb0b63568b9b8",
+    "title": "結局ハロカボで悪いのは誰なんだよ",
+    "author_id": "murasagi",
+    "published_at": "2025-12-04T10:48:08+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "ライブ・コンサート"
     ],
     "members": [],
     "songs": [],
@@ -60406,6 +63032,24 @@
     "person_ids": []
   },
   {
+    "id": "9ae34cc976ae948f0070",
+    "url": "https://note.com/result33/n/nf64a344acbcf",
+    "title": "終点のない各駅停車。の行き先",
+    "author_id": "result33",
+    "published_at": "2025-11-27T14:57:29+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ライブ・コンサート"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "e149b81b00712e903b86",
     "url": "https://tkfuji.hatenablog.com/entry/2025/11/27/230000",
     "title": "乃木坂46『ビリヤニ』パネル展行ったよ♪ #乃木坂46 #乃木坂46_ビリヤニ #シブツタ",
@@ -61045,6 +63689,24 @@
     "songs": [],
     "groups": [
       "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "e3fac35508ee73ecbf52",
+    "url": "https://note.com/7ia7rmgjw46a/n/nde3b8606e2cc",
+    "title": "『MONSTER GROOVE』を終えて",
+    "author_id": "7ia7rmgjw46a",
+    "published_at": "2025-11-23T20:41:15+00:00",
+    "first_seen_at": "2026-11-29T02:33:56.966743+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "メンバー考察・人物論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
     ],
     "person_ids": []
   },
@@ -62079,6 +64741,26 @@
     "person_ids": []
   },
   {
+    "id": "33923a7f6a550c29cbc0",
+    "url": "https://note.com/murasagi/n/n4eea530c217e",
+    "title": "秋元康みたいな食べ物ソングが書きたい",
+    "author_id": "murasagi",
+    "published_at": "2025-11-15T10:40:13+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "制作者・クリエイター論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46",
+      "櫻坂46",
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "dfed9aa565fd9cbaf42c",
     "url": "https://tkfuji.hatenablog.com/entry/2025/11/15/170000",
     "title": "新参者二〇二五の館内展示を観に（その3）、櫻坂四期生の新参者オフィシャルグッズチェックも！ #新参者 #乃木坂6期生 #櫻坂四期生 #日向坂五期生",
@@ -62145,6 +64827,24 @@
     "songs": [],
     "groups": [
       "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "3b04acb1f13b78fa31a9",
+    "url": "https://note.com/7ia7rmgjw46a/n/n2b38dce60a97",
+    "title": "距離は選べないけど、“向き合い方”は選べる。",
+    "author_id": "7ia7rmgjw46a",
+    "published_at": "2025-11-14T19:39:18+00:00",
+    "first_seen_at": "2026-11-29T02:33:56.966743+00:00",
+    "categories": [
+      "ファンダム・ファン文化",
+      "メンバー考察・人物論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
     ],
     "person_ids": []
   },
@@ -62661,6 +65361,23 @@
     ]
   },
   {
+    "id": "154c237fe2453e5feb6f",
+    "url": "https://note.com/ohisama__yossy/n/n7756db6a2a39",
+    "title": "備忘録〜2025.11.10 15thSGリアルミーグリ@京都〜",
+    "author_id": "ohisama__yossy",
+    "published_at": "2025-11-09T15:50:42+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "5de47cd538103c0fd6d7",
     "url": "https://note.com/8823film/n/nfc4fbc374904",
     "title": "市営ダンスホール歌詞初見読み考察",
@@ -63002,6 +65719,24 @@
     ],
     "groups": [
       "櫻坂46",
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "d8942065d2ab98c562b3",
+    "url": "https://note.com/hinatakeshi0123/n/n6f37e11bd058",
+    "title": "好きを超えろ｜好きを超える瞬間を、見届けに行く",
+    "author_id": "hinatakeshi0123",
+    "published_at": "2025-11-07T02:22:08+00:00",
+    "first_seen_at": "2026-11-29T02:33:56.966743+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ライブ・コンサート"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
       "日向坂46"
     ],
     "person_ids": []
@@ -65016,6 +67751,28 @@
     "person_ids": []
   },
   {
+    "id": "d04610b05f233d3e4773",
+    "url": "https://note.com/nogizaka46suki/n/n7d2458909ebc",
+    "title": "推しに会いに行く。心が動く理由",
+    "author_id": "nogizaka46suki",
+    "published_at": "2025-10-19T09:47:34+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "ファンダム・ファン文化",
+      "メンバー考察・人物論"
+    ],
+    "members": [
+      "五百城茉央"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-1b819dc999ec65a4da"
+    ]
+  },
+  {
     "id": "a23b549348fa9844c57e",
     "url": "https://note.com/idle_kenkyu/n/n9e72822c1d6d",
     "title": "蔵盛妃那乃ちゃん個人PV「蔵盛兄妹」感想#5",
@@ -65352,6 +68109,24 @@
     "person_ids": []
   },
   {
+    "id": "81e701a8cd01fe9659bb",
+    "url": "https://note.com/noname_dareka/n/n7754b5244a5f",
+    "title": "昔と変わってしまったと嘆く",
+    "author_id": "noname_dareka",
+    "published_at": "2025-10-15T00:18:30+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "グループ運営・アイドル論",
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "eec3ba5c5304ca4a0e1e",
     "url": "https://tkfuji.hatenablog.com/entry/2025/10/15/120000",
     "title": "櫻坂46 四期生のメディア賞はどうなった？（その3） #櫻坂四期生 #櫻坂46",
@@ -65508,6 +68283,24 @@
     ],
     "groups": [
       "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "8f4eeb8bdb232d7ed0a6",
+    "url": "https://note.com/noname_dareka/n/n7c357bf554d9",
+    "title": "エモさの正体",
+    "author_id": "noname_dareka",
+    "published_at": "2025-10-13T01:10:21+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "ファンダム・ファン文化",
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
     ],
     "person_ids": []
   },
@@ -66476,6 +69269,27 @@
       "乃木坂46"
     ],
     "person_ids": []
+  },
+  {
+    "id": "8ae9ff66f3b7b32064dc",
+    "url": "https://note.com/noname_dareka/n/n0ba709151527",
+    "title": "【人】齋藤飛鳥さん",
+    "author_id": "noname_dareka",
+    "published_at": "2025-10-03T13:57:14+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "メンバー考察・人物論"
+    ],
+    "members": [
+      "齋藤飛鳥"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-1bef5dda4caf118571"
+    ]
   },
   {
     "id": "52acd3d93ebb4490147e",
@@ -68846,6 +71660,25 @@
     ]
   },
   {
+    "id": "f5cbe917e53e519f9b45",
+    "url": "https://note.com/yado___kari/n/n3b3bd6bf1618",
+    "title": "世界で唯一",
+    "author_id": "yado___kari",
+    "published_at": "2025-09-06T13:22:28+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "メンバー考察・人物論",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "054d5f419c7065d94f3b",
     "url": "https://note.com/sonkami/n/n07c1ccd94dda",
     "title": "#34 アニメ×櫻坂×リアルが新しい櫻坂の成長曲線？",
@@ -68984,6 +71817,24 @@
     "members": [
       "山下瞳月"
     ],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "5da65f9132df79a60854",
+    "url": "https://note.com/_ng_/n/nc23c90f1a43a",
+    "title": "5th TOUR 2025 “Addiction” In大阪 〜まだ見たことない景色を〜",
+    "author_id": "_ng_",
+    "published_at": "2025-09-02T02:22:29+00:00",
+    "first_seen_at": "2026-11-29T02:33:56.966743+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
     "songs": [],
     "groups": [
       "櫻坂46"
@@ -69166,6 +72017,25 @@
     "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
     "categories": [
       "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "674f89f66fcef4f6d269",
+    "url": "https://note.com/hearty_iris9009/n/nc0434d56da0a",
+    "title": "曲を育てる～アイドルのパフォーマンス力の考察～",
+    "author_id": "hearty_iris9009",
+    "published_at": "2025-08-31T04:28:40+00:00",
+    "first_seen_at": "2026-11-08T14:46:56.130076+00:00",
+    "categories": [
+      "ダンス・パフォーマンス考察",
+      "楽曲・歌詞考察",
+      "グループ運営・アイドル論"
     ],
     "members": [],
     "songs": [],
@@ -69601,6 +72471,24 @@
     "person_ids": []
   },
   {
+    "id": "f7b309549c9b622a50c2",
+    "url": "https://note.com/hearty_iris9009/n/n863e78208ab6",
+    "title": "ミーグリ催促は悪なのか",
+    "author_id": "hearty_iris9009",
+    "published_at": "2025-08-23T12:15:42+00:00",
+    "first_seen_at": "2026-11-08T14:46:56.130076+00:00",
+    "categories": [
+      "グループ運営・アイドル論",
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "b5a9a28ec9236f6686f7",
     "url": "https://note.com/gentle_tern772/n/ne3b0c594e945",
     "title": "お願いバッハ！",
@@ -69894,6 +72782,23 @@
     "person_ids": [
       "yamazaki-ten"
     ]
+  },
+  {
+    "id": "a3e926b3d21b1010467e",
+    "url": "https://note.com/7ia7rmgjw46a/n/n8caa56708059",
+    "title": "当たり屋ミーグリ",
+    "author_id": "7ia7rmgjw46a",
+    "published_at": "2025-08-19T15:43:00+00:00",
+    "first_seen_at": "2026-11-29T02:33:56.966743+00:00",
+    "categories": [
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
   },
   {
     "id": "cd760042f5faf651375a",
@@ -70450,6 +73355,24 @@
     ],
     "archive_origin": "author_archive",
     "archived_at": "2026-12-19T22:35:51.277917+00:00",
+    "person_ids": []
+  },
+  {
+    "id": "67f934ff560b6f16f2e7",
+    "url": "https://note.com/mendel0102/n/n27b71a29a0b7",
+    "title": "信念こそ命を燃やすエネルギー -四期生First Showcase雑感-",
+    "author_id": "mendel0102",
+    "published_at": "2025-08-13T08:02:52+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
     "person_ids": []
   },
   {
@@ -71061,6 +73984,30 @@
     "person_ids": []
   },
   {
+    "id": "171120c148f2e47554e8",
+    "url": "https://note.com/korori_omusubi/n/nab32351cbfb5",
+    "title": "最推しが卒業することになった。",
+    "author_id": "korori_omusubi",
+    "published_at": "2025-08-04T13:55:49+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ファンダム・ファン文化"
+    ],
+    "members": [
+      "河田陽菜",
+      "影山優佳"
+    ],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": [
+      "p-0661c59b18db02b7eb",
+      "p-7c5fb469e1ba14a0bc"
+    ]
+  },
+  {
     "id": "d577a10ca927a879dba8",
     "url": "https://tyunenhiroyuki.hatenablog.com/entry/2025/08/04/221430",
     "title": "ライブ体験記：櫻坂46「5th TOUR 2025 \"Addiction\"」公演1日目を観に行く",
@@ -71091,6 +74038,23 @@
     "person_ids": [
       "p-45a4ecce56600e7885"
     ]
+  },
+  {
+    "id": "c42571ba492c9d1d3d99",
+    "url": "https://note.com/_ng_/n/nfea12bbb76fc",
+    "title": "THE SAKURAZAKA46 TOWN in KANSAI 〜Pride of Stamprally〜",
+    "author_id": "_ng_",
+    "published_at": "2025-08-04T12:09:49+00:00",
+    "first_seen_at": "2026-11-29T02:33:56.966743+00:00",
+    "categories": [
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
   },
   {
     "id": "15c42c2ca66fec14941b",
@@ -72055,6 +75019,24 @@
     "person_ids": [
       "p-6beba68accae7e8e73"
     ]
+  },
+  {
+    "id": "aa9db3fee79284d42f2d",
+    "url": "https://note.com/mendel0102/n/n06544fb642cf",
+    "title": "あまりに僕は君の全てが大好き過ぎて -5thツアー広島公演雑感-",
+    "author_id": "mendel0102",
+    "published_at": "2025-07-14T12:14:50+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
   },
   {
     "id": "f3c34736b5a548efee4c",
@@ -73428,6 +76410,24 @@
     "person_ids": []
   },
   {
+    "id": "5a4b457d444bf499ee69",
+    "url": "https://note.com/_ng_/n/n00f86859c993",
+    "title": "5th TOUR 2025 “Addiction” In広島〜『第1.5章』の幕開け〜",
+    "author_id": "_ng_",
+    "published_at": "2025-06-24T16:06:44+00:00",
+    "first_seen_at": "2026-11-29T02:33:56.966743+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "c6c7c97ef2a8940d5436",
     "url": "https://note.com/8823film/n/n163561fe8b3a",
     "title": "黄昏はいつもについて考える",
@@ -74252,6 +77252,24 @@
     "person_ids": [
       "p-7a8cc928f58a312c70"
     ]
+  },
+  {
+    "id": "144ced01d184a14fd6e4",
+    "url": "https://note.com/annaeuscaesar/n/n41b42af0c019",
+    "title": "4期生First Showcase",
+    "author_id": "annaeuscaesar",
+    "published_at": "2025-06-14T15:17:23+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "メンバー考察・人物論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
   },
   {
     "id": "b8110e64ca39a1c61042",
@@ -75388,6 +78406,24 @@
     "person_ids": []
   },
   {
+    "id": "53495cc15cfd7dc05344",
+    "url": "https://note.com/yado___kari/n/n0ea1489b8b69",
+    "title": "「奇跡は わりとよく起きます。」",
+    "author_id": "yado___kari",
+    "published_at": "2025-05-31T14:05:28+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "b236c36709367d87cee3",
     "url": "https://note.com/8823film/n/nf4ec2eb1e9e1",
     "title": "乃木坂と夏の日差し",
@@ -75517,6 +78553,24 @@
     "person_ids": []
   },
   {
+    "id": "e4d9e12f90eddd0a0dad",
+    "url": "https://note.com/7ia7rmgjw46a/n/n330b50d0d229",
+    "title": "虹を越えた先にあったもの",
+    "author_id": "7ia7rmgjw46a",
+    "published_at": "2025-05-29T19:24:12+00:00",
+    "first_seen_at": "2026-11-29T02:33:56.966743+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "メンバー考察・人物論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "607b9ccde56076f92b2c",
     "url": "https://note.com/8823film/n/n902bdf9a72ff",
     "title": "人は夢を二度見る考察その3 歌詞についてさらに考える",
@@ -75604,6 +78658,25 @@
     "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
     "categories": [
       "その他の感想・批評"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "d18aaf999adf05873196",
+    "url": "https://note.com/hiyo_parumi/n/n134f85f3ee33",
+    "title": "繋がれた未来-五期生おもてなし会 レポ-",
+    "author_id": "hiyo_parumi",
+    "published_at": "2025-05-28T01:31:44+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "メンバー考察・人物論",
+      "ダンス・パフォーマンス考察"
     ],
     "members": [],
     "songs": [],
@@ -76368,6 +79441,23 @@
     "person_ids": []
   },
   {
+    "id": "cd19db1f9d6bb3ca4065",
+    "url": "https://note.com/eternalpush_nr/n/n0fc643431343",
+    "title": "#25 Adsiction MV初見感想",
+    "author_id": "eternalpush_nr",
+    "published_at": "2025-05-18T18:16:30+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "ab0c0aa6920e5ed81c26",
     "url": "https://note.com/tonytani37/n/n7bafa9f6f746",
     "title": "おっさんは若い子の区別がつきづらいから作ってみた（乃木坂４６）",
@@ -76659,6 +79749,24 @@
     "songs": [],
     "groups": [
       "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "7864c148dca35e3003d5",
+    "url": "https://note.com/mendel0102/n/n33b7d5da7d66",
+    "title": "それでも取り憑かれたように君のこと思う-5thツアー福岡公演雑感-",
+    "author_id": "mendel0102",
+    "published_at": "2025-05-15T05:19:09+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
     ],
     "person_ids": []
   },
@@ -77192,6 +80300,27 @@
       "日向坂46"
     ],
     "person_ids": []
+  },
+  {
+    "id": "04e64669e01d884d9e44",
+    "url": "https://note.com/1000_hakusai/n/n0bb1afc11d36",
+    "title": "推しのアクスタ買って1年経つから思い出を振り返る",
+    "author_id": "1000_hakusai",
+    "published_at": "2025-05-08T03:00:03+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "ファンダム・ファン文化"
+    ],
+    "members": [
+      "影山優佳"
+    ],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": [
+      "p-0661c59b18db02b7eb"
+    ]
   },
   {
     "id": "c09240423226890cd2c8",
@@ -79021,6 +82150,24 @@
     "person_ids": []
   },
   {
+    "id": "31baa56c98f4703e4018",
+    "url": "https://note.com/7ia7rmgjw46a/n/nea0e5bb03784",
+    "title": "今、あなただから立つべき場所",
+    "author_id": "7ia7rmgjw46a",
+    "published_at": "2025-04-14T15:52:42+00:00",
+    "first_seen_at": "2026-11-29T02:33:56.966743+00:00",
+    "categories": [
+      "グループ運営・アイドル論",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "cf058e56baffa1cc040a",
     "url": "https://ameblo.jp/collection-moto-0717/entry-12892997087.html",
     "title": "6回目のひな誕祭",
@@ -80335,6 +83482,42 @@
     "songs": [],
     "groups": [
       "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "3d656e02aaa18bb29cd3",
+    "url": "https://note.com/nomuyo_gurt/n/naa1a20f084f2",
+    "title": "音楽は日常の華よ｜『舞台・五等分の花嫁』感想",
+    "author_id": "nomuyo_gurt",
+    "published_at": "2025-03-30T13:38:41+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "その他の感想・批評",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "48cbcf1b886f4fcf9667",
+    "url": "https://note.com/mendel0102/n/nadec62394e44",
+    "title": "君のことだってちゃんと見ているよ フィリピンAAA遠征記③完結編",
+    "author_id": "mendel0102",
+    "published_at": "2025-03-30T08:31:01+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
     ],
     "person_ids": []
   },
@@ -82134,6 +85317,25 @@
     "person_ids": []
   },
   {
+    "id": "4a0a8e81ac9a4fcc1821",
+    "url": "https://note.com/yado___kari/n/n99d1996b433d",
+    "title": "ずっと奇跡を追いかけて",
+    "author_id": "yado___kari",
+    "published_at": "2025-03-04T12:14:29+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "メンバー考察・人物論",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "8f56e15734287a63d73d",
     "url": "https://note.com/8823film/n/n3ca18e9881d5",
     "title": "5期生楽曲は少なくともあと2曲ある",
@@ -82218,6 +85420,42 @@
       "歩道橋",
       "ネーブルオレンジ"
     ],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "ee7aa0f87d90f8b70c0c",
+    "url": "https://note.com/eternalpush_nr/n/n1c8d1e8d5799",
+    "title": "#23ユニ春'25Liveレポ",
+    "author_id": "eternalpush_nr",
+    "published_at": "2025-03-02T16:57:43+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "bde0e9b680fa40604149",
+    "url": "https://note.com/shack_46/n/n572068c849aa",
+    "title": "「サヨナラに強くなる」ということ",
+    "author_id": "shack_46",
+    "published_at": "2025-03-02T14:11:59+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
     "groups": [
       "乃木坂46"
     ],
@@ -82716,6 +85954,24 @@
     "songs": [],
     "groups": [
       "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "5c72da335601ff956216",
+    "url": "https://note.com/atheos007/n/ne8b9f9aeb6ba",
+    "title": "メンバーが企画・演出に積極的に関わるライブを増やしてくんねーかな。",
+    "author_id": "atheos007",
+    "published_at": "2025-02-19T14:58:29+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "グループ運営・アイドル論",
+      "ライブ・コンサート"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
     ],
     "person_ids": []
   },
@@ -83815,6 +87071,24 @@
     ]
   },
   {
+    "id": "05efa7c0debd9fbad548",
+    "url": "https://note.com/eternalpush_nr/n/ncc04c3641d4e",
+    "title": "#20☀️13th楽曲感想とパネル展巡り",
+    "author_id": "eternalpush_nr",
+    "published_at": "2025-01-31T13:05:49+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "その他の感想・批評"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "a5ffab032fa68f861491",
     "url": "https://note.com/skr_souken/n/nba058a36b591",
     "title": "櫻坂46情報整理｜楽曲クレジット",
@@ -84150,6 +87424,28 @@
       "乃木坂46"
     ],
     "person_ids": []
+  },
+  {
+    "id": "1cda6092310215cc674c",
+    "url": "https://note.com/yado___kari/n/n9e1c0b89badf",
+    "title": "Oblivion",
+    "author_id": "yado___kari",
+    "published_at": "2025-01-26T15:08:50+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "楽曲・歌詞考察"
+    ],
+    "members": [
+      "谷口愛季"
+    ],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": [
+      "p-abd89c241724c4bb74"
+    ]
   },
   {
     "id": "52c7dfb06935be4b177c",
@@ -85425,6 +88721,28 @@
     "person_ids": []
   },
   {
+    "id": "80f19db893fa5c3a29a0",
+    "url": "https://note.com/ponoponono/n/nf12956bf6477",
+    "title": "【いやぁ…】まなふぃ推しがまなふぃの卒業発表を言葉にする【う～ん…】",
+    "author_id": "ponoponono",
+    "published_at": "2025-01-07T13:47:40+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ファンダム・ファン文化"
+    ],
+    "members": [
+      "高瀬愛奈"
+    ],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": [
+      "p-d3b95a7a850c9654f1"
+    ]
+  },
+  {
     "id": "491173808be6a598d6af",
     "url": "https://note.com/nogikeyaksh/n/nabf4c23fd37a",
     "title": "【セットリスト全データ】欅坂46・櫻坂46がライブパフォーマンスした、のべ3500曲ぐらいをデータベース化してみた（随時更新）",
@@ -85460,6 +88778,28 @@
       "日向坂46"
     ],
     "person_ids": []
+  },
+  {
+    "id": "a6e7d128d5a15d796847",
+    "url": "https://note.com/tyoroid/n/ne999b469d53a",
+    "title": "「推し」の卒業に際して書き記し",
+    "author_id": "tyoroid",
+    "published_at": "2025-01-06T14:28:10+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ファンダム・ファン文化"
+    ],
+    "members": [
+      "高瀬愛奈"
+    ],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": [
+      "p-d3b95a7a850c9654f1"
+    ]
   },
   {
     "id": "fdc5fa4d48969cf0e1e4",
@@ -85852,6 +89192,45 @@
     "person_ids": []
   },
   {
+    "id": "6b6e7126233afa9d026a",
+    "url": "https://note.com/senkan_sakablog/n/n9e03eaf1d1d3",
+    "title": "2024年 坂道LIVE参戦履歴と印象に残ったライブ",
+    "author_id": "senkan_sakablog",
+    "published_at": "2024-12-31T14:44:10+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46",
+      "櫻坂46",
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "51c0d7f46f3e93ee9b61",
+    "url": "https://note.com/yuuki_1001/n/n1d5a3e03e681",
+    "title": "2024活動記録",
+    "author_id": "yuuki_1001",
+    "published_at": "2024-12-31T14:25:02+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "ダンス・パフォーマンス考察",
+      "その他の感想・批評"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "01d4d75e08eee08cfc7a",
     "url": "https://note.com/kazuki_mmr/n/nae92438474d2",
     "title": "ミイラ取りがミイラになった話",
@@ -85977,6 +89356,27 @@
     "songs": [],
     "groups": [
       "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "e3bf30d3244c3d12d927",
+    "url": "https://note.com/shack_46/n/n3f96aad783d6",
+    "title": "2024年の現場+楽曲+ラジオを振り返る",
+    "author_id": "shack_46",
+    "published_at": "2024-12-31T06:31:55+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "楽曲・歌詞考察",
+      "その他の感想・批評"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46",
+      "櫻坂46",
+      "日向坂46"
     ],
     "person_ids": []
   },
@@ -86235,6 +89635,28 @@
     "person_ids": []
   },
   {
+    "id": "a4a84b7d56477289b754",
+    "url": "https://note.com/ponoponono/n/n8e3931355a11",
+    "title": "【獅子奮迅】まなふぃの2024年を振り返ろう！【二等無人航空機操縦士】",
+    "author_id": "ponoponono",
+    "published_at": "2024-12-28T09:01:49+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "その他の感想・批評"
+    ],
+    "members": [
+      "高瀬愛奈"
+    ],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": [
+      "p-d3b95a7a850c9654f1"
+    ]
+  },
+  {
     "id": "ec46af237880f9586aba",
     "url": "https://note.com/kaigan_sen/n/n50689183aa5d",
     "title": "櫻坂46 もう少しで年末",
@@ -86294,6 +89716,24 @@
     "person_ids": [
       "p-105de78d4d9b3108a4"
     ]
+  },
+  {
+    "id": "c68d16f1a1eb01573087",
+    "url": "https://note.com/7ia7rmgjw46a/n/n4fa2ab25cbd8",
+    "title": "ここから、はじまる。",
+    "author_id": "7ia7rmgjw46a",
+    "published_at": "2024-12-27T18:46:25+00:00",
+    "first_seen_at": "2026-11-29T02:33:56.966743+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
   },
   {
     "id": "ee9517771caea7ea85cd",
@@ -86866,6 +90306,28 @@
     ]
   },
   {
+    "id": "dbb623745ecab2510491",
+    "url": "https://note.com/yado___kari/n/ne5ec3a766bbb",
+    "title": "時間を共有するということ",
+    "author_id": "yado___kari",
+    "published_at": "2024-12-17T12:54:45+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ファンダム・ファン文化"
+    ],
+    "members": [
+      "谷口愛季"
+    ],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": [
+      "p-abd89c241724c4bb74"
+    ]
+  },
+  {
     "id": "4c451cf6d04625842ec7",
     "url": "https://note.com/8823film/n/n15799e83f659",
     "title": "遠回りしながらどこに帰っているかを考える",
@@ -87077,6 +90539,23 @@
     "person_ids": []
   },
   {
+    "id": "3888b2b38e97ff4c019b",
+    "url": "https://note.com/iwa_m_flyer/n/n36b9e15b77d3",
+    "title": "今更のミーグリのすすめ",
+    "author_id": "iwa_m_flyer",
+    "published_at": "2024-12-12T00:56:34+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "b82a9c03dadb5d241c45",
     "url": "https://note.com/sakura_hinata46/n/nb45f1e62b376",
     "title": "推しアーティスト2024ーBuddiesよ、おひさまよ、櫻坂日向坂へのあなたの想いをnoteに残してみませんか",
@@ -87168,6 +90647,24 @@
       "自業自得",
       "I want tomorrow to come"
     ],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "d7f4d64ff07c97e61fe4",
+    "url": "https://note.com/_ng_/n/n1fd8b12f957a",
+    "title": "櫻坂46「4th YEAR ANNIVERSARY LIVE」〜咲かない人はいない〜",
+    "author_id": "_ng_",
+    "published_at": "2024-12-10T15:02:23+00:00",
+    "first_seen_at": "2026-11-29T02:33:56.966743+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
     "groups": [
       "櫻坂46"
     ],
@@ -87714,6 +91211,29 @@
     "person_ids": []
   },
   {
+    "id": "4a563895469fabd1ee5f",
+    "url": "https://leoc.hatenablog.com/entry/2024/11/27/202333",
+    "title": "アイドルオタクにとって「文章を紡ぐこと」とは（「夢」と「別れ」の東京ドーム・前序）",
+    "author_id": "leoc",
+    "published_at": "2024-11-27T11:23:33+00:00",
+    "first_seen_at": "2026-11-29T02:33:56.966743+00:00",
+    "categories": [
+      "ファンダム・ファン文化",
+      "ライブ・コンサート"
+    ],
+    "members": [
+      "長濱ねる",
+      "山下美月",
+      "濱岸ひより",
+      "松田好花"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "f939ca88761bba6ef0b7",
     "url": "https://note.com/sonkami/n/ncf980ede8eca",
     "title": "#4 櫻坂46_4thアニラレポート【ZOZOで４年目の櫻満開】",
@@ -87753,6 +91273,24 @@
     "songs": [
       "ドローン旋回中"
     ],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "0a7626e1daaaa509e69e",
+    "url": "https://note.com/yado___kari/n/nf8ec500cb4d4",
+    "title": "辿り着く場所",
+    "author_id": "yado___kari",
+    "published_at": "2024-11-26T13:55:57+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
     "groups": [
       "櫻坂46"
     ],
@@ -89051,6 +92589,24 @@
     ],
     "groups": [
       "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "b2b7e462e26d3bac73f3",
+    "url": "https://note.com/ponoponono/n/n5678210a70fa",
+    "title": "【超辛口】まなふぃ推しが映画「ゼンブ・オブ・トーキョー」をガチレビューする【ネタバレ】",
+    "author_id": "ponoponono",
+    "published_at": "2024-10-28T10:30:46+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "その他の感想・批評",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
     ],
     "person_ids": []
   },
@@ -90431,6 +93987,24 @@
     "person_ids": []
   },
   {
+    "id": "566b24f594f3f6aa84f9",
+    "url": "https://note.com/yado___kari/n/n156f3fabfe8e",
+    "title": "対比",
+    "author_id": "yado___kari",
+    "published_at": "2024-09-27T02:58:41+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "47716a1b660e8f287143",
     "url": "https://note.com/sama_migirou/n/n9ee73abadf5f",
     "title": "山下瞳月がセンターである必然性【櫻坂46 I want tomorrow to come 歌詞考察】",
@@ -90455,6 +94029,28 @@
     ],
     "person_ids": [
       "p-88df9765887995aebf"
+    ]
+  },
+  {
+    "id": "f1823b057098b103873d",
+    "url": "https://note.com/ponoponono/n/n8fb855b47789",
+    "title": "まなふぃ推しが「【絶景】免許取得したので、ドローン購入して海で撮影してみた！」の改善点を洗い出してみる",
+    "author_id": "ponoponono",
+    "published_at": "2024-09-26T09:55:48+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "その他の感想・批評",
+      "メンバー考察・人物論"
+    ],
+    "members": [
+      "高瀬愛奈"
+    ],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": [
+      "p-d3b95a7a850c9654f1"
     ]
   },
   {
@@ -92620,6 +96216,28 @@
     ]
   },
   {
+    "id": "a9a0ae07969c0358b2c9",
+    "url": "https://note.com/shack_46/n/n2927eda9a887",
+    "title": "あなたを好きになった自分を ちょっとだけ好きになれた気がする",
+    "author_id": "shack_46",
+    "published_at": "2024-08-19T15:48:43+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ファンダム・ファン文化"
+    ],
+    "members": [
+      "掛橋沙耶香"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-381d19c7d379af98c9"
+    ]
+  },
+  {
     "id": "0eca890d535a32bc55c0",
     "url": "https://note.com/kei_menshan/n/n6542e7dde173",
     "title": "向井葉月生誕祭ポスター",
@@ -93053,6 +96671,23 @@
     "person_ids": []
   },
   {
+    "id": "6ce96aa7553ad4a94781",
+    "url": "https://note.com/gentle_tern772/n/nfbf033ea806c",
+    "title": "12thシングルフォーメーション",
+    "author_id": "gentle_tern772",
+    "published_at": "2024-08-12T02:47:39+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "ad746202d4aba269d5ea",
     "url": "https://keroppy.hatenablog.com/entry/2024/08/12/000054",
     "title": "LIVE：櫻坂46 9th Single 「自業自得」リアルミート＆グリート／松田里奈／幕張メッセ",
@@ -93175,6 +96810,24 @@
     "person_ids": []
   },
   {
+    "id": "6fdea5a3470620ad2a43",
+    "url": "https://note.com/1000_hakusai/n/nc1b44a2b4304",
+    "title": "推しが飛んでないバンジーを6年経ってオタクが勝手に飛ぶ",
+    "author_id": "1000_hakusai",
+    "published_at": "2024-08-11T12:30:09+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "その他の感想・批評"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "a9816039453e6948cb81",
     "url": "https://note.com/pata_gent46/n/n9d899a2bc83e",
     "title": "「放送作家松田好花」を見ての感想",
@@ -93215,6 +96868,24 @@
     "person_ids": [
       "p-7a8cc928f58a312c70"
     ]
+  },
+  {
+    "id": "7a475da3042018971f29",
+    "url": "https://note.com/shack_46/n/n3122b739e217",
+    "title": "届けどうか このまま熱さが醒めないように",
+    "author_id": "shack_46",
+    "published_at": "2024-08-10T18:26:21+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
   },
   {
     "id": "9463f73cbbf437f2deae",
@@ -93552,6 +97223,30 @@
       "日向坂46"
     ],
     "person_ids": []
+  },
+  {
+    "id": "924822a722ea6b6aa19b",
+    "url": "https://note.com/gentle_tern772/n/n573522f7c951",
+    "title": "SWITCH vol.42 No.7 坂道白書　感想",
+    "author_id": "gentle_tern772",
+    "published_at": "2024-08-06T02:05:32+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "グループ運営・アイドル論",
+      "メンバー考察・人物論"
+    ],
+    "members": [
+      "小坂菜緒"
+    ],
+    "songs": [],
+    "groups": [
+      "日向坂46",
+      "乃木坂46",
+      "櫻坂46"
+    ],
+    "person_ids": [
+      "kosaka-nao"
+    ]
   },
   {
     "id": "c22dd257e4f4b426c198",
@@ -94017,6 +97712,24 @@
     "groups": [
       "櫻坂46",
       "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "e1faea1edc4506fc420a",
+    "url": "https://note.com/bright_gnu360/n/n4cc246d1ab31",
+    "title": "バズリズム LIVE -10th Anniversary- 感想",
+    "author_id": "bright_gnu360",
+    "published_at": "2024-07-21T23:48:36+00:00",
+    "first_seen_at": "2026-11-06T08:16:45.970900+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
     ],
     "person_ids": []
   },
@@ -98551,6 +102264,28 @@
     "person_ids": []
   },
   {
+    "id": "e412cd79e4b1c8741c56",
+    "url": "https://note.com/gentle_tern772/n/nc05083636c25",
+    "title": "#おひさまになった経緯",
+    "author_id": "gentle_tern772",
+    "published_at": "2024-05-17T15:25:30+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "日向坂で会いましょう",
+      "ファンダム・ファン文化"
+    ],
+    "members": [
+      "東村芽依"
+    ],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": [
+      "p-2dbf1adafb316ac346"
+    ]
+  },
+  {
     "id": "9f8e0ea857d0cd2382ce",
     "url": "https://note.com/nametake46/n/n8194707287a1",
     "title": "日向坂46の選抜制の目的は競争にあらず",
@@ -99305,6 +103040,25 @@
     "person_ids": []
   },
   {
+    "id": "48b8419e7606b9a9ef30",
+    "url": "https://note.com/_ng_/n/n2b95a1b7adff",
+    "title": "櫻坂46「8th Single BACKS LIVE！！」～12人の「新境地を」～",
+    "author_id": "_ng_",
+    "published_at": "2024-05-10T10:20:58+00:00",
+    "first_seen_at": "2026-11-29T02:33:56.966743+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "ダンス・パフォーマンス考察",
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "b534aa3db236cbb57a66",
     "url": "https://note.com/sakura_hinata46/n/n8c9bc242bdce",
     "title": "毎日note #10 特集の金曜日 8th BACKS LIVEの内容に触れずにBACKS LIVEを語る 2024年5月10日付",
@@ -99350,6 +103104,25 @@
       "チャンスは平等"
     ],
     "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "20971625422ed39adc20",
+    "url": "https://note.com/clever_ixia399/n/n1cf7ed13efe2",
+    "title": "おひさまを辞めたあの人の例のnoteに、丁度1年前におひさまを辞めかけてnoteに愚痴を書いてしまった僕が物申したい",
+    "author_id": "clever_ixia399",
+    "published_at": "2024-05-09T16:35:59+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "ファンダム・ファン文化",
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46",
       "乃木坂46"
     ],
     "person_ids": []
@@ -100078,6 +103851,24 @@
     "songs": [],
     "groups": [
       "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "8749bd23416076b7cd0e",
+    "url": "https://note.com/gentle_tern772/n/n8d3bb8c36c08",
+    "title": "楽しい11thシングル期間",
+    "author_id": "gentle_tern772",
+    "published_at": "2024-04-26T04:30:49+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "グループ運営・アイドル論",
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
     ],
     "person_ids": []
   },
@@ -101967,6 +105758,24 @@
     "person_ids": []
   },
   {
+    "id": "7f889f8b5837950f0c33",
+    "url": "https://note.com/gentle_tern772/n/na4a5b8c47072",
+    "title": "11thシングルの話",
+    "author_id": "gentle_tern772",
+    "published_at": "2024-03-02T05:52:58+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "グループ運営・アイドル論",
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "7b54b70e01359e956b58",
     "url": "https://tamatetsu.hatenablog.jp/entry/2024/03/01/224225",
     "title": "乃木坂46メンバー　Instagramフォロワー数の推移　2月1日→3月1日",
@@ -102282,6 +106091,23 @@
     ],
     "groups": [
       "櫻坂46",
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "55c30c6efef134641e69",
+    "url": "https://note.com/gentle_tern772/n/nf10ad2c78301",
+    "title": "11thシングル",
+    "author_id": "gentle_tern772",
+    "published_at": "2024-02-24T06:08:46+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
       "日向坂46"
     ],
     "person_ids": []
@@ -103878,6 +107704,28 @@
       "乃木坂46"
     ],
     "person_ids": []
+  },
+  {
+    "id": "722ab527486b4b6efe05",
+    "url": "https://note.com/swi_switch/n/n78939906b214",
+    "title": "儚さが故の輝き",
+    "author_id": "swi_switch",
+    "published_at": "2024-01-24T14:58:44+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "グループ運営・アイドル論",
+      "その他の感想・批評"
+    ],
+    "members": [
+      "渡邉美穂"
+    ],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": [
+      "p-5609799f8176195fd6"
+    ]
   },
   {
     "id": "2d67ea98cbcd9fb7428f",
@@ -106000,6 +109848,24 @@
     "person_ids": []
   },
   {
+    "id": "f923ccc5c3458d99fa4d",
+    "url": "https://note.com/mc_joem/n/neaab42a62e6c",
+    "title": "続・ライブと抽選と座席",
+    "author_id": "mc_joem",
+    "published_at": "2023-12-16T14:49:05+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "ece51e1b1d53153791ac",
     "url": "https://sabakunonezumi.hatenablog.jp/entry/3bfa9aebc90aead3a08574468b8b9627",
     "title": "坂道近年楽曲の動画・配信指標 [16Dec23]",
@@ -107316,6 +111182,25 @@
     "person_ids": [
       "p-210c5d6ea2aa5b72fb"
     ]
+  },
+  {
+    "id": "209c7d0ac26f81d9f18e",
+    "url": "https://note.com/_ng_/n/nb11a6e5c6cfa",
+    "title": "櫻坂46 3rd YEAR ANNIVERSARY LIVE ~気迫の演出 櫻坂 魅せてくれ！~",
+    "author_id": "_ng_",
+    "published_at": "2023-11-27T10:38:04+00:00",
+    "first_seen_at": "2026-11-29T02:33:56.966743+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "ダンス・パフォーマンス考察",
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
   },
   {
     "id": "259df3bd7101ec80c457",
@@ -108932,6 +112817,25 @@
     "person_ids": []
   },
   {
+    "id": "50162ac9e840c9fb4e93",
+    "url": "https://note.com/necohanoinuzuki/n/n9d2e68c108ab",
+    "title": "躍進と洗練",
+    "author_id": "necohanoinuzuki",
+    "published_at": "2023-10-30T14:42:38+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "楽曲・歌詞考察",
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "00b71f4b7bd5acce0440",
     "url": "https://ryo-kng.hatenablog.com/entry/2023/10/29/220350",
     "title": "新参者LIVE一般申込み",
@@ -109424,6 +113328,25 @@
       "承認欲求"
     ],
     "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "83e79cea3c6317a4943e",
+    "url": "https://note.com/kikuchiyo_956/n/n1fa310608474",
+    "title": "2023.10.17 おひさまのぼやき。",
+    "author_id": "kikuchiyo_956",
+    "published_at": "2023-10-17T09:11:09+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "グループ運営・アイドル論",
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46",
       "櫻坂46"
     ],
     "person_ids": []
@@ -110840,6 +114763,24 @@
     "person_ids": []
   },
   {
+    "id": "012b0a4ad891a8dd49af",
+    "url": "https://note.com/e_and_p5166/n/n48bd1f93fb91",
+    "title": "「選抜入り」には妥当性があって「選抜外」に妥当性がないから難しい",
+    "author_id": "e_and_p5166",
+    "published_at": "2023-09-19T09:01:46+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "グループ運営・アイドル論",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "4aed9ddef98505831515",
     "url": "https://note.com/sama_migirou/n/n69454f70ab57",
     "title": "櫻坂46 7thシングル｢承認欲求｣の歌詞を予想して楽しみに待つ",
@@ -110862,6 +114803,24 @@
     ],
     "groups": [
       "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "eb4b8ac66a03c9553179",
+    "url": "https://note.com/torimono0/n/n44615c49991c",
+    "title": "理想のライブ",
+    "author_id": "torimono0",
+    "published_at": "2023-09-18T11:59:27+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
     ],
     "person_ids": []
   },
@@ -111194,6 +115153,24 @@
     "members": [
       "小川彩"
     ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "51b1e6a930e444fd788f",
+    "url": "https://note.com/yasushi_diary/n/n86c29831b862",
+    "title": "考えないようにする MV -Episode0-",
+    "author_id": "yasushi_diary",
+    "published_at": "2023-09-11T13:47:58+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
     "songs": [],
     "groups": [
       "乃木坂46"
@@ -115353,6 +119330,28 @@
     "person_ids": []
   },
   {
+    "id": "de981cbf6f8c1151aeda",
+    "url": "https://note.com/kei_menshan/n/nd7fd49f4c10a",
+    "title": "33枚目選抜発表",
+    "author_id": "kei_menshan",
+    "published_at": "2023-06-25T23:33:19+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ファンダム・ファン文化"
+    ],
+    "members": [
+      "向井葉月"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-5fd9af7d953e19bfa5"
+    ]
+  },
+  {
     "id": "374733004317d93a73a4",
     "url": "https://note.com/sakura_hinata46/n/n59b3ca95b665",
     "title": "たった一人のStart over!ー平手友梨奈生誕祭2023",
@@ -116125,6 +120124,23 @@
     "author_id": "sabakunonezumi",
     "published_at": "2023-06-13",
     "first_seen_at": "2026-11-29T02:30:33.841639+00:00",
+    "categories": [
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "5d730812e5ae6ee84a14",
+    "url": "https://note.com/necohanoinuzuki/n/ndcee683dd868",
+    "title": "過去と未来、そして今。",
+    "author_id": "necohanoinuzuki",
+    "published_at": "2023-06-12T12:26:29+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
     "categories": [
       "楽曲・歌詞考察"
     ],
@@ -117229,6 +121245,24 @@
     "songs": [],
     "groups": [
       "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "cc033a41a35e00a41c98",
+    "url": "https://note.com/fwsuk5150_0220/n/n6d19bf56de01",
+    "title": "【#fuwa自論私論】そこに\"本気の姿勢と反省の念\"はあるか【#運営に届け】",
+    "author_id": "fwsuk5150_0220",
+    "published_at": "2023-05-26T15:59:40+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "グループ運営・アイドル論",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
     ],
     "person_ids": []
   },
@@ -120495,6 +124529,23 @@
     ],
     "groups": [
       "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "30e042d6554b42b69154",
+    "url": "https://note.com/soupcurryhorse/n/nfa186cf4554d",
+    "title": "その花束の宛先は。／『心にもないこと』MV考察／5期生MVとの関連性",
+    "author_id": "soupcurryhorse",
+    "published_at": "2023-04-11T12:50:09+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
     ],
     "person_ids": []
   },
@@ -125047,6 +129098,26 @@
     "person_ids": []
   },
   {
+    "id": "84f546b30678686cdc8e",
+    "url": "https://nananero.hatenablog.com/entry/2023/02/18/060459",
+    "title": "叫び倒したおもてなし会",
+    "author_id": "nananero",
+    "published_at": "2023-02-17T21:04:59+00:00",
+    "first_seen_at": "2026-11-29T02:33:56.966743+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "ファンダム・ファン文化"
+    ],
+    "members": [
+      "岸帆夏"
+    ],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "e00e9fcb435632ed30dc",
     "url": "https://sibainu08.hatenablog.com/entry/2023/02/18/012749",
     "title": "慣れないもんだ",
@@ -127291,6 +131362,29 @@
     "person_ids": []
   },
   {
+    "id": "65c8a085e30f7e2a6907",
+    "url": "https://ameblo.jp/tamakyu7102/entry-12785905855.html",
+    "title": "1/24【monologue】時の流れに逆らいたくなる時もある｡",
+    "author_id": "ameblo-tamakyu7102",
+    "published_at": "2023-01-24T12:25:00+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "ファンダム・ファン文化",
+      "メンバー考察・人物論"
+    ],
+    "members": [
+      "小坂菜緒",
+      "宮田愛萌"
+    ],
+    "songs": [],
+    "groups": [
+      "日向坂46",
+      "乃木坂46",
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "73c8703f5e8942f1b8d0",
     "url": "https://mineharu.hatenablog.jp/entry/2023/01/24/141712",
     "title": "個人的2022年楽曲",
@@ -128594,6 +132688,25 @@
     "person_ids": []
   },
   {
+    "id": "d0699695ba0556f54ecf",
+    "url": "https://note.com/sktalk/n/nfeba46fbaaac",
+    "title": "新メンバー加入時の楽しみ方",
+    "author_id": "sktalk",
+    "published_at": "2023-01-05T14:17:14+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "ファンダム・ファン文化",
+      "メンバー考察・人物論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46",
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "46614658927c0d94a58a",
     "url": "https://note.com/oozonomomoko/n/n6da681dee5d6",
     "title": "乃木坂46とエース",
@@ -128762,6 +132875,28 @@
       "乃木坂46"
     ],
     "person_ids": []
+  },
+  {
+    "id": "80466b704092864f184e",
+    "url": "https://note.com/varioion/n/n858c0be9523b",
+    "title": "夜隅の小鳥が旅立つ彼方",
+    "author_id": "varioion",
+    "published_at": "2023-01-01T14:57:36+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ファンダム・ファン文化"
+    ],
+    "members": [
+      "齋藤飛鳥"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-1bef5dda4caf118571"
+    ]
   },
   {
     "id": "7d5c7be12326a30b916c",
@@ -136598,6 +140733,24 @@
     "person_ids": []
   },
   {
+    "id": "6250bab55c798f4d602c",
+    "url": "https://note.com/skl46/n/n4a3b97cb20c9",
+    "title": "【2022年8月】雑誌とかを読んだよ！な話",
+    "author_id": "skl46",
+    "published_at": "2022-09-30T10:46:53+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "e5c001be8996e09c951d",
     "url": "https://sabakunonezumi.hatenablog.jp/entry/74008480e4817f79905e7097829a87e6",
     "title": "坂道の夜明け ～ 日向坂46・8th表題「月と星が踊るMidnight」MVが公開11日目(d)終了 [30Sep22]",
@@ -139064,6 +143217,31 @@
     ],
     "person_ids": [
       "p-fe128cda3ef57d30f1"
+    ]
+  },
+  {
+    "id": "ef8eb717522c36e674f1",
+    "url": "https://platanus0524.hatenablog.com/entry/2022/09/03/234600",
+    "title": "散る花が、また集められるその場所ー9/3開催東京ガールズコレクション　2022年9月3日付",
+    "author_id": "platanus0524",
+    "published_at": "2022-09-03T14:46:00+00:00",
+    "first_seen_at": "2026-11-29T02:33:56.966743+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "その他の感想・批評"
+    ],
+    "members": [
+      "平手友梨奈"
+    ],
+    "songs": [
+      "サイレントマジョリティー"
+    ],
+    "groups": [
+      "乃木坂46",
+      "櫻坂46"
+    ],
+    "person_ids": [
+      "p-0899a351f2b801b63e"
     ]
   },
   {
@@ -142022,6 +146200,24 @@
     "person_ids": []
   },
   {
+    "id": "79f962bb060b97b3a170",
+    "url": "https://note.com/taplus_skmc/n/n3b5eff0530bb",
+    "title": "ネタバレあり『希望と絶望』ライブ後のフィードバックに関する所感",
+    "author_id": "taplus_skmc",
+    "published_at": "2022-07-08T13:27:21+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "グループ運営・アイドル論",
+      "その他の感想・批評"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "e10329489652dacc7912",
     "url": "https://sabakunonezumi.hatenablog.jp/entry/f0d165000d35dd31e6995c29da3a532e",
     "title": "坂道の夜明け ～ 今夜10時、櫻坂46・1stアルバム収録曲「摩擦係数」のMV公開スタート [08Jul22]",
@@ -142075,6 +146271,28 @@
       "乃木坂46"
     ],
     "person_ids": []
+  },
+  {
+    "id": "d714eb73ddf5786ec3f1",
+    "url": "https://dekamarablog.hatenablog.com/entry/2022/07/06/%E6%A3%AE%E7%94%B0%E3%81%B2%E3%81%8B%E3%82%8B4th%E7%B7%8F%E6%8B%AC",
+    "title": "森田ひかる4th総括",
+    "author_id": "dekamarablog",
+    "published_at": "2022-07-06T14:29:43+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ライブ・コンサート"
+    ],
+    "members": [
+      "森田ひかる"
+    ],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": [
+      "p-732e74c97b5e64cc8f"
+    ]
   },
   {
     "id": "c98ea375c96a4a2a70f7",
@@ -144100,6 +148318,24 @@
     ]
   },
   {
+    "id": "c76d7f40d1015f514350",
+    "url": "https://note.com/oozonomomoko/n/n9ae66ed94299",
+    "title": "5期生雑感定点観測~加入3ヶ月~",
+    "author_id": "oozonomomoko",
+    "published_at": "2022-06-03T06:22:03+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "612cf5332bbd80d5ddd5",
     "url": "https://platanus0524.hatenablog.com/entry/2022/06/03/230100",
     "title": "4th single BACKS LIVEの可能性ー櫻坂のスキルを底上げするイベント　2022年6月3日付",
@@ -145464,6 +149700,24 @@
     "songs": [],
     "groups": [
       "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "2a816b1757084076cb9e",
+    "url": "https://nananero.hatenablog.com/entry/2022/04/21/184659",
+    "title": "飛行機雲と陽だまりと",
+    "author_id": "nananero",
+    "published_at": "2022-04-21T09:46:59+00:00",
+    "first_seen_at": "2026-11-29T02:33:56.966743+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
     ],
     "person_ids": []
   },
@@ -147335,6 +151589,28 @@
       "乃木坂46"
     ],
     "person_ids": []
+  },
+  {
+    "id": "ed2f5df8a8630bc1780c",
+    "url": "https://note.com/necohanoinuzuki/n/n9a67641517a2",
+    "title": "雪に耐えて梅花麗し",
+    "author_id": "necohanoinuzuki",
+    "published_at": "2022-02-21T00:12:39+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "グループ運営・アイドル論"
+    ],
+    "members": [
+      "柴田柚菜"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-6e1075247988c083fe"
+    ]
   },
   {
     "id": "ca3485a5948e6848405b",
@@ -150275,6 +154551,24 @@
     "person_ids": [
       "p-9fcf1e7ac926455337"
     ]
+  },
+  {
+    "id": "ef503c65b5e64497dff7",
+    "url": "https://note.com/shack_46/n/n2b0e411c9b14",
+    "title": "「楽曲ドラフト」を自分なりに考えてみた",
+    "author_id": "shack_46",
+    "published_at": "2021-11-13T15:43:22+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "その他の感想・批評"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
   },
   {
     "id": "226815d8851427f76626",
@@ -154381,6 +158675,28 @@
     "person_ids": []
   },
   {
+    "id": "b3215daa1ee424ee96ee",
+    "url": "https://note.com/skl46/n/nae27aa470b84",
+    "title": "清宮レイにゾッコンなのよ！な話",
+    "author_id": "skl46",
+    "published_at": "2021-04-26T11:04:26+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "乃木坂工事中"
+    ],
+    "members": [
+      "清宮レイ"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-41160eda62da9ed4b3"
+    ]
+  },
+  {
     "id": "7ee8c1cef19a58504b6b",
     "url": "https://rockinon.com/disc/detail/198546",
     "title": "心ときめく新たな季節の始まり-『THE LAST LIVE』欅坂46",
@@ -154414,6 +158730,24 @@
     "songs": [],
     "groups": [
       "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "33c3537752ce47852975",
+    "url": "https://note.com/torimono0/n/n6451d32b9c43",
+    "title": "27thシングル選抜にかこつけて",
+    "author_id": "torimono0",
+    "published_at": "2021-04-22T13:15:13+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "グループ運営・アイドル論",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
     ],
     "person_ids": []
   },
@@ -156606,6 +160940,24 @@
     "person_ids": []
   },
   {
+    "id": "bccb503e06a9ae142e9f",
+    "url": "https://note.com/taplus_skmc/n/nfa8fbb09e3b2",
+    "title": "2021.01.24_ お蔵回避！新三期生の素顔をまだまだ引き出そう！",
+    "author_id": "taplus_skmc",
+    "published_at": "2021-01-29T12:13:51+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "日向坂で会いましょう",
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "c20b7445944c28115f99",
     "url": "https://hinatazaka46pr.hatenablog.com/entry/2021/01/28/125809",
     "title": "日向坂46MVロケ地一覧",
@@ -157782,6 +162134,26 @@
     "person_ids": []
   },
   {
+    "id": "e69823a9977b2ddca393",
+    "url": "https://pata-gent46.hatenablog.com/entry/2020/12/30/100000",
+    "title": "2020年のテレビを振り返る",
+    "author_id": "pata-gent46",
+    "published_at": "2020-12-30T01:00:00+00:00",
+    "first_seen_at": "2026-11-29T02:33:56.966743+00:00",
+    "categories": [
+      "日向坂で会いましょう",
+      "その他の感想・批評"
+    ],
+    "members": [
+      "中田花奈"
+    ],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "fd869c2c291d99785f36",
     "url": "https://note.com/hinatazaka_write/n/n4c3b9a4d6b93",
     "title": "【日向坂46】AKB48と坂道グループから見るアイドル観の変化（競争から協調の時代へ）",
@@ -157943,6 +162315,24 @@
     "songs": [],
     "groups": [
       "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "ab6e5ee43dcc5ea8d7be",
+    "url": "https://note.com/taplus_skmc/n/nf638a65cc1d9",
+    "title": "2020.12.20_時は来た！やっとこさ、わたしの番です！\n〜アンガ田中をメチャクチャにしましょう〜②",
+    "author_id": "taplus_skmc",
+    "published_at": "2020-12-25T13:51:25+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "日向坂で会いましょう",
+      "メンバー考察・人物論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
     ],
     "person_ids": []
   },
@@ -158757,6 +163147,23 @@
     "person_ids": [
       "p-794cfa3fb02c47201c"
     ]
+  },
+  {
+    "id": "4f7cb57220a586c80c94",
+    "url": "https://note.com/status_123456ak/n/n9b6f03197a98",
+    "title": "一オタクが思うミーグリと握手会の比較",
+    "author_id": "status_123456ak",
+    "published_at": "2020-12-05T15:45:09+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
   },
   {
     "id": "08aa4ddf686162dbc72f",
@@ -160677,6 +165084,28 @@
     "person_ids": []
   },
   {
+    "id": "0c9ef4735a2afaf4d828",
+    "url": "https://note.com/nitani555/n/n8cb3447d89f1",
+    "title": "表現するチカラの話",
+    "author_id": "nitani555",
+    "published_at": "2020-10-01T12:11:45+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [
+      "平手友梨奈"
+    ],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": [
+      "p-0899a351f2b801b63e"
+    ]
+  },
+  {
     "id": "5cae12b22b08219dbbe0",
     "url": "https://hinatazaka46pr.hatenablog.com/entry/2020/09/30/220818",
     "title": "【もっと日向坂】日向坂46 1stアルバム『ひなたざか』感想",
@@ -161686,6 +166115,28 @@
     "person_ids": []
   },
   {
+    "id": "6086a478e9a85a9559c3",
+    "url": "https://note.com/moni_gaoo/n/ne8c6e3320030",
+    "title": "いつか振り向き最高の夏だったと",
+    "author_id": "moni_gaoo",
+    "published_at": "2020-08-29T15:00:37+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ライブ・コンサート"
+    ],
+    "members": [
+      "大園桃子"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-fe128cda3ef57d30f1"
+    ]
+  },
+  {
     "id": "73f12468d21005ffb9e8",
     "url": "https://note.com/libralibera49/n/n5d2f626ecc0d",
     "title": "わかる人にしかわからないMVかもしれないが、それの何が悪いんだ：乃木坂46二期生のこと①",
@@ -161732,6 +166183,42 @@
       "p-45f2cdf4b0ad275990",
       "p-794cfa3fb02c47201c"
     ]
+  },
+  {
+    "id": "cb48e37d2cf935746aba",
+    "url": "https://note.com/nitani555/n/nebf6372be88f",
+    "title": "また“めんどくさいオタク化”が進んでしまった",
+    "author_id": "nitani555",
+    "published_at": "2020-08-27T12:14:43+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "ファンダム・ファン文化",
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "85d5d3e12387e7128583",
+    "url": "https://note.com/nitani555/n/n509cc7e43924",
+    "title": "『3年目のデビュー』を見て泣けなかった僕にとっての、｢涙｣について考える",
+    "author_id": "nitani555",
+    "published_at": "2020-08-25T12:12:42+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "その他の感想・批評",
+      "ファンダム・ファン文化"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
   },
   {
     "id": "007b75fe3c64931c1cea",
@@ -162101,6 +166588,29 @@
       "櫻坂46"
     ],
     "person_ids": []
+  },
+  {
+    "id": "66d7803325d1f146b666",
+    "url": "https://note.com/nitani555/n/ndf0327717b45",
+    "title": "僕にはDASADAは難しい",
+    "author_id": "nitani555",
+    "published_at": "2020-08-13T12:09:52+00:00",
+    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ダンス・パフォーマンス考察",
+      "その他の感想・批評"
+    ],
+    "members": [
+      "小坂菜緒"
+    ],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": [
+      "kosaka-nao"
+    ]
   },
   {
     "id": "9ff5d235be3f2578b05a",
@@ -163293,6 +167803,28 @@
     "person_ids": []
   },
   {
+    "id": "bbfeb79c495835ef6fbd",
+    "url": "https://note.com/oozonomomoko/n/n8ebffa0a3789",
+    "title": "大園桃子「変わらないもの」",
+    "author_id": "oozonomomoko",
+    "published_at": "2020-06-24T13:59:11+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [
+      "大園桃子"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-fe128cda3ef57d30f1"
+    ]
+  },
+  {
     "id": "a7c8beea0fe695fc03ae",
     "url": "https://note.com/tmcs0616/n/naa910bbef6e0",
     "title": "【神曲】【完全版】乃木坂46のカップリング曲のみで2枚組ベストアルバムを作ってみた。",
@@ -164143,6 +168675,24 @@
     "person_ids": []
   },
   {
+    "id": "6d7fe0cfde67f333d14a",
+    "url": "https://note.com/hinatahappy/n/n36c719309bbb",
+    "title": "HINABINGO!2 Blu-rayBOX　特典映像感想",
+    "author_id": "hinatahappy",
+    "published_at": "2020-04-08T23:11:57+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "その他の感想・批評",
+      "メンバー考察・人物論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "04f31091bd790bccbca3",
     "url": "https://note.com/hassin_yoh/n/ncdb226701779",
     "title": "乃木坂46とSMAPの接点あれこれ",
@@ -164415,6 +168965,27 @@
       "日向坂46"
     ],
     "person_ids": []
+  },
+  {
+    "id": "a0a1eab42870862c9c45",
+    "url": "https://note.com/oozonomomoko/n/n94fc005b4ea1",
+    "title": "大園桃子と「幸せ」",
+    "author_id": "oozonomomoko",
+    "published_at": "2020-03-24T16:33:39+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "メンバー考察・人物論"
+    ],
+    "members": [
+      "大園桃子"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-fe128cda3ef57d30f1"
+    ]
   },
   {
     "id": "5261f0d6e972368999ca",
@@ -170979,6 +175550,24 @@
     "person_ids": []
   },
   {
+    "id": "545edeb7125507c3f2b2",
+    "url": "https://hide-b247.hatenablog.com/entry/2019/07/30/223452",
+    "title": "月下美人",
+    "author_id": "hide-b247",
+    "published_at": "2019-07-30T13:34:52+00:00",
+    "first_seen_at": "2026-11-29T02:33:56.966743+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "cc946238bdedf7682aec",
     "url": "https://platanus0524.hatenablog.com/entry/2019/07/30/103756",
     "title": "ありがとうをめいっぱい伝える日ー長濱ねる、欅坂46卒業　2019年7月30日付",
@@ -172124,6 +176713,43 @@
     "songs": [],
     "groups": [
       "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "53e242a1c2d988d9744c",
+    "url": "https://note.com/sannie_blog/n/neeab3866d38c",
+    "title": "選抜はかなり忙しいという話",
+    "author_id": "sannie_blog",
+    "published_at": "2019-07-06T02:59:32+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "グループ運営・アイドル論",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "3302038858e2c91751c0",
+    "url": "https://note.com/sannie_blog/n/na93be7be2dac",
+    "title": "4番目の光が輝いてくる話",
+    "author_id": "sannie_blog",
+    "published_at": "2019-07-06T02:45:20+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "ライブ・コンサート",
+      "メンバー考察・人物論",
+      "ダンス・パフォーマンス考察"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
     ],
     "person_ids": []
   },
@@ -173603,6 +178229,31 @@
     "person_ids": []
   },
   {
+    "id": "22071c032915183f0442",
+    "url": "https://leoc.hatenablog.com/entry/2019/05/09/220541",
+    "title": "アイドルはなぜ「物語」を失うのか？あるいは、劇場版『ラブライブ』はなぜ失敗作と評されざるを得なかったのか。",
+    "author_id": "leoc",
+    "published_at": "2019-05-09T13:05:41+00:00",
+    "first_seen_at": "2026-11-29T02:33:56.966743+00:00",
+    "categories": [
+      "グループ運営・アイドル論",
+      "その他の感想・批評"
+    ],
+    "members": [
+      "平手友梨奈",
+      "高山一実"
+    ],
+    "songs": [
+      "サイレントマジョリティー"
+    ],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": [
+      "p-0899a351f2b801b63e"
+    ]
+  },
+  {
     "id": "ff1cc4ead9611637b084",
     "url": "https://pirukurukurip.hatenablog.com/entry/2019/05/09/195528",
     "title": "令和初RED。@幕張メッセフリマイベント",
@@ -173747,6 +178398,29 @@
     "person_ids": []
   },
   {
+    "id": "32fb7374d61c855b1a62",
+    "url": "https://leoc.hatenablog.com/entry/2019/05/06/212846",
+    "title": "「ガラス」を「割る」行為に見る音楽と社会",
+    "author_id": "leoc",
+    "published_at": "2019-05-06T12:28:46+00:00",
+    "first_seen_at": "2026-11-29T02:33:56.966743+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "その他の感想・批評"
+    ],
+    "members": [
+      "平手友梨奈"
+    ],
+    "songs": [
+      "ガラスを割れ！",
+      "アンビバレント"
+    ],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "3e19cc7e299c03906fc9",
     "url": "https://husigiyt.hatenablog.com/entry/2019/05/06/155943",
     "title": "TE-001Dレビュー。高コスパ高音質の完全ワイヤレスイヤホン",
@@ -173854,6 +178528,28 @@
       "乃木坂46"
     ],
     "person_ids": []
+  },
+  {
+    "id": "a7ff896ee08cd312d61b",
+    "url": "https://leoc.hatenablog.com/entry/2019/05/02/150042",
+    "title": "僕はアイドルが嫌いだ",
+    "author_id": "leoc",
+    "published_at": "2019-05-02T06:00:42+00:00",
+    "first_seen_at": "2026-11-29T02:33:56.966743+00:00",
+    "categories": [
+      "ファンダム・ファン文化",
+      "メンバー考察・人物論"
+    ],
+    "members": [
+      "長濱ねる"
+    ],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": [
+      "p-a0e971a93e521d2b54"
+    ]
   },
   {
     "id": "6a196242312602af6c82",
@@ -174744,6 +179440,29 @@
     "person_ids": [
       "kanemura-miku"
     ]
+  },
+  {
+    "id": "422be31b296283cb9c78",
+    "url": "https://nishimaal.hatenablog.jp/entry/2019/04/04/220632",
+    "title": "「坂道男性ファン女性誌読むの恥ずかしい問題」を解決した",
+    "author_id": "nishimaal",
+    "published_at": "2019-04-04T13:06:32+00:00",
+    "first_seen_at": "2026-11-29T02:33:56.966743+00:00",
+    "categories": [
+      "ファンダム・ファン文化",
+      "メンバー考察・人物論"
+    ],
+    "members": [
+      "渡邉理佐",
+      "西野七瀬"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46",
+      "櫻坂46",
+      "日向坂46"
+    ],
+    "person_ids": []
   },
   {
     "id": "7d8ac34820ac66d0d423",
@@ -176267,6 +180986,41 @@
     "songs": [],
     "groups": [
       "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "1c7c46d1fc310a9bc7aa",
+    "url": "https://myaun.hatenablog.com/entry/2019/02/25/220111",
+    "title": "アイドルブログの文体的特徴に基づく著者分類",
+    "author_id": "myaun",
+    "published_at": "2019-02-25T13:01:11+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "グループ運営・アイドル論",
+      "その他の感想・批評"
+    ],
+    "members": [
+      "佐藤詩織",
+      "土生瑞穂",
+      "原田葵",
+      "守屋茜",
+      "金村美玖",
+      "河田陽菜",
+      "小坂菜緒",
+      "富田鈴花",
+      "丹生明里",
+      "濱岸ひより",
+      "松田好花",
+      "宮田愛萌",
+      "渡邉美穂"
+    ],
+    "songs": [
+      "半分の記憶"
+    ],
+    "groups": [
+      "櫻坂46",
+      "日向坂46"
     ],
     "person_ids": []
   },
@@ -184533,6 +189287,30 @@
     "person_ids": []
   },
   {
+    "id": "8c765eacc79c7fa55d19",
+    "url": "https://m-narechi0531blog.hatenadiary.com/entry/2017/09/28/190001",
+    "title": "2017.09.24 映画『あさひなぐ』舞台挨拶付き上映 第1部＠ミッドランドスクエアシネマ",
+    "author_id": "m-narechi0531blog",
+    "published_at": "2017-09-28T10:00:01+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "ダンス・パフォーマンス考察",
+      "その他の感想・批評"
+    ],
+    "members": [
+      "白石麻衣",
+      "西野七瀬",
+      "生田絵梨花",
+      "桜井玲香",
+      "伊藤万理華"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "49bba7f90c2db159dbd3",
     "url": "https://toshixxx.hatenadiary.jp/entry/2017/09/28/060000",
     "title": "奇跡のバンド　BUCK-TICK～刺さるコンテンツ（８－２）",
@@ -192310,6 +197088,28 @@
     ]
   },
   {
+    "id": "cdbc6bae5f97cfb38128",
+    "url": "https://nogizaka64.blogspot.com/2016/10/blog-post_18.html",
+    "title": "生田絵梨花ちゃん 谷茶前節 三線",
+    "author_id": "nogizaka64.blogspot.com",
+    "published_at": "2016-10-18T09:47:00+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "ダンス・パフォーマンス考察",
+      "メンバー考察・人物論"
+    ],
+    "members": [
+      "生田絵梨花"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-03130b47a411542d9e"
+    ]
+  },
+  {
     "id": "90e43e536ba6d4605b7d",
     "url": "https://noidolnolife.hatenablog.jp/entry/2016/10/18/033205",
     "title": "高山一実　ニュース記事",
@@ -192487,6 +197287,29 @@
       "乃木坂46"
     ],
     "person_ids": []
+  },
+  {
+    "id": "d7dff9e5fb8ca7ca72ca",
+    "url": "https://nogizaka64.blogspot.com/2016/10/blog-post.html",
+    "title": "桜井玲香ちゃん 舞台 嫌われ松子の一生 赤い熱情編 感想",
+    "author_id": "nogizaka64.blogspot.com",
+    "published_at": "2016-10-11T16:43:00+00:00",
+    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ダンス・パフォーマンス考察",
+      "その他の感想・批評"
+    ],
+    "members": [
+      "桜井玲香"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": [
+      "p-b56cde783e9449f17f"
+    ]
   },
   {
     "id": "14533e56089053b755aa",
