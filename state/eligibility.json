@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-22T20:07:51.711846+00:00",
+  "updated_at": "2026-12-22T21:48:15.917103+00:00",
   "collected_unique": 9449,
   "new_auto_published": 0,
   "new_auto_excluded": 0,
   "rechecked_and_published": 0,
-  "retry_count": 13,
+  "retry_count": 14,
   "unresolved_count": 947,
   "manual_exceptions": 13,
-  "member_without_group_count": 135,
+  "member_without_group_count": 136,
   "member_without_group_by_decision": {
     "excluded: fiction": 2,
     "excluded: insufficient": 16,
     "excluded: manual": 1,
     "excluded: other_topic": 62,
-    "retry: insufficient": 1,
+    "retry: insufficient": 2,
     "unresolved: fiction": 3,
     "unresolved: insufficient": 48,
     "unresolved: sensitive": 2
@@ -29,6 +29,7 @@
   },
   "transitions": {
     "excluded -> excluded": 5090,
+    "new -> retry": 1,
     "pending -> pending": 13,
     "published -> published": 10858,
     "retry -> retry": 13,
@@ -55,7 +56,7 @@
     "published: title": 4822,
     "published: work": 167,
     "retry: fiction": 2,
-    "retry: insufficient": 11,
+    "retry: insufficient": 12,
     "unresolved: fiction": 38,
     "unresolved: insufficient": 906,
     "unresolved: notice": 1,
@@ -879,9 +880,11 @@
     },
     "gold270001": {
       "collected": 30,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 3,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 3.33
     },
     "gomashio-salad.com": {
       "tier": "B",
