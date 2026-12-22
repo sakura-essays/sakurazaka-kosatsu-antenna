@@ -79766,26 +79766,6 @@
     ]
   },
   {
-    "id": "2d44326e3e6b88585d1c",
-    "url": "https://ameblo.jp/hang2he2/entry-12878673346.html",
-    "title": "伝えること",
-    "author_id": "ameblo-hang2he2",
-    "published_at": "2024-12-14T15:46:04+00:00",
-    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
-    "last_seen_at": "2026-12-22T07:09:03.048342+00:00",
-    "status": "excluded",
-    "reason": "取得できた情報では坂道を主題とする記述がない",
-    "categories": [
-      "ライブ・コンサート",
-      "ファンダム・ファン文化"
-    ],
-    "members": [],
-    "songs": [],
-    "groups": [],
-    "decision_code": "other_topic",
-    "person_subjects": []
-  },
-  {
     "id": "bd4d727f646ac5677f4d",
     "url": "https://note.com/askaryo3/n/nb161e412a2e5",
     "title": "Definitely日本一わかりやすいオアシス入門...Maybe",
@@ -86819,25 +86799,6 @@
     "groups": [
       "櫻坂46"
     ],
-    "decision_code": "other_topic",
-    "person_subjects": []
-  },
-  {
-    "id": "34ac2df4686d8a822f4a",
-    "url": "https://ameblo.jp/sayuri-inoue-fu/entry-12834731161.html",
-    "title": "2023年総括",
-    "author_id": "ameblo-sayuri-inoue-fu",
-    "published_at": "2023-12-31T09:46:33+00:00",
-    "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
-    "last_seen_at": "2026-12-22T07:09:03.048342+00:00",
-    "status": "excluded",
-    "reason": "取得できた情報では坂道を主題とする記述がない",
-    "categories": [
-      "その他の感想・批評"
-    ],
-    "members": [],
-    "songs": [],
-    "groups": [],
     "decision_code": "other_topic",
     "person_subjects": []
   },
@@ -122803,6 +122764,37 @@
     "groups": [],
     "decision_code": "other_topic",
     "person_subjects": []
+  },
+  {
+    "id": "31117568c511012aa9a3",
+    "url": "https://ameblo.jp/saylove32125/entry-12062487406.html",
+    "title": "4周年&amp;欅坂46誕生♪809",
+    "author_id": "ameblo-saylove32125",
+    "published_at": "2015-08-20T15:46:46+00:00",
+    "first_seen_at": "2026-12-22T07:58:23.704620+00:00",
+    "last_seen_at": "2026-12-22T07:58:23.704620+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
+    "categories": [
+      "ライブ・コンサート"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "decision_code": "title",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {},
+      "t": {
+        "ライブ": 8,
+        "改名": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archive_review": true
   },
   {
     "id": "9097dcc96b8ff5e3b231",
