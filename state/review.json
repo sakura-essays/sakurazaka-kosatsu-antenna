@@ -24107,17 +24107,75 @@
     "author_id": "ameblo-eteponge-stew",
     "published_at": "2026-11-02T09:00:02+00:00",
     "first_seen_at": "2026-12-06T06:10:14.242877+00:00",
-    "last_seen_at": "2026-12-23T03:03:12.722649+00:00",
-    "status": "excluded",
-    "reason": "取得できた情報では坂道を主題とする記述がない",
+    "last_seen_at": "2026-12-23T07:52:39.369301+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
     "categories": [
-      "その他の感想・批評"
+      "ライブ・コンサート",
+      "グループ運営・アイドル論"
     ],
-    "members": [],
+    "members": [
+      "久保史緒里",
+      "遠藤さくら"
+    ],
     "songs": [],
-    "groups": [],
-    "decision_code": "other_topic",
-    "person_subjects": []
+    "groups": [
+      "乃木坂46"
+    ],
+    "decision_code": "feed",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {
+        "p": {
+          "中西アルノ": [
+            1,
+            8,
+            true
+          ],
+          "久保史緒里": [
+            1,
+            8,
+            true
+          ],
+          "遠藤さくら": [
+            1,
+            8,
+            false
+          ]
+        }
+      },
+      "t": {
+        "サイン": 8,
+        "シェイク": 8,
+        "スイーツ": 8,
+        "トールサイズ": 8,
+        "パネル": 8,
+        "ライブ": 8,
+        "乃木坂": 8,
+        "乃木坂配信中": 8,
+        "久保": 8,
+        "久保史緒里": 8,
+        "仙台": 8,
+        "動画": 8,
+        "卒業": 8,
+        "実家": 8,
+        "宮城": 8,
+        "展示": 8,
+        "散歩": 8,
+        "日間": 8,
+        "松島": 8,
+        "松島寺町小路店": 8,
+        "松島海岸駅": 8,
+        "松島海岸駅店": 8,
+        "真夏の全国ツアー": 8,
+        "茶寮": 8,
+        "菓匠三全": 8,
+        "飛燕": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archive_review": true
   },
   {
     "id": "76a9ea3b551e90019014",
@@ -87419,25 +87477,6 @@
     "groups": [
       "櫻坂46"
     ],
-    "decision_code": "other_topic",
-    "person_subjects": []
-  },
-  {
-    "id": "b9b81b7ccb65431ce7de",
-    "url": "https://note.com/_ng_/n/n233eab23b5cc",
-    "title": "2023年振り返り",
-    "author_id": "_ng_",
-    "published_at": "2023-12-31T05:07:58+00:00",
-    "first_seen_at": "2026-11-29T02:33:56.966743+00:00",
-    "last_seen_at": "2026-12-23T03:03:12.722649+00:00",
-    "status": "excluded",
-    "reason": "取得できた情報では坂道を主題とする記述がない",
-    "categories": [
-      "その他の感想・批評"
-    ],
-    "members": [],
-    "songs": [],
-    "groups": [],
     "decision_code": "other_topic",
     "person_subjects": []
   },

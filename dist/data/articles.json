@@ -109316,6 +109316,38 @@
     "person_ids": []
   },
   {
+    "id": "b9b81b7ccb65431ce7de",
+    "url": "https://note.com/_ng_/n/n233eab23b5cc",
+    "title": "2023年振り返り",
+    "author_id": "_ng_",
+    "published_at": "2023-12-31T05:07:58+00:00",
+    "first_seen_at": "2026-11-29T02:33:56.966743+00:00",
+    "categories": [
+      "ダンス・パフォーマンス考察",
+      "ライブ・コンサート",
+      "グループ運営・アイドル論",
+      "ファンダム・ファン文化"
+    ],
+    "members": [
+      "小林由依",
+      "遠藤光莉",
+      "増本綺良",
+      "新内眞衣",
+      "林瑠奈"
+    ],
+    "songs": [
+      "Dead end",
+      "Start over!"
+    ],
+    "groups": [
+      "櫻坂46",
+      "日向坂46"
+    ],
+    "archive_origin": "author_archive",
+    "archived_at": "2026-12-23T07:54:51.272589+00:00",
+    "person_ids": []
+  },
+  {
     "id": "afde50d5272d26df5e63",
     "url": "https://note.com/gentle_tern772/n/nb420313bf03e",
     "title": "2023年もありがとう",
@@ -186854,6 +186886,41 @@
     "groups": [
       "乃木坂46"
     ],
+    "person_ids": []
+  },
+  {
+    "id": "5d2a1472b1e15c33649b",
+    "url": "https://masatomy.com/blog/keyakizaka46",
+    "title": "欅坂46おすすめ曲! 語ろうか、楽曲の魅力",
+    "author_id": "masatomy.com",
+    "published_at": "2018-04-11T15:00:44+00:00",
+    "first_seen_at": "2026-12-23T07:52:39.369301+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "ダンス・パフォーマンス考察",
+      "グループ運営・アイドル論"
+    ],
+    "members": [
+      "長濱ねる",
+      "渡辺梨加"
+    ],
+    "songs": [
+      "サイレントマジョリティー",
+      "世界には愛しかない",
+      "二人セゾン",
+      "不協和音",
+      "エキセントリック",
+      "風に吹かれても",
+      "ガラスを割れ！",
+      "アンビバレント",
+      "もう森へ帰ろうか？",
+      "月曜日の朝、スカートを切られた"
+    ],
+    "groups": [
+      "櫻坂46"
+    ],
+    "archive_origin": "author_archive",
+    "archived_at": "2026-12-23T07:54:51.272589+00:00",
     "person_ids": []
   },
   {
