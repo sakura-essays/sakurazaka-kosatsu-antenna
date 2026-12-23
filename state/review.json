@@ -87812,25 +87812,6 @@
     "person_subjects": []
   },
   {
-    "id": "ee6870263ae563a31d56",
-    "url": "https://note.com/_ng_/n/n3de6ffeffbb1",
-    "title": "NG的B級ニュース",
-    "author_id": "_ng_",
-    "published_at": "2023-12-31T05:04:09+00:00",
-    "first_seen_at": "2026-11-29T02:33:56.966743+00:00",
-    "last_seen_at": "2026-12-23T19:06:29.810703+00:00",
-    "status": "excluded",
-    "reason": "取得できた情報では坂道を主題とする記述がない",
-    "categories": [
-      "その他の感想・批評"
-    ],
-    "members": [],
-    "songs": [],
-    "groups": [],
-    "decision_code": "other_topic",
-    "person_subjects": []
-  },
-  {
     "id": "9e442479809df10d9131",
     "url": "https://note.com/sktalk/n/n7e3713842846",
     "title": "2023オタク総括　～悲しみで花は咲くものか～",
@@ -116104,19 +116085,53 @@
     "author_id": "_yatu_hasyi",
     "published_at": "2019-08-17T09:18:14+00:00",
     "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
-    "last_seen_at": "2026-12-23T19:06:29.810703+00:00",
-    "status": "excluded",
-    "reason": "取得できた情報では坂道を主題とする記述がない",
+    "last_seen_at": "2026-12-23T23:52:47.921003+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
     "categories": [
-      "その他の感想・批評"
+      "ライブ・コンサート",
+      "グループ運営・アイドル論"
     ],
     "members": [],
     "songs": [],
     "groups": [
-      "櫻坂46"
+      "日向坂46"
     ],
-    "decision_code": "other_topic",
-    "person_subjects": []
+    "decision_code": "feed",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {},
+      "t": {
+        "オリックス": 8,
+        "シングル": 8,
+        "ストライクゾーン": 8,
+        "チーム": 8,
+        "ピッチング": 8,
+        "ファン": 8,
+        "ライブ": 8,
+        "ロッテ": 8,
+        "交代": 8,
+        "人的補償": 8,
+        "今日": 8,
+        "勝利": 8,
+        "四球": 8,
+        "安打": 8,
+        "我々": 8,
+        "打点": 8,
+        "打線": 8,
+        "投球": 8,
+        "握手会": 8,
+        "日向坂": 8,
+        "目一杯使": 8,
+        "竹安": 8,
+        "素晴": 8,
+        "西野": 8,
+        "足立": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archive_review": true
   },
   {
     "id": "5ce61061611498c3f201",

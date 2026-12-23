@@ -4082,9 +4082,9 @@
     }
   ],
   "counts": {
-    "published": 10872,
-    "pending": 14,
-    "excluded": 5113,
+    "published": 10874,
+    "pending": 15,
+    "excluded": 5111,
     "retry": 17,
     "unresolved": 949
   },
