@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-23T03:03:12.722649+00:00",
-  "collected_unique": 9489,
-  "new_auto_published": 2,
-  "new_auto_excluded": 4,
+  "updated_at": "2026-12-23T08:08:30.627518+00:00",
+  "collected_unique": 9509,
+  "new_auto_published": 1,
+  "new_auto_excluded": 1,
   "rechecked_and_published": 0,
   "retry_count": 15,
   "unresolved_count": 947,
-  "manual_exceptions": 13,
+  "manual_exceptions": 14,
   "member_without_group_count": 136,
   "member_without_group_by_decision": {
     "excluded: fiction": 2,
@@ -19,20 +19,20 @@
     "unresolved: sensitive": 2
   },
   "overdue_in_retry": 0,
-  "fetch_failures": 2,
+  "fetch_failures": 0,
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 2,
+    "count": 1,
     "p50": 0.0,
     "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 5095,
-    "new -> excluded": 4,
-    "new -> published": 2,
-    "pending -> pending": 13,
-    "published -> published": 10861,
+    "excluded -> excluded": 5097,
+    "new -> excluded": 1,
+    "new -> published": 1,
+    "pending -> pending": 14,
+    "published -> published": 10865,
     "retry -> retry": 15,
     "unresolved -> unresolved": 947
   },
@@ -42,19 +42,19 @@
     "excluded: insufficient": 255,
     "excluded: member": 1,
     "excluded: notice": 11,
-    "excluded: other_topic": 4317,
+    "excluded: other_topic": 4316,
     "excluded: title": 2,
-    "pending: feed": 4,
+    "pending: feed": 5,
     "pending: member": 1,
     "pending: title": 5,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 19,
     "published: editorial": 2510,
-    "published: feed": 1256,
-    "published: member": 173,
+    "published: feed": 1257,
+    "published: member": 174,
     "published: tag": 256,
-    "published: title": 4825,
+    "published: title": 4826,
     "published: work": 167,
     "retry: fiction": 2,
     "retry: insufficient": 13,
@@ -258,6 +258,7 @@
     },
     "ameblo-eteponge-stew": {
       "collected": 10,
+      "pending": 1,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
@@ -1233,10 +1234,9 @@
       "retry_rate_percent": 0.0
     },
     "kazeno-yukue.com": {
-      "collected": 9,
       "unresolved": 3,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": null
     },
     "kazuhito_hinata": {
       "collected": 18,
@@ -1913,8 +1913,9 @@
       "retry_rate_percent": 0.0
     },
     "nogizakaisbeautiful.seesaa.net": {
+      "collected": 14,
       "tier": "A",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "noidolnolife": {
       "collected": 30,
@@ -2198,8 +2199,9 @@
       "retry_rate_percent": 0.0
     },
     "sakamichiwatcher.seesaa.net": {
+      "collected": 15,
       "tier": "A",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "sakananosurimi": {
       "collected": 7,
