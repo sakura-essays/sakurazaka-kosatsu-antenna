@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T01:06:44.207630+00:00",
-  "collected_unique": 9455,
-  "new_auto_published": 3,
-  "new_auto_excluded": 5,
+  "updated_at": "2026-12-23T03:03:12.722649+00:00",
+  "collected_unique": 9489,
+  "new_auto_published": 2,
+  "new_auto_excluded": 4,
   "rechecked_and_published": 0,
   "retry_count": 15,
   "unresolved_count": 947,
@@ -19,22 +19,21 @@
     "unresolved: sensitive": 2
   },
   "overdue_in_retry": 0,
-  "fetch_failures": 4,
+  "fetch_failures": 2,
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 3,
+    "count": 2,
     "p50": 0.0,
     "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 5090,
-    "new -> excluded": 5,
-    "new -> published": 3,
-    "new -> retry": 1,
+    "excluded -> excluded": 5095,
+    "new -> excluded": 4,
+    "new -> published": 2,
     "pending -> pending": 13,
-    "published -> published": 10858,
-    "retry -> retry": 14,
+    "published -> published": 10861,
+    "retry -> retry": 15,
     "unresolved -> unresolved": 947
   },
   "decision_reasons": {
@@ -43,7 +42,7 @@
     "excluded: insufficient": 255,
     "excluded: member": 1,
     "excluded: notice": 11,
-    "excluded: other_topic": 4313,
+    "excluded: other_topic": 4317,
     "excluded: title": 2,
     "pending: feed": 4,
     "pending: member": 1,
@@ -53,9 +52,9 @@
     "published: creator": 19,
     "published: editorial": 2510,
     "published: feed": 1256,
-    "published: member": 172,
+    "published: member": 173,
     "published: tag": 256,
-    "published: title": 4824,
+    "published: title": 4825,
     "published: work": 167,
     "retry: fiction": 2,
     "retry: insufficient": 13,
@@ -591,8 +590,9 @@
       "retry_rate_percent": 0.0
     },
     "burning.doorblog.jp": {
+      "collected": 15,
       "tier": "A",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "candykissme": {
       "collected": 15,
@@ -1109,9 +1109,10 @@
       "retry_rate_percent": 0.0
     },
     "ikuyaku-baseball.blog.jp": {
+      "collected": 10,
       "unresolved": 1,
       "tier": "B",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "inosato02": {
       "collected": 12,
@@ -1232,9 +1233,10 @@
       "retry_rate_percent": 0.0
     },
     "kazeno-yukue.com": {
+      "collected": 9,
       "unresolved": 3,
       "tier": "B",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "kazuhito_hinata": {
       "collected": 18,
