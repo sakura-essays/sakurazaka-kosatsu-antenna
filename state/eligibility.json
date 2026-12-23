@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T16:08:08.134749+00:00",
+  "updated_at": "2026-12-23T19:06:29.810703+00:00",
   "collected_unique": 9481,
-  "new_auto_published": 2,
-  "new_auto_excluded": 6,
+  "new_auto_published": 0,
+  "new_auto_excluded": 3,
   "rechecked_and_published": 0,
   "retry_count": 17,
   "unresolved_count": 949,
@@ -23,20 +23,17 @@
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 2,
-    "p50": 0.0,
-    "max": 0.0
+    "count": 0,
+    "p50": null,
+    "max": null
   },
   "transitions": {
-    "excluded -> excluded": 5105,
-    "new -> excluded": 6,
-    "new -> published": 2,
-    "new -> retry": 1,
+    "excluded -> excluded": 5111,
+    "new -> excluded": 3,
     "pending -> pending": 14,
-    "published -> published": 10868,
-    "retry -> retry": 16,
-    "retry -> unresolved": 1,
-    "unresolved -> unresolved": 948
+    "published -> published": 10870,
+    "retry -> retry": 17,
+    "unresolved -> unresolved": 949
   },
   "decision_reasons": {
     "excluded: feed": 16,
@@ -44,7 +41,7 @@
     "excluded: insufficient": 255,
     "excluded: member": 1,
     "excluded: notice": 11,
-    "excluded: other_topic": 4329,
+    "excluded: other_topic": 4332,
     "excluded: title": 2,
     "pending: feed": 5,
     "pending: member": 1,
