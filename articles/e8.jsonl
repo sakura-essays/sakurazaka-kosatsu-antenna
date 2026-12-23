@@ -1,4 +1,4 @@
-["https://ameblo.jp/misaki9674/entry-12737922568.html",{"author":"ameblo-misaki9674","found":"2026-12-18T23:05:53.954337+00:00","stage":"queued"}]
+["https://ameblo.jp/misaki9674/entry-12737922568.html",{"author":"ameblo-misaki9674","found":"2026-12-18T23:05:53.954337+00:00","stage":"unresolved","checked":"2026-12-23T07:52:39.369301+00:00","version":"1c8c12cb212ea6be","reason":"坂道との関係や記事の種類を確定する情報が不足","failures":0}]
 ["https://ameblo.jp/zoku-sakamichi/entry-12523191419.html",{"author":"ameblo-zoku-sakamichi","found":"2026-12-19T06:59:01.740543+00:00","stage":"excluded","checked":"2026-12-22T20:02:02.251035+00:00","version":"1c8c12cb212ea6be","reason":"取得できた情報では坂道を主題とする記述がない","failures":0}]
 ["https://drashidnata.hatenablog.com/entry/2022/01/23/234753",{"author":"drashidnata","found":"2026-12-19T22:33:50.786948+00:00","stage":"queued","published_at":"2022-01-23"}]
 ["https://drifter-2181.hateblo.jp/entry/2016/02/12/220000",{"author":"drifter-2181","found":"2026-12-19T22:33:50.786948+00:00","stage":"queued","title":"「心地良い春風のように。でんぱ組.inc『ファンファーレは僕らのために』」","published_at":"2016-02-12"}]
@@ -43,6 +43,7 @@
 ["https://liquidmaniacs.hatenablog.com/entry/20091226/1261806471",{"author":"liquidmaniacs","found":"2026-12-21T21:51:41.615092+00:00","stage":"queued","published_at":"2009-12-26"}]
 ["https://me-me-koyagi.hatenablog.com/entry/2026/09/23/040025",{"author":"me-me-koyagi","found":"2026-12-22T07:58:23.704620+00:00","stage":"queued","title":"2026年9月のアイドル動画5件（生田衣梨奈、Juice=Juice、夏焼雅、鈴木愛理、つばきファクトリー）","published_at":"2026-09-23"}]
 ["https://nmmmmmm.hatenablog.com/entry/magiarecord/",{"author":"nmmmmmm","found":"2026-12-22T20:02:02.251035+00:00","stage":"queued","title":"舞台マギアレコード 魔法少女まどか☆マギカ外伝","published_at":"2018-09-17","tags":["ライブ"]}]
+["https://noidolnolife.hatenablog.jp/entry/2016/04/14/232130",{"author":"noidolnolife","found":"2026-12-23T07:52:39.369301+00:00","stage":"queued","title":"かりんちゃん","published_at":"2016-04-14"}]
 ["https://note.com/_pironpan/n/nd6d973add1b8",{"author":"_pironpan","found":"2026-12-19T17:55:50.029734+00:00","stage":"queued","title":"＃2026_11_17","published_at":"2026-11-21T07:24:25+00:00"}]
 ["https://note.com/footballista_lab/n/n85f43dfe4c52",{"author":"footballista_lab","found":"2026-12-20T22:51:56.901081+00:00","stage":"queued","title":"川崎フロンターレのシュートがゴールに入る時と入らない時の違いをデータによって検証する","published_at":"2019-08-16T03:00:00+00:00"}]
 ["https://shuminoblog.blogspot.com/2015/02/blog-post_56.html",{"author":"shuminoblog.blogspot.com","found":"2026-12-19T06:59:01.740543+00:00","stage":"retry","failures":3,"error":"元記事のタイトル・公開日・公開本文を確認できない","next":"2026-12-23T07:58:23.704620+00:00","checked":"2026-12-22T07:58:23.704620+00:00","version":"1c8c12cb212ea6be"}]
