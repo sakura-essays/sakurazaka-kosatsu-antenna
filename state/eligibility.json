@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-22T21:48:15.917103+00:00",
-  "collected_unique": 9449,
-  "new_auto_published": 0,
-  "new_auto_excluded": 0,
+  "updated_at": "2026-12-23T01:06:44.207630+00:00",
+  "collected_unique": 9455,
+  "new_auto_published": 3,
+  "new_auto_excluded": 5,
   "rechecked_and_published": 0,
-  "retry_count": 14,
+  "retry_count": 15,
   "unresolved_count": 947,
   "manual_exceptions": 13,
   "member_without_group_count": 136,
@@ -19,20 +19,22 @@
     "unresolved: sensitive": 2
   },
   "overdue_in_retry": 0,
-  "fetch_failures": 5,
+  "fetch_failures": 4,
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 0,
-    "p50": null,
-    "max": null
+    "count": 3,
+    "p50": 0.0,
+    "max": 0.0
   },
   "transitions": {
     "excluded -> excluded": 5090,
+    "new -> excluded": 5,
+    "new -> published": 3,
     "new -> retry": 1,
     "pending -> pending": 13,
     "published -> published": 10858,
-    "retry -> retry": 13,
+    "retry -> retry": 14,
     "unresolved -> unresolved": 947
   },
   "decision_reasons": {
@@ -41,7 +43,7 @@
     "excluded: insufficient": 255,
     "excluded: member": 1,
     "excluded: notice": 11,
-    "excluded: other_topic": 4308,
+    "excluded: other_topic": 4313,
     "excluded: title": 2,
     "pending: feed": 4,
     "pending: member": 1,
@@ -51,12 +53,12 @@
     "published: creator": 19,
     "published: editorial": 2510,
     "published: feed": 1256,
-    "published: member": 171,
+    "published: member": 172,
     "published: tag": 256,
-    "published: title": 4822,
+    "published: title": 4824,
     "published: work": 167,
     "retry: fiction": 2,
-    "retry: insufficient": 12,
+    "retry: insufficient": 13,
     "unresolved: fiction": 38,
     "unresolved: insufficient": 906,
     "unresolved: notice": 1,
@@ -350,11 +352,11 @@
     },
     "ameblo-rsn48": {
       "collected": 10,
-      "collected_retry": 2,
-      "retry": 2,
+      "collected_retry": 3,
+      "retry": 3,
       "unresolved": 1,
       "tier": "B",
-      "retry_rate_percent": 20.0
+      "retry_rate_percent": 30.0
     },
     "ameblo-sashikoah": {
       "collected": 10,
@@ -473,9 +475,10 @@
       "retry_rate_percent": 0.0
     },
     "asloop-itidai.blog.jp": {
+      "collected": 6,
       "unresolved": 1,
       "tier": "C",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "asu-travel": {
       "collected": 14,
