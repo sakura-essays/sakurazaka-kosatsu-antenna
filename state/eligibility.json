@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-24T05:07:45.830704+00:00",
-  "collected_unique": 9456,
-  "new_auto_published": 0,
-  "new_auto_excluded": 3,
+  "updated_at": "2026-12-24T08:58:34.208264+00:00",
+  "collected_unique": 9481,
+  "new_auto_published": 1,
+  "new_auto_excluded": 4,
   "rechecked_and_published": 0,
-  "retry_count": 18,
-  "unresolved_count": 950,
-  "manual_exceptions": 15,
+  "retry_count": 19,
+  "unresolved_count": 949,
+  "manual_exceptions": 16,
   "member_without_group_count": 136,
   "member_without_group_by_decision": {
     "excluded: fiction": 2,
@@ -23,17 +23,19 @@
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 0,
-    "p50": null,
-    "max": null
+    "count": 1,
+    "p50": 0.0,
+    "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 5111,
-    "new -> excluded": 3,
-    "pending -> pending": 15,
-    "published -> published": 10876,
+    "excluded -> excluded": 5114,
+    "new -> excluded": 4,
+    "new -> published": 1,
+    "new -> retry": 1,
+    "pending -> pending": 16,
+    "published -> published": 10877,
     "retry -> retry": 18,
-    "unresolved -> unresolved": 950
+    "unresolved -> unresolved": 949
   },
   "decision_reasons": {
     "excluded: feed": 16,
@@ -41,11 +43,11 @@
     "excluded: insufficient": 255,
     "excluded: member": 1,
     "excluded: notice": 11,
-    "excluded: other_topic": 4332,
+    "excluded: other_topic": 4336,
     "excluded: title": 2,
     "pending: feed": 6,
     "pending: member": 1,
-    "pending: title": 5,
+    "pending: title": 6,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 19,
@@ -53,12 +55,12 @@
     "published: feed": 1263,
     "published: member": 174,
     "published: tag": 256,
-    "published: title": 4830,
+    "published: title": 4832,
     "published: work": 167,
     "retry: fiction": 3,
-    "retry: insufficient": 15,
+    "retry: insufficient": 16,
     "unresolved: fiction": 38,
-    "unresolved: insufficient": 909,
+    "unresolved: insufficient": 908,
     "unresolved: notice": 1,
     "unresolved: sensitive": 2
   },
@@ -434,7 +436,7 @@
     },
     "ao_urawazakanote": {
       "collected": 25,
-      "unresolved": 1,
+      "pending": 1,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
@@ -876,9 +878,11 @@
     },
     "givemeyour": {
       "collected": 32,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 2,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 3.12
     },
     "gold270001": {
       "collected": 30,
@@ -1903,9 +1907,10 @@
       "retry_rate_percent": 0.0
     },
     "nogizaka64.blogspot.com": {
+      "collected": 25,
       "unresolved": 2,
       "tier": "B",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "nogizakaisbeautiful.seesaa.net": {
       "tier": "A",
