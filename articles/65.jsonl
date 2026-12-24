@@ -53,7 +53,7 @@
 ["https://liquidmaniacs.hatenablog.com/entry/20101119/1290163528",{"author":"liquidmaniacs","found":"2026-12-21T21:51:41.615092+00:00","stage":"queued","published_at":"2010-11-19"}]
 ["https://liquidmaniacs.hatenablog.com/entry/20110115/1295057564",{"author":"liquidmaniacs","found":"2026-12-21T21:51:41.615092+00:00","stage":"queued","published_at":"2011-01-15"}]
 ["https://liquidmaniacs.hatenablog.com/entry/20110224/1298544155",{"author":"liquidmaniacs","found":"2026-12-21T21:51:41.615092+00:00","stage":"queued","published_at":"2011-02-24"}]
-["https://masatomy.com/blog/radwimps_sparkle",{"author":"masatomy.com","found":"2026-12-19T06:59:01.740543+00:00","stage":"queued"}]
+["https://masatomy.com/blog/radwimps_sparkle",{"author":"masatomy.com","found":"2026-12-19T06:59:01.740543+00:00","stage":"unresolved","checked":"2026-12-24T23:47:57.434695+00:00","version":"1c8c12cb212ea6be","reason":"坂道との関係や記事の種類を確定する情報が不足","failures":0}]
 ["https://me-me-koyagi.hatenablog.com/entry/2026/03/30/122154",{"author":"me-me-koyagi","found":"2026-12-22T07:58:23.704620+00:00","stage":"queued","title":"【イベントレポート（まとめとMVP）】2026年3月15日（日）　Hello! Project 研修生発表会 2026 3月 ～春風～　東京公演（昼）参戦","published_at":"2026-03-30"}]
 ["https://me-me-koyagi.hatenablog.com/entry/2026/04/09/234859",{"author":"me-me-koyagi","found":"2026-12-22T07:58:23.704620+00:00","stage":"queued","title":"【ハロラボ（第１回） 】Juice=Juice/盛れ！ミ・アモーレ 深掘りトーク【2026.04.06前半】","published_at":"2026-04-09"}]
 ["https://mineharu.hatenablog.jp/entry/2019/02/12/014824",{"author":"mineharu","found":"2026-12-22T07:58:23.704620+00:00","stage":"queued","title":"冬の青森・酸ヶ湯温泉","published_at":"2019-02-12"}]
@@ -112,3 +112,4 @@
 ["https://tunabook03.hatenablog.com/entry/2018/10/13/200022",{"author":"tunabook03","found":"2026-12-24T19:40:49.559607+00:00","stage":"queued","published_at":"2018-10-13"}]
 ["https://tunabook03.hatenablog.com/entry/2021/01/25/030854",{"author":"tunabook03","found":"2026-12-24T19:40:49.559607+00:00","stage":"queued","published_at":"2021-01-25"}]
 ["https://tunabook03.hatenablog.com/entry/2021/10/12/073650",{"author":"tunabook03","found":"2026-12-24T19:40:49.559607+00:00","stage":"queued","published_at":"2021-10-12"}]
+["https://yahen.hatenablog.jp/entry/20130115/1358269454",{"author":"yahen","found":"2026-12-24T23:47:57.434695+00:00","stage":"queued","title":"くらくらする…","published_at":"2013-01-15"}]

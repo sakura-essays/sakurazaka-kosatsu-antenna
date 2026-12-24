@@ -1,4 +1,4 @@
-["https://ameblo.jp/ingrecord/entry-12889595952.html",{"author":"ameblo-ingrecord","found":"2026-12-18T14:26:32.403445+00:00","stage":"queued"}]
+["https://ameblo.jp/ingrecord/entry-12889595952.html",{"author":"ameblo-ingrecord","found":"2026-12-18T14:26:32.403445+00:00","stage":"excluded","checked":"2026-12-24T23:47:57.434695+00:00","version":"1c8c12cb212ea6be","reason":"取得できた情報では坂道を主題とする記述がない","failures":0}]
 ["https://ameblo.jp/nmbnogi4846/entry-12426219590.html",{"author":"ameblo-nmbnogi4846","found":"2026-12-18T23:05:53.954337+00:00","stage":"excluded","checked":"2026-12-20T22:51:56.901081+00:00","version":"1c8c12cb212ea6be","reason":"告知・反応中心で論証を確認できない","failures":0}]
 ["https://drifter-2181.hateblo.jp/entry/2015/12/25/230000",{"author":"drifter-2181","found":"2026-12-19T22:33:50.786948+00:00","stage":"queued","title":"「第三回勝手にリミックスアイドル楽曲大賞」","published_at":"2015-12-25"}]
 ["https://drifter-2181.hateblo.jp/entry/2016/01/16/124718",{"author":"drifter-2181","found":"2026-12-19T22:33:50.786948+00:00","stage":"queued","title":"「愛が振れるまでは」","published_at":"2016-01-16"}]
@@ -105,3 +105,4 @@
 ["https://toshixxx.hatenadiary.jp/entry/2020/02/21/231055",{"author":"toshixxx","found":"2026-12-24T19:40:49.559607+00:00","stage":"queued","title":"「ハムラアキラ～世界で最も不運な探偵～」第５話を観て","published_at":"2020-02-21"}]
 ["https://toshixxx.hatenadiary.jp/entry/2021/06/12/222113",{"author":"toshixxx","found":"2026-12-24T19:40:49.559607+00:00","stage":"queued","title":"「ひきこもり先生」第１話を観て","published_at":"2021-06-12"}]
 ["https://toshixxx.hatenadiary.jp/entry/2023/12/30/080041",{"author":"toshixxx","found":"2026-12-24T19:40:49.559607+00:00","stage":"queued","title":"「2023年　月９ドラマ大総括」","published_at":"2023-12-30"}]
+["https://weatheredwithyou.hatenablog.com/entry/2023/10/29/%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E6%98%A0%E7%94%BB%E3%83%99%E3%82%B9%E3%83%88100%E5%88%B6%E8%A6%87%E3%81%B8%E3%81%AE%E9%81%93%EF%BC%9A%E3%81%9D%E3%81%AE76_%E3%83%8A%E3%83%83%E3%82%B7",{"author":"weatheredwithyou","found":"2026-12-24T23:47:57.434695+00:00","stage":"queued","published_at":"2023-10-29"}]
