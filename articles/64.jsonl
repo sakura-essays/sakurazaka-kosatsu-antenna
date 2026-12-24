@@ -1,5 +1,5 @@
 ["https://ameblo.jp/5151-555666/entry-12987360828.html",{"author":"ameblo-5151-555666","found":"2026-12-18T14:26:32.403445+00:00","stage":"published","checked":"2026-12-21T21:51:41.615092+00:00","version":"1c8c12cb212ea6be","reason":"公開RSSで確認できる坂道の対象と論評・活動","failures":0}]
-["https://ameblo.jp/sashikoah/entry-12720607855.html",{"author":"ameblo-sashikoah","found":"2026-12-18T23:05:53.954337+00:00","stage":"queued"}]
+["https://ameblo.jp/sashikoah/entry-12720607855.html",{"author":"ameblo-sashikoah","found":"2026-12-18T23:05:53.954337+00:00","stage":"excluded","checked":"2026-12-24T07:53:47.463777+00:00","version":"1c8c12cb212ea6be","reason":"取得できた情報では坂道を主題とする記述がない","failures":0}]
 ["https://b115058.hatenablog.com/entry/2016/06/09/210117",{"author":"b115058","found":"2026-12-19T17:55:50.029734+00:00","stage":"queued","published_at":"2016-06-09"}]
 ["https://drashidnata.hatenablog.com/entry/2021/03/25/132810",{"author":"drashidnata","found":"2026-12-19T22:33:50.786948+00:00","stage":"queued","published_at":"2021-03-25"}]
 ["https://gold270001.hatenablog.com/entry/2022/07/14/105545",{"author":"gold270001","found":"2026-12-20T07:06:51.688171+00:00","stage":"queued","title":"ジャブとプレッシャーで相手を消耗させた井岡","published_at":"2022-07-14"}]
@@ -69,3 +69,6 @@
 ["https://sabakunonezumi.hatenablog.jp/entry/50b27500514c26bb8df9342167c2ba92",{"author":"sabakunonezumi","found":"2026-12-23T23:52:47.921003+00:00","stage":"queued","title":"ミシュランガイド東京と三ツ星ファミレス","published_at":"2007-11-27"}]
 ["https://sabakunonezumi.hatenablog.jp/entry/e386b3d49b2da00d01077499e0c0a52a",{"author":"sabakunonezumi","found":"2026-12-23T23:52:47.921003+00:00","stage":"queued","title":"NiziU楽曲の動画・配信指標 [09Feb23]","published_at":"2023-02-09"}]
 ["https://sibainu08.hatenablog.com/entry/2020/01/14/014007",{"author":"sibainu08","found":"2026-12-23T23:52:47.921003+00:00","stage":"queued","title":"夏みかんの樹","published_at":"2020-01-14"}]
+["https://takaoharada.hatenablog.com/entry/2020/10/30/205259",{"author":"takaoharada","found":"2026-12-24T07:53:47.463777+00:00","stage":"queued","title":"ウルフウォーカー","published_at":"2020-10-30"}]
+["https://takaoharada.hatenablog.com/entry/2020/12/22/154854",{"author":"takaoharada","found":"2026-12-24T07:53:47.463777+00:00","stage":"queued","title":"秘密結社 鷹の爪 ～ゴールデン・スペル～","published_at":"2020-12-22"}]
+["https://takenogi.hatenablog.com/entry/2020/09/10/003337",{"author":"takenogi","found":"2026-12-24T07:53:47.463777+00:00","stage":"queued","title":"乃木フェス　アップデート！ツアー機能！","published_at":"2020-09-10"}]

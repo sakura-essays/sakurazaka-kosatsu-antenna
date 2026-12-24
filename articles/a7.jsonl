@@ -1,4 +1,4 @@
-["https://ameblo.jp/ingrecord/entry-12809475255.html",{"author":"ameblo-ingrecord","found":"2026-12-18T14:26:32.403445+00:00","stage":"queued"}]
+["https://ameblo.jp/ingrecord/entry-12809475255.html",{"author":"ameblo-ingrecord","found":"2026-12-18T14:26:32.403445+00:00","stage":"excluded","checked":"2026-12-24T07:53:47.463777+00:00","version":"1c8c12cb212ea6be","reason":"取得できた情報では坂道を主題とする記述がない","failures":0}]
 ["https://buridaikon.hatenablog.com/entry/2018/02/10/230455",{"author":"buridaikon","found":"2026-12-19T17:55:50.029734+00:00","stage":"queued","published_at":"2018-02-10"}]
 ["https://drifter-2181.hateblo.jp/entry/2016/01/14/113315",{"author":"drifter-2181","found":"2026-12-19T22:33:50.786948+00:00","stage":"queued","title":"「人生の半分以上にアイドルグループSMAPがいた」","published_at":"2016-01-14"}]
 ["https://drifter-2181.hateblo.jp/entry/2016/03/10/213000",{"author":"drifter-2181","found":"2026-12-19T22:33:50.786948+00:00","stage":"queued","title":"「ちょっと懐かしいアイドルワールドへの誘い。カントリー・ガールズ『恋はマグネット』」","published_at":"2016-03-10"}]
@@ -81,3 +81,4 @@
 ["https://sabakunonezumi.hatenablog.jp/entry/898ce709b88ff9de38e83a0489d05e65",{"author":"sabakunonezumi","found":"2026-12-23T23:52:47.921003+00:00","stage":"queued","title":"阪神、広島からマジック点灯　8月11日(土) ～ マジックから見るプロ野球","published_at":"2012-08-11"}]
 ["https://sabakunonezumi.hatenablog.jp/entry/c19f9498838dc9742666705ad4641405",{"author":"sabakunonezumi","found":"2026-12-23T23:52:47.921003+00:00","stage":"queued","title":"坂道46グループ楽曲指標の最新データ集 [20Feb22]","published_at":"2022-02-20"}]
 ["https://sabakunonezumi.hatenablog.jp/entry/cf4146197489af344f57f57f69c9c13c",{"author":"sabakunonezumi","found":"2026-12-23T23:52:47.921003+00:00","stage":"queued","title":"日本ハム、パリーグ優勝マジックM4を点灯　9月28日(金) ～ マジックから見るプロ野球","published_at":"2012-09-28"}]
+["https://takaoharada.hatenablog.com/entry/2020/05/18/145241",{"author":"takaoharada","found":"2026-12-24T07:53:47.463777+00:00","stage":"queued","title":"コロナ禍で発表された無料配信作品","published_at":"2020-05-18"}]

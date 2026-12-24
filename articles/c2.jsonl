@@ -1,6 +1,6 @@
 ["https://ameblo.jp/heysaytenjump09211128/entry-12214970489.html",{"author":"ameblo-heysaytenjump09211128","found":"2026-12-18T14:26:32.403445+00:00","stage":"unresolved","checked":"2026-12-20T22:51:56.901081+00:00","version":"1c8c12cb212ea6be","reason":"坂道との関係や記事の種類を確定する情報が不足","failures":0}]
 ["https://ameblo.jp/ingrecord/entry-12705094635.html",{"author":"ameblo-ingrecord","found":"2026-12-18T14:26:32.403445+00:00","stage":"excluded","checked":"2026-12-19T22:33:50.786948+00:00","version":"1c8c12cb212ea6be","reason":"取得できた情報では坂道を主題とする記述がない","failures":0}]
-["https://b115058.hatenablog.com/entry/2016/05/30/222852",{"author":"b115058","found":"2026-12-19T17:55:50.029734+00:00","stage":"queued","published_at":"2016-05-30"}]
+["https://b115058.hatenablog.com/entry/2016/05/30/222852",{"author":"b115058","found":"2026-12-19T17:55:50.029734+00:00","stage":"excluded","published_at":"2016-05-30","checked":"2026-12-24T07:53:47.463777+00:00","version":"1c8c12cb212ea6be","reason":"取得できた情報では坂道を主題とする記述がない","failures":0}]
 ["https://drifter-2181.hateblo.jp/entry/2016/08/20/070706",{"author":"drifter-2181","found":"2026-12-19T22:33:50.786948+00:00","stage":"queued","title":"「℃-ute解散」","published_at":"2016-08-20"}]
 ["https://drifter-2181.hateblo.jp/entry/2018/07/31/120000",{"author":"drifter-2181","found":"2026-12-19T22:33:50.786948+00:00","stage":"queued","title":"「舞祭組のライブツアーに中居正広が白い衣装を着て登場した理由」","published_at":"2018-07-31"}]
 ["https://drifter-2181.hateblo.jp/entry/2019/02/24/100000",{"author":"drifter-2181","found":"2026-12-19T22:33:50.786948+00:00","stage":"queued","title":"「たまには仕事抜きでハロプロの話がしたかった（2019冬・ハロコン札幌編）」","published_at":"2019-02-24"}]
@@ -86,3 +86,5 @@
 ["https://sibainu08.hatenablog.com/entry/2022/08/10/053709",{"author":"sibainu08","found":"2026-12-23T23:52:47.921003+00:00","stage":"queued","title":"続アイドル・電気料金","published_at":"2022-08-10"}]
 ["https://sibainu08.hatenablog.com/entry/2022/11/02/000500",{"author":"sibainu08","found":"2026-12-23T23:52:47.921003+00:00","stage":"queued","title":"ココイチ","published_at":"2022-11-02"}]
 ["https://sibainu08.hatenablog.com/entry/2022/12/21/003230",{"author":"sibainu08","found":"2026-12-23T23:52:47.921003+00:00","stage":"queued","title":"羅針盤","published_at":"2022-12-21"}]
+["https://snashi.hatenablog.com/entry/2016/01/28/175220",{"author":"snashi","found":"2026-12-24T07:53:47.463777+00:00","stage":"queued","published_at":"2009-01-21"}]
+["https://takenogi.hatenablog.com/entry/2019/09/12/003012",{"author":"takenogi","found":"2026-12-24T07:53:47.463777+00:00","stage":"queued","published_at":"2019-09-12"}]

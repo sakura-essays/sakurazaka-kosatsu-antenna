@@ -1,6 +1,6 @@
 ["https://ameblo.jp/collection-moto-0717/entry-12922603904.html",{"author":"ameblo-collection-moto-0717","found":"2026-12-18T14:26:32.403445+00:00","stage":"pending","checked":"2026-12-20T07:06:51.688171+00:00","version":"1c8c12cb212ea6be","reason":"過去記事の主題・考察性または掲載方針を確認待ち","failures":0}]
 ["https://ameblo.jp/ojun501/entry-12985447155.html",{"author":"ameblo-ojun501","found":"2026-12-18T23:05:53.954337+00:00","stage":"excluded","checked":"2026-12-22T20:02:02.251035+00:00","version":"1c8c12cb212ea6be","reason":"取得できた情報では坂道を主題とする記述がない","failures":0}]
-["https://ameblo.jp/shin16legacy/entry-12542957941.html",{"author":"ameblo-shin16legacy","found":"2026-12-18T23:05:53.954337+00:00","stage":"queued"}]
+["https://ameblo.jp/shin16legacy/entry-12542957941.html",{"author":"ameblo-shin16legacy","found":"2026-12-18T23:05:53.954337+00:00","stage":"retry","failures":1,"error":"元記事のタイトル・公開日・公開本文を確認できない","next":"2026-12-24T13:53:47.463777+00:00","checked":"2026-12-24T07:53:47.463777+00:00","version":"1c8c12cb212ea6be"}]
 ["https://buridaikon.hatenablog.com/entry/2018/01/08/204252",{"author":"buridaikon","found":"2026-12-19T17:55:50.029734+00:00","stage":"queued","published_at":"2018-01-08"}]
 ["https://buridaikon.hatenablog.com/entry/2019/10/26/220714",{"author":"buridaikon","found":"2026-12-19T17:55:50.029734+00:00","stage":"queued","published_at":"2019-10-26"}]
 ["https://buridaikon.hatenablog.com/entry/2020/07/12/213618",{"author":"buridaikon","found":"2026-12-19T17:55:50.029734+00:00","stage":"queued","published_at":"2020-07-12"}]
@@ -103,3 +103,5 @@
 ["https://sabakunonezumi.hatenablog.jp/entry/fd77759797af5a471c61abcdc7445a10",{"author":"sabakunonezumi","found":"2026-12-23T23:52:47.921003+00:00","stage":"queued","title":"07/21公開ビルボードHot100で乃木坂46「ごめんねFingers crossed」が総合66位にランクイン [21Jul21]","published_at":"2021-07-21"}]
 ["https://sibainu08.hatenablog.com/entry/2021/08/24/225702",{"author":"sibainu08","found":"2026-12-23T23:52:47.921003+00:00","stage":"queued","title":"かけこみうなぎ","published_at":"2021-08-24"}]
 ["https://sibainu08.hatenablog.com/entry/2022/01/22/054103",{"author":"sibainu08","found":"2026-12-23T23:52:47.921003+00:00","stage":"queued","title":"本の帯ってツイッター","published_at":"2022-01-22"}]
+["https://takaoharada.hatenablog.com/entry/2020/05/30/111758",{"author":"takaoharada","found":"2026-12-24T07:53:47.463777+00:00","stage":"queued","title":"The 1975『仮定形に関する注釈』","published_at":"2020-05-30"}]
+["https://takaoharada.hatenablog.com/entry/2020/12/29/181040",{"author":"takaoharada","found":"2026-12-24T07:53:47.463777+00:00","stage":"queued","title":"2020年エンタメを個人的に振り返る","published_at":"2020-12-29"}]
