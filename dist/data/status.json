@@ -4081,11 +4081,11 @@
     }
   ],
   "counts": {
-    "published": 10876,
-    "pending": 15,
+    "published": 10877,
+    "pending": 16,
     "excluded": 5114,
     "retry": 18,
-    "unresolved": 950
+    "unresolved": 949
   },
   "last_successful_at": "2026-12-24T05:17:45.140645+00:00",
   "duration_seconds": 599.31,

@@ -4029,17 +4029,33 @@
     "author_id": "ao_urawazakanote",
     "published_at": "2026-12-16T09:56:51+00:00",
     "first_seen_at": "2026-12-16T12:06:55.164988+00:00",
-    "last_seen_at": "2026-12-24T05:07:45.830704+00:00",
-    "status": "unresolved",
-    "reason": "坂道との関係や記事の種類を確定する情報が不足",
+    "last_seen_at": "2026-12-24T07:53:47.463777+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
     "categories": [
       "ライブ・コンサート"
     ],
     "members": [],
-    "songs": [],
-    "groups": [],
-    "decision_code": "insufficient",
-    "person_subjects": []
+    "songs": [
+      "元凶"
+    ],
+    "groups": [
+      "櫻坂46"
+    ],
+    "decision_code": "title",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {},
+      "t": {
+        "タオル": 8,
+        "ペンライト": 8,
+        "ライブ": 8,
+        "綺麗": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archive_review": true
   },
   {
     "id": "7c88f2ca8de5c60eb441",
