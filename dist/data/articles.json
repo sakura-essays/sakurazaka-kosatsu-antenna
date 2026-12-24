@@ -1,5 +1,44 @@
 [
   {
+    "id": "18c0a87b1dcef1dab2ca",
+    "url": "https://ameblo.jp/motokar/entry-12987866296.html",
+    "title": "紅白歌合戦における扱いの良し悪しが明らかになる...",
+    "author_id": "ameblo-motokar",
+    "published_at": "2026-12-23T22:47:00+00:00",
+    "first_seen_at": "2026-12-24T00:08:03.661912+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "b776c6524fd76768f393",
+    "url": "https://note.com/siragen/n/ne6469ab871ec",
+    "title": "「これまで」と「これから」の櫻坂 | CDTV『The growing up train』",
+    "author_id": "siragen",
+    "published_at": "2026-12-23T21:07:44+00:00",
+    "first_seen_at": "2026-12-24T00:08:03.661912+00:00",
+    "categories": [
+      "ダンス・パフォーマンス考察",
+      "ライブ・コンサート",
+      "楽曲・歌詞考察"
+    ],
+    "members": [],
+    "songs": [
+      "The growing up train"
+    ],
+    "groups": [
+      "櫻坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "f15be6ad4458957d0744",
     "url": "https://note.com/like_dill7264/n/ncce45791eb02",
     "title": "サンリオコラボ、可愛い選抜",
@@ -65258,20 +65297,10 @@
     "published_at": "2025-11-15T08:40:45+00:00",
     "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
     "categories": [
-      "楽曲・歌詞考察",
-      "ダンス・パフォーマンス考察",
-      "ライブ・コンサート",
-      "グループ運営・アイドル論",
-      "ファンダム・ファン文化"
+      "その他の感想・批評"
     ],
-    "members": [
-      "藤吉夏鈴"
-    ],
-    "songs": [
-      "Buddies",
-      "Unhappy birthday構文",
-      "ぐるぐるカーテン"
-    ],
+    "members": [],
+    "songs": [],
     "groups": [
       "乃木坂46",
       "櫻坂46"
@@ -109533,13 +109562,9 @@
     "published_at": "2023-12-31T05:04:09+00:00",
     "first_seen_at": "2026-11-29T02:33:56.966743+00:00",
     "categories": [
-      "ライブ・コンサート"
+      "その他の感想・批評"
     ],
-    "members": [
-      "村山美羽",
-      "佐々木久美",
-      "宮地すみれ"
-    ],
+    "members": [],
     "songs": [],
     "groups": [
       "日向坂46"
