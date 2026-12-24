@@ -6327,17 +6327,40 @@
     "author_id": "ameblo-motokar",
     "published_at": "2026-12-17T23:15:46+00:00",
     "first_seen_at": "2026-12-18T01:33:29.810687+00:00",
-    "last_seen_at": "2026-12-24T22:02:09.873315+00:00",
-    "status": "excluded",
-    "reason": "取得できた情報では坂道を主題とする記述がない",
+    "last_seen_at": "2026-12-24T23:47:57.434695+00:00",
+    "status": "published",
+    "reason": "公開RSSで確認できる坂道の対象と論評・活動",
     "categories": [
-      "その他の感想・批評"
+      "ダンス・パフォーマンス考察"
     ],
-    "members": [],
+    "members": [
+      "金村美玖"
+    ],
     "songs": [],
-    "groups": [],
-    "decision_code": "other_topic",
-    "person_subjects": []
+    "groups": [
+      "乃木坂46",
+      "日向坂46"
+    ],
+    "decision_code": "feed",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {
+        "p": {
+          "金村美玖": [
+            1,
+            8,
+            false
+          ]
+        }
+      },
+      "t": {
+        "ダンス": 8,
+        "出演": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archived_at": "2026-12-24T23:50:08.362928+00:00"
   },
   {
     "id": "b77395ab60dc88cf7649",
