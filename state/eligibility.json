@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T00:08:03.661912+00:00",
-  "collected_unique": 9481,
-  "new_auto_published": 2,
-  "new_auto_excluded": 0,
+  "updated_at": "2026-12-24T05:07:45.830704+00:00",
+  "collected_unique": 9456,
+  "new_auto_published": 0,
+  "new_auto_excluded": 3,
   "rechecked_and_published": 0,
   "retry_count": 18,
   "unresolved_count": 950,
@@ -23,19 +23,17 @@
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 2,
-    "p50": 0.0,
-    "max": 0.0
+    "count": 0,
+    "p50": null,
+    "max": null
   },
   "transitions": {
     "excluded -> excluded": 5111,
-    "new -> published": 2,
-    "new -> retry": 2,
+    "new -> excluded": 3,
     "pending -> pending": 15,
-    "published -> published": 10874,
-    "retry -> retry": 16,
-    "retry -> unresolved": 1,
-    "unresolved -> unresolved": 949
+    "published -> published": 10876,
+    "retry -> retry": 18,
+    "unresolved -> unresolved": 950
   },
   "decision_reasons": {
     "excluded: feed": 16,
@@ -43,7 +41,7 @@
     "excluded: insufficient": 255,
     "excluded: member": 1,
     "excluded: notice": 11,
-    "excluded: other_topic": 4329,
+    "excluded: other_topic": 4332,
     "excluded: title": 2,
     "pending: feed": 6,
     "pending: member": 1,
@@ -1905,10 +1903,9 @@
       "retry_rate_percent": 0.0
     },
     "nogizaka64.blogspot.com": {
-      "collected": 25,
       "unresolved": 2,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": null
     },
     "nogizakaisbeautiful.seesaa.net": {
       "tier": "A",
