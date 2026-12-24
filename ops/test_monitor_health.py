@@ -37,7 +37,10 @@ class Tests(unittest.TestCase):
         b=health("2",gen=1);a=health("1",gen=20);self.assertFalse(self.check(a,b)["recovery_eligible"])
         a=health("1",gen=31);self.assertTrue(self.check(a,b)["recovery_eligible"])
     def test_failed_verification(self):
-        a=health(gen=40);x=self.check(a,proofs={("1","1"):good_proof("failure")});self.assertTrue(x["recovery_eligible"]);self.assertEqual(x["incident_key"],"pages:1:1")
+        a=health(gen=40)
+        recent=good_proof("failure");self.assertFalse(self.check(a,proofs={("1","1"):recent})["recovery_eligible"])
+        old={**recent,"completed_at":at(minutes=30)}
+        x=self.check(a,proofs={("1","1"):old});self.assertTrue(x["recovery_eligible"]);self.assertEqual(x["incident_key"],"pages:1:1")
     def test_skipped_not_success(self):
         x=self.check(health(),proofs={("1","1"):good_proof("skipped")});self.assertEqual(x["severity"],"unknown")
     def test_future_timestamp(self):

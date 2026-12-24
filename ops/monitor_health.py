@@ -69,7 +69,8 @@ def evaluate(now, saved, live, request, runs, proofs):
     stale_public = lv and elapsed(now, live["last_rss_success_at"], hours=6)
     old_generation = sv and elapsed(now, saved["last_site_generation_success_at"], minutes=30)
     mismatch = sv and lv and not matching and old_generation
-    verification_failed = bool(old_generation and sp and sp["conclusion"] == "failure")
+    verification_failed = bool(old_generation and sp and sp["conclusion"] == "failure"
+                               and elapsed(now, sp["completed_at"], minutes=30))
     verified = bool(lp and lp["conclusion"] == "success"
                     and moment(lp["completed_at"]) is not None
                     and moment(lp["completed_at"]) <= now + dt.timedelta(minutes=5))
