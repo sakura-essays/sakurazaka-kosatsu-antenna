@@ -90711,19 +90711,63 @@
     "author_id": "blueorange",
     "published_at": "2026-09-09T15:35:19+00:00",
     "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
-    "last_seen_at": "2026-12-25T21:47:55.989029+00:00",
-    "status": "excluded",
-    "reason": "取得できた情報では坂道を主題とする記述がない",
+    "last_seen_at": "2026-12-25T23:34:28.570510+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
     "categories": [
-      "その他の感想・批評"
+      "ライブ・コンサート",
+      "グループ運営・アイドル論",
+      "ファンダム・ファン文化"
     ],
-    "members": [],
+    "members": [
+      "森本茉莉"
+    ],
     "songs": [],
     "groups": [
-      "櫻坂46"
+      "日向坂46"
     ],
-    "decision_code": "other_topic",
-    "person_subjects": []
+    "decision_code": "feed",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {
+        "p": {
+          "森本茉莉": [
+            1,
+            8,
+            false
+          ]
+        }
+      },
+      "t": {
+        "エッセイ": 8,
+        "ミーグリ": 8,
+        "ライブ": 8,
+        "人生": 8,
+        "人間性": 8,
+        "他人": 8,
+        "他者": 8,
+        "休養": 8,
+        "公式": 8,
+        "卒業": 8,
+        "印象": 8,
+        "感謝": 8,
+        "文章": 8,
+        "日向坂": 8,
+        "最寄": 8,
+        "森本茉莉": 8,
+        "気付": 8,
+        "目標": 8,
+        "相手": 8,
+        "立場": 8,
+        "素敵": 8,
+        "言葉": 8,
+        "過去": 8,
+        "電車": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archive_review": true
   },
   {
     "id": "ef26814bfa2cf4b7d702",
@@ -154805,6 +154849,62 @@
       },
       "src": "rss_summary"
     }
+  },
+  {
+    "id": "9f3dd7bd654c5719a902",
+    "url": "https://note.com/sonkami/n/nec2ede4c4a0f",
+    "title": "#89 「私なんて」と思う人に届く理由ーー人の可能性を信じ続けるTAKAHIRO先生という存在",
+    "author_id": "sonkami",
+    "published_at": "2026-03-12T20:52:28+00:00",
+    "first_seen_at": "2026-12-25T23:34:28.570510+00:00",
+    "last_seen_at": "2026-12-25T23:34:28.570510+00:00",
+    "status": "published",
+    "reason": "公開RSSで確認できる坂道の対象と論評・活動",
+    "categories": [
+      "ダンス・パフォーマンス考察",
+      "ライブ・コンサート",
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "decision_code": "feed",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {},
+      "t": {
+        "Amazon": 8,
+        "TAKAHIRO": 8,
+        "アメリカ": 8,
+        "オーディション": 8,
+        "ダンス": 8,
+        "ドキュメンタリー": 8,
+        "プロフェッショナル": 8,
+        "レコード": 8,
+        "先生": 8,
+        "前向": 8,
+        "大人": 8,
+        "大賞": 8,
+        "彼女達": 8,
+        "意識": 8,
+        "教育者": 8,
+        "最強": 8,
+        "櫻坂": 8,
+        "笑顔": 8,
+        "絶対": 8,
+        "背景": 8,
+        "著書": 8,
+        "行動": 8,
+        "表現": 8,
+        "言葉": 8,
+        "身口意": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archived_at": "2026-12-25T23:36:40.779646+00:00"
   },
   {
     "id": "e3d66f8985509cbd3732",
@@ -436881,6 +436981,65 @@
       "src": "rss_summary",
       "tags": true
     }
+  },
+  {
+    "id": "4cb66db7d50c02fdd63a",
+    "url": "https://masatomy.com/blog/ushinaitakunaikara",
+    "title": "乃木坂46『失いたくないから』歌詞解釈! 詩なのか？表現力の爆発",
+    "author_id": "masatomy.com",
+    "published_at": "2018-07-16T16:00:44+00:00",
+    "first_seen_at": "2026-12-25T23:34:28.570510+00:00",
+    "last_seen_at": "2026-12-25T23:34:28.570510+00:00",
+    "status": "published",
+    "reason": "見出しの坂道の対象と感想・実活動",
+    "categories": [
+      "楽曲・歌詞考察",
+      "グループ運営・アイドル論"
+    ],
+    "members": [],
+    "songs": [
+      "ぐるぐるカーテン"
+    ],
+    "groups": [
+      "乃木坂46"
+    ],
+    "decision_code": "title",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {
+        "p": {
+          "秋元康": [
+            1,
+            8,
+            false
+          ]
+        }
+      },
+      "t": {
+        "コンバース": 8,
+        "デビューシングル": 8,
+        "ミュージックビデオ": 8,
+        "一緒": 8,
+        "乃木坂": 12,
+        "告白": 8,
+        "夕立": 8,
+        "微熱": 8,
+        "校庭": 8,
+        "歌詞": 13,
+        "歌詞解釈": 8,
+        "爆発": 8,
+        "縁取": 8,
+        "蜃気楼": 8,
+        "表現": 9,
+        "表現力": 8,
+        "解釈": 8,
+        "雑談": 4
+      },
+      "src": "page_body",
+      "tags": true
+    },
+    "archive_origin": "author_archive",
+    "archived_at": "2026-12-25T23:36:40.779646+00:00"
   },
   {
     "id": "52491d7c95abb1c3bb34",
