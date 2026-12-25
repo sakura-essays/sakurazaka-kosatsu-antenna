@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-25T03:03:01.932274+00:00",
-  "collected_unique": 9511,
+  "updated_at": "2026-12-25T06:23:12.067731+00:00",
+  "collected_unique": 9483,
   "new_auto_published": 1,
-  "new_auto_excluded": 7,
+  "new_auto_excluded": 3,
   "rechecked_and_published": 0,
-  "retry_count": 25,
+  "retry_count": 26,
   "unresolved_count": 951,
   "manual_exceptions": 16,
   "member_without_group_count": 138,
@@ -19,7 +19,7 @@
     "unresolved: sensitive": 2
   },
   "overdue_in_retry": 0,
-  "fetch_failures": 0,
+  "fetch_failures": 2,
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
@@ -28,15 +28,14 @@
     "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 5125,
-    "new -> excluded": 7,
+    "excluded -> excluded": 5132,
+    "new -> excluded": 3,
     "new -> published": 1,
     "new -> retry": 1,
     "pending -> pending": 16,
-    "published -> published": 10884,
-    "retry -> retry": 24,
-    "retry -> unresolved": 1,
-    "unresolved -> unresolved": 950
+    "published -> published": 10885,
+    "retry -> retry": 25,
+    "unresolved -> unresolved": 951
   },
   "decision_reasons": {
     "excluded: feed": 16,
@@ -44,7 +43,7 @@
     "excluded: insufficient": 255,
     "excluded: member": 1,
     "excluded: notice": 11,
-    "excluded: other_topic": 4348,
+    "excluded: other_topic": 4351,
     "excluded: title": 2,
     "pending: feed": 6,
     "pending: member": 1,
@@ -56,10 +55,10 @@
     "published: feed": 1266,
     "published: member": 176,
     "published: tag": 256,
-    "published: title": 4834,
+    "published: title": 4835,
     "published: work": 167,
     "retry: fiction": 4,
-    "retry: insufficient": 21,
+    "retry: insufficient": 22,
     "unresolved: fiction": 38,
     "unresolved: insufficient": 910,
     "unresolved: notice": 1,
@@ -1341,9 +1340,11 @@
       "retry_rate_percent": 0.0
     },
     "kooly317": {
-      "collected": 17,
+      "collected": 18,
+      "collected_retry": 1,
+      "retry": 1,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 5.56
     },
     "korokke_da_yo": {
       "collected": 10,
@@ -1509,7 +1510,7 @@
     "lively_fennel526": {
       "collected": 55,
       "pending": 1,
-      "tier": "B",
+      "tier": "A",
       "retry_rate_percent": 0.0
     },
     "lofty_hyena7409": {
@@ -1920,9 +1921,8 @@
       "retry_rate_percent": 0.0
     },
     "nogizakaisbeautiful.seesaa.net": {
-      "collected": 14,
       "tier": "A",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": null
     },
     "noidolnolife": {
       "collected": 30,
@@ -2206,9 +2206,8 @@
       "retry_rate_percent": 0.0
     },
     "sakamichiwatcher.seesaa.net": {
-      "collected": 15,
       "tier": "A",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": null
     },
     "sakananosurimi": {
       "collected": 7,
