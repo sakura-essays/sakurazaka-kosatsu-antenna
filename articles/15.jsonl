@@ -45,7 +45,7 @@
 ["https://liquidmaniacs.hatenablog.com/entry/20110326/1301126195",{"author":"liquidmaniacs","found":"2026-12-21T21:51:41.615092+00:00","stage":"queued","published_at":"2011-03-26"}]
 ["https://liquidmaniacs.hatenablog.com/entry/20110403/1301817666",{"author":"liquidmaniacs","found":"2026-12-21T21:51:41.615092+00:00","stage":"queued","published_at":"2011-04-03"}]
 ["https://liquidmaniacs.hatenablog.com/entry/20111106/1320533434",{"author":"liquidmaniacs","found":"2026-12-21T21:51:41.615092+00:00","stage":"queued","published_at":"2011-11-06"}]
-["https://mikiki.tokyo.jp/articles/-/44279",{"author":"writer-d55b96361218af1c","found":"2026-12-19T13:36:59.733832+00:00","stage":"retry","failures":4,"error":"商業媒体の署名を確認できない","next":"2026-12-25T07:52:39.369301+00:00","checked":"2026-12-23T07:52:39.369301+00:00","version":"1c8c12cb212ea6be"}]
+["https://mikiki.tokyo.jp/articles/-/44279",{"author":"writer-d55b96361218af1c","found":"2026-12-19T13:36:59.733832+00:00","stage":"retry","failures":5,"error":"商業媒体の署名を確認できない","next":"2026-12-29T08:08:13.368116+00:00","checked":"2026-12-25T08:08:13.368116+00:00","version":"1c8c12cb212ea6be"}]
 ["https://mikiki.tokyo.jp/articles/-/46768",{"author":"writer-d55b96361218af1c","found":"2026-12-19T13:36:59.733832+00:00","stage":"queued"}]
 ["https://mineharu.hatenablog.jp/entry/2019/08/19/011044",{"author":"mineharu","found":"2026-12-22T07:58:23.704620+00:00","stage":"queued","published_at":"2019-08-19"}]
 ["https://nash96.hatenablog.com/entry/20150618/1434595577",{"author":"nash96","found":"2026-12-22T20:02:02.251035+00:00","stage":"queued","published_at":"2015-06-18"}]

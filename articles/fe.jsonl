@@ -1,3 +1,4 @@
+["https://ameblo.jp/0908ellie/entry-12739603158.html",{"author":"ameblo-0908ellie","found":"2026-12-25T08:08:13.368116+00:00","stage":"queued"}]
 ["https://ameblo.jp/raita0914/entry-12292687528.html",{"author":"ameblo-raita0914","found":"2026-12-18T23:05:53.954337+00:00","stage":"excluded","checked":"2026-12-23T07:52:39.369301+00:00","version":"1c8c12cb212ea6be","reason":"取得できた情報では坂道を主題とする記述がない","failures":0}]
 ["https://ameblo.jp/rsn48/entry-12942995007.html",{"author":"ameblo-rsn48","found":"2026-12-18T23:05:53.954337+00:00","stage":"unresolved","checked":"2026-12-20T13:48:06.611673+00:00","version":"1c8c12cb212ea6be","reason":"坂道との関係や記事の種類を確定する情報が不足","failures":0}]
 ["https://ameblo.jp/shin16legacy/entry-12547466482.html",{"author":"ameblo-shin16legacy","found":"2026-12-18T23:05:53.954337+00:00","stage":"queued"}]
@@ -98,3 +99,5 @@
 ["https://yahen.hatenablog.jp/entry/2013/10/02/020339",{"author":"yahen","found":"2026-12-24T23:47:57.434695+00:00","stage":"queued","title":"火曜日…","published_at":"2013-10-02"}]
 ["https://yahen.hatenablog.jp/entry/2013/10/24/233000",{"author":"yahen","found":"2026-12-24T23:47:57.434695+00:00","stage":"queued","title":"木曜日…","published_at":"2013-10-24"}]
 ["https://yahen.hatenablog.jp/entry/2013/11/26/023416",{"author":"yahen","found":"2026-12-24T23:47:57.434695+00:00","stage":"queued","title":"月曜日…","published_at":"2013-11-26"}]
+["https://zanzowdays.hatenablog.jp/entry/2020/11/21/103450",{"author":"zanzowdays","found":"2026-12-25T08:08:13.368116+00:00","stage":"queued","published_at":"2020-11-21"}]
+["https://zanzowdays.hatenablog.jp/entry/2024/01/08/093844",{"author":"zanzowdays","found":"2026-12-25T08:08:13.368116+00:00","stage":"queued","published_at":"2024-01-08"}]

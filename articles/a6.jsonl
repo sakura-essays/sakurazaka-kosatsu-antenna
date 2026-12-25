@@ -50,7 +50,7 @@
 ["https://nash96.hatenablog.com/entry/20170618/1497797825",{"author":"nash96","found":"2026-12-22T20:02:02.251035+00:00","stage":"queued","title":"総選挙で結婚宣言されたら僕ならどうなるか？","published_at":"2017-06-18","tags":["AKB48"]}]
 ["https://noidolnolife.hatenablog.jp/entry/2016/03/13/230932",{"author":"noidolnolife","found":"2026-12-23T07:52:39.369301+00:00","stage":"queued","published_at":"2016-03-13"}]
 ["https://noidolnolife.hatenablog.jp/entry/2016/10/06/005522",{"author":"noidolnolife","found":"2026-12-23T07:52:39.369301+00:00","stage":"queued","title":"くしゃみ","published_at":"2016-10-06"}]
-["https://note.com/777incage/n/n6934f1115e38",{"author":"777incage","found":"2026-12-19T17:55:50.029734+00:00","stage":"queued","title":"チケットサイトはなぜ「システム利用料」を取るのか その2 ","published_at":"2026-03-18T12:21:28+00:00"}]
+["https://note.com/777incage/n/n6934f1115e38",{"author":"777incage","found":"2026-12-19T17:55:50.029734+00:00","stage":"excluded","title":"チケットサイトはなぜ「システム利用料」を取るのか その2 ","published_at":"2026-03-18T12:21:28+00:00","checked":"2026-12-25T08:08:13.368116+00:00","version":"1c8c12cb212ea6be","reason":"取得できた情報では坂道を主題とする記述がない","failures":0}]
 ["https://note.com/fwsuk5150_0220/n/n7cb048cb8255",{"author":"fwsuk5150_0220","found":"2026-12-21T07:55:37.828757+00:00","stage":"queued","title":"【fuwaラジオアーカイブス管理人日誌】#2 運用までの道のり","published_at":"2026-10-18T07:35:14+00:00"}]
 ["https://note.com/kanyakoshi/n/n975dd6ac366a",{"author":"kanyakoshi","found":"2026-12-22T20:02:02.251035+00:00","stage":"queued","title":"#12 noteを初めて4ヶ月。2026年上半期を振り返る。","published_at":"2026-07-30T04:32:30+00:00"}]
 ["https://note.com/mofco_0602/n/na670b9d835e6",{"author":"mofco_0602","found":"2026-12-24T19:40:49.559607+00:00","stage":"queued","title":"行く人と、残る人","published_at":"2022-03-31T14:59:32+00:00"}]
@@ -103,3 +103,4 @@
 ["https://www.cinra.net/article/review-201803-bish",{"author":"writer-18b3ae02c98be896","found":"2026-12-19T13:36:59.733832+00:00","stage":"queued"}]
 ["https://www.poi-lab.com/2025/10/pretty-guardian-sailor-moon-the-super-live-japan-china.html",{"author":"poi-lab.com","found":"2026-12-19T06:59:01.740543+00:00","stage":"unresolved","checked":"2026-12-24T07:53:47.463777+00:00","version":"1c8c12cb212ea6be","reason":"坂道との関係や記事の種類を確定する情報が不足","failures":0}]
 ["https://yahen.hatenablog.jp/entry/2014/04/28/022600",{"author":"yahen","found":"2026-12-24T23:47:57.434695+00:00","stage":"queued","title":"片付けよう…","published_at":"2014-04-28"}]
+["https://zanzowdays.hatenablog.jp/entry/2026/02/06/125948",{"author":"zanzowdays","found":"2026-12-25T08:08:13.368116+00:00","stage":"queued","title":"新百合ヶ丘Chit Chatで平松くん・棚木くんとライブ（2024.9ふり返り）","published_at":"2026-02-13"}]
