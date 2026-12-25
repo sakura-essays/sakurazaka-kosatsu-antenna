@@ -76,7 +76,7 @@
 ["https://osakaalpina.hatenablog.com/entry/2024/01/21/070338",{"author":"osakaalpina","found":"2026-12-23T19:42:51.758766+00:00","stage":"queued","published_at":"2024-01-21"}]
 ["https://osakaalpina.hatenablog.com/entry/2024/02/16/210336",{"author":"osakaalpina","found":"2026-12-23T19:42:51.758766+00:00","stage":"queued","published_at":"2024-02-16"}]
 ["https://osakaalpina.hatenablog.com/entry/2024/03/18/215228",{"author":"osakaalpina","found":"2026-12-23T19:42:51.758766+00:00","stage":"queued","published_at":"2024-03-18"}]
-["https://realsound.jp/2026/04/post-2376233.html",{"author":"writer-ca2407cea94062c9","found":"2026-12-19T13:36:59.733832+00:00","stage":"retry","failures":1,"error":"'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte","next":"2026-12-25T05:47:57.434695+00:00","checked":"2026-12-24T23:47:57.434695+00:00","version":"1c8c12cb212ea6be"}]
+["https://realsound.jp/2026/04/post-2376233.html",{"author":"writer-ca2407cea94062c9","found":"2026-12-19T13:36:59.733832+00:00","stage":"retry","failures":2,"error":"商業媒体の署名を確認できない","next":"2026-12-26T07:28:19.494065+00:00","checked":"2026-12-25T19:28:19.494065+00:00","version":"1c8c12cb212ea6be"}]
 ["https://realsound.jp/movie/2026/11/post-2591363.html",{"author":"writer-fa9b14e0f8601e37","found":"2026-12-19T13:36:59.733832+00:00","stage":"queued"}]
 ["https://ryo-kng.hatenablog.com/entry/2022/11/06/205950",{"author":"ryo-kng","found":"2026-12-23T23:52:47.921003+00:00","stage":"queued","published_at":"2022-11-06"}]
 ["https://ryo-kng.hatenablog.com/entry/2024/12/08/205354",{"author":"ryo-kng","found":"2026-12-23T23:52:47.921003+00:00","stage":"queued","title":"Today's Shot : Dec. 8, 2024","published_at":"2024-12-08"}]

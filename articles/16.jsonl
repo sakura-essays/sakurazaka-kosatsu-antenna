@@ -93,6 +93,6 @@
 ["https://tunabook03.hatenablog.com/entry/2018/09/16/200058",{"author":"tunabook03","found":"2026-12-24T19:40:49.559607+00:00","stage":"queued","published_at":"2018-09-16"}]
 ["https://tyunenhiroyuki.hatenablog.com/entry/2021/11/10/180000",{"author":"tyunenhiroyuki","found":"2026-12-24T23:47:57.434695+00:00","stage":"queued","title":"アニメ「聲の形」を観るものの「養老天命反転地」が気になる","published_at":"2021-11-10"}]
 ["https://tyunenhiroyuki.hatenablog.com/entry/2023/09/02/180000",{"author":"tyunenhiroyuki","found":"2026-12-24T23:47:57.434695+00:00","stage":"queued","title":"Uber Eatsの配達用にHONDA LEAD125を買う","published_at":"2023-09-02","tags":["配達"]}]
-["https://www.cinra.net/article/202603-tbsdocs_hrtkzmcl",{"author":"writer-5cbfc7ffd7e924db","found":"2026-12-19T13:36:59.733832+00:00","stage":"queued"}]
+["https://www.cinra.net/article/202603-tbsdocs_hrtkzmcl",{"author":"writer-5cbfc7ffd7e924db","found":"2026-12-19T13:36:59.733832+00:00","stage":"retry","failures":1,"error":"商業媒体の署名を確認できない","next":"2026-12-26T01:28:19.494065+00:00","checked":"2026-12-25T19:28:19.494065+00:00","version":"1c8c12cb212ea6be"}]
 ["https://yahen.hatenablog.jp/entry/2014/02/03/023858",{"author":"yahen","found":"2026-12-24T23:47:57.434695+00:00","stage":"queued","title":"ちゅうにゅう…","published_at":"2014-02-03"}]
 ["https://zanzowdays.hatenablog.jp/entry/2020/07/25/211342",{"author":"zanzowdays","found":"2026-12-25T08:08:13.368116+00:00","stage":"queued","title":"閉店予定のGOODMANに残像カフェで出演します（※GOODMANは閉店後復活しています）","published_at":"2020-07-25"}]

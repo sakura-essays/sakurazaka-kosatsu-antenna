@@ -69,7 +69,7 @@
 ["https://osakaalpina.hatenablog.com/entry/2024/01/09/071425",{"author":"osakaalpina","found":"2026-12-23T19:42:51.758766+00:00","stage":"queued","published_at":"2024-01-09"}]
 ["https://osakaalpina.hatenablog.com/entry/2025/03/21/235410",{"author":"osakaalpina","found":"2026-12-23T19:42:51.758766+00:00","stage":"queued","published_at":"2025-03-21"}]
 ["https://pata-gent46.hatenablog.com/entry/2020/05/02/173314",{"author":"pata-gent46","found":"2026-12-23T19:42:51.758766+00:00","stage":"queued","published_at":"2020-05-02"}]
-["https://press.moviewalker.jp/news/article/1317125/",{"author":"writer-af392a9e877315a3","found":"2026-12-19T13:36:59.733832+00:00","stage":"retry","failures":3,"error":"商業媒体の署名を確認できない","next":"2026-12-25T07:53:47.463777+00:00","checked":"2026-12-24T07:53:47.463777+00:00","version":"1c8c12cb212ea6be"}]
+["https://press.moviewalker.jp/news/article/1317125/",{"author":"writer-af392a9e877315a3","found":"2026-12-19T13:36:59.733832+00:00","stage":"retry","failures":4,"error":"商業媒体の署名を確認できない","next":"2026-12-27T19:28:19.494065+00:00","checked":"2026-12-25T19:28:19.494065+00:00","version":"1c8c12cb212ea6be"}]
 ["https://ryo-kng.hatenablog.com/entry/2014/01/13/214212",{"author":"ryo-kng","found":"2026-12-23T23:52:47.921003+00:00","stage":"queued","published_at":"2014-01-13"}]
 ["https://ryo-kng.hatenablog.com/entry/2015/01/20/223851",{"author":"ryo-kng","found":"2026-12-23T23:52:47.921003+00:00","stage":"queued","published_at":"2015-01-20"}]
 ["https://ryo-kng.hatenablog.com/entry/2015/02/27/212314",{"author":"ryo-kng","found":"2026-12-23T23:52:47.921003+00:00","stage":"queued","published_at":"2015-02-27"}]

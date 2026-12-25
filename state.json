@@ -350,12 +350,24 @@
           "limited": false,
           "failures": 0
         },
-        "https://akabaneouji.blogspot.com/sitemap.xml": {},
-        "https://akabaneouji.blogspot.com/search?updated-max=2026-11-20T12%3A00%3A00%2B09%3A00&max-results=12": {}
+        "https://akabaneouji.blogspot.com/sitemap.xml": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
+        "https://akabaneouji.blogspot.com/search?updated-max=2026-11-20T12%3A00%3A00%2B09%3A00&max-results=12": {},
+        "https://akabaneouji.blogspot.com/sitemap.xml?page=1": {},
+        "https://akabaneouji.blogspot.com/sitemap.xml?page=2": {},
+        "https://akabaneouji.blogspot.com/sitemap.xml?page=3": {},
+        "https://akabaneouji.blogspot.com/sitemap.xml?page=4": {},
+        "https://akabaneouji.blogspot.com/sitemap.xml?page=5": {},
+        "https://akabaneouji.blogspot.com/sitemap.xml?page=6": {},
+        "https://akabaneouji.blogspot.com/sitemap.xml?page=7": {},
+        "https://akabaneouji.blogspot.com/sitemap.xml?page=8": {}
       },
       "status": "in_progress",
-      "last": "2026-12-18T14:26:32.403445+00:00",
-      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "last": "2026-12-25T19:28:19.494065+00:00",
+      "last_success": "2026-12-25T19:28:19.494065+00:00",
       "seeded": true,
       "next": ""
     },
@@ -367,14 +379,19 @@
           "limited": false,
           "failures": 0
         },
-        "https://ameblo.jp/1012a5": {},
+        "https://ameblo.jp/1012a5": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://ameblo.jp/1012a5/entrylist-2.html": {},
         "https://ameblo.jp/1012a5/archive-202612.html": {},
-        "https://ameblo.jp/1012a5/theme-10083710027.html": {}
+        "https://ameblo.jp/1012a5/theme-10083710027.html": {},
+        "https://ameblo.jp/1012a5/page-2.html": {}
       },
       "status": "in_progress",
-      "last": "2026-12-18T14:26:32.403445+00:00",
-      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "last": "2026-12-25T19:28:19.494065+00:00",
+      "last_success": "2026-12-25T19:28:19.494065+00:00",
       "seeded": true,
       "next": ""
     },
@@ -386,14 +403,19 @@
           "limited": false,
           "failures": 0
         },
-        "https://ameblo.jp/5151-555666": {},
+        "https://ameblo.jp/5151-555666": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://ameblo.jp/5151-555666/entrylist-2.html": {},
         "https://ameblo.jp/5151-555666/archive-202612.html": {},
-        "https://ameblo.jp/5151-555666/theme-10105713301.html": {}
+        "https://ameblo.jp/5151-555666/theme-10105713301.html": {},
+        "https://ameblo.jp/5151-555666/page-2.html": {}
       },
       "status": "in_progress",
-      "last": "2026-12-18T14:26:32.403445+00:00",
-      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "last": "2026-12-25T19:28:19.494065+00:00",
+      "last_success": "2026-12-25T19:28:19.494065+00:00",
       "seeded": true,
       "next": ""
     },
@@ -470,18 +492,23 @@
           "limited": false,
           "failures": 0
         },
-        "https://ameblo.jp/collection-moto-0717": {},
+        "https://ameblo.jp/collection-moto-0717": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://ameblo.jp/collection-moto-0717/entrylist-2.html": {},
         "https://ameblo.jp/collection-moto-0717/archive-202612.html": {},
         "https://ameblo.jp/collection-moto-0717/theme-10099701656.html": {},
         "https://ameblo.jp/collection-moto-0717/entrylist-3.html": {},
         "https://ameblo.jp/collection-moto-0717/entrylist-4.html": {},
         "https://ameblo.jp/collection-moto-0717/entrylist-5.html": {},
-        "https://ameblo.jp/collection-moto-0717/entrylist-100.html": {}
+        "https://ameblo.jp/collection-moto-0717/entrylist-100.html": {},
+        "https://ameblo.jp/collection-moto-0717/page-2.html": {}
       },
       "status": "in_progress",
-      "last": "2026-12-18T14:26:32.403445+00:00",
-      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "last": "2026-12-25T19:28:19.494065+00:00",
+      "last_success": "2026-12-25T19:28:19.494065+00:00",
       "seeded": true,
       "next": ""
     },
@@ -696,7 +723,11 @@
           "limited": false,
           "failures": 0
         },
-        "https://burning.doorblog.jp/sitemap.xml": {},
+        "https://burning.doorblog.jp/sitemap.xml": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://burning.doorblog.jp/?p=2": {},
         "https://burning.doorblog.jp/?p=3": {},
         "https://burning.doorblog.jp/?p=4": {},
@@ -733,11 +764,123 @@
         "https://burning.doorblog.jp/archives/cat_1118741.html": {},
         "https://burning.doorblog.jp/archives/cat_1118740.html": {},
         "https://burning.doorblog.jp/archives/cat_1118743.html": {},
-        "https://burning.doorblog.jp/archives/cat_1278092.html": {}
+        "https://burning.doorblog.jp/archives/cat_1278092.html": {},
+        "https://burning.doorblog.jp/archives/sitemap_index.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2024-11.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2024-10.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2024-09.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2024-08.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2024-07.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2024-06.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2024-05.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2024-04.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2024-03.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2024-02.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2024-01.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2023-12.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2023-11.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2023-10.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2023-09.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2023-08.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2023-07.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2023-06.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2023-05.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2023-04.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2023-03.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2023-02.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2022-08.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2022-07.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2022-06.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2022-05.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2022-02.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2022-01.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2021-12.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2021-11.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2021-10.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2021-09.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2021-08.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2021-07.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2021-06.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2021-05.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2021-04.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2021-03.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2021-02.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2021-01.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2020-12.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2020-11.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2020-10.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2020-09.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2020-08.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2020-07.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2020-06.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2020-05.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2020-04.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2020-03.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2020-02.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2020-01.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2019-12.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2019-11.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2019-10.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2019-09.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2019-08.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2019-07.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2019-06.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2019-05.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2019-04.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2019-03.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2019-02.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2019-01.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2018-12.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2018-11.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2018-10.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2018-09.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2018-08.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2018-07.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2018-06.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2018-05.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2018-04.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2018-03.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2018-02.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2018-01.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2017-12.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2017-11.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2017-10.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2017-09.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2017-08.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2017-07.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2017-06.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2017-05.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2017-04.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2017-03.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2017-02.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2017-01.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2016-12.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2016-11.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2016-10.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2016-09.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2016-08.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2016-07.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2016-06.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2016-05.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2016-04.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2016-03.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2016-02.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2016-01.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2015-12.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2015-11.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2015-10.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2015-09.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2015-08.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2015-07.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2015-06.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2015-05.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2015-04.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2013-10.xml": {},
+        "https://burning.doorblog.jp/archives/sitemap_articles_2013-09.xml": {}
       },
       "status": "in_progress",
-      "last": "2026-12-18T14:26:32.403445+00:00",
-      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "last": "2026-12-25T19:28:19.494065+00:00",
+      "last_success": "2026-12-25T19:28:19.494065+00:00",
       "seeded": true,
       "next": ""
     },
@@ -14908,6 +15051,239 @@
       "last_success": "2026-12-25T08:08:13.368116+00:00",
       "seeded": true,
       "next": ""
+    },
+    "pokapokarin": {
+      "home": "https://note.com/pokapokarin",
+      "pages": {
+        "https://note.com/pokapokarin/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        }
+      },
+      "status": "limited",
+      "last": "2026-12-25T19:28:19.494065+00:00",
+      "last_success": "2026-12-25T19:28:19.494065+00:00",
+      "seeded": true,
+      "next": "2027-02-23T19:28:19.494065+00:00",
+      "reason": "公開一覧の終端を確認できない。公開経路の再確認を待つ"
+    },
+    "polyscore": {
+      "home": "https://note.com/polyscore",
+      "pages": {
+        "https://note.com/polyscore/all": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-25T19:28:19.494065+00:00",
+      "last_success": "2026-12-25T19:28:19.494065+00:00",
+      "seeded": true,
+      "next": "2027-02-23T19:28:19.494065+00:00"
+    },
+    "ponoponono": {
+      "home": "https://note.com/ponoponono",
+      "pages": {
+        "https://note.com/ponoponono/all": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-25T19:28:19.494065+00:00",
+      "last_success": "2026-12-25T19:28:19.494065+00:00",
+      "seeded": true,
+      "next": "2027-02-23T19:28:19.494065+00:00"
+    },
+    "ponzu_1220": {
+      "home": "https://note.com/ponzu_1220",
+      "pages": {
+        "https://note.com/ponzu_1220/all": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-25T19:28:19.494065+00:00",
+      "last_success": "2026-12-25T19:28:19.494065+00:00",
+      "seeded": true,
+      "next": "2027-02-23T19:28:19.494065+00:00"
+    },
+    "quomoeer": {
+      "home": "https://note.com/quomoeer",
+      "pages": {
+        "https://note.com/quomoeer/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        }
+      },
+      "status": "limited",
+      "last": "2026-12-25T19:28:19.494065+00:00",
+      "last_success": "2026-12-25T19:28:19.494065+00:00",
+      "seeded": true,
+      "next": "2027-02-23T19:28:19.494065+00:00",
+      "reason": "公開一覧の終端を確認できない。公開経路の再確認を待つ"
+    },
+    "qururi_46": {
+      "home": "https://note.com/qururi_46",
+      "pages": {
+        "https://note.com/qururi_46/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        }
+      },
+      "status": "limited",
+      "last": "2026-12-25T19:28:19.494065+00:00",
+      "last_success": "2026-12-25T19:28:19.494065+00:00",
+      "seeded": true,
+      "next": "2027-02-23T19:28:19.494065+00:00",
+      "reason": "公開一覧の終端を確認できない。公開経路の再確認を待つ"
+    },
+    "r1242": {
+      "home": "https://note.com/r1242",
+      "pages": {
+        "https://note.com/r1242/all": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-25T19:28:19.494065+00:00",
+      "last_success": "2026-12-25T19:28:19.494065+00:00",
+      "seeded": true,
+      "next": "2027-02-23T19:28:19.494065+00:00"
+    },
+    "rayseimiya": {
+      "home": "https://note.com/rayseimiya",
+      "pages": {
+        "https://note.com/rayseimiya/all": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-25T19:28:19.494065+00:00",
+      "last_success": "2026-12-25T19:28:19.494065+00:00",
+      "seeded": true,
+      "next": "2027-02-23T19:28:19.494065+00:00"
+    },
+    "ready_crocus7691": {
+      "home": "https://note.com/ready_crocus7691",
+      "pages": {
+        "https://note.com/ready_crocus7691/all": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-25T19:28:19.494065+00:00",
+      "last_success": "2026-12-25T19:28:19.494065+00:00",
+      "seeded": true,
+      "next": "2027-02-23T19:28:19.494065+00:00"
+    },
+    "reru1003": {
+      "home": "https://note.com/reru1003",
+      "pages": {
+        "https://note.com/reru1003/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        }
+      },
+      "status": "limited",
+      "last": "2026-12-25T19:28:19.494065+00:00",
+      "last_success": "2026-12-25T19:28:19.494065+00:00",
+      "seeded": true,
+      "next": "2027-02-23T19:28:19.494065+00:00",
+      "reason": "公開一覧の終端を確認できない。公開経路の再確認を待つ"
+    },
+    "result33": {
+      "home": "https://note.com/result33",
+      "pages": {
+        "https://note.com/result33/all": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-25T19:28:19.494065+00:00",
+      "last_success": "2026-12-25T19:28:19.494065+00:00",
+      "seeded": true,
+      "next": "2027-02-23T19:28:19.494065+00:00"
+    },
+    "rich_echium506": {
+      "home": "https://note.com/rich_echium506",
+      "pages": {
+        "https://note.com/rich_echium506/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        },
+        "https://note.com/rich_echium506/m/m75bf43b8033a": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-25T19:28:19.494065+00:00",
+      "last_success": "2026-12-25T19:28:19.494065+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "richnoise": {
+      "home": "https://note.com/richnoise",
+      "pages": {
+        "https://note.com/richnoise/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        }
+      },
+      "status": "limited",
+      "last": "2026-12-25T19:28:19.494065+00:00",
+      "last_success": "2026-12-25T19:28:19.494065+00:00",
+      "seeded": true,
+      "next": "2027-02-23T19:28:19.494065+00:00",
+      "reason": "公開一覧の終端を確認できない。公開経路の再確認を待つ"
+    },
+    "rivzerooooo": {
+      "home": "https://note.com/rivzerooooo",
+      "pages": {
+        "https://note.com/rivzerooooo/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        },
+        "https://note.com/rivzerooooo/m/mfa1887c6b4b5": {},
+        "https://note.com/rivzerooooo/m/m7f62a45c3499": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-25T19:28:19.494065+00:00",
+      "last_success": "2026-12-25T19:28:19.494065+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "rollallo": {
+      "home": "https://note.com/rollallo",
+      "pages": {
+        "https://note.com/rollallo/all": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-25T19:28:19.494065+00:00",
+      "last_success": "2026-12-25T19:28:19.494065+00:00",
+      "seeded": true,
+      "next": "2027-02-23T19:28:19.494065+00:00"
     }
   },
   "cooldowns": {}
