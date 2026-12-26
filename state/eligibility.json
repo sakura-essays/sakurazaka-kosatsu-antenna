@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-26T16:03:56.950484+00:00",
+  "updated_at": "2026-12-26T17:44:39.774571+00:00",
   "collected_unique": 9461,
-  "new_auto_published": 3,
-  "new_auto_excluded": 1,
+  "new_auto_published": 0,
+  "new_auto_excluded": 0,
   "rechecked_and_published": 0,
-  "retry_count": 33,
-  "unresolved_count": 964,
+  "retry_count": 34,
+  "unresolved_count": 965,
   "manual_exceptions": 18,
   "member_without_group_count": 141,
   "member_without_group_by_decision": {
@@ -23,20 +23,18 @@
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 3,
-    "p50": 0.0,
-    "max": 0.0
+    "count": 0,
+    "p50": null,
+    "max": null
   },
   "transitions": {
-    "excluded -> excluded": 5164,
-    "new -> excluded": 1,
-    "new -> published": 3,
-    "new -> retry": 4,
+    "excluded -> excluded": 5165,
+    "new -> retry": 2,
     "pending -> pending": 18,
-    "published -> published": 10906,
-    "retry -> retry": 29,
-    "retry -> unresolved": 3,
-    "unresolved -> unresolved": 961
+    "published -> published": 10909,
+    "retry -> retry": 32,
+    "retry -> unresolved": 1,
+    "unresolved -> unresolved": 964
   },
   "decision_reasons": {
     "excluded: feed": 16,
@@ -59,9 +57,9 @@
     "published: title": 4847,
     "published: work": 167,
     "retry: fiction": 3,
-    "retry: insufficient": 30,
+    "retry: insufficient": 31,
     "unresolved: fiction": 41,
-    "unresolved: insufficient": 920,
+    "unresolved: insufficient": 921,
     "unresolved: notice": 1,
     "unresolved: sensitive": 2
   },
@@ -525,9 +523,11 @@
     },
     "bellcy23": {
       "collected": 25,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 7,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 4.0
     },
     "biryanist": {
       "collected": 5,
@@ -958,9 +958,11 @@
     },
     "hattori823": {
       "collected": 25,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 10,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 4.0
     },
     "hayashi10": {
       "collected": 25,
@@ -1629,11 +1631,11 @@
     },
     "me-me-koyagi": {
       "collected": 30,
-      "collected_retry": 3,
-      "retry": 3,
-      "unresolved": 16,
+      "collected_retry": 2,
+      "retry": 2,
+      "unresolved": 17,
       "tier": "B",
-      "retry_rate_percent": 10.0
+      "retry_rate_percent": 6.67
     },
     "mell15": {
       "collected": 12,
