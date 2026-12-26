@@ -125637,6 +125637,60 @@
     "person_subjects": []
   },
   {
+    "id": "4c1e7c4ac04ac36befbf",
+    "url": "https://comeon46.hatenablog.com/entry/2014/10/19/130129",
+    "title": "乃木坂の3倍の規模？驚異の「LINEオーディション」",
+    "author_id": "comeon46",
+    "published_at": "2014-10-19T04:01:29+00:00",
+    "first_seen_at": "2026-12-26T07:50:01.602266+00:00",
+    "last_seen_at": "2026-12-26T07:50:01.602266+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
+    "categories": [
+      "グループ運営・アイドル論"
+    ],
+    "members": [
+      "橋本奈々未"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "decision_code": "title",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {
+        "p": {
+          "橋本奈々未": [
+            1,
+            8,
+            false
+          ]
+        }
+      },
+      "t": {
+        "SKE48": 8,
+        "インタビュー": 8,
+        "オーディション": 9,
+        "ソニーミュージック": 8,
+        "デビュー": 8,
+        "ニュース": 12,
+        "ファン": 8,
+        "乃木坂": 8,
+        "募集": 8,
+        "応募": 8,
+        "期生": 8,
+        "気軽": 8,
+        "演技": 8,
+        "過去": 8
+      },
+      "src": "page_body",
+      "tags": true
+    },
+    "archive_origin": "author_archive",
+    "archive_review": true
+  },
+  {
     "id": "4986ae6abb00e57ba000",
     "url": "https://liquidmaniacs.hatenablog.com/entry/20140319/1395200250",
     "title": "退院",
