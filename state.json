@@ -715,14 +715,19 @@
           "limited": false,
           "failures": 0
         },
-        "https://ameblo.jp/kablogkun": {},
+        "https://ameblo.jp/kablogkun": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://ameblo.jp/kablogkun/entrylist-2.html": {},
         "https://ameblo.jp/kablogkun/archive-202612.html": {},
-        "https://ameblo.jp/kablogkun/theme-10117742395.html": {}
+        "https://ameblo.jp/kablogkun/theme-10117742395.html": {},
+        "https://ameblo.jp/kablogkun/page-2.html": {}
       },
       "status": "in_progress",
-      "last": "2026-12-18T14:26:32.403445+00:00",
-      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "last": "2026-12-26T18:25:46.684220+00:00",
+      "last_success": "2026-12-26T18:25:46.684220+00:00",
       "seeded": true,
       "next": ""
     },
@@ -734,13 +739,18 @@
           "limited": false,
           "failures": 0
         },
-        "https://ameblo.jp/kakki-only": {},
+        "https://ameblo.jp/kakki-only": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://ameblo.jp/kakki-only/archive-202612.html": {},
-        "https://ameblo.jp/kakki-only/theme-10111910026.html": {}
+        "https://ameblo.jp/kakki-only/theme-10111910026.html": {},
+        "https://ameblo.jp/kakki-only/page-2.html": {}
       },
       "status": "in_progress",
-      "last": "2026-12-18T14:26:32.403445+00:00",
-      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "last": "2026-12-26T18:25:46.684220+00:00",
+      "last_success": "2026-12-26T18:25:46.684220+00:00",
       "seeded": true,
       "next": ""
     },
@@ -752,16 +762,22 @@
           "limited": false,
           "failures": 0
         },
-        "https://asloop-itidai.blog.jp/sitemap.xml": {},
+        "https://asloop-itidai.blog.jp/sitemap.xml": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://asloop-itidai.blog.jp/?p=2": {},
         "https://asloop-itidai.blog.jp/archives/cat_277772.html": {},
         "https://asloop-itidai.blog.jp/archives/cat_277773.html": {},
         "https://asloop-itidai.blog.jp/archives/2022-02.html": {},
-        "https://asloop-itidai.blog.jp/archives/cat_277771.html": {}
+        "https://asloop-itidai.blog.jp/archives/cat_277771.html": {},
+        "https://asloop-itidai.blog.jp/archives/sitemap_index.xml": {},
+        "https://asloop-itidai.blog.jp/archives/sitemap_articles_2022-02.xml": {}
       },
       "status": "in_progress",
-      "last": "2026-12-18T14:26:32.403445+00:00",
-      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "last": "2026-12-26T18:25:46.684220+00:00",
+      "last_success": "2026-12-26T18:25:46.684220+00:00",
       "seeded": true,
       "next": ""
     },
@@ -942,7 +958,11 @@
           "limited": false,
           "failures": 0
         },
-        "https://gomashio-salad.com/sitemap.xml": {},
+        "https://gomashio-salad.com/sitemap.xml": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://gomashio-salad.com/wp-sitemap.xml": {},
         "https://gomashio-salad.com/page/2/": {},
         "https://gomashio-salad.com/page/3/": {},
@@ -954,11 +974,15 @@
         "https://gomashio-salad.com/category/life/": {},
         "https://gomashio-salad.com/category/earn/": {},
         "https://gomashio-salad.com/category/my-life/": {},
-        "https://gomashio-salad.com/category/pick-up/": {}
+        "https://gomashio-salad.com/category/pick-up/": {},
+        "https://gomashio-salad.com/sitemap-misc.xml": {},
+        "https://gomashio-salad.com/category-sitemap.xml": {},
+        "https://gomashio-salad.com/post-sitemap.xml": {},
+        "https://gomashio-salad.com/page-sitemap.xml": {}
       },
       "status": "in_progress",
-      "last": "2026-12-18T14:26:32.403445+00:00",
-      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "last": "2026-12-26T18:25:46.684220+00:00",
+      "last_success": "2026-12-26T18:25:46.684220+00:00",
       "seeded": true,
       "next": ""
     },
@@ -1253,18 +1277,23 @@
           "limited": false,
           "failures": 0
         },
-        "https://ameblo.jp/shin16legacy": {},
+        "https://ameblo.jp/shin16legacy": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://ameblo.jp/shin16legacy/entrylist-2.html": {},
         "https://ameblo.jp/shin16legacy/archive-202612.html": {},
         "https://ameblo.jp/shin16legacy/theme-10024571173.html": {},
         "https://ameblo.jp/shin16legacy/entrylist-3.html": {},
         "https://ameblo.jp/shin16legacy/entrylist-4.html": {},
         "https://ameblo.jp/shin16legacy/entrylist-5.html": {},
-        "https://ameblo.jp/shin16legacy/entrylist-9.html": {}
+        "https://ameblo.jp/shin16legacy/entrylist-9.html": {},
+        "https://ameblo.jp/shin16legacy/page-2.html": {}
       },
       "status": "in_progress",
-      "last": "2026-12-18T23:05:53.954337+00:00",
-      "last_success": "2026-12-18T23:05:53.954337+00:00",
+      "last": "2026-12-26T18:25:46.684220+00:00",
+      "last_success": "2026-12-26T18:25:46.684220+00:00",
       "seeded": true,
       "next": ""
     },
@@ -15832,6 +15861,254 @@
       "last_success": "2026-12-26T07:50:01.602266+00:00",
       "seeded": true,
       "next": "2027-02-24T07:50:01.602266+00:00",
+      "reason": "公開一覧の終端を確認できない。公開経路の再確認を待つ"
+    },
+    "skr_souken": {
+      "home": "https://note.com/skr_souken",
+      "pages": {
+        "https://note.com/skr_souken/all": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-26T18:25:46.684220+00:00",
+      "last_success": "2026-12-26T18:25:46.684220+00:00",
+      "seeded": true,
+      "next": "2027-02-24T18:25:46.684220+00:00"
+    },
+    "sktalk": {
+      "home": "https://note.com/sktalk",
+      "pages": {
+        "https://note.com/sktalk/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        }
+      },
+      "status": "limited",
+      "last": "2026-12-26T18:25:46.684220+00:00",
+      "last_success": "2026-12-26T18:25:46.684220+00:00",
+      "seeded": true,
+      "next": "2027-02-24T18:25:46.684220+00:00",
+      "reason": "公開一覧の終端を確認できない。公開経路の再確認を待つ"
+    },
+    "sleepy_pug": {
+      "home": "https://note.com/sleepy_pug",
+      "pages": {
+        "https://note.com/sleepy_pug/all": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-26T18:25:46.684220+00:00",
+      "last_success": "2026-12-26T18:25:46.684220+00:00",
+      "seeded": true,
+      "next": "2027-02-24T18:25:46.684220+00:00"
+    },
+    "sola4959": {
+      "home": "https://note.com/sola4959",
+      "pages": {
+        "https://note.com/sola4959/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        }
+      },
+      "status": "limited",
+      "last": "2026-12-26T18:25:46.684220+00:00",
+      "last_success": "2026-12-26T18:25:46.684220+00:00",
+      "seeded": true,
+      "next": "2027-02-24T18:25:46.684220+00:00",
+      "reason": "公開一覧の終端を確認できない。公開経路の再確認を待つ"
+    },
+    "soupcurryhorse": {
+      "home": "https://note.com/soupcurryhorse",
+      "pages": {
+        "https://note.com/soupcurryhorse/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        }
+      },
+      "status": "limited",
+      "last": "2026-12-26T18:25:46.684220+00:00",
+      "last_success": "2026-12-26T18:25:46.684220+00:00",
+      "seeded": true,
+      "next": "2027-02-24T18:25:46.684220+00:00",
+      "reason": "公開一覧の終端を確認できない。公開経路の再確認を待つ"
+    },
+    "soutanopapa0722": {
+      "home": "https://note.com/soutanopapa0722",
+      "pages": {
+        "https://note.com/soutanopapa0722/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        },
+        "https://note.com/soutanopapa0722/m/mfa0dca8e07db": {},
+        "https://note.com/soutanopapa0722/m/m15b44c9fbd81": {},
+        "https://note.com/soutanopapa0722/m/m1dbc5660b609": {},
+        "https://note.com/soutanopapa0722/m/mce25621eec2d": {},
+        "https://note.com/soutanopapa0722/m/ma4ff76e33a17": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-26T18:25:46.684220+00:00",
+      "last_success": "2026-12-26T18:25:46.684220+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "springisintokyo": {
+      "home": "https://note.com/springisintokyo",
+      "pages": {
+        "https://note.com/springisintokyo/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        },
+        "https://note.com/springisintokyo/m/m31468cd6a3c2": {},
+        "https://note.com/springisintokyo/m/m2b15fe3e3a49": {},
+        "https://note.com/springisintokyo/m/meeccf8836cdb": {},
+        "https://note.com/springisintokyo/m/mc880bc3ef725": {},
+        "https://note.com/springisintokyo/m/mb1e2f16fd13b": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-26T18:25:46.684220+00:00",
+      "last_success": "2026-12-26T18:25:46.684220+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "ss0729": {
+      "home": "https://note.com/ss0729",
+      "pages": {
+        "https://note.com/ss0729/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        }
+      },
+      "status": "limited",
+      "last": "2026-12-26T18:25:46.684220+00:00",
+      "last_success": "2026-12-26T18:25:46.684220+00:00",
+      "seeded": true,
+      "next": "2027-02-24T18:25:46.684220+00:00",
+      "reason": "公開一覧の終端を確認できない。公開経路の再確認を待つ"
+    },
+    "status_123456ak": {
+      "home": "https://note.com/status_123456ak",
+      "pages": {
+        "https://note.com/status_123456ak/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        }
+      },
+      "status": "limited",
+      "last": "2026-12-26T18:25:46.684220+00:00",
+      "last_success": "2026-12-26T18:25:46.684220+00:00",
+      "seeded": true,
+      "next": "2027-02-24T18:25:46.684220+00:00",
+      "reason": "公開一覧の終端を確認できない。公開経路の再確認を待つ"
+    },
+    "sung_xing_63": {
+      "home": "https://note.com/sung_xing_63",
+      "pages": {
+        "https://note.com/sung_xing_63/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        }
+      },
+      "status": "limited",
+      "last": "2026-12-26T18:25:46.684220+00:00",
+      "last_success": "2026-12-26T18:25:46.684220+00:00",
+      "seeded": true,
+      "next": "2027-02-24T18:25:46.684220+00:00",
+      "reason": "公開一覧の終端を確認できない。公開経路の再確認を待つ"
+    },
+    "super_eider4334": {
+      "home": "https://note.com/super_eider4334",
+      "pages": {
+        "https://note.com/super_eider4334/all": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-26T18:25:46.684220+00:00",
+      "last_success": "2026-12-26T18:25:46.684220+00:00",
+      "seeded": true,
+      "next": "2027-02-24T18:25:46.684220+00:00"
+    },
+    "suta0223": {
+      "home": "https://note.com/suta0223",
+      "pages": {
+        "https://note.com/suta0223/all": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-26T18:25:46.684220+00:00",
+      "last_success": "2026-12-26T18:25:46.684220+00:00",
+      "seeded": true,
+      "next": "2027-02-24T18:25:46.684220+00:00"
+    },
+    "suzukikenjiro": {
+      "home": "https://note.com/suzukikenjiro",
+      "pages": {
+        "https://note.com/suzukikenjiro/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        }
+      },
+      "status": "limited",
+      "last": "2026-12-26T18:25:46.684220+00:00",
+      "last_success": "2026-12-26T18:25:46.684220+00:00",
+      "seeded": true,
+      "next": "2027-02-24T18:25:46.684220+00:00",
+      "reason": "公開一覧の終端を確認できない。公開経路の再確認を待つ"
+    },
+    "swi_switch": {
+      "home": "https://note.com/swi_switch",
+      "pages": {
+        "https://note.com/swi_switch/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        },
+        "https://note.com/swi_switch/m/me034b697bc98": {},
+        "https://note.com/swi_switch/m/m3fa57e2fe880": {},
+        "https://note.com/swi_switch/m/mbcbb6c836ea4": {},
+        "https://note.com/swi_switch/m/m1d8fce4f6da4": {},
+        "https://note.com/swi_switch/m/m84a7087c64e7": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-26T18:25:46.684220+00:00",
+      "last_success": "2026-12-26T18:25:46.684220+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "swingo": {
+      "home": "https://note.com/swingo",
+      "pages": {
+        "https://note.com/swingo/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        }
+      },
+      "status": "limited",
+      "last": "2026-12-26T18:25:46.684220+00:00",
+      "last_success": "2026-12-26T18:25:46.684220+00:00",
+      "seeded": true,
+      "next": "2027-02-24T18:25:46.684220+00:00",
       "reason": "公開一覧の終端を確認できない。公開経路の再確認を待つ"
     }
   },
