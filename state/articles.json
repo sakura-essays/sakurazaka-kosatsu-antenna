@@ -450504,6 +450504,80 @@
     "person_subjects": []
   },
   {
+    "id": "2610681851e8f870dcf5",
+    "url": "https://buridaikon.hatenablog.com/entry/2017/09/14/205444",
+    "title": "乃木坂46の海外での仕事まとめ",
+    "author_id": "buridaikon",
+    "published_at": "2017-09-14T11:54:44+00:00",
+    "first_seen_at": "2026-12-26T23:01:58.424112+00:00",
+    "last_seen_at": "2026-12-26T23:01:58.424112+00:00",
+    "status": "published",
+    "reason": "見出しの坂道の対象と感想・実活動",
+    "categories": [
+      "楽曲・歌詞考察",
+      "ライブ・コンサート",
+      "グループ運営・アイドル論",
+      "乃木坂工事中"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "decision_code": "title",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {
+        "b": {
+          "nogichu": [
+            1,
+            8,
+            false
+          ],
+          "nogidoko": [
+            1,
+            8,
+            false
+          ]
+        }
+      },
+      "t": {
+        "archives": 8,
+        "music": 8,
+        "natalie": 8,
+        "nogizaka46": 8,
+        "nogizaka46democracy": 8,
+        "アメリカ": 8,
+        "インタビュー": 8,
+        "キャリア": 8,
+        "キャンペーン": 8,
+        "シングルヒット": 8,
+        "ニューカレドニア": 8,
+        "バンコク": 8,
+        "フランス": 8,
+        "マカオ": 8,
+        "ミュージックビデオ": 8,
+        "ライブ": 8,
+        "中国": 8,
+        "乃木坂": 12,
+        "写真集": 8,
+        "卒業": 8,
+        "台北": 8,
+        "台湾": 8,
+        "年冬頃": 8,
+        "年夏頃": 8,
+        "年頃": 8,
+        "撮影": 8,
+        "白石": 8,
+        "選抜": 8
+      },
+      "src": "page_body",
+      "tags": true
+    },
+    "archive_origin": "author_archive",
+    "archived_at": "2026-12-26T23:04:00.235501+00:00"
+  },
+  {
     "id": "39e857458189df922647",
     "url": "https://sabakunonezumi.hatenablog.jp/entry/f09bb2cdb2d74e795fb16e57c7f97911",
     "title": "「いつかできるから今日できる」のMステ生歌で何が起こったのか？彷徨う乃木坂の歌唱コンセプト [12Sep17]",
@@ -488692,6 +488766,105 @@
       "乃木坂46"
     ],
     "decision_code": "feed"
+  },
+  {
+    "id": "f218dd0d747ad210455e",
+    "url": "https://comeon46.hatenablog.com/entry/2014/10/25/235807",
+    "title": "乃木坂46 これまでの歴史",
+    "author_id": "comeon46",
+    "published_at": "2014-10-25T14:58:07+00:00",
+    "first_seen_at": "2026-12-26T23:01:58.424112+00:00",
+    "last_seen_at": "2026-12-26T23:01:58.424112+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
+    "categories": [
+      "ライブ・コンサート",
+      "グループ運営・アイドル論"
+    ],
+    "members": [
+      "松井玲奈"
+    ],
+    "songs": [
+      "何度目の青空か？",
+      "制服のマネキン",
+      "君の名は希望",
+      "ガールズルール",
+      "ぐるぐるカーテン"
+    ],
+    "groups": [
+      "乃木坂46"
+    ],
+    "decision_code": "title",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {
+        "b": {
+          "nogibingo": [
+            1,
+            8,
+            false
+          ],
+          "nogidoko": [
+            2,
+            8,
+            false
+          ],
+          "nogizaka-no-no": [
+            1,
+            8,
+            false
+          ]
+        },
+        "p": {
+          "中西アルノ": [
+            1,
+            8,
+            true
+          ],
+          "松井玲奈": [
+            1,
+            8,
+            false
+          ]
+        }
+      },
+      "t": {
+        "AKB48": 8,
+        "Tokyo": 8,
+        "お見立て会": 8,
+        "アンダーライブ": 8,
+        "オーディション": 8,
+        "キャプテン": 8,
+        "シアター": 8,
+        "ツアー": 8,
+        "プリンシパル": 8,
+        "ライブ": 8,
+        "乃木坂": 8,
+        "交換留学生": 8,
+        "全国": 8,
+        "公演": 8,
+        "卒業": 8,
+        "名古屋": 8,
+        "就任": 8,
+        "披露目": 8,
+        "握手会": 8,
+        "放送開始": 8,
+        "発売": 8,
+        "発表": 8,
+        "真夏": 8,
+        "真夏の全国ツアー": 8,
+        "簡易版": 8,
+        "衣装": 8,
+        "見立": 8,
+        "選抜": 8,
+        "開催": 8,
+        "開始": 8
+      },
+      "src": "page_body",
+      "tags": true
+    },
+    "archive_origin": "author_archive",
+    "archive_review": true
   },
   {
     "id": "d1e6d85525e6cfa603c7",
