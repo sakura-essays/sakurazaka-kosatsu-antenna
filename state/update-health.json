@@ -1,24 +1,24 @@
 {
-  "run_id": "51881088454",
+  "run_id": "51912810167",
   "run_attempt": "1",
   "trigger": "external_recovery",
   "mode": "collect",
   "planned_rss_at_estimate": null,
   "scheduled_trigger_at_estimate": null,
   "schedule_expression": null,
-  "workflow_created_at": "2026-12-26T02:02:05.276462+00:00",
-  "processing_started_at": "2026-12-26T02:02:05.276462+00:00",
-  "next_scheduled_rss_at": "2026-12-26T02:17:00+00:00",
+  "workflow_created_at": "2026-12-26T07:02:53.491566+00:00",
+  "processing_started_at": "2026-12-26T07:02:53.491566+00:00",
+  "next_scheduled_rss_at": "2026-12-26T08:17:00+00:00",
   "last_maintenance_at": "2026-12-25T07:20:39.405645+00:00",
   "phase_seconds": {
-    "tests": 5.5,
-    "rss": 533.19,
-    "release_guard": 0.4,
-    "generation": 4.2
+    "tests": 4.99,
+    "rss": 513.69,
+    "release_guard": 0.62,
+    "generation": 5.99
   },
-  "last_site_publication_success_at": "2026-12-25T23:37:10Z",
+  "last_site_publication_success_at": "2026-12-26T02:11:43Z",
   "last_site_publication_verified_run": {
-    "run_id": "51865195738",
+    "run_id": "51881088454",
     "run_attempt": "1"
   },
   "last_rss_failure_at": null,
@@ -30,23 +30,24 @@
     "result": "failure"
   },
   "schema_version": 2,
-  "last_rss_success_at": "2026-12-26T02:11:05.405015+00:00",
-  "last_rss_started_at": "2026-12-26T02:02:12.401635+00:00",
-  "last_site_generation_success_at": "2026-12-26T02:11:12.029282+00:00",
-  "publication_verification_jobs_url": "https://api.github.com/repos/sakura-essays/sakurazaka-kosatsu-antenna/actions/runs/51881088454/attempts/1/jobs",
+  "last_rss_success_at": "2026-12-26T07:11:34.647777+00:00",
+  "last_rss_started_at": "2026-12-26T07:03:01.247066+00:00",
+  "last_site_generation_success_at": "2026-12-26T07:11:43.206463+00:00",
+  "publication_verification_jobs_url": "https://api.github.com/repos/sakura-essays/sakurazaka-kosatsu-antenna/actions/runs/51912810167/attempts/1/jobs",
   "feed_counts": {
-    "ok": 499,
+    "ok": 497,
     "paused": 3,
-    "unchanged": 7
+    "unchanged": 7,
+    "error": 2
   },
   "target_feeds": 509,
-  "successful_feeds": 506,
-  "failed_feeds": 0,
+  "successful_feeds": 504,
+  "failed_feeds": 2,
   "unavailable_feeds": 3,
   "deferred_feeds": 0,
-  "new_rss_articles": 8,
-  "new_public_articles_from_rss": 1,
-  "rss_duration_seconds": 533.0,
-  "generation_elapsed_seconds": 546.75,
-  "rss_status": "healthy"
+  "new_rss_articles": 12,
+  "new_public_articles_from_rss": 5,
+  "rss_duration_seconds": 513.4,
+  "generation_elapsed_seconds": 529.71,
+  "rss_status": "degraded"
 }
