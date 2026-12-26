@@ -586,14 +586,19 @@
           "limited": false,
           "failures": 0
         },
-        "https://ameblo.jp/fencer-of-thunder": {},
+        "https://ameblo.jp/fencer-of-thunder": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://ameblo.jp/fencer-of-thunder/entrylist-2.html": {},
         "https://ameblo.jp/fencer-of-thunder/archive-202612.html": {},
-        "https://ameblo.jp/fencer-of-thunder/theme-10024847332.html": {}
+        "https://ameblo.jp/fencer-of-thunder/theme-10024847332.html": {},
+        "https://ameblo.jp/fencer-of-thunder/page-2.html": {}
       },
       "status": "in_progress",
-      "last": "2026-12-18T14:26:32.403445+00:00",
-      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "last": "2026-12-26T07:50:01.602266+00:00",
+      "last_success": "2026-12-26T07:50:01.602266+00:00",
       "seeded": true,
       "next": ""
     },
@@ -605,18 +610,23 @@
           "limited": false,
           "failures": 0
         },
-        "https://ameblo.jp/flaredrive": {},
+        "https://ameblo.jp/flaredrive": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://ameblo.jp/flaredrive/entrylist-2.html": {},
         "https://ameblo.jp/flaredrive/archive-202612.html": {},
         "https://ameblo.jp/flaredrive/theme-10111885028.html": {},
         "https://ameblo.jp/flaredrive/entrylist-3.html": {},
         "https://ameblo.jp/flaredrive/entrylist-4.html": {},
         "https://ameblo.jp/flaredrive/entrylist-5.html": {},
-        "https://ameblo.jp/flaredrive/entrylist-25.html": {}
+        "https://ameblo.jp/flaredrive/entrylist-25.html": {},
+        "https://ameblo.jp/flaredrive/page-2.html": {}
       },
       "status": "in_progress",
-      "last": "2026-12-18T14:26:32.403445+00:00",
-      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "last": "2026-12-26T07:50:01.602266+00:00",
+      "last_success": "2026-12-26T07:50:01.602266+00:00",
       "seeded": true,
       "next": ""
     },
@@ -628,15 +638,20 @@
           "limited": false,
           "failures": 0
         },
-        "https://ameblo.jp/hang2he2": {},
+        "https://ameblo.jp/hang2he2": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://ameblo.jp/hang2he2/entrylist-2.html": {},
         "https://ameblo.jp/hang2he2/archive-202612.html": {},
         "https://ameblo.jp/hang2he2/theme-10108538913.html": {},
-        "https://ameblo.jp/hang2he2/entrylist-3.html": {}
+        "https://ameblo.jp/hang2he2/entrylist-3.html": {},
+        "https://ameblo.jp/hang2he2/page-2.html": {}
       },
       "status": "in_progress",
-      "last": "2026-12-18T14:26:32.403445+00:00",
-      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "last": "2026-12-26T07:50:01.602266+00:00",
+      "last_success": "2026-12-26T07:50:01.602266+00:00",
       "seeded": true,
       "next": ""
     },
@@ -648,14 +663,19 @@
           "limited": false,
           "failures": 0
         },
-        "https://ameblo.jp/heysaytenjump09211128": {},
+        "https://ameblo.jp/heysaytenjump09211128": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://ameblo.jp/heysaytenjump09211128/entrylist-2.html": {},
         "https://ameblo.jp/heysaytenjump09211128/archive-202612.html": {},
-        "https://ameblo.jp/heysaytenjump09211128/theme-10043025603.html": {}
+        "https://ameblo.jp/heysaytenjump09211128/theme-10043025603.html": {},
+        "https://ameblo.jp/heysaytenjump09211128/page-2.html": {}
       },
       "status": "in_progress",
-      "last": "2026-12-18T14:26:32.403445+00:00",
-      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "last": "2026-12-26T07:50:01.602266+00:00",
+      "last_success": "2026-12-26T07:50:01.602266+00:00",
       "seeded": true,
       "next": ""
     },
@@ -667,18 +687,23 @@
           "limited": false,
           "failures": 0
         },
-        "https://ameblo.jp/ingrecord": {},
+        "https://ameblo.jp/ingrecord": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://ameblo.jp/ingrecord/entrylist-2.html": {},
         "https://ameblo.jp/ingrecord/archive-202612.html": {},
         "https://ameblo.jp/ingrecord/theme-10043231105.html": {},
         "https://ameblo.jp/ingrecord/entrylist-3.html": {},
         "https://ameblo.jp/ingrecord/entrylist-4.html": {},
         "https://ameblo.jp/ingrecord/entrylist-5.html": {},
-        "https://ameblo.jp/ingrecord/entrylist-74.html": {}
+        "https://ameblo.jp/ingrecord/entrylist-74.html": {},
+        "https://ameblo.jp/ingrecord/page-2.html": {}
       },
       "status": "in_progress",
-      "last": "2026-12-18T14:26:32.403445+00:00",
-      "last_success": "2026-12-18T14:26:32.403445+00:00",
+      "last": "2026-12-26T07:50:01.602266+00:00",
+      "last_success": "2026-12-26T07:50:01.602266+00:00",
       "seeded": true,
       "next": ""
     },
@@ -15559,6 +15584,254 @@
       "last_success": "2026-12-25T23:34:28.570510+00:00",
       "seeded": true,
       "next": "2027-02-23T23:34:28.570510+00:00",
+      "reason": "公開一覧の終端を確認できない。公開経路の再確認を待つ"
+    },
+    "seizemen": {
+      "home": "https://note.com/seizemen",
+      "pages": {
+        "https://note.com/seizemen/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        }
+      },
+      "status": "limited",
+      "last": "2026-12-26T07:50:01.602266+00:00",
+      "last_success": "2026-12-26T07:50:01.602266+00:00",
+      "seeded": true,
+      "next": "2027-02-24T07:50:01.602266+00:00",
+      "reason": "公開一覧の終端を確認できない。公開経路の再確認を待つ"
+    },
+    "senkan_sakablog": {
+      "home": "https://note.com/senkan_sakablog",
+      "pages": {
+        "https://note.com/senkan_sakablog/all": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-26T07:50:01.602266+00:00",
+      "last_success": "2026-12-26T07:50:01.602266+00:00",
+      "seeded": true,
+      "next": "2027-02-24T07:50:01.602266+00:00"
+    },
+    "serene_shark4853": {
+      "home": "https://note.com/serene_shark4853",
+      "pages": {
+        "https://note.com/serene_shark4853/all": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-26T07:50:01.602266+00:00",
+      "last_success": "2026-12-26T07:50:01.602266+00:00",
+      "seeded": true,
+      "next": "2027-02-24T07:50:01.602266+00:00"
+    },
+    "shack_46": {
+      "home": "https://note.com/shack_46",
+      "pages": {
+        "https://note.com/shack_46/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        }
+      },
+      "status": "limited",
+      "last": "2026-12-26T07:50:01.602266+00:00",
+      "last_success": "2026-12-26T07:50:01.602266+00:00",
+      "seeded": true,
+      "next": "2027-02-24T07:50:01.602266+00:00",
+      "reason": "公開一覧の終端を確認できない。公開経路の再確認を待つ"
+    },
+    "shiho_yofukashi": {
+      "home": "https://note.com/shiho_yofukashi",
+      "pages": {
+        "https://note.com/shiho_yofukashi/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        },
+        "https://note.com/shiho_yofukashi/m/m88b6d84712ae": {},
+        "https://note.com/shiho_yofukashi/m/m53d12f1239ba": {},
+        "https://note.com/shiho_yofukashi/m/mc0f90b19cdd6": {},
+        "https://note.com/shiho_yofukashi/m/m585b4e059856": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-26T07:50:01.602266+00:00",
+      "last_success": "2026-12-26T07:50:01.602266+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "shinigamidriver": {
+      "home": "https://note.com/shinigamidriver",
+      "pages": {
+        "https://note.com/shinigamidriver/all": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-26T07:50:01.602266+00:00",
+      "last_success": "2026-12-26T07:50:01.602266+00:00",
+      "seeded": true,
+      "next": "2027-02-24T07:50:01.602266+00:00"
+    },
+    "shiroi_yuki": {
+      "home": "https://note.com/shiroi_yuki",
+      "pages": {
+        "https://note.com/shiroi_yuki/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        }
+      },
+      "status": "limited",
+      "last": "2026-12-26T07:50:01.602266+00:00",
+      "last_success": "2026-12-26T07:50:01.602266+00:00",
+      "seeded": true,
+      "next": "2027-02-24T07:50:01.602266+00:00",
+      "reason": "公開一覧の終端を確認できない。公開経路の再確認を待つ"
+    },
+    "shirokuma1112": {
+      "home": "https://note.com/shirokuma1112",
+      "pages": {
+        "https://note.com/shirokuma1112/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        },
+        "https://note.com/shirokuma1112/m/me4ac5dd1b968": {},
+        "https://note.com/shirokuma1112/m/m0009df820b4c": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-26T07:50:01.602266+00:00",
+      "last_success": "2026-12-26T07:50:01.602266+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "shou_4846": {
+      "home": "https://note.com/shou_4846",
+      "pages": {
+        "https://note.com/shou_4846/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        },
+        "https://note.com/shou_4846/m/m7695abe1a3e3": {},
+        "https://note.com/shou_4846/m/m913b5c42e2e0": {},
+        "https://note.com/shou_4846/m/m690f09979220": {},
+        "https://note.com/shou_4846/m/md88cb083c635": {},
+        "https://note.com/shou_4846/m/m4e66e91dcf6d": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-26T07:50:01.602266+00:00",
+      "last_success": "2026-12-26T07:50:01.602266+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "showf": {
+      "home": "https://note.com/showf",
+      "pages": {
+        "https://note.com/showf/all": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
+        "https://note.com/showf/m/mf9643ad6708a": {},
+        "https://note.com/showf/m/ma767a89900cc": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-26T07:50:01.602266+00:00",
+      "last_success": "2026-12-26T07:50:01.602266+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "sickpplus": {
+      "home": "https://note.com/sickpplus",
+      "pages": {
+        "https://note.com/sickpplus/all": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-26T07:50:01.602266+00:00",
+      "last_success": "2026-12-26T07:50:01.602266+00:00",
+      "seeded": true,
+      "next": "2027-02-24T07:50:01.602266+00:00"
+    },
+    "sign_at_deep": {
+      "home": "https://note.com/sign_at_deep",
+      "pages": {
+        "https://note.com/sign_at_deep/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        },
+        "https://note.com/sign_at_deep/m/mac479b8ff080": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-26T07:50:01.602266+00:00",
+      "last_success": "2026-12-26T07:50:01.602266+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "siragen": {
+      "home": "https://note.com/siragen",
+      "pages": {
+        "https://note.com/siragen/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        },
+        "https://note.com/siragen/m/m64d472f38da2": {},
+        "https://note.com/siragen/m/m3cb90c3af686": {},
+        "https://note.com/siragen/m/mf6c5a6b9386b": {},
+        "https://note.com/siragen/m/md0bae61217f6": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-26T07:50:01.602266+00:00",
+      "last_success": "2026-12-26T07:50:01.602266+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "skerok": {
+      "home": "https://note.com/skerok",
+      "pages": {
+        "https://note.com/skerok/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        }
+      },
+      "status": "limited",
+      "last": "2026-12-26T07:50:01.602266+00:00",
+      "last_success": "2026-12-26T07:50:01.602266+00:00",
+      "seeded": true,
+      "next": "2027-02-24T07:50:01.602266+00:00",
+      "reason": "公開一覧の終端を確認できない。公開経路の再確認を待つ"
+    },
+    "skl46": {
+      "home": "https://note.com/skl46",
+      "pages": {
+        "https://note.com/skl46/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        }
+      },
+      "status": "limited",
+      "last": "2026-12-26T07:50:01.602266+00:00",
+      "last_success": "2026-12-26T07:50:01.602266+00:00",
+      "seeded": true,
+      "next": "2027-02-24T07:50:01.602266+00:00",
       "reason": "公開一覧の終端を確認できない。公開経路の再確認を待つ"
     }
   },
