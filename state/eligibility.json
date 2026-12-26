@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-26T09:21:35.316325+00:00",
+  "updated_at": "2026-12-26T11:04:29.010491+00:00",
   "collected_unique": 9461,
   "new_auto_published": 1,
-  "new_auto_excluded": 2,
+  "new_auto_excluded": 1,
   "rechecked_and_published": 0,
-  "retry_count": 30,
+  "retry_count": 32,
   "unresolved_count": 961,
   "manual_exceptions": 18,
-  "member_without_group_count": 140,
+  "member_without_group_count": 141,
   "member_without_group_by_decision": {
     "excluded: fiction": 2,
     "excluded: insufficient": 16,
     "excluded: manual": 1,
     "excluded: other_topic": 63,
-    "retry: insufficient": 3,
+    "retry: insufficient": 4,
     "unresolved: fiction": 3,
     "unresolved: insufficient": 50,
     "unresolved: sensitive": 2
@@ -28,13 +28,13 @@
     "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 5161,
-    "new -> excluded": 2,
+    "excluded -> excluded": 5163,
+    "new -> excluded": 1,
     "new -> published": 1,
     "new -> retry": 2,
     "pending -> pending": 18,
-    "published -> published": 10904,
-    "retry -> retry": 28,
+    "published -> published": 10905,
+    "retry -> retry": 30,
     "unresolved -> unresolved": 961
   },
   "decision_reasons": {
@@ -43,7 +43,7 @@
     "excluded: insufficient": 255,
     "excluded: member": 1,
     "excluded: notice": 11,
-    "excluded: other_topic": 4379,
+    "excluded: other_topic": 4380,
     "excluded: title": 2,
     "pending: feed": 7,
     "pending: member": 1,
@@ -55,10 +55,10 @@
     "published: feed": 1274,
     "published: member": 177,
     "published: tag": 256,
-    "published: title": 4845,
+    "published: title": 4846,
     "published: work": 167,
     "retry: fiction": 3,
-    "retry: insufficient": 27,
+    "retry: insufficient": 29,
     "unresolved: fiction": 40,
     "unresolved: insufficient": 918,
     "unresolved: notice": 1,
@@ -83,9 +83,11 @@
     },
     "169kurage": {
       "collected": 25,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 6,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 4.0
     },
     "24maal": {
       "collected": 25,
@@ -1721,8 +1723,10 @@
     },
     "modern_willet231": {
       "collected": 25,
+      "collected_retry": 1,
+      "retry": 1,
       "tier": "A",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 4.0
     },
     "mofco_0602": {
       "collected": 25,
