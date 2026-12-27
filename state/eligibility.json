@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-27T04:58:08.308827+00:00",
+  "updated_at": "2026-12-27T06:48:55.373031+00:00",
   "collected_unique": 9486,
-  "new_auto_published": 2,
-  "new_auto_excluded": 2,
+  "new_auto_published": 1,
+  "new_auto_excluded": 1,
   "rechecked_and_published": 0,
-  "retry_count": 34,
+  "retry_count": 35,
   "unresolved_count": 967,
   "manual_exceptions": 21,
   "member_without_group_count": 141,
@@ -23,18 +23,18 @@
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 2,
+    "count": 1,
     "p50": 0.0,
     "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 5169,
-    "new -> excluded": 2,
-    "new -> published": 2,
-    "new -> retry": 2,
+    "excluded -> excluded": 5171,
+    "new -> excluded": 1,
+    "new -> published": 1,
+    "new -> retry": 1,
     "pending -> pending": 21,
-    "published -> published": 10913,
-    "retry -> retry": 32,
+    "published -> published": 10915,
+    "retry -> retry": 34,
     "unresolved -> unresolved": 967
   },
   "decision_reasons": {
@@ -43,7 +43,7 @@
     "excluded: insufficient": 255,
     "excluded: member": 1,
     "excluded: notice": 11,
-    "excluded: other_topic": 4387,
+    "excluded: other_topic": 4388,
     "excluded: title": 2,
     "pending: feed": 8,
     "pending: member": 1,
@@ -55,10 +55,10 @@
     "published: feed": 1277,
     "published: member": 179,
     "published: tag": 256,
-    "published: title": 4850,
+    "published: title": 4851,
     "published: work": 167,
     "retry: fiction": 4,
-    "retry: insufficient": 30,
+    "retry: insufficient": 31,
     "unresolved: fiction": 41,
     "unresolved: insufficient": 923,
     "unresolved: notice": 1,
@@ -1671,9 +1671,11 @@
     },
     "millecrepes2": {
       "collected": 25,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 5,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 4.0
     },
     "mina_mo_okimochi": {
       "collected": 6,
