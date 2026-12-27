@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-27T08:58:18.858833+00:00",
-  "collected_unique": 9493,
+  "updated_at": "2026-12-27T10:42:46.360616+00:00",
+  "collected_unique": 9515,
   "new_auto_published": 1,
-  "new_auto_excluded": 3,
+  "new_auto_excluded": 5,
   "rechecked_and_published": 0,
   "retry_count": 35,
-  "unresolved_count": 967,
+  "unresolved_count": 968,
   "manual_exceptions": 21,
   "member_without_group_count": 141,
   "member_without_group_by_decision": {
@@ -19,7 +19,7 @@
     "unresolved: sensitive": 2
   },
   "overdue_in_retry": 0,
-  "fetch_failures": 2,
+  "fetch_failures": 0,
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
@@ -28,12 +28,14 @@
     "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 5172,
-    "new -> excluded": 3,
+    "excluded -> excluded": 5175,
+    "new -> excluded": 5,
     "new -> published": 1,
+    "new -> retry": 1,
     "pending -> pending": 21,
-    "published -> published": 10918,
-    "retry -> retry": 35,
+    "published -> published": 10919,
+    "retry -> retry": 34,
+    "retry -> unresolved": 1,
     "unresolved -> unresolved": 967
   },
   "decision_reasons": {
@@ -42,7 +44,7 @@
     "excluded: insufficient": 255,
     "excluded: member": 1,
     "excluded: notice": 11,
-    "excluded: other_topic": 4391,
+    "excluded: other_topic": 4396,
     "excluded: title": 2,
     "pending: feed": 8,
     "pending: member": 1,
@@ -54,12 +56,12 @@
     "published: feed": 1279,
     "published: member": 179,
     "published: tag": 256,
-    "published: title": 4852,
+    "published: title": 4853,
     "published: work": 167,
     "retry: fiction": 4,
     "retry: insufficient": 31,
     "unresolved: fiction": 41,
-    "unresolved: insufficient": 923,
+    "unresolved: insufficient": 924,
     "unresolved: notice": 1,
     "unresolved: sensitive": 2
   },
@@ -553,10 +555,9 @@
       "retry_rate_percent": 0.0
     },
     "blueroll.jp": {
-      "collected": 7,
       "unresolved": 1,
       "tier": "A",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": null
     },
     "bluesuikun": {
       "collected": 25,
@@ -891,11 +892,9 @@
     },
     "givemeyour": {
       "collected": 32,
-      "collected_retry": 1,
-      "retry": 1,
-      "unresolved": 2,
+      "unresolved": 3,
       "tier": "B",
-      "retry_rate_percent": 3.12
+      "retry_rate_percent": 0.0
     },
     "gold270001": {
       "collected": 30,
@@ -1487,11 +1486,11 @@
     },
     "light_clover2567": {
       "collected": 35,
-      "collected_retry": 7,
-      "retry": 7,
+      "collected_retry": 8,
+      "retry": 8,
       "unresolved": 27,
       "tier": "B",
-      "retry_rate_percent": 20.0
+      "retry_rate_percent": 22.86
     },
     "lightningrod46": {
       "collected": 30,
@@ -1942,8 +1941,9 @@
       "retry_rate_percent": 0.0
     },
     "nogizakaisbeautiful.seesaa.net": {
+      "collected": 14,
       "tier": "A",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "noidolnolife": {
       "collected": 30,
@@ -2229,8 +2229,9 @@
       "retry_rate_percent": 0.0
     },
     "sakamichiwatcher.seesaa.net": {
+      "collected": 15,
       "tier": "A",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "sakananosurimi": {
       "collected": 7,
