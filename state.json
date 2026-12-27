@@ -131,14 +131,18 @@
           "limited": true,
           "failures": 0
         },
-        "https://note.com/lively_fennel526/m/mf0d6ca8ea70d": {},
+        "https://note.com/lively_fennel526/m/mf0d6ca8ea70d": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        },
         "https://note.com/lively_fennel526/m/ma64a5f5b8373": {},
         "https://note.com/lively_fennel526/m/m28e73498227f": {},
         "https://note.com/lively_fennel526/m/mf953dd5fbd7a": {}
       },
       "status": "in_progress",
-      "last": "2026-12-18T04:20:37.952794+00:00",
-      "last_success": "2026-12-18T04:20:37.952794+00:00",
+      "last": "2026-12-27T23:16:54.943697+00:00",
+      "last_success": "2026-12-27T23:16:54.943697+00:00",
       "seeded": true,
       "next": ""
     },
@@ -1697,7 +1701,11 @@
           "limited": false,
           "failures": 0
         },
-        "https://www.kansou-blog.jp/sitemap.xml": {},
+        "https://www.kansou-blog.jp/sitemap.xml": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://www.kansou-blog.jp/wp-sitemap.xml": {},
         "https://www.kansou-blog.jp/?page=2": {},
         "https://www.kansou-blog.jp/archive/2026/03/05": {},
@@ -1881,11 +1889,147 @@
         "https://www.kansou-blog.jp/archive/2015/02": {},
         "https://www.kansou-blog.jp/archive/2015/01": {},
         "https://www.kansou-blog.jp/archive/2014": {},
-        "https://www.kansou-blog.jp/archive/2014/12": {}
+        "https://www.kansou-blog.jp/archive/2014/12": {},
+        "https://www.kansou-blog.jp/sitemap_common.xml": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2026&month=3": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2026&month=2": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2026&month=1": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2025&month=10": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2025&month=9": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2025&month=8": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2025&month=7": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2025&month=6": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2025&month=5": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2025&month=4": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2025&month=3": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2025&month=2": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2025&month=1": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2024&month=12": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2024&month=11": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2024&month=10": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2024&month=9": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2024&month=8": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2024&month=7": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2024&month=6": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2024&month=5": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2024&month=4": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2024&month=3": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2024&month=2": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2024&month=1": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2023&month=12": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2023&month=11": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2023&month=10": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2023&month=9": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2023&month=8": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2023&month=7": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2023&month=6": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2023&month=5": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2023&month=4": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2023&month=3": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2023&month=2": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2023&month=1": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2022&month=12": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2022&month=11": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2022&month=10": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2022&month=9": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2022&month=8": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2022&month=7": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2022&month=6": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2022&month=5": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2022&month=4": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2022&month=3": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2022&month=2": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2022&month=1": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2021&month=12": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2021&month=11": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2021&month=10": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2021&month=9": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2021&month=8": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2021&month=7": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2021&month=6": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2021&month=5": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2021&month=4": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2021&month=3": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2021&month=2": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2021&month=1": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2020&month=12": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2020&month=11": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2020&month=10": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2020&month=9": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2020&month=8": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2020&month=7": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2020&month=6": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2020&month=5": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2020&month=4": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2020&month=3": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2020&month=2": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2020&month=1": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2019&month=12": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2019&month=11": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2019&month=10": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2019&month=9": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2019&month=8": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2019&month=7": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2019&month=6": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2019&month=5": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2019&month=4": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2019&month=3": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2019&month=2": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2019&month=1": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2018&month=12": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2018&month=11": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2018&month=10": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2018&month=9": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2018&month=8": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2018&month=7": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2018&month=6": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2018&month=5": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2018&month=4": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2018&month=3": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2018&month=2": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2018&month=1": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2017&month=12": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2017&month=11": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2017&month=10": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2017&month=9": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2017&month=8": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2017&month=7": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2017&month=6": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2017&month=5": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2017&month=4": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2017&month=3": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2017&month=2": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2017&month=1": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2016&month=12": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2016&month=11": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2016&month=10": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2016&month=9": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2016&month=8": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2016&month=7": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2016&month=6": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2016&month=5": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2016&month=4": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2016&month=3": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2016&month=2": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2016&month=1": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2015&month=12": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2015&month=11": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2015&month=10": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2015&month=9": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2015&month=8": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2015&month=7": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2015&month=6": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2015&month=5": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2015&month=4": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2015&month=3": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2015&month=2": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2015&month=1": {},
+        "https://www.kansou-blog.jp/sitemap_periodical.xml?year=2014&month=12": {},
+        "https://www.kansou-blog.jp/sitemap_page.xml": {}
       },
       "status": "in_progress",
-      "last": "2026-12-18T23:05:53.954337+00:00",
-      "last_success": "2026-12-18T23:05:53.954337+00:00",
+      "last": "2026-12-27T23:16:54.943697+00:00",
+      "last_success": "2026-12-27T23:16:54.943697+00:00",
       "seeded": true,
       "next": ""
     },
@@ -1897,14 +2041,21 @@
           "limited": false,
           "failures": 0
         },
-        "https://kazeno-yukue.com/sitemap.xml": {},
+        "https://kazeno-yukue.com/sitemap.xml": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://kazeno-yukue.com/wp-sitemap.xml": {},
         "https://kazeno-yukue.com/page/2/": {},
-        "https://kazeno-yukue.com/page/20/": {}
+        "https://kazeno-yukue.com/page/20/": {},
+        "https://kazeno-yukue.com/wp-sitemap-posts-post-1.xml": {},
+        "https://kazeno-yukue.com/wp-sitemap-posts-page-1.xml": {},
+        "https://kazeno-yukue.com/wp-sitemap-taxonomies-category-1.xml": {}
       },
       "status": "in_progress",
-      "last": "2026-12-18T23:05:53.954337+00:00",
-      "last_success": "2026-12-18T23:05:53.954337+00:00",
+      "last": "2026-12-27T23:16:54.943697+00:00",
+      "last_success": "2026-12-27T23:16:54.943697+00:00",
       "seeded": true,
       "next": ""
     },
@@ -1916,7 +2067,11 @@
           "limited": false,
           "failures": 0
         },
-        "https://keyaki-sakura.com/sitemap.xml": {},
+        "https://keyaki-sakura.com/sitemap.xml": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://keyaki-sakura.com/wp-sitemap.xml": {},
         "https://keyaki-sakura.com/page/2/": {},
         "https://keyaki-sakura.com/category/%e3%83%9f%e3%83%bc%e3%82%b0%e3%83%aa/": {},
@@ -1930,11 +2085,14 @@
         "https://keyaki-sakura.com/category/%e5%b9%b3%e6%89%8b%e5%8f%8b%e6%a2%a8%e5%a5%88/": {},
         "https://keyaki-sakura.com/category/%e6%97%a5%e5%90%91%e5%9d%8246/": {},
         "https://keyaki-sakura.com/category/%e6%ac%85%e5%9d%8246/": {},
-        "https://keyaki-sakura.com/category/%e6%9c%aa%e5%88%86%e9%a1%9e/": {}
+        "https://keyaki-sakura.com/category/%e6%9c%aa%e5%88%86%e9%a1%9e/": {},
+        "https://keyaki-sakura.com/sitemap-misc.xml": {},
+        "https://keyaki-sakura.com/post-sitemap.xml": {},
+        "https://keyaki-sakura.com/page-sitemap.xml": {}
       },
       "status": "in_progress",
-      "last": "2026-12-18T23:05:53.954337+00:00",
-      "last_success": "2026-12-18T23:05:53.954337+00:00",
+      "last": "2026-12-27T23:16:54.943697+00:00",
+      "last_success": "2026-12-27T23:16:54.943697+00:00",
       "seeded": true,
       "next": ""
     },
@@ -2453,11 +2611,20 @@
           "limited": false,
           "failures": 0
         },
-        "https://www.poi-lab.com/sitemap.xml": {}
+        "https://www.poi-lab.com/sitemap.xml": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
+        "https://www.poi-lab.com/sitemap-main.xml": {},
+        "https://www.poi-lab.com/poi-library/sitemap-poi-library.xml": {},
+        "https://www.poi-lab.com/poibasictutorials/sitemap-poibasictutorials.xml": {},
+        "https://www.poi-lab.com/faq/sitemap-faq.xml": {},
+        "https://www.poi-lab.com/blog/sitemap-blog.xml": {}
       },
       "status": "in_progress",
-      "last": "2026-12-19T06:59:01.740543+00:00",
-      "last_success": "2026-12-19T06:59:01.740543+00:00",
+      "last": "2026-12-27T23:16:54.943697+00:00",
+      "last_success": "2026-12-27T23:16:54.943697+00:00",
       "seeded": true,
       "next": ""
     },
@@ -2514,7 +2681,11 @@
           "limited": false,
           "failures": 0
         },
-        "https://shuminoblog.blogspot.com/sitemap.xml": {},
+        "https://shuminoblog.blogspot.com/sitemap.xml": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://shuminoblog.blogspot.com/search?updated-max=2024-08-18T06%3A09%3A00%2B09%3A00&max-results=7": {},
         "https://shuminoblog.blogspot.com/2025/11/": {},
         "https://shuminoblog.blogspot.com/2025/08/": {},
@@ -2625,11 +2796,16 @@
         "https://shuminoblog.blogspot.com/2013/05/": {},
         "https://shuminoblog.blogspot.com/2013/04/": {},
         "https://shuminoblog.blogspot.com/2013/03/": {},
-        "https://shuminoblog.blogspot.com/2013/02/": {}
+        "https://shuminoblog.blogspot.com/2013/02/": {},
+        "https://shuminoblog.blogspot.com/sitemap.xml?page=1": {},
+        "https://shuminoblog.blogspot.com/sitemap.xml?page=2": {},
+        "https://shuminoblog.blogspot.com/sitemap.xml?page=3": {},
+        "https://shuminoblog.blogspot.com/sitemap.xml?page=4": {},
+        "https://shuminoblog.blogspot.com/sitemap.xml?page=5": {}
       },
       "status": "in_progress",
-      "last": "2026-12-19T06:59:01.740543+00:00",
-      "last_success": "2026-12-19T06:59:01.740543+00:00",
+      "last": "2026-12-27T23:16:54.943697+00:00",
+      "last_success": "2026-12-27T23:16:54.943697+00:00",
       "seeded": true,
       "next": ""
     },
@@ -2657,7 +2833,11 @@
           "limited": false,
           "failures": 0
         },
-        "https://tieckp.blog.fc2.com/sitemap.xml": {},
+        "https://tieckp.blog.fc2.com/sitemap.xml": {
+          "failures": 1,
+          "error": "別のホストへの転送先は未確認",
+          "next": "2026-12-28T05:16:54.943697+00:00"
+        },
         "https://tieckp.blog.fc2.com/page-1.html": {},
         "https://tieckp.blog.fc2.com/blog-category-0.html": {},
         "https://tieckp.blog.fc2.com/blog-category-1.html": {},
@@ -2804,7 +2984,7 @@
         "https://tieckp.blog.fc2.com/blog-date-200708.html": {}
       },
       "status": "in_progress",
-      "last": "2026-12-19T06:59:01.740543+00:00",
+      "last": "2026-12-27T23:16:54.943697+00:00",
       "last_success": "2026-12-19T06:59:01.740543+00:00",
       "seeded": true,
       "next": ""
@@ -17023,6 +17203,216 @@
       "seeded": true,
       "next": "2027-02-25T18:36:22.018531+00:00",
       "reason": "公開一覧の終端を確認できない。公開経路の再確認を待つ"
+    },
+    "yasushi_diary": {
+      "home": "https://note.com/yasushi_diary",
+      "pages": {
+        "https://note.com/yasushi_diary/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        }
+      },
+      "status": "limited",
+      "last": "2026-12-27T23:16:54.943697+00:00",
+      "last_success": "2026-12-27T23:16:54.943697+00:00",
+      "seeded": true,
+      "next": "2027-02-25T23:16:54.943697+00:00",
+      "reason": "公開一覧の終端を確認できない。公開経路の再確認を待つ"
+    },
+    "yiyi_sakuradron": {
+      "home": "https://note.com/yiyi_sakuradron",
+      "pages": {
+        "https://note.com/yiyi_sakuradron/all": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
+        "https://note.com/yiyi_sakuradron/m/m7d868bacc1af": {},
+        "https://note.com/yiyi_sakuradron/m/m4b38c84cfbd4": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-27T23:16:54.943697+00:00",
+      "last_success": "2026-12-27T23:16:54.943697+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "ymzk__karimero": {
+      "home": "https://note.com/ymzk__karimero",
+      "pages": {
+        "https://note.com/ymzk__karimero/all": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-27T23:16:54.943697+00:00",
+      "last_success": "2026-12-27T23:16:54.943697+00:00",
+      "seeded": true,
+      "next": "2027-02-25T23:16:54.943697+00:00"
+    },
+    "you_your_yumu2": {
+      "home": "https://note.com/you_your_yumu2",
+      "pages": {
+        "https://note.com/you_your_yumu2/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        },
+        "https://note.com/you_your_yumu2/m/md926d984ce05": {},
+        "https://note.com/you_your_yumu2/m/mbf39cabacbc4": {},
+        "https://note.com/you_your_yumu2/m/m385325b3ea8e": {},
+        "https://note.com/you_your_yumu2/m/mcdc1779424cd": {},
+        "https://note.com/you_your_yumu2/m/ma7c735f2c87b": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-27T23:16:54.943697+00:00",
+      "last_success": "2026-12-27T23:16:54.943697+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "yukimaru66": {
+      "home": "https://note.com/yukimaru66",
+      "pages": {
+        "https://note.com/yukimaru66/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        }
+      },
+      "status": "limited",
+      "last": "2026-12-27T23:16:54.943697+00:00",
+      "last_success": "2026-12-27T23:16:54.943697+00:00",
+      "seeded": true,
+      "next": "2027-02-25T23:16:54.943697+00:00",
+      "reason": "公開一覧の終端を確認できない。公開経路の再確認を待つ"
+    },
+    "yutantheta": {
+      "home": "https://note.com/yutantheta",
+      "pages": {
+        "https://note.com/yutantheta/all": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-27T23:16:54.943697+00:00",
+      "last_success": "2026-12-27T23:16:54.943697+00:00",
+      "seeded": true,
+      "next": "2027-02-25T23:16:54.943697+00:00"
+    },
+    "yutaro0518": {
+      "home": "https://note.com/yutaro0518",
+      "pages": {
+        "https://note.com/yutaro0518/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        },
+        "https://note.com/yutaro0518/m/mc54fa8650483": {},
+        "https://note.com/yutaro0518/m/m246b99cc2b7c": {},
+        "https://note.com/yutaro0518/m/m99b479b77759": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-27T23:16:54.943697+00:00",
+      "last_success": "2026-12-27T23:16:54.943697+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "yutto3843": {
+      "home": "https://note.com/yutto3843",
+      "pages": {
+        "https://note.com/yutto3843/all": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-27T23:16:54.943697+00:00",
+      "last_success": "2026-12-27T23:16:54.943697+00:00",
+      "seeded": true,
+      "next": "2027-02-25T23:16:54.943697+00:00"
+    },
+    "yuu_psychedelic": {
+      "home": "https://note.com/yuu_psychedelic",
+      "pages": {
+        "https://note.com/yuu_psychedelic/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        },
+        "https://note.com/yuu_psychedelic/m/m035a9896352f": {},
+        "https://note.com/yuu_psychedelic/m/m0398aa935751": {}
+      },
+      "status": "in_progress",
+      "last": "2026-12-27T23:16:54.943697+00:00",
+      "last_success": "2026-12-27T23:16:54.943697+00:00",
+      "seeded": true,
+      "next": ""
+    },
+    "yuuki_1001": {
+      "home": "https://note.com/yuuki_1001",
+      "pages": {
+        "https://note.com/yuuki_1001/all": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-27T23:16:54.943697+00:00",
+      "last_success": "2026-12-27T23:16:54.943697+00:00",
+      "seeded": true,
+      "next": "2027-02-25T23:16:54.943697+00:00"
+    },
+    "yuz_inu": {
+      "home": "https://note.com/yuz_inu",
+      "pages": {
+        "https://note.com/yuz_inu/all": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        }
+      },
+      "status": "limited",
+      "last": "2026-12-27T23:16:54.943697+00:00",
+      "last_success": "2026-12-27T23:16:54.943697+00:00",
+      "seeded": true,
+      "next": "2027-02-25T23:16:54.943697+00:00",
+      "reason": "公開一覧の終端を確認できない。公開経路の再確認を待つ"
+    },
+    "yuzunyank_0628": {
+      "home": "https://note.com/yuzunyank_0628",
+      "pages": {
+        "https://note.com/yuzunyank_0628/all": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-27T23:16:54.943697+00:00",
+      "last_success": "2026-12-27T23:16:54.943697+00:00",
+      "seeded": true,
+      "next": "2027-02-25T23:16:54.943697+00:00"
+    },
+    "zs_i0z7k": {
+      "home": "https://note.com/zs_i0z7k",
+      "pages": {
+        "https://note.com/zs_i0z7k/all": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
+      },
+      "status": "complete",
+      "last": "2026-12-27T23:16:54.943697+00:00",
+      "last_success": "2026-12-27T23:16:54.943697+00:00",
+      "seeded": true,
+      "next": "2027-02-25T23:16:54.943697+00:00"
     }
   },
   "cooldowns": {}

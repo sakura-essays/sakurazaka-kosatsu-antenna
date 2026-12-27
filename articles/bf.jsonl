@@ -41,7 +41,7 @@
 ["https://liquidmaniacs.hatenablog.com/entry/20110209/1297242103",{"author":"liquidmaniacs","found":"2026-12-21T21:51:41.615092+00:00","stage":"queued","published_at":"2011-02-09"}]
 ["https://me-me-koyagi.hatenablog.com/entry/2026/08/28/122839",{"author":"me-me-koyagi","found":"2026-12-22T07:58:23.704620+00:00","stage":"queued","title":"明日　2026年8月29日（土）からは＠JAM EXPO 2026","published_at":"2026-08-28"}]
 ["https://me-me-koyagi.hatenablog.com/entry/2026/09/05/154240",{"author":"me-me-koyagi","found":"2026-12-22T07:58:23.704620+00:00","stage":"queued","title":"【ハロラボ】特別企画！ハロラボ名曲一斉アンケート（あなたは誰にどのハロプロ曲を歌ってもらいたい？ ）【2026.08.31後半】","published_at":"2026-09-05"}]
-["https://mikiki.tokyo.jp/articles/-/46724",{"author":"writer-d55b96361218af1c","found":"2026-12-19T13:36:59.733832+00:00","stage":"queued"}]
+["https://mikiki.tokyo.jp/articles/-/46724",{"author":"writer-d55b96361218af1c","found":"2026-12-19T13:36:59.733832+00:00","stage":"retry","failures":1,"error":"商業媒体の署名を確認できない","next":"2026-12-28T05:16:54.943697+00:00","checked":"2026-12-27T23:16:54.943697+00:00","version":"1c8c12cb212ea6be"}]
 ["https://mineharu.hatenablog.jp/entry/2021/10/04/012658",{"author":"mineharu","found":"2026-12-22T07:58:23.704620+00:00","stage":"queued","title":"Brillia 横浜磯子 グランドエレベーター","published_at":"2021-10-04"}]
 ["https://nash96.hatenablog.com/entry/20150404/1428133059",{"author":"nash96","found":"2026-12-22T20:02:02.251035+00:00","stage":"queued","title":"桜井玲香ついにブログを手抜きに…","published_at":"2015-04-04"}]
 ["https://nash96.hatenablog.com/entry/20150630/1435622897",{"author":"nash96","found":"2026-12-22T20:02:02.251035+00:00","stage":"queued","published_at":"2015-06-30"}]
