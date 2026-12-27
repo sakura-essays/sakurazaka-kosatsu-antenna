@@ -75157,19 +75157,64 @@
     "author_id": "clever_ixia399",
     "published_at": "2025-07-22T03:13:58+00:00",
     "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
-    "last_seen_at": "2026-12-27T16:59:43.886355+00:00",
-    "status": "excluded",
-    "reason": "取得できた情報では坂道を主題とする記述がない",
+    "last_seen_at": "2026-12-27T18:36:22.018531+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
     "categories": [
+      "ダンス・パフォーマンス考察",
+      "グループ運営・アイドル論",
       "ファンダム・ファン文化"
     ],
-    "members": [],
+    "members": [
+      "平岡海月"
+    ],
     "songs": [],
     "groups": [
-      "櫻坂46"
+      "日向坂46"
     ],
-    "decision_code": "other_topic",
-    "person_subjects": []
+    "decision_code": "feed",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {
+        "p": {
+          "小坂菜緒": [
+            1,
+            8,
+            true
+          ],
+          "平岡海月": [
+            1,
+            8,
+            false
+          ]
+        }
+      },
+      "t": {
+        "アイドル": 8,
+        "ゴールライン": 8,
+        "センター": 8,
+        "ファン": 8,
+        "フェーズ": 8,
+        "マラソン": 8,
+        "ミーグリ": 8,
+        "仕事": 8,
+        "仕方": 8,
+        "彼女": 8,
+        "応援": 8,
+        "挨拶": 8,
+        "気持": 8,
+        "満足": 8,
+        "熱意": 8,
+        "現状": 8,
+        "目標": 8,
+        "表現": 8,
+        "選抜": 8,
+        "頑張": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archive_review": true
   },
   {
     "id": "bfdba11e688d691111a7",
