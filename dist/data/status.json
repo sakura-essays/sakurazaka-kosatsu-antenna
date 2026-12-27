@@ -4082,10 +4082,10 @@
   ],
   "counts": {
     "published": 10922,
-    "pending": 22,
-    "excluded": 5193,
+    "pending": 26,
+    "excluded": 5190,
     "retry": 34,
-    "unresolved": 975
+    "unresolved": 974
   },
   "last_successful_at": "2026-12-27T22:36:14.583052+00:00",
   "duration_seconds": 586.98,
