@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-27T10:42:46.360616+00:00",
-  "collected_unique": 9515,
-  "new_auto_published": 1,
+  "updated_at": "2026-12-27T14:10:51.616726+00:00",
+  "collected_unique": 9486,
+  "new_auto_published": 0,
   "new_auto_excluded": 5,
   "rechecked_and_published": 0,
-  "retry_count": 35,
-  "unresolved_count": 968,
+  "retry_count": 32,
+  "unresolved_count": 973,
   "manual_exceptions": 21,
   "member_without_group_count": 141,
   "member_without_group_by_decision": {
@@ -13,30 +13,29 @@
     "excluded: insufficient": 16,
     "excluded: manual": 1,
     "excluded: other_topic": 63,
-    "retry: insufficient": 4,
+    "retry: insufficient": 3,
     "unresolved: fiction": 3,
-    "unresolved: insufficient": 50,
+    "unresolved: insufficient": 51,
     "unresolved: sensitive": 2
   },
   "overdue_in_retry": 0,
-  "fetch_failures": 0,
+  "fetch_failures": 8,
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 1,
-    "p50": 0.0,
-    "max": 0.0
+    "count": 0,
+    "p50": null,
+    "max": null
   },
   "transitions": {
-    "excluded -> excluded": 5175,
+    "excluded -> excluded": 5180,
     "new -> excluded": 5,
-    "new -> published": 1,
-    "new -> retry": 1,
+    "new -> retry": 2,
     "pending -> pending": 21,
-    "published -> published": 10919,
-    "retry -> retry": 34,
-    "retry -> unresolved": 1,
-    "unresolved -> unresolved": 967
+    "published -> published": 10920,
+    "retry -> retry": 30,
+    "retry -> unresolved": 5,
+    "unresolved -> unresolved": 968
   },
   "decision_reasons": {
     "excluded: feed": 16,
@@ -44,7 +43,7 @@
     "excluded: insufficient": 255,
     "excluded: member": 1,
     "excluded: notice": 11,
-    "excluded: other_topic": 4396,
+    "excluded: other_topic": 4401,
     "excluded: title": 2,
     "pending: feed": 8,
     "pending: member": 1,
@@ -59,9 +58,9 @@
     "published: title": 4853,
     "published: work": 167,
     "retry: fiction": 4,
-    "retry: insufficient": 31,
-    "unresolved: fiction": 41,
-    "unresolved: insufficient": 924,
+    "retry: insufficient": 28,
+    "unresolved: fiction": 42,
+    "unresolved: insufficient": 928,
     "unresolved: notice": 1,
     "unresolved: sensitive": 2
   },
@@ -145,9 +144,11 @@
     },
     "8823film": {
       "collected": 25,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 12,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 4.0
     },
     "_kk1127_": {
       "collected": 1,
@@ -1457,11 +1458,9 @@
     },
     "legit_hare5977": {
       "collected": 25,
-      "collected_retry": 1,
-      "retry": 1,
-      "unresolved": 7,
+      "unresolved": 8,
       "tier": "B",
-      "retry_rate_percent": 4.0
+      "retry_rate_percent": 0.0
     },
     "leoc": {
       "collected": 23,
@@ -1486,11 +1485,11 @@
     },
     "light_clover2567": {
       "collected": 35,
-      "collected_retry": 8,
-      "retry": 8,
-      "unresolved": 27,
+      "collected_retry": 7,
+      "retry": 7,
+      "unresolved": 29,
       "tier": "B",
-      "retry_rate_percent": 22.86
+      "retry_rate_percent": 20.0
     },
     "lightningrod46": {
       "collected": 30,
@@ -1941,9 +1940,8 @@
       "retry_rate_percent": 0.0
     },
     "nogizakaisbeautiful.seesaa.net": {
-      "collected": 14,
       "tier": "A",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": null
     },
     "noidolnolife": {
       "collected": 30,
@@ -2229,9 +2227,8 @@
       "retry_rate_percent": 0.0
     },
     "sakamichiwatcher.seesaa.net": {
-      "collected": 15,
       "tier": "A",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": null
     },
     "sakananosurimi": {
       "collected": 7,
@@ -2314,11 +2311,11 @@
     },
     "shiho_yofukashi": {
       "collected": 25,
-      "collected_retry": 3,
-      "retry": 3,
-      "unresolved": 17,
+      "collected_retry": 1,
+      "retry": 1,
+      "unresolved": 19,
       "tier": "B",
-      "retry_rate_percent": 12.0
+      "retry_rate_percent": 4.0
     },
     "shinigamidriver": {
       "collected": 8,
