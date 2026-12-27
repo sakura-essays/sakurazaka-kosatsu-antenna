@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-27T06:48:55.373031+00:00",
-  "collected_unique": 9486,
+  "updated_at": "2026-12-27T08:58:18.858833+00:00",
+  "collected_unique": 9493,
   "new_auto_published": 1,
-  "new_auto_excluded": 1,
+  "new_auto_excluded": 3,
   "rechecked_and_published": 0,
   "retry_count": 35,
   "unresolved_count": 967,
@@ -28,13 +28,12 @@
     "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 5171,
-    "new -> excluded": 1,
+    "excluded -> excluded": 5172,
+    "new -> excluded": 3,
     "new -> published": 1,
-    "new -> retry": 1,
     "pending -> pending": 21,
-    "published -> published": 10915,
-    "retry -> retry": 34,
+    "published -> published": 10918,
+    "retry -> retry": 35,
     "unresolved -> unresolved": 967
   },
   "decision_reasons": {
@@ -43,7 +42,7 @@
     "excluded: insufficient": 255,
     "excluded: member": 1,
     "excluded: notice": 11,
-    "excluded: other_topic": 4388,
+    "excluded: other_topic": 4391,
     "excluded: title": 2,
     "pending: feed": 8,
     "pending: member": 1,
@@ -52,10 +51,10 @@
     "published: author_context": 12,
     "published: creator": 19,
     "published: editorial": 2510,
-    "published: feed": 1277,
+    "published: feed": 1279,
     "published: member": 179,
     "published: tag": 256,
-    "published: title": 4851,
+    "published: title": 4852,
     "published: work": 167,
     "retry: fiction": 4,
     "retry: insufficient": 31,
@@ -554,9 +553,10 @@
       "retry_rate_percent": 0.0
     },
     "blueroll.jp": {
+      "collected": 7,
       "unresolved": 1,
       "tier": "A",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "bluesuikun": {
       "collected": 25,
