@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-27T16:59:43.886355+00:00",
-  "collected_unique": 9488,
+  "updated_at": "2026-12-27T19:23:46.834508+00:00",
+  "collected_unique": 9495,
   "new_auto_published": 0,
-  "new_auto_excluded": 7,
+  "new_auto_excluded": 0,
   "rechecked_and_published": 0,
-  "retry_count": 35,
-  "unresolved_count": 973,
-  "manual_exceptions": 21,
+  "retry_count": 34,
+  "unresolved_count": 974,
+  "manual_exceptions": 22,
   "member_without_group_count": 143,
   "member_without_group_by_decision": {
     "excluded: fiction": 2,
@@ -28,12 +28,11 @@
     "max": null
   },
   "transitions": {
-    "excluded -> excluded": 5185,
-    "new -> excluded": 7,
-    "new -> retry": 3,
-    "pending -> pending": 21,
-    "published -> published": 10920,
-    "retry -> retry": 32,
+    "excluded -> excluded": 5191,
+    "pending -> pending": 22,
+    "published -> published": 10922,
+    "retry -> retry": 34,
+    "retry -> unresolved": 1,
     "unresolved -> unresolved": 973
   },
   "decision_reasons": {
@@ -42,24 +41,24 @@
     "excluded: insufficient": 255,
     "excluded: member": 1,
     "excluded: notice": 11,
-    "excluded: other_topic": 4407,
+    "excluded: other_topic": 4406,
     "excluded: title": 2,
-    "pending: feed": 8,
+    "pending: feed": 9,
     "pending: member": 1,
     "pending: title": 9,
     "published: alias": 3,
     "published: author_context": 12,
     "published: creator": 19,
     "published: editorial": 2510,
-    "published: feed": 1279,
+    "published: feed": 1281,
     "published: member": 179,
     "published: tag": 256,
     "published: title": 4853,
     "published: work": 167,
     "retry: fiction": 4,
-    "retry: insufficient": 31,
+    "retry: insufficient": 30,
     "unresolved: fiction": 42,
-    "unresolved: insufficient": 928,
+    "unresolved: insufficient": 929,
     "unresolved: notice": 1,
     "unresolved: sensitive": 2
   },
@@ -555,9 +554,10 @@
       "retry_rate_percent": 0.0
     },
     "blueroll.jp": {
+      "collected": 7,
       "unresolved": 1,
       "tier": "A",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "bluesuikun": {
       "collected": 25,
@@ -669,6 +669,7 @@
     "clever_ixia399": {
       "collected": 25,
       "unresolved": 2,
+      "pending": 1,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
@@ -1191,11 +1192,9 @@
     },
     "jupemovie": {
       "collected": 25,
-      "collected_retry": 1,
-      "retry": 1,
-      "unresolved": 1,
+      "unresolved": 2,
       "tier": "B",
-      "retry_rate_percent": 4.0
+      "retry_rate_percent": 0.0
     },
     "jyuntyan46": {
       "collected": 25,
