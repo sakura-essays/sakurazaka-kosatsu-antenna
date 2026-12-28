@@ -72,7 +72,7 @@
 ["https://osakaalpina.hatenablog.com/entry/2023/12/05/053841",{"author":"osakaalpina","found":"2026-12-23T19:42:51.758766+00:00","stage":"queued","published_at":"2023-12-05"}]
 ["https://osakaalpina.hatenablog.com/entry/2024/02/01/051748",{"author":"osakaalpina","found":"2026-12-23T19:42:51.758766+00:00","stage":"queued","published_at":"2024-02-01"}]
 ["https://osakaalpina.hatenablog.com/entry/2025/05/27/151710",{"author":"osakaalpina","found":"2026-12-23T19:42:51.758766+00:00","stage":"queued","published_at":"2025-05-27"}]
-["https://realsound.jp/book/2026/03/post-2341510.html",{"author":"writer-67ea8f60f9f019b8","found":"2026-12-19T13:36:59.733832+00:00","stage":"retry","failures":5,"error":"商業媒体の署名を確認できない","next":"2026-12-28T19:40:49.559607+00:00","checked":"2026-12-24T19:40:49.559607+00:00","version":"1c8c12cb212ea6be"}]
+["https://realsound.jp/book/2026/03/post-2341510.html",{"author":"writer-67ea8f60f9f019b8","found":"2026-12-19T13:36:59.733832+00:00","stage":"retry","failures":6,"error":"'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte","next":"2027-01-05T23:31:15.433467+00:00","checked":"2026-12-28T23:31:15.433467+00:00","version":"1c8c12cb212ea6be"}]
 ["https://ryo-kng.hatenablog.com/entry/2013/12/29/233824",{"author":"ryo-kng","found":"2026-12-23T23:52:47.921003+00:00","stage":"queued","published_at":"2013-12-29"}]
 ["https://ryo-kng.hatenablog.com/entry/2024/07/17/222926",{"author":"ryo-kng","found":"2026-12-23T23:52:47.921003+00:00","stage":"queued","published_at":"2024-07-17"}]
 ["https://sabakunonezumi.hatenablog.jp/entry/4853fe74e7e64fdca628cfa182630d24",{"author":"sabakunonezumi","found":"2026-12-23T23:52:47.921003+00:00","stage":"queued","title":"アリみたいな宇宙人だったら","published_at":"2008-01-16"}]

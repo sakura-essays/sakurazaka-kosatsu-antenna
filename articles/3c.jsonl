@@ -69,7 +69,7 @@
 ["https://pastabolognese.hatenablog.com/entry/2021/12/30/220123",{"author":"pastabolognese","found":"2026-12-23T19:42:51.758766+00:00","stage":"queued","published_at":"2021-12-30"}]
 ["https://platanus0524.hatenablog.com/entry/2019/06/04/121513",{"author":"platanus0524","found":"2026-12-23T19:42:51.758766+00:00","stage":"queued","title":"美人とイケメンの等価交換ー織田奈那生誕祭","published_at":"2019-06-04"}]
 ["https://platanus0524.hatenablog.com/entry/2021/08/08/173503",{"author":"platanus0524","found":"2026-12-23T19:42:51.758766+00:00","stage":"queued","published_at":"2021-08-08"}]
-["https://realsound.jp/2026/03/post-2335974.html",{"author":"writer-ca2407cea94062c9","found":"2026-12-19T13:36:59.733832+00:00","stage":"retry","failures":5,"error":"商業媒体の署名を確認できない","next":"2026-12-28T19:40:49.559607+00:00","checked":"2026-12-24T19:40:49.559607+00:00","version":"1c8c12cb212ea6be"}]
+["https://realsound.jp/2026/03/post-2335974.html",{"author":"writer-ca2407cea94062c9","found":"2026-12-19T13:36:59.733832+00:00","stage":"retry","failures":6,"error":"'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte","next":"2027-01-05T23:31:15.433467+00:00","checked":"2026-12-28T23:31:15.433467+00:00","version":"1c8c12cb212ea6be"}]
 ["https://realsound.jp/2026/10/post-2536500.html",{"author":"writer-ca2407cea94062c9","found":"2026-12-19T13:36:59.733832+00:00","stage":"queued"}]
 ["https://realsound.jp/movie/2026/12/post-2612203.html",{"author":"writer-fa9b14e0f8601e37","found":"2026-12-19T13:36:59.733832+00:00","stage":"queued"}]
 ["https://ryo-kng.hatenablog.com/entry/2017/07/17/214203",{"author":"ryo-kng","found":"2026-12-23T23:52:47.921003+00:00","stage":"queued","title":"2way スマホレンズ","published_at":"2017-07-17"}]
