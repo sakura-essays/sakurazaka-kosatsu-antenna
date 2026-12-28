@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-28T05:03:42.877424+00:00",
+  "updated_at": "2026-12-28T06:54:06.666549+00:00",
   "collected_unique": 9463,
-  "new_auto_published": 1,
-  "new_auto_excluded": 6,
+  "new_auto_published": 3,
+  "new_auto_excluded": 1,
   "rechecked_and_published": 0,
-  "retry_count": 35,
-  "unresolved_count": 975,
+  "retry_count": 34,
+  "unresolved_count": 976,
   "manual_exceptions": 26,
   "member_without_group_count": 144,
   "member_without_group_by_decision": {
@@ -23,20 +23,19 @@
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 1,
+    "count": 3,
     "p50": 0.0,
     "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 5191,
-    "new -> excluded": 6,
-    "new -> published": 1,
-    "new -> retry": 1,
+    "excluded -> excluded": 5197,
+    "new -> excluded": 1,
+    "new -> published": 3,
     "pending -> pending": 26,
-    "published -> published": 10922,
+    "published -> published": 10923,
     "retry -> retry": 34,
     "retry -> unresolved": 1,
-    "unresolved -> unresolved": 974
+    "unresolved -> unresolved": 975
   },
   "decision_reasons": {
     "excluded: feed": 16,
@@ -44,7 +43,7 @@
     "excluded: insufficient": 255,
     "excluded: member": 1,
     "excluded: notice": 11,
-    "excluded: other_topic": 4412,
+    "excluded: other_topic": 4413,
     "excluded: title": 2,
     "pending: feed": 13,
     "pending: member": 1,
@@ -53,15 +52,15 @@
     "published: author_context": 12,
     "published: creator": 19,
     "published: editorial": 2510,
-    "published: feed": 1281,
-    "published: member": 179,
+    "published: feed": 1282,
+    "published: member": 180,
     "published: tag": 256,
-    "published: title": 4854,
+    "published: title": 4855,
     "published: work": 167,
     "retry: fiction": 4,
-    "retry: insufficient": 31,
+    "retry: insufficient": 30,
     "unresolved: fiction": 42,
-    "unresolved: insufficient": 930,
+    "unresolved: insufficient": 931,
     "unresolved: notice": 1,
     "unresolved: sensitive": 2
   },
@@ -1356,10 +1355,9 @@
     },
     "kooly317": {
       "collected": 18,
-      "collected_retry": 1,
-      "retry": 1,
+      "unresolved": 1,
       "tier": "B",
-      "retry_rate_percent": 5.56
+      "retry_rate_percent": 0.0
     },
     "korokke_da_yo": {
       "collected": 11,
