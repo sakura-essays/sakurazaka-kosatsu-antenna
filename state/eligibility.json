@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-27T22:26:27.607583+00:00",
+  "updated_at": "2026-12-28T00:31:58.929026+00:00",
   "collected_unique": 9463,
   "new_auto_published": 0,
-  "new_auto_excluded": 2,
+  "new_auto_excluded": 1,
   "rechecked_and_published": 0,
-  "retry_count": 34,
-  "unresolved_count": 975,
-  "manual_exceptions": 22,
+  "retry_count": 35,
+  "unresolved_count": 974,
+  "manual_exceptions": 26,
   "member_without_group_count": 144,
   "member_without_group_by_decision": {
     "excluded: fiction": 2,
@@ -28,13 +28,12 @@
     "max": null
   },
   "transitions": {
-    "excluded -> excluded": 5191,
-    "new -> excluded": 2,
+    "excluded -> excluded": 5190,
+    "new -> excluded": 1,
     "new -> retry": 1,
-    "pending -> pending": 22,
+    "pending -> pending": 26,
     "published -> published": 10922,
-    "retry -> retry": 33,
-    "retry -> unresolved": 1,
+    "retry -> retry": 34,
     "unresolved -> unresolved": 974
   },
   "decision_reasons": {
@@ -43,9 +42,9 @@
     "excluded: insufficient": 255,
     "excluded: member": 1,
     "excluded: notice": 11,
-    "excluded: other_topic": 4408,
+    "excluded: other_topic": 4406,
     "excluded: title": 2,
-    "pending: feed": 9,
+    "pending: feed": 13,
     "pending: member": 1,
     "pending: title": 9,
     "published: alias": 3,
@@ -58,9 +57,9 @@
     "published: title": 4853,
     "published: work": 167,
     "retry: fiction": 4,
-    "retry: insufficient": 30,
+    "retry: insufficient": 31,
     "unresolved: fiction": 42,
-    "unresolved: insufficient": 930,
+    "unresolved: insufficient": 929,
     "unresolved: notice": 1,
     "unresolved: sensitive": 2
   },
@@ -325,11 +324,11 @@
     },
     "ameblo-motokar": {
       "collected": 10,
-      "collected_retry": 1,
-      "retry": 1,
+      "collected_retry": 2,
+      "retry": 2,
       "unresolved": 1,
       "tier": "B",
-      "retry_rate_percent": 10.0
+      "retry_rate_percent": 20.0
     },
     "ameblo-n110justice": {
       "collected": 10,
@@ -527,6 +526,7 @@
       "collected_retry": 1,
       "retry": 1,
       "unresolved": 7,
+      "pending": 1,
       "tier": "B",
       "retry_rate_percent": 4.0
     },
@@ -549,7 +549,7 @@
     },
     "blueorange": {
       "collected": 25,
-      "pending": 1,
+      "pending": 2,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
@@ -667,14 +667,15 @@
     },
     "clever_ixia399": {
       "collected": 25,
-      "unresolved": 2,
-      "pending": 1,
+      "unresolved": 1,
+      "pending": 2,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
     "cloudy_1110": {
       "collected": 25,
       "unresolved": 1,
+      "pending": 1,
       "tier": "B",
       "retry_rate_percent": 0.0
     },
