@@ -2120,18 +2120,23 @@
           "limited": false,
           "failures": 0
         },
-        "https://ameblo.jp/tairanght": {},
+        "https://ameblo.jp/tairanght": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://ameblo.jp/tairanght/entrylist-2.html": {},
         "https://ameblo.jp/tairanght/archive-202612.html": {},
         "https://ameblo.jp/tairanght/theme-10079087124.html": {},
         "https://ameblo.jp/tairanght/entrylist-3.html": {},
         "https://ameblo.jp/tairanght/entrylist-4.html": {},
         "https://ameblo.jp/tairanght/entrylist-5.html": {},
-        "https://ameblo.jp/tairanght/entrylist-26.html": {}
+        "https://ameblo.jp/tairanght/entrylist-26.html": {},
+        "https://ameblo.jp/tairanght/page-2.html": {}
       },
       "status": "in_progress",
-      "last": "2026-12-19T06:59:01.740543+00:00",
-      "last_success": "2026-12-19T06:59:01.740543+00:00",
+      "last": "2026-12-28T08:52:06.893190+00:00",
+      "last_success": "2026-12-28T08:52:06.893190+00:00",
       "seeded": true,
       "next": ""
     },
@@ -2143,18 +2148,23 @@
           "limited": false,
           "failures": 0
         },
-        "https://ameblo.jp/tamakyu7102": {},
+        "https://ameblo.jp/tamakyu7102": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://ameblo.jp/tamakyu7102/entrylist-2.html": {},
         "https://ameblo.jp/tamakyu7102/archive-202612.html": {},
         "https://ameblo.jp/tamakyu7102/theme-10111007770.html": {},
         "https://ameblo.jp/tamakyu7102/entrylist-3.html": {},
         "https://ameblo.jp/tamakyu7102/entrylist-4.html": {},
         "https://ameblo.jp/tamakyu7102/entrylist-5.html": {},
-        "https://ameblo.jp/tamakyu7102/entrylist-7.html": {}
+        "https://ameblo.jp/tamakyu7102/entrylist-7.html": {},
+        "https://ameblo.jp/tamakyu7102/page-2.html": {}
       },
       "status": "in_progress",
-      "last": "2026-12-19T06:59:01.740543+00:00",
-      "last_success": "2026-12-19T06:59:01.740543+00:00",
+      "last": "2026-12-28T08:52:06.893190+00:00",
+      "last_success": "2026-12-28T08:52:06.893190+00:00",
       "seeded": true,
       "next": ""
     },
@@ -2166,17 +2176,22 @@
           "limited": false,
           "failures": 0
         },
-        "https://ameblo.jp/the-impressions-of-jpops": {},
+        "https://ameblo.jp/the-impressions-of-jpops": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://ameblo.jp/the-impressions-of-jpops/entrylist-2.html": {},
         "https://ameblo.jp/the-impressions-of-jpops/archive-202612.html": {},
         "https://ameblo.jp/the-impressions-of-jpops/theme-10076335729.html": {},
         "https://ameblo.jp/the-impressions-of-jpops/entrylist-3.html": {},
         "https://ameblo.jp/the-impressions-of-jpops/entrylist-4.html": {},
-        "https://ameblo.jp/the-impressions-of-jpops/entrylist-5.html": {}
+        "https://ameblo.jp/the-impressions-of-jpops/entrylist-5.html": {},
+        "https://ameblo.jp/the-impressions-of-jpops/page-2.html": {}
       },
       "status": "in_progress",
-      "last": "2026-12-19T06:59:01.740543+00:00",
-      "last_success": "2026-12-19T06:59:01.740543+00:00",
+      "last": "2026-12-28T08:52:06.893190+00:00",
+      "last_success": "2026-12-28T08:52:06.893190+00:00",
       "seeded": true,
       "next": ""
     },
@@ -2188,14 +2203,19 @@
           "limited": false,
           "failures": 0
         },
-        "https://ameblo.jp/tomotuba007": {},
+        "https://ameblo.jp/tomotuba007": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://ameblo.jp/tomotuba007/entrylist-2.html": {},
         "https://ameblo.jp/tomotuba007/archive-202612.html": {},
-        "https://ameblo.jp/tomotuba007/theme-10088189416.html": {}
+        "https://ameblo.jp/tomotuba007/theme-10088189416.html": {},
+        "https://ameblo.jp/tomotuba007/page-2.html": {}
       },
       "status": "in_progress",
-      "last": "2026-12-19T06:59:01.740543+00:00",
-      "last_success": "2026-12-19T06:59:01.740543+00:00",
+      "last": "2026-12-28T08:52:06.893190+00:00",
+      "last_success": "2026-12-28T08:52:06.893190+00:00",
       "seeded": true,
       "next": ""
     },
@@ -2207,17 +2227,22 @@
           "limited": false,
           "failures": 0
         },
-        "https://ameblo.jp/umibouzu46": {},
+        "https://ameblo.jp/umibouzu46": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://ameblo.jp/umibouzu46/entrylist-2.html": {},
         "https://ameblo.jp/umibouzu46/archive-202612.html": {},
         "https://ameblo.jp/umibouzu46/theme-10100701050.html": {},
         "https://ameblo.jp/umibouzu46/entrylist-3.html": {},
         "https://ameblo.jp/umibouzu46/entrylist-4.html": {},
-        "https://ameblo.jp/umibouzu46/entrylist-5.html": {}
+        "https://ameblo.jp/umibouzu46/entrylist-5.html": {},
+        "https://ameblo.jp/umibouzu46/page-2.html": {}
       },
       "status": "in_progress",
-      "last": "2026-12-19T06:59:01.740543+00:00",
-      "last_success": "2026-12-19T06:59:01.740543+00:00",
+      "last": "2026-12-28T08:52:06.893190+00:00",
+      "last_success": "2026-12-28T08:52:06.893190+00:00",
       "seeded": true,
       "next": ""
     },
@@ -2229,14 +2254,19 @@
           "limited": false,
           "failures": 0
         },
-        "https://ameblo.jp/vyc13162": {},
+        "https://ameblo.jp/vyc13162": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://ameblo.jp/vyc13162/entrylist-2.html": {},
         "https://ameblo.jp/vyc13162/archive-202612.html": {},
-        "https://ameblo.jp/vyc13162/theme-10079482102.html": {}
+        "https://ameblo.jp/vyc13162/theme-10079482102.html": {},
+        "https://ameblo.jp/vyc13162/page-2.html": {}
       },
       "status": "in_progress",
-      "last": "2026-12-19T06:59:01.740543+00:00",
-      "last_success": "2026-12-19T06:59:01.740543+00:00",
+      "last": "2026-12-28T08:52:06.893190+00:00",
+      "last_success": "2026-12-28T08:52:06.893190+00:00",
       "seeded": true,
       "next": ""
     },
@@ -2248,18 +2278,23 @@
           "limited": false,
           "failures": 0
         },
-        "https://ameblo.jp/zoku-sakamichi": {},
+        "https://ameblo.jp/zoku-sakamichi": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://ameblo.jp/zoku-sakamichi/entrylist-2.html": {},
         "https://ameblo.jp/zoku-sakamichi/archive-202612.html": {},
         "https://ameblo.jp/zoku-sakamichi/theme-10102357380.html": {},
         "https://ameblo.jp/zoku-sakamichi/entrylist-3.html": {},
         "https://ameblo.jp/zoku-sakamichi/entrylist-4.html": {},
         "https://ameblo.jp/zoku-sakamichi/entrylist-5.html": {},
-        "https://ameblo.jp/zoku-sakamichi/entrylist-75.html": {}
+        "https://ameblo.jp/zoku-sakamichi/entrylist-75.html": {},
+        "https://ameblo.jp/zoku-sakamichi/page-2.html": {}
       },
       "status": "in_progress",
-      "last": "2026-12-19T06:59:01.740543+00:00",
-      "last_success": "2026-12-19T06:59:01.740543+00:00",
+      "last": "2026-12-28T08:52:06.893190+00:00",
+      "last_success": "2026-12-28T08:52:06.893190+00:00",
       "seeded": true,
       "next": ""
     },
@@ -2271,16 +2306,25 @@
           "limited": false,
           "failures": 0
         },
-        "https://masatomy.com/sitemap.xml": {},
+        "https://masatomy.com/sitemap.xml": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://masatomy.com/wp-sitemap.xml": {},
         "https://masatomy.com/category/practice-guitar": {},
         "https://masatomy.com/category/musical_theory": {},
         "https://masatomy.com/category/guitar_playing_techniques": {},
-        "https://masatomy.com/category/blog": {}
+        "https://masatomy.com/category/blog": {},
+        "https://masatomy.com/sitemap-misc.xml": {},
+        "https://masatomy.com/category-sitemap.xml": {},
+        "https://masatomy.com/externals-sitemap.xml": {},
+        "https://masatomy.com/post-sitemap.xml": {},
+        "https://masatomy.com/post-sitemap2.xml": {}
       },
       "status": "in_progress",
-      "last": "2026-12-19T06:59:01.740543+00:00",
-      "last_success": "2026-12-19T06:59:01.740543+00:00",
+      "last": "2026-12-28T08:52:06.893190+00:00",
+      "last_success": "2026-12-28T08:52:06.893190+00:00",
       "seeded": true,
       "next": ""
     },
@@ -2288,14 +2332,14 @@
       "home": "https://mdai.jp/keyaki-sakura",
       "pages": {
         "https://mdai.jp/keyaki-sakura": {
-          "failures": 1,
+          "failures": 2,
           "error": "公開一覧に記事または次のページを確認できない",
-          "next": "2026-12-19T12:59:01.740543+00:00"
+          "next": "2026-12-28T20:52:06.893190+00:00"
         },
         "https://mdai.jp/sitemap.xml": {}
       },
       "status": "in_progress",
-      "last": "2026-12-19T06:59:01.740543+00:00",
+      "last": "2026-12-28T08:52:06.893190+00:00",
       "seeded": true,
       "next": ""
     },
@@ -2307,7 +2351,11 @@
           "limited": false,
           "failures": 0
         },
-        "https://mosmome.blog.fc2.com/sitemap.xml": {},
+        "https://mosmome.blog.fc2.com/sitemap.xml": {
+          "failures": 1,
+          "error": "別のホストへの転送先は未確認",
+          "next": "2026-12-28T14:52:06.893190+00:00"
+        },
         "https://mosmome.blog.fc2.com/blog-date-202611.html": {},
         "https://mosmome.blog.fc2.com/blog-date-202701.html": {},
         "https://mosmome.blog.fc2.com/blog-date-202609.html": {},
@@ -2537,7 +2585,7 @@
         "https://mosmome.blog.fc2.com/blog-date-200411.html": {}
       },
       "status": "in_progress",
-      "last": "2026-12-19T06:59:01.740543+00:00",
+      "last": "2026-12-28T08:52:06.893190+00:00",
       "last_success": "2026-12-19T06:59:01.740543+00:00",
       "seeded": true,
       "next": ""
@@ -2550,7 +2598,11 @@
           "limited": false,
           "failures": 0
         },
-        "https://neatnobibouroku.info/sitemap.xml": {},
+        "https://neatnobibouroku.info/sitemap.xml": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://neatnobibouroku.info/wp-sitemap.xml": {},
         "https://neatnobibouroku.info/page/2/": {},
         "https://neatnobibouroku.info/category/%e8%aa%ad%e6%9b%b8/": {},
@@ -2565,11 +2617,16 @@
         "https://neatnobibouroku.info/category/%e3%82%b3%e3%83%a9%e3%83%a0/": {},
         "https://neatnobibouroku.info/category/%e3%83%96%e3%83%ad%e3%82%b0%e9%81%8b%e5%96%b6/": {},
         "https://neatnobibouroku.info/category/%e5%b9%b4%e9%96%93%e3%83%99%e3%82%b9%e3%83%88/": {},
-        "https://neatnobibouroku.info/category/%e6%98%a0%e7%94%bb/": {}
+        "https://neatnobibouroku.info/category/%e6%98%a0%e7%94%bb/": {},
+        "https://neatnobibouroku.info/addl-sitemap.xml": {},
+        "https://neatnobibouroku.info/post-sitemap.xml": {},
+        "https://neatnobibouroku.info/page-sitemap.xml": {},
+        "https://neatnobibouroku.info/attachment-sitemap.xml": {},
+        "https://neatnobibouroku.info/category-sitemap.xml": {}
       },
       "status": "in_progress",
-      "last": "2026-12-19T06:59:01.740543+00:00",
-      "last_success": "2026-12-19T06:59:01.740543+00:00",
+      "last": "2026-12-28T08:52:06.893190+00:00",
+      "last_success": "2026-12-28T08:52:06.893190+00:00",
       "seeded": true,
       "next": ""
     },
@@ -2577,14 +2634,14 @@
       "home": "https://nogizaka64.blogspot.com",
       "pages": {
         "https://nogizaka64.blogspot.com": {
-          "failures": 1,
+          "failures": 2,
           "error": "別のホストへの転送先は未確認",
-          "next": "2026-12-19T12:59:01.740543+00:00"
+          "next": "2026-12-28T20:52:06.893190+00:00"
         },
         "https://nogizaka64.blogspot.com/sitemap.xml": {}
       },
       "status": "in_progress",
-      "last": "2026-12-19T06:59:01.740543+00:00",
+      "last": "2026-12-28T08:52:06.893190+00:00",
       "seeded": true,
       "next": ""
     },
@@ -2592,14 +2649,14 @@
       "home": "https://nogizakaisbeautiful.seesaa.net",
       "pages": {
         "https://nogizakaisbeautiful.seesaa.net": {
-          "failures": 1,
+          "failures": 2,
           "error": "HTTP 403",
-          "next": "2026-12-19T12:59:01.740543+00:00"
+          "next": "2026-12-28T20:52:06.893190+00:00"
         },
         "https://nogizakaisbeautiful.seesaa.net/sitemap.xml": {}
       },
       "status": "in_progress",
-      "last": "2026-12-19T06:59:01.740543+00:00",
+      "last": "2026-12-28T08:52:06.893190+00:00",
       "seeded": true,
       "next": ""
     },
@@ -2632,14 +2689,14 @@
       "home": "https://popironn.com",
       "pages": {
         "https://popironn.com": {
-          "failures": 1,
+          "failures": 2,
           "error": "公開一覧に記事または次のページを確認できない",
-          "next": "2026-12-19T12:59:01.740543+00:00"
+          "next": "2026-12-28T20:52:06.893190+00:00"
         },
         "https://popironn.com/sitemap.xml": {}
       },
       "status": "in_progress",
-      "last": "2026-12-19T06:59:01.740543+00:00",
+      "last": "2026-12-28T08:52:06.893190+00:00",
       "seeded": true,
       "next": ""
     },
@@ -2647,14 +2704,14 @@
       "home": "https://sakagumi46.blog.fc2.com",
       "pages": {
         "https://sakagumi46.blog.fc2.com": {
-          "failures": 1,
-          "error": "HTTPS public endpoints only",
-          "next": "2026-12-19T12:59:01.740543+00:00"
+          "failures": 2,
+          "error": "別のホストへの転送先は未確認",
+          "next": "2026-12-28T20:52:06.893190+00:00"
         },
         "https://sakagumi46.blog.fc2.com/sitemap.xml": {}
       },
       "status": "in_progress",
-      "last": "2026-12-19T06:59:01.740543+00:00",
+      "last": "2026-12-28T08:52:06.893190+00:00",
       "seeded": true,
       "next": ""
     },
@@ -2662,14 +2719,14 @@
       "home": "https://sakamichiwatcher.seesaa.net",
       "pages": {
         "https://sakamichiwatcher.seesaa.net": {
-          "failures": 1,
+          "failures": 2,
           "error": "HTTP 403",
-          "next": "2026-12-19T12:59:01.740543+00:00"
+          "next": "2026-12-28T20:52:06.893190+00:00"
         },
         "https://sakamichiwatcher.seesaa.net/sitemap.xml": {}
       },
       "status": "in_progress",
-      "last": "2026-12-19T06:59:01.740543+00:00",
+      "last": "2026-12-28T08:52:06.893190+00:00",
       "seeded": true,
       "next": ""
     },
@@ -2997,7 +3054,11 @@
           "limited": false,
           "failures": 0
         },
-        "https://vegetableceiyrs.blogspot.com/sitemap.xml": {},
+        "https://vegetableceiyrs.blogspot.com/sitemap.xml": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://vegetableceiyrs.blogspot.com/search?updated-max=2023-01-20T18%3A57%3A00-08%3A00&max-results=7": {},
         "https://vegetableceiyrs.blogspot.com/2023/01/": {},
         "https://vegetableceiyrs.blogspot.com/2022/12/": {},
@@ -3013,11 +3074,19 @@
         "https://vegetableceiyrs.blogspot.com/2022/02/": {},
         "https://vegetableceiyrs.blogspot.com/2022/01/": {},
         "https://vegetableceiyrs.blogspot.com/2021/12/": {},
-        "https://vegetableceiyrs.blogspot.com/2021/11/": {}
+        "https://vegetableceiyrs.blogspot.com/2021/11/": {},
+        "https://vegetableceiyrs.blogspot.com/sitemap.xml?page=1": {},
+        "https://vegetableceiyrs.blogspot.com/sitemap.xml?page=2": {},
+        "https://vegetableceiyrs.blogspot.com/sitemap.xml?page=3": {},
+        "https://vegetableceiyrs.blogspot.com/sitemap.xml?page=4": {},
+        "https://vegetableceiyrs.blogspot.com/sitemap.xml?page=5": {},
+        "https://vegetableceiyrs.blogspot.com/sitemap.xml?page=6": {},
+        "https://vegetableceiyrs.blogspot.com/sitemap.xml?page=7": {},
+        "https://vegetableceiyrs.blogspot.com/sitemap.xml?page=8": {}
       },
       "status": "in_progress",
-      "last": "2026-12-19T13:36:59.733832+00:00",
-      "last_success": "2026-12-19T13:36:59.733832+00:00",
+      "last": "2026-12-28T08:52:06.893190+00:00",
+      "last_success": "2026-12-28T08:52:06.893190+00:00",
       "seeded": true,
       "next": ""
     },
@@ -3025,15 +3094,15 @@
       "home": "https://realsound.jp/tag/%e6%9c%ac-%e6%89%8b",
       "pages": {
         "https://realsound.jp/tag/%e6%9c%ac-%e6%89%8b": {
-          "failures": 1,
+          "failures": 2,
           "error": "'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte",
-          "next": "2026-12-19T19:36:59.733832+00:00"
+          "next": "2026-12-28T20:52:06.893190+00:00"
         }
       },
       "status": "in_progress",
-      "last": "2026-12-19T13:36:59.733832+00:00",
+      "last": "2026-12-28T08:52:06.893190+00:00",
       "seeded": true,
-      "next": "2026-12-19T19:36:59.733832+00:00"
+      "next": "2026-12-28T20:52:06.893190+00:00"
     },
     "writer-18b3ae02c98be896": {
       "home": "https://www.cinra.net/contributor/608",
@@ -3054,15 +3123,15 @@
       "home": "https://qjweb.jp/contributor/14601",
       "pages": {
         "https://qjweb.jp/contributor/14601": {
-          "failures": 1,
+          "failures": 2,
           "error": "HTTP 403",
-          "next": "2026-12-19T19:36:59.733832+00:00"
+          "next": "2026-12-28T20:52:06.893190+00:00"
         }
       },
       "status": "in_progress",
-      "last": "2026-12-19T13:36:59.733832+00:00",
+      "last": "2026-12-28T08:52:06.893190+00:00",
       "seeded": true,
-      "next": "2026-12-19T19:36:59.733832+00:00"
+      "next": "2026-12-28T20:52:06.893190+00:00"
     },
     "writer-3e7eae9023bbf91e": {
       "home": "https://encount.press/archives/660555/",
@@ -3295,12 +3364,16 @@
           "limited": false,
           "failures": 0
         },
-        "https://note.com/1421191035/m/ma4153aab930c": {},
+        "https://note.com/1421191035/m/ma4153aab930c": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://note.com/1421191035/m/mc39c1e3ab98d": {}
       },
       "status": "in_progress",
-      "last": "2026-12-19T13:36:59.733832+00:00",
-      "last_success": "2026-12-19T13:36:59.733832+00:00",
+      "last": "2026-12-28T08:52:06.893190+00:00",
+      "last_success": "2026-12-28T08:52:06.893190+00:00",
       "seeded": true,
       "next": ""
     },
