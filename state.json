@@ -4282,15 +4282,19 @@
           "limited": true,
           "failures": 0
         },
-        "https://note.com/amakai/m/mdb59b9ff49f5": {},
+        "https://note.com/amakai/m/mdb59b9ff49f5": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        },
         "https://note.com/amakai/m/m0cfcba2b5f68": {},
         "https://note.com/amakai/m/m6941026afd7b": {},
         "https://note.com/amakai/m/m4d6138b8b6ed": {},
         "https://note.com/amakai/m/ma1a3dafad047": {}
       },
       "status": "in_progress",
-      "last": "2026-12-19T22:33:50.786948+00:00",
-      "last_success": "2026-12-19T22:33:50.786948+00:00",
+      "last": "2026-12-29T08:51:09.358567+00:00",
+      "last_success": "2026-12-29T08:51:09.358567+00:00",
       "seeded": true,
       "next": ""
     },
@@ -4411,12 +4415,16 @@
           "limited": true,
           "failures": 0
         },
-        "https://note.com/asakusabashi/m/md1d7d1746bfc": {},
+        "https://note.com/asakusabashi/m/md1d7d1746bfc": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        },
         "https://note.com/asakusabashi/m/m8a6de23bdde7": {}
       },
       "status": "in_progress",
-      "last": "2026-12-19T22:33:50.786948+00:00",
-      "last_success": "2026-12-19T22:33:50.786948+00:00",
+      "last": "2026-12-29T08:51:09.358567+00:00",
+      "last_success": "2026-12-29T08:51:09.358567+00:00",
       "seeded": true,
       "next": ""
     },
@@ -4428,14 +4436,18 @@
           "limited": true,
           "failures": 0
         },
-        "https://note.com/askaryo3/m/m1f5f4fce0258": {},
+        "https://note.com/askaryo3/m/m1f5f4fce0258": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://note.com/askaryo3/m/mec6b76744568": {},
         "https://note.com/askaryo3/m/md8d475b22c3b": {},
         "https://note.com/askaryo3/m/m85744d12e895": {}
       },
       "status": "in_progress",
-      "last": "2026-12-19T22:33:50.786948+00:00",
-      "last_success": "2026-12-19T22:33:50.786948+00:00",
+      "last": "2026-12-29T08:51:09.358567+00:00",
+      "last_success": "2026-12-29T08:51:09.358567+00:00",
       "seeded": true,
       "next": ""
     },
@@ -4447,15 +4459,19 @@
           "limited": true,
           "failures": 0
         },
-        "https://note.com/atheos007/m/m0d2ab0c02941": {},
+        "https://note.com/atheos007/m/m0d2ab0c02941": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        },
         "https://note.com/atheos007/m/m240afac52d94": {},
         "https://note.com/atheos007/m/m967908638010": {},
         "https://note.com/atheos007/m/ma8972d0f0863": {},
         "https://note.com/atheos007/m/mb4668714dd6d": {}
       },
       "status": "in_progress",
-      "last": "2026-12-19T22:33:50.786948+00:00",
-      "last_success": "2026-12-19T22:33:50.786948+00:00",
+      "last": "2026-12-29T08:51:09.358567+00:00",
+      "last_success": "2026-12-29T08:51:09.358567+00:00",
       "seeded": true,
       "next": ""
     },
@@ -4467,7 +4483,11 @@
           "limited": false,
           "failures": 0
         },
-        "https://comeon46.hatenablog.com/sitemap.xml": {},
+        "https://comeon46.hatenablog.com/sitemap.xml": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://comeon46.hatenablog.com/archive?page=2": {},
         "https://comeon46.hatenablog.com/archive/2015/01/26": {},
         "https://comeon46.hatenablog.com/archive/category/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9": {},
@@ -4506,11 +4526,16 @@
         "https://comeon46.hatenablog.com/archive/2014": {},
         "https://comeon46.hatenablog.com/archive/2014/12": {},
         "https://comeon46.hatenablog.com/archive/2014/11": {},
-        "https://comeon46.hatenablog.com/archive/2014/10": {}
+        "https://comeon46.hatenablog.com/archive/2014/10": {},
+        "https://comeon46.hatenablog.com/sitemap_common.xml": {},
+        "https://comeon46.hatenablog.com/sitemap_periodical.xml?year=2015&month=1": {},
+        "https://comeon46.hatenablog.com/sitemap_periodical.xml?year=2014&month=12": {},
+        "https://comeon46.hatenablog.com/sitemap_periodical.xml?year=2014&month=11": {},
+        "https://comeon46.hatenablog.com/sitemap_periodical.xml?year=2014&month=10": {}
       },
       "status": "in_progress",
-      "last": "2026-12-19T22:33:50.786948+00:00",
-      "last_success": "2026-12-19T22:33:50.786948+00:00",
+      "last": "2026-12-29T08:51:09.358567+00:00",
+      "last_success": "2026-12-29T08:51:09.358567+00:00",
       "seeded": true,
       "next": ""
     },
@@ -4591,7 +4616,11 @@
           "limited": false,
           "failures": 0
         },
-        "https://dekamarablog.hatenablog.com/sitemap.xml": {},
+        "https://dekamarablog.hatenablog.com/sitemap.xml": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://dekamarablog.hatenablog.com/archive/2022/07/06": {},
         "https://dekamarablog.hatenablog.com/archive/2021/12/21": {},
         "https://dekamarablog.hatenablog.com/archive/2021/11/06": {},
@@ -4606,11 +4635,17 @@
         "https://dekamarablog.hatenablog.com/archive/2021/12": {},
         "https://dekamarablog.hatenablog.com/archive/2021/11": {},
         "https://dekamarablog.hatenablog.com/archive/2021/08": {},
-        "https://dekamarablog.hatenablog.com/archive/2021/05": {}
+        "https://dekamarablog.hatenablog.com/archive/2021/05": {},
+        "https://dekamarablog.hatenablog.com/sitemap_common.xml": {},
+        "https://dekamarablog.hatenablog.com/sitemap_periodical.xml?year=2022&month=7": {},
+        "https://dekamarablog.hatenablog.com/sitemap_periodical.xml?year=2021&month=12": {},
+        "https://dekamarablog.hatenablog.com/sitemap_periodical.xml?year=2021&month=11": {},
+        "https://dekamarablog.hatenablog.com/sitemap_periodical.xml?year=2021&month=8": {},
+        "https://dekamarablog.hatenablog.com/sitemap_periodical.xml?year=2021&month=5": {}
       },
       "status": "in_progress",
-      "last": "2026-12-19T22:33:50.786948+00:00",
-      "last_success": "2026-12-19T22:33:50.786948+00:00",
+      "last": "2026-12-29T08:51:09.358567+00:00",
+      "last_success": "2026-12-29T08:51:09.358567+00:00",
       "seeded": true,
       "next": ""
     },
@@ -5018,15 +5053,19 @@
           "limited": true,
           "failures": 0
         },
-        "https://note.com/babuchi/m/mf78e6a8d13a6": {},
+        "https://note.com/babuchi/m/mf78e6a8d13a6": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://note.com/babuchi/m/m7a1a6824aed7": {},
         "https://note.com/babuchi/m/m3b2b8b757c52": {},
         "https://note.com/babuchi/m/mbdacbca99dd0": {},
         "https://note.com/babuchi/m/m3bf44138698b": {}
       },
       "status": "in_progress",
-      "last": "2026-12-20T07:06:51.688171+00:00",
-      "last_success": "2026-12-20T07:06:51.688171+00:00",
+      "last": "2026-12-29T08:51:09.358567+00:00",
+      "last_success": "2026-12-29T08:51:09.358567+00:00",
       "seeded": true,
       "next": ""
     },
@@ -5038,15 +5077,19 @@
           "limited": true,
           "failures": 0
         },
-        "https://note.com/badterumaru/m/me626e8a191e3": {},
+        "https://note.com/badterumaru/m/me626e8a191e3": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        },
         "https://note.com/badterumaru/m/m76908eb3a00c": {},
         "https://note.com/badterumaru/m/m1d06809db18b": {},
         "https://note.com/badterumaru/m/m5e21edfdc42d": {},
         "https://note.com/badterumaru/m/mb3955ae76efb": {}
       },
       "status": "in_progress",
-      "last": "2026-12-20T07:06:51.688171+00:00",
-      "last_success": "2026-12-20T07:06:51.688171+00:00",
+      "last": "2026-12-29T08:51:09.358567+00:00",
+      "last_success": "2026-12-29T08:51:09.358567+00:00",
       "seeded": true,
       "next": ""
     },
@@ -5058,15 +5101,19 @@
           "limited": true,
           "failures": 0
         },
-        "https://note.com/bellcy23/m/m6d676e320200": {},
+        "https://note.com/bellcy23/m/m6d676e320200": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://note.com/bellcy23/m/m284a19bfb942": {},
         "https://note.com/bellcy23/m/m8c676bbec540": {},
         "https://note.com/bellcy23/m/me6c675c2b22b": {},
         "https://note.com/bellcy23/m/m3eec3dc46527": {}
       },
       "status": "in_progress",
-      "last": "2026-12-20T07:06:51.688171+00:00",
-      "last_success": "2026-12-20T07:06:51.688171+00:00",
+      "last": "2026-12-29T08:51:09.358567+00:00",
+      "last_success": "2026-12-29T08:51:09.358567+00:00",
       "seeded": true,
       "next": ""
     },
@@ -5093,14 +5140,18 @@
           "limited": true,
           "failures": 0
         },
-        "https://note.com/black_sanfre_kk/m/mb0c311b4e52c": {},
+        "https://note.com/black_sanfre_kk/m/mb0c311b4e52c": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://note.com/black_sanfre_kk/m/ma8e2c0baa17f": {},
         "https://note.com/black_sanfre_kk/m/m49a16bc525db": {},
         "https://note.com/black_sanfre_kk/m/m887b3aa1f1b5": {}
       },
       "status": "in_progress",
-      "last": "2026-12-20T07:06:51.688171+00:00",
-      "last_success": "2026-12-20T07:06:51.688171+00:00",
+      "last": "2026-12-29T08:51:09.358567+00:00",
+      "last_success": "2026-12-29T08:51:09.358567+00:00",
       "seeded": true,
       "next": ""
     },
@@ -5112,13 +5163,18 @@
           "limited": true,
           "failures": 0
         },
-        "https://note.com/blueorange/m/m6e1710e86f57": {}
+        "https://note.com/blueorange/m/m6e1710e86f57": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        }
       },
-      "status": "in_progress",
-      "last": "2026-12-20T07:06:51.688171+00:00",
-      "last_success": "2026-12-20T07:06:51.688171+00:00",
+      "status": "limited",
+      "last": "2026-12-29T08:51:09.358567+00:00",
+      "last_success": "2026-12-29T08:51:09.358567+00:00",
       "seeded": true,
-      "next": ""
+      "next": "2027-02-27T08:51:09.358567+00:00",
+      "reason": "公開一覧の終端を確認できない。公開経路の再確認を待つ"
     },
     "bluesuikun": {
       "home": "https://note.com/bluesuikun",
@@ -5144,15 +5200,19 @@
           "limited": true,
           "failures": 0
         },
-        "https://note.com/bonnieidol/m/mfa1c7c36c4bd": {},
+        "https://note.com/bonnieidol/m/mfa1c7c36c4bd": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://note.com/bonnieidol/m/m07d7923d2ffa": {},
         "https://note.com/bonnieidol/m/m7b0b669bf0a7": {},
         "https://note.com/bonnieidol/m/m2f7f555e7fb4": {},
         "https://note.com/bonnieidol/m/ma4fbb2a23b9d": {}
       },
       "status": "in_progress",
-      "last": "2026-12-20T07:06:51.688171+00:00",
-      "last_success": "2026-12-20T07:06:51.688171+00:00",
+      "last": "2026-12-29T08:51:09.358567+00:00",
+      "last_success": "2026-12-29T08:51:09.358567+00:00",
       "seeded": true,
       "next": ""
     },
@@ -5164,14 +5224,18 @@
           "limited": false,
           "failures": 0
         },
-        "https://note.com/boss_night46/m/mb278319ec96b": {},
+        "https://note.com/boss_night46/m/mb278319ec96b": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://note.com/boss_night46/m/mfe4e76d405a2": {},
         "https://note.com/boss_night46/m/m8cf398ff5664": {},
         "https://note.com/boss_night46/m/m7dc1ad2f5718": {}
       },
       "status": "in_progress",
-      "last": "2026-12-20T07:06:51.688171+00:00",
-      "last_success": "2026-12-20T07:06:51.688171+00:00",
+      "last": "2026-12-29T08:51:09.358567+00:00",
+      "last_success": "2026-12-29T08:51:09.358567+00:00",
       "seeded": true,
       "next": ""
     },
@@ -5214,15 +5278,19 @@
           "limited": true,
           "failures": 0
         },
-        "https://note.com/brocken_jr/m/mf796aff8e4aa": {},
+        "https://note.com/brocken_jr/m/mf796aff8e4aa": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        },
         "https://note.com/brocken_jr/m/m851b774f8449": {},
         "https://note.com/brocken_jr/m/mdcce004d0fe5": {},
         "https://note.com/brocken_jr/m/m04687e9a8eda": {},
         "https://note.com/brocken_jr/m/me742aaf50a89": {}
       },
       "status": "in_progress",
-      "last": "2026-12-20T07:06:51.688171+00:00",
-      "last_success": "2026-12-20T07:06:51.688171+00:00",
+      "last": "2026-12-29T08:51:09.358567+00:00",
+      "last_success": "2026-12-29T08:51:09.358567+00:00",
       "seeded": true,
       "next": ""
     },
@@ -5250,13 +5318,18 @@
           "limited": true,
           "failures": 0
         },
-        "https://note.com/caramelmakinote/m/m45257c96a76d": {}
+        "https://note.com/caramelmakinote/m/m45257c96a76d": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        }
       },
-      "status": "in_progress",
-      "last": "2026-12-20T07:06:51.688171+00:00",
-      "last_success": "2026-12-20T07:06:51.688171+00:00",
+      "status": "limited",
+      "last": "2026-12-29T08:51:09.358567+00:00",
+      "last_success": "2026-12-29T08:51:09.358567+00:00",
       "seeded": true,
-      "next": ""
+      "next": "2027-02-27T08:51:09.358567+00:00",
+      "reason": "公開一覧の終端を確認できない。公開経路の再確認を待つ"
     },
     "emma-33": {
       "home": "https://emma-33.hatenablog.com",
@@ -5266,7 +5339,11 @@
           "limited": false,
           "failures": 0
         },
-        "https://emma-33.hatenablog.com/sitemap.xml": {},
+        "https://emma-33.hatenablog.com/sitemap.xml": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://emma-33.hatenablog.com/archive?page=2": {},
         "https://emma-33.hatenablog.com/archive/2019/03/22": {},
         "https://emma-33.hatenablog.com/archive/2019/03/01": {},
@@ -5328,11 +5405,22 @@
         "https://emma-33.hatenablog.com/archive/2018/07": {},
         "https://emma-33.hatenablog.com/archive/2018/06": {},
         "https://emma-33.hatenablog.com/archive/2018/04": {},
-        "https://emma-33.hatenablog.com/archive/2018/03": {}
+        "https://emma-33.hatenablog.com/archive/2018/03": {},
+        "https://emma-33.hatenablog.com/sitemap_common.xml": {},
+        "https://emma-33.hatenablog.com/sitemap_periodical.xml?year=2019&month=3": {},
+        "https://emma-33.hatenablog.com/sitemap_periodical.xml?year=2019&month=1": {},
+        "https://emma-33.hatenablog.com/sitemap_periodical.xml?year=2018&month=12": {},
+        "https://emma-33.hatenablog.com/sitemap_periodical.xml?year=2018&month=11": {},
+        "https://emma-33.hatenablog.com/sitemap_periodical.xml?year=2018&month=9": {},
+        "https://emma-33.hatenablog.com/sitemap_periodical.xml?year=2018&month=8": {},
+        "https://emma-33.hatenablog.com/sitemap_periodical.xml?year=2018&month=7": {},
+        "https://emma-33.hatenablog.com/sitemap_periodical.xml?year=2018&month=6": {},
+        "https://emma-33.hatenablog.com/sitemap_periodical.xml?year=2018&month=4": {},
+        "https://emma-33.hatenablog.com/sitemap_periodical.xml?year=2018&month=3": {}
       },
       "status": "in_progress",
-      "last": "2026-12-20T07:06:51.688171+00:00",
-      "last_success": "2026-12-20T07:06:51.688171+00:00",
+      "last": "2026-12-29T08:51:09.358567+00:00",
+      "last_success": "2026-12-29T08:51:09.358567+00:00",
       "seeded": true,
       "next": ""
     },
@@ -5344,7 +5432,11 @@
           "limited": false,
           "failures": 0
         },
-        "https://entermeomakas.hateblo.jp/sitemap.xml": {},
+        "https://entermeomakas.hateblo.jp/sitemap.xml": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://entermeomakas.hateblo.jp/archive?page=2": {},
         "https://entermeomakas.hateblo.jp/archive/category/%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%A1-%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB-%E5%9D%82%E9%81%93%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97": {},
         "https://entermeomakas.hateblo.jp/archive/2023/03/08": {},
@@ -5381,11 +5473,31 @@
         "https://entermeomakas.hateblo.jp/archive/2019/12/01": {},
         "https://entermeomakas.hateblo.jp/archive/2019/11/17": {},
         "https://entermeomakas.hateblo.jp/archive/2019/11/09": {},
-        "https://entermeomakas.hateblo.jp/archive/2019/11/04": {}
+        "https://entermeomakas.hateblo.jp/archive/2019/11/04": {},
+        "https://entermeomakas.hateblo.jp/sitemap_common.xml": {},
+        "https://entermeomakas.hateblo.jp/sitemap_periodical.xml?year=2023&month=3": {},
+        "https://entermeomakas.hateblo.jp/sitemap_periodical.xml?year=2023&month=1": {},
+        "https://entermeomakas.hateblo.jp/sitemap_periodical.xml?year=2022&month=12": {},
+        "https://entermeomakas.hateblo.jp/sitemap_periodical.xml?year=2022&month=11": {},
+        "https://entermeomakas.hateblo.jp/sitemap_periodical.xml?year=2022&month=10": {},
+        "https://entermeomakas.hateblo.jp/sitemap_periodical.xml?year=2022&month=8": {},
+        "https://entermeomakas.hateblo.jp/sitemap_periodical.xml?year=2022&month=6": {},
+        "https://entermeomakas.hateblo.jp/sitemap_periodical.xml?year=2022&month=5": {},
+        "https://entermeomakas.hateblo.jp/sitemap_periodical.xml?year=2022&month=4": {},
+        "https://entermeomakas.hateblo.jp/sitemap_periodical.xml?year=2022&month=3": {},
+        "https://entermeomakas.hateblo.jp/sitemap_periodical.xml?year=2020&month=5": {},
+        "https://entermeomakas.hateblo.jp/sitemap_periodical.xml?year=2020&month=1": {},
+        "https://entermeomakas.hateblo.jp/sitemap_periodical.xml?year=2019&month=12": {},
+        "https://entermeomakas.hateblo.jp/sitemap_periodical.xml?year=2019&month=11": {},
+        "https://entermeomakas.hateblo.jp/sitemap_periodical.xml?year=2019&month=9": {},
+        "https://entermeomakas.hateblo.jp/sitemap_periodical.xml?year=2019&month=6": {},
+        "https://entermeomakas.hateblo.jp/sitemap_periodical.xml?year=2019&month=5": {},
+        "https://entermeomakas.hateblo.jp/sitemap_periodical.xml?year=2019&month=3": {},
+        "https://entermeomakas.hateblo.jp/sitemap_periodical.xml?year=2019&month=1": {}
       },
       "status": "in_progress",
-      "last": "2026-12-20T07:06:51.688171+00:00",
-      "last_success": "2026-12-20T07:06:51.688171+00:00",
+      "last": "2026-12-29T08:51:09.358567+00:00",
+      "last_success": "2026-12-29T08:51:09.358567+00:00",
       "seeded": true,
       "next": ""
     },
@@ -5572,7 +5684,11 @@
           "limited": false,
           "failures": 0
         },
-        "https://haru46g.hatenablog.com/sitemap.xml": {},
+        "https://haru46g.hatenablog.com/sitemap.xml": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://haru46g.hatenablog.com/archive/2019/03/05": {},
         "https://haru46g.hatenablog.com/archive/2019/02/04": {},
         "https://haru46g.hatenablog.com/archive/2018/12/21": {},
@@ -5620,11 +5736,27 @@
         "https://haru46g.hatenablog.com/archive/2017/12": {},
         "https://haru46g.hatenablog.com/archive/2017/11": {},
         "https://haru46g.hatenablog.com/archive/2017/10": {},
-        "https://haru46g.hatenablog.com/archive/2017/09": {}
+        "https://haru46g.hatenablog.com/archive/2017/09": {},
+        "https://haru46g.hatenablog.com/sitemap_common.xml": {},
+        "https://haru46g.hatenablog.com/sitemap_periodical.xml?year=2019&month=3": {},
+        "https://haru46g.hatenablog.com/sitemap_periodical.xml?year=2019&month=2": {},
+        "https://haru46g.hatenablog.com/sitemap_periodical.xml?year=2018&month=12": {},
+        "https://haru46g.hatenablog.com/sitemap_periodical.xml?year=2018&month=9": {},
+        "https://haru46g.hatenablog.com/sitemap_periodical.xml?year=2018&month=8": {},
+        "https://haru46g.hatenablog.com/sitemap_periodical.xml?year=2018&month=7": {},
+        "https://haru46g.hatenablog.com/sitemap_periodical.xml?year=2018&month=5": {},
+        "https://haru46g.hatenablog.com/sitemap_periodical.xml?year=2018&month=4": {},
+        "https://haru46g.hatenablog.com/sitemap_periodical.xml?year=2018&month=3": {},
+        "https://haru46g.hatenablog.com/sitemap_periodical.xml?year=2018&month=2": {},
+        "https://haru46g.hatenablog.com/sitemap_periodical.xml?year=2018&month=1": {},
+        "https://haru46g.hatenablog.com/sitemap_periodical.xml?year=2017&month=12": {},
+        "https://haru46g.hatenablog.com/sitemap_periodical.xml?year=2017&month=11": {},
+        "https://haru46g.hatenablog.com/sitemap_periodical.xml?year=2017&month=10": {},
+        "https://haru46g.hatenablog.com/sitemap_periodical.xml?year=2017&month=9": {}
       },
       "status": "in_progress",
-      "last": "2026-12-20T07:06:51.688171+00:00",
-      "last_success": "2026-12-20T07:06:51.688171+00:00",
+      "last": "2026-12-29T08:51:09.358567+00:00",
+      "last_success": "2026-12-29T08:51:09.358567+00:00",
       "seeded": true,
       "next": ""
     },
@@ -5636,7 +5768,11 @@
           "limited": false,
           "failures": 0
         },
-        "https://hi0220.hatenablog.com/sitemap.xml": {},
+        "https://hi0220.hatenablog.com/sitemap.xml": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://hi0220.hatenablog.com/archive?page=2": {},
         "https://hi0220.hatenablog.com/archive/2023/02/16": {},
         "https://hi0220.hatenablog.com/archive/2023/02/15": {},
@@ -5689,11 +5825,27 @@
         "https://hi0220.hatenablog.com/archive/2020/07": {},
         "https://hi0220.hatenablog.com/archive/2020/06": {},
         "https://hi0220.hatenablog.com/archive/2020/05": {},
-        "https://hi0220.hatenablog.com/archive/2020/04": {}
+        "https://hi0220.hatenablog.com/archive/2020/04": {},
+        "https://hi0220.hatenablog.com/sitemap_common.xml": {},
+        "https://hi0220.hatenablog.com/sitemap_periodical.xml?year=2023&month=2": {},
+        "https://hi0220.hatenablog.com/sitemap_periodical.xml?year=2022&month=12": {},
+        "https://hi0220.hatenablog.com/sitemap_periodical.xml?year=2022&month=5": {},
+        "https://hi0220.hatenablog.com/sitemap_periodical.xml?year=2021&month=10": {},
+        "https://hi0220.hatenablog.com/sitemap_periodical.xml?year=2021&month=4": {},
+        "https://hi0220.hatenablog.com/sitemap_periodical.xml?year=2021&month=3": {},
+        "https://hi0220.hatenablog.com/sitemap_periodical.xml?year=2020&month=12": {},
+        "https://hi0220.hatenablog.com/sitemap_periodical.xml?year=2020&month=11": {},
+        "https://hi0220.hatenablog.com/sitemap_periodical.xml?year=2020&month=10": {},
+        "https://hi0220.hatenablog.com/sitemap_periodical.xml?year=2020&month=9": {},
+        "https://hi0220.hatenablog.com/sitemap_periodical.xml?year=2020&month=8": {},
+        "https://hi0220.hatenablog.com/sitemap_periodical.xml?year=2020&month=7": {},
+        "https://hi0220.hatenablog.com/sitemap_periodical.xml?year=2020&month=6": {},
+        "https://hi0220.hatenablog.com/sitemap_periodical.xml?year=2020&month=5": {},
+        "https://hi0220.hatenablog.com/sitemap_periodical.xml?year=2020&month=4": {}
       },
       "status": "in_progress",
-      "last": "2026-12-20T07:06:51.688171+00:00",
-      "last_success": "2026-12-20T07:06:51.688171+00:00",
+      "last": "2026-12-29T08:51:09.358567+00:00",
+      "last_success": "2026-12-29T08:51:09.358567+00:00",
       "seeded": true,
       "next": ""
     },
@@ -6559,7 +6711,11 @@
           "limited": false,
           "failures": 0
         },
-        "https://hiroo-a744.hatenablog.com/sitemap.xml": {},
+        "https://hiroo-a744.hatenablog.com/sitemap.xml": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://hiroo-a744.hatenablog.com/archive?page=2": {},
         "https://hiroo-a744.hatenablog.com/archive/2022/08/16": {},
         "https://hiroo-a744.hatenablog.com/archive/2022/06/10": {},
@@ -6718,11 +6874,35 @@
         "https://hiroo-a744.hatenablog.com/archive/2016/07": {},
         "https://hiroo-a744.hatenablog.com/archive/2016/06": {},
         "https://hiroo-a744.hatenablog.com/archive/2016/05": {},
-        "https://hiroo-a744.hatenablog.com/archive/2016/04": {}
+        "https://hiroo-a744.hatenablog.com/archive/2016/04": {},
+        "https://hiroo-a744.hatenablog.com/sitemap_common.xml": {},
+        "https://hiroo-a744.hatenablog.com/sitemap_periodical.xml?year=2022&month=8": {},
+        "https://hiroo-a744.hatenablog.com/sitemap_periodical.xml?year=2022&month=6": {},
+        "https://hiroo-a744.hatenablog.com/sitemap_periodical.xml?year=2022&month=5": {},
+        "https://hiroo-a744.hatenablog.com/sitemap_periodical.xml?year=2021&month=8": {},
+        "https://hiroo-a744.hatenablog.com/sitemap_periodical.xml?year=2021&month=2": {},
+        "https://hiroo-a744.hatenablog.com/sitemap_periodical.xml?year=2021&month=1": {},
+        "https://hiroo-a744.hatenablog.com/sitemap_periodical.xml?year=2020&month=12": {},
+        "https://hiroo-a744.hatenablog.com/sitemap_periodical.xml?year=2020&month=11": {},
+        "https://hiroo-a744.hatenablog.com/sitemap_periodical.xml?year=2020&month=10": {},
+        "https://hiroo-a744.hatenablog.com/sitemap_periodical.xml?year=2020&month=8": {},
+        "https://hiroo-a744.hatenablog.com/sitemap_periodical.xml?year=2020&month=7": {},
+        "https://hiroo-a744.hatenablog.com/sitemap_periodical.xml?year=2020&month=6": {},
+        "https://hiroo-a744.hatenablog.com/sitemap_periodical.xml?year=2020&month=5": {},
+        "https://hiroo-a744.hatenablog.com/sitemap_periodical.xml?year=2017&month=9": {},
+        "https://hiroo-a744.hatenablog.com/sitemap_periodical.xml?year=2017&month=8": {},
+        "https://hiroo-a744.hatenablog.com/sitemap_periodical.xml?year=2017&month=5": {},
+        "https://hiroo-a744.hatenablog.com/sitemap_periodical.xml?year=2017&month=4": {},
+        "https://hiroo-a744.hatenablog.com/sitemap_periodical.xml?year=2016&month=10": {},
+        "https://hiroo-a744.hatenablog.com/sitemap_periodical.xml?year=2016&month=9": {},
+        "https://hiroo-a744.hatenablog.com/sitemap_periodical.xml?year=2016&month=7": {},
+        "https://hiroo-a744.hatenablog.com/sitemap_periodical.xml?year=2016&month=6": {},
+        "https://hiroo-a744.hatenablog.com/sitemap_periodical.xml?year=2016&month=5": {},
+        "https://hiroo-a744.hatenablog.com/sitemap_periodical.xml?year=2016&month=4": {}
       },
       "status": "in_progress",
-      "last": "2026-12-20T13:48:06.611673+00:00",
-      "last_success": "2026-12-20T13:48:06.611673+00:00",
+      "last": "2026-12-29T08:51:09.358567+00:00",
+      "last_success": "2026-12-29T08:51:09.358567+00:00",
       "seeded": true,
       "next": ""
     },
