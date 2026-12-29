@@ -1726,10 +1726,10 @@
     "name": "ぎんちゃん",
     "url": "https://note.com/choumiryou",
     "platform": "note",
-    "count": 8,
+    "count": 9,
     "themes": [
-      "その他の感想・批評",
       "ライブ・コンサート",
+      "その他の感想・批評",
       "ファンダム・ファン文化"
     ]
   },
@@ -2560,11 +2560,11 @@
     "name": "ひなたのぶろぐ",
     "url": "https://hinatazaka46pr.hatenablog.com",
     "platform": "はてなブログ",
-    "count": 38,
+    "count": 39,
     "themes": [
       "楽曲・歌詞考察",
-      "ダンス・パフォーマンス考察",
-      "ライブ・コンサート"
+      "ライブ・コンサート",
+      "ダンス・パフォーマンス考察"
     ]
   },
   {

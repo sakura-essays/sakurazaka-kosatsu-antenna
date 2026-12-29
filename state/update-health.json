@@ -1,24 +1,23 @@
 {
-  "run_id": "52570270198",
+  "run_id": "52612652450",
   "run_attempt": "1",
-  "trigger": "external_recovery",
-  "mode": "collect",
+  "trigger": "workflow_dispatch",
+  "mode": "publish",
   "planned_rss_at_estimate": null,
   "scheduled_trigger_at_estimate": null,
   "schedule_expression": null,
-  "workflow_created_at": "2026-12-29T17:03:29.814085+00:00",
-  "processing_started_at": "2026-12-29T17:03:29.814085+00:00",
-  "next_scheduled_rss_at": "2026-12-29T18:17:00+00:00",
+  "workflow_created_at": "2026-12-29T21:00:09.156868+00:00",
+  "processing_started_at": "2026-12-29T21:00:09.156868+00:00",
+  "next_scheduled_rss_at": "2026-12-29T22:17:00+00:00",
   "last_maintenance_at": "2026-12-29T13:17:06.109373+00:00",
   "phase_seconds": {
-    "tests": 2.53,
-    "rss": 575.03,
-    "release_guard": 0.56,
-    "generation": 6.0
+    "tests": 2.36,
+    "release_guard": 0.4,
+    "generation": 4.0
   },
-  "last_site_publication_success_at": "2026-12-29T13:17:51Z",
+  "last_site_publication_success_at": "2026-12-29T17:13:58Z",
   "last_site_publication_verified_run": {
-    "run_id": "52528647485",
+    "run_id": "52570270198",
     "run_attempt": "1"
   },
   "last_rss_failure_at": null,
@@ -32,8 +31,8 @@
   "schema_version": 2,
   "last_rss_success_at": "2026-12-29T17:13:08.827252+00:00",
   "last_rss_started_at": "2026-12-29T17:03:34.074904+00:00",
-  "last_site_generation_success_at": "2026-12-29T17:13:17.270771+00:00",
-  "publication_verification_jobs_url": "https://api.github.com/repos/sakura-essays/sakurazaka-kosatsu-antenna/actions/runs/52570270198/attempts/1/jobs",
+  "last_site_generation_success_at": "2026-12-29T21:00:20.220053+00:00",
+  "publication_verification_jobs_url": "https://api.github.com/repos/sakura-essays/sakurazaka-kosatsu-antenna/actions/runs/52612652450/attempts/1/jobs",
   "feed_counts": {
     "ok": 498,
     "paused": 3,
@@ -48,6 +47,6 @@
   "new_rss_articles": 7,
   "new_public_articles_from_rss": 0,
   "rss_duration_seconds": 574.75,
-  "generation_elapsed_seconds": 587.46,
+  "generation_elapsed_seconds": 11.06,
   "rss_status": "degraded"
 }
