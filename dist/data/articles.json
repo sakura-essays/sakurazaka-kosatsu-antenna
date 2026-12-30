@@ -183288,6 +183288,41 @@
     "person_ids": []
   },
   {
+    "id": "d3b82fa1ba1c41c27f80",
+    "url": "https://hinatazaka46pr.hatenablog.com/entry/2019/02/16/072315",
+    "title": "日向坂46ってなに⁇",
+    "author_id": "hinatazaka46pr",
+    "published_at": "2019-02-15T22:23:15+00:00",
+    "first_seen_at": "2026-12-30T08:40:48.966622+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "ダンス・パフォーマンス考察",
+      "ライブ・コンサート",
+      "グループ運営・アイドル論"
+    ],
+    "members": [
+      "長濱ねる",
+      "影山優佳",
+      "加藤史帆",
+      "柿崎芽実",
+      "齊藤京子",
+      "佐々木久美",
+      "佐々木美玲",
+      "小坂菜緒",
+      "上村ひなの"
+    ],
+    "songs": [
+      "世界には愛しかない",
+      "黒い羊"
+    ],
+    "groups": [
+      "日向坂46"
+    ],
+    "archive_origin": "author_archive",
+    "archived_at": "2026-12-30T08:43:05.976530+00:00",
+    "person_ids": []
+  },
+  {
     "id": "92171866cc41f95416a7",
     "url": "https://hinatazaka46pr.hatenablog.com/entry/2019/02/15/010500",
     "title": "けやき坂46が日向坂46に電撃改名",
@@ -185479,6 +185514,29 @@
     "groups": [
       "櫻坂46"
     ],
+    "person_ids": []
+  },
+  {
+    "id": "b0bacff421214ec419c5",
+    "url": "https://hide-b247.hatenablog.com/entry/2018/10/19/004027",
+    "title": "奇跡と日常",
+    "author_id": "hide-b247",
+    "published_at": "2018-10-18T15:40:27+00:00",
+    "first_seen_at": "2026-12-30T08:40:48.966622+00:00",
+    "categories": [
+      "楽曲・歌詞考察"
+    ],
+    "members": [
+      "西野七瀬"
+    ],
+    "songs": [
+      "帰り道は遠回りしたくなる"
+    ],
+    "groups": [
+      "乃木坂46"
+    ],
+    "archive_origin": "author_archive",
+    "archived_at": "2026-12-30T08:43:05.976530+00:00",
     "person_ids": []
   },
   {
