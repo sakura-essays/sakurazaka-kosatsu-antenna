@@ -1,5 +1,59 @@
 [
   {
+    "id": "d5b87131fa5972df49ab",
+    "url": "https://note.com/fullinning/n/n2e7273255c37",
+    "title": "【乃木坂46】2026年、ライブで最も披露された楽曲は？【乃木坂データベース】",
+    "author_id": "fullinning",
+    "published_at": "2026-12-30T20:31:42+00:00",
+    "first_seen_at": "2026-12-30T20:37:43.058243+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "ライブ・コンサート"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "4bc82628b677f41d7f78",
+    "url": "https://note.com/keiichi_kaneko/n/n6c2f5ae96f36",
+    "title": "できるだけあわせて、なるべく逆らわない―「ひなくり2026」が素晴らしかったこと",
+    "author_id": "keiichi_kaneko",
+    "published_at": "2026-12-30T18:38:13+00:00",
+    "first_seen_at": "2026-12-30T20:37:43.058243+00:00",
+    "categories": [
+      "ライブ・コンサート"
+    ],
+    "members": [],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
+    "id": "394ade2fc5d968be373e",
+    "url": "https://note.com/legit_hare5977/n/n2b8c96815c3c",
+    "title": "【祝・宮地すみれ生誕祭2026】今年の思い出と、ひなこいからの甘いプレゼントをまとめて",
+    "author_id": "legit_hare5977",
+    "published_at": "2026-12-30T18:20:54+00:00",
+    "first_seen_at": "2026-12-30T20:37:43.058243+00:00",
+    "categories": [
+      "メンバー考察・人物論"
+    ],
+    "members": [
+      "宮地すみれ"
+    ],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "person_ids": []
+  },
+  {
     "id": "513dfd95055d209091e5",
     "url": "https://note.com/thanks_kissme/n/nc61e431d300a",
     "title": "ありがとう、第68回日本レコード大賞　〜櫻坂46、現体制ラストパフォーマンス〜",
@@ -20692,7 +20746,7 @@
   {
     "id": "942aa53de52564259d09",
     "url": "https://note.com/ohisama__yossy/n/n38b4415043c6",
-    "title": "【備忘】18枚目ミーグリ 森本茉莉さん",
+    "title": "森本茉莉さんとの18枚目ミーグリ",
     "author_id": "ohisama__yossy",
     "published_at": "2026-10-04T10:29:36+00:00",
     "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
@@ -20711,7 +20765,9 @@
     "groups": [
       "日向坂46"
     ],
-    "person_ids": []
+    "person_ids": [
+      "p-9fcf1e7ac926455337"
+    ]
   },
   {
     "id": "03459e33dc88f39766a7",
@@ -63053,6 +63109,44 @@
     "groups": [
       "櫻坂46"
     ],
+    "person_ids": []
+  },
+  {
+    "id": "47b3a85acb24c2814793",
+    "url": "https://note.com/bluesuikun/n/n7fa613a04e30",
+    "title": "2025年を振り返る",
+    "author_id": "bluesuikun",
+    "published_at": "2025-12-12T10:17:17+00:00",
+    "first_seen_at": "2026-11-08T04:19:14.452558+00:00",
+    "categories": [
+      "ダンス・パフォーマンス考察",
+      "ライブ・コンサート",
+      "グループ運営・アイドル論"
+    ],
+    "members": [
+      "長濱ねる",
+      "加藤史帆",
+      "齊藤京子",
+      "佐々木久美",
+      "佐々木美玲",
+      "高瀬愛奈",
+      "東村芽依",
+      "富田鈴花",
+      "髙橋未来虹"
+    ],
+    "songs": [
+      "ドレミソラシド",
+      "ソンナコトナイヨ",
+      "アザトカワイイ",
+      "君しか勝たん",
+      "絶対的第六感",
+      "卒業写真だけが知ってる"
+    ],
+    "groups": [
+      "日向坂46"
+    ],
+    "archive_origin": "author_archive",
+    "archived_at": "2026-12-30T20:47:18.980560+00:00",
     "person_ids": []
   },
   {
@@ -190867,6 +190961,37 @@
       "乃木坂46",
       "櫻坂46"
     ],
+    "person_ids": []
+  },
+  {
+    "id": "176d4292e00dd276e2c0",
+    "url": "https://buridaikon.hatenablog.com/entry/2017/12/03/221651",
+    "title": "映像の叙述トリック特集（乃木坂46編）",
+    "author_id": "buridaikon",
+    "published_at": "2017-12-03T13:16:51+00:00",
+    "first_seen_at": "2026-12-30T20:37:39.024186+00:00",
+    "categories": [
+      "楽曲・歌詞考察",
+      "グループ運営・アイドル論"
+    ],
+    "members": [
+      "橋本奈々未",
+      "齋藤飛鳥",
+      "生田絵梨花",
+      "秋元真夏",
+      "若月佑美",
+      "高山一実",
+      "伊藤万理華",
+      "渡辺みり愛"
+    ],
+    "songs": [
+      "インフルエンサー"
+    ],
+    "groups": [
+      "乃木坂46"
+    ],
+    "archive_origin": "author_archive",
+    "archived_at": "2026-12-30T20:47:18.980560+00:00",
     "person_ids": []
   },
   {
