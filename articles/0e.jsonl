@@ -78,7 +78,7 @@
 ["https://osakaalpina.hatenablog.com/entry/2024/05/10/021556",{"author":"osakaalpina","found":"2026-12-23T19:42:51.758766+00:00","stage":"queued","published_at":"2024-05-10"}]
 ["https://osakaalpina.hatenablog.com/entry/2024/05/15/234756",{"author":"osakaalpina","found":"2026-12-23T19:42:51.758766+00:00","stage":"queued","published_at":"2024-05-15"}]
 ["https://realsound.jp/2026/08/post-2480311.html",{"author":"writer-5a37d16f2a4f6f94","found":"2026-12-19T13:36:59.733832+00:00","stage":"queued"}]
-["https://realsound.jp/movie/2026/09/post-2512485.html",{"author":"writer-83c47333a3cd7b28","found":"2026-12-19T13:36:59.733832+00:00","stage":"queued"}]
+["https://realsound.jp/movie/2026/09/post-2512485.html",{"author":"writer-83c47333a3cd7b28","found":"2026-12-19T13:36:59.733832+00:00","stage":"retry","failures":1,"error":"'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte","next":"2026-12-31T14:37:15.801339+00:00","checked":"2026-12-31T08:37:15.801339+00:00","version":"1c8c12cb212ea6be"}]
 ["https://ryo-kng.hatenablog.com/entry/2019/05/15/210759",{"author":"ryo-kng","found":"2026-12-23T23:52:47.921003+00:00","stage":"queued","published_at":"2019-05-15"}]
 ["https://sabakunonezumi.hatenablog.jp/entry/029898ccec053e729b56376b1a5a7d29",{"author":"sabakunonezumi","found":"2026-12-23T23:52:47.921003+00:00","stage":"queued","title":"ボジョレー・ヌーボーと「初カツオ」","published_at":"2007-11-17"}]
 ["https://sabakunonezumi.hatenablog.jp/entry/178e3034b1d9a4dc3c87546ebe210c4f",{"author":"sabakunonezumi","found":"2026-12-23T23:52:47.921003+00:00","stage":"queued","title":"坂道楽曲Data ～ Billboard JAPAN Hot100・02/15公開チャート @ 坂道近年主要曲 [15Feb23]","published_at":"2023-02-15"}]
