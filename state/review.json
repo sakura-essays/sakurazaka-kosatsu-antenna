@@ -69717,26 +69717,6 @@
     "person_subjects": []
   },
   {
-    "id": "48f2a8b482006b05715b",
-    "url": "https://note.com/cloudy_1110/n/n7fee1610773d",
-    "title": "2025年の振り返り& 2026年の抱負",
-    "author_id": "cloudy_1110",
-    "published_at": "2026-01-04T12:54:32+00:00",
-    "first_seen_at": "2026-11-12T11:21:22.997072+00:00",
-    "last_seen_at": "2027-01-01T07:11:38.577751+00:00",
-    "status": "excluded",
-    "reason": "取得できた情報では坂道を主題とする記述がない",
-    "categories": [
-      "その他の感想・批評"
-    ],
-    "members": [],
-    "songs": [],
-    "groups": [],
-    "decision_code": "other_topic",
-    "archive_origin": "author_archive",
-    "person_subjects": []
-  },
-  {
     "id": "0af65f6c2740f19a728f",
     "url": "https://buridaikon.hatenablog.com/entry/2026/01/04/194921",
     "title": "『シャドウズ・エッジ』（ラリー・ヤン／2025）",
@@ -90731,6 +90711,186 @@
     ],
     "decision_code": "other_topic",
     "person_subjects": []
+  },
+  {
+    "id": "5ca96801c1c7ec8f94c8",
+    "url": "https://note.com/eternalpush_nr/n/n91ba54045089",
+    "title": "#1自己紹介",
+    "author_id": "eternalpush_nr",
+    "published_at": "2024-03-31T08:23:32+00:00",
+    "first_seen_at": "2027-01-01T08:55:06.127299+00:00",
+    "last_seen_at": "2027-01-01T08:55:06.127299+00:00",
+    "status": "pending",
+    "reason": "過去記事の主題・考察性または掲載方針を確認待ち",
+    "categories": [
+      "メンバー考察・人物論",
+      "ライブ・コンサート",
+      "ファンダム・ファン文化"
+    ],
+    "members": [
+      "長濱ねる",
+      "平手友梨奈",
+      "藤吉夏鈴",
+      "白石麻衣",
+      "橋本奈々未",
+      "西野七瀬",
+      "齋藤飛鳥",
+      "寺田蘭世",
+      "遠藤さくら",
+      "井上和",
+      "池田瑛紗",
+      "影山優佳",
+      "金村美玖",
+      "小坂菜緒",
+      "丹生明里",
+      "松田好花",
+      "竹内希来里",
+      "平尾帆夏"
+    ],
+    "songs": [],
+    "groups": [
+      "櫻坂46"
+    ],
+    "decision_code": "feed",
+    "person_subjects": [],
+    "search_evidence": {
+      "e": {
+        "b": {
+          "kochi-hoshi": [
+            1,
+            8,
+            false
+          ],
+          "nogi-ann": [
+            1,
+            8,
+            false
+          ],
+          "sashimi": [
+            1,
+            8,
+            false
+          ]
+        },
+        "p": {
+          "丹生明里": [
+            1,
+            8,
+            false
+          ],
+          "井上和": [
+            1,
+            8,
+            false
+          ],
+          "寺田蘭世": [
+            1,
+            8,
+            false
+          ],
+          "小坂菜緒": [
+            1,
+            8,
+            false
+          ],
+          "平尾帆夏": [
+            1,
+            8,
+            false
+          ],
+          "平手友梨奈": [
+            1,
+            8,
+            false
+          ],
+          "影山優佳": [
+            1,
+            8,
+            false
+          ],
+          "松田好花": [
+            1,
+            8,
+            false
+          ],
+          "橋本奈々未": [
+            1,
+            8,
+            false
+          ],
+          "池田瑛紗": [
+            1,
+            8,
+            false
+          ],
+          "白石麻衣": [
+            1,
+            8,
+            false
+          ],
+          "竹内希来里": [
+            1,
+            8,
+            false
+          ],
+          "藤吉夏鈴": [
+            1,
+            8,
+            false
+          ],
+          "西野七瀬": [
+            1,
+            8,
+            false
+          ],
+          "遠藤さくら": [
+            1,
+            8,
+            false
+          ],
+          "金村美玖": [
+            1,
+            8,
+            false
+          ],
+          "長濱ねる": [
+            1,
+            8,
+            false
+          ],
+          "齋藤飛鳥": [
+            1,
+            8,
+            false
+          ]
+        }
+      },
+      "t": {
+        "アイドル": 8,
+        "オタク": 8,
+        "オールナイトニッポン": 8,
+        "ニッポン": 8,
+        "ライブ": 8,
+        "ラジオ": 8,
+        "中心": 8,
+        "乃木坂": 8,
+        "今後": 8,
+        "小坂菜緒": 8,
+        "影山優佳": 8,
+        "放送": 8,
+        "日向坂": 8,
+        "期生": 8,
+        "松田好花": 8,
+        "櫻坂": 8,
+        "特撮": 8,
+        "自己紹介": 8,
+        "過去": 8,
+        "金村美玖": 8
+      },
+      "src": "page_body"
+    },
+    "archive_origin": "author_archive",
+    "archive_review": true
   },
   {
     "id": "6b0834fb71a6d4a36fc3",
