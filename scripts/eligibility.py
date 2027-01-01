@@ -4,7 +4,7 @@ import datetime as dt
 import re
 import unicodedata
 
-from collect import CREATOR_CATEGORY, GROUP_ORDER, creator_focus, member_terms, norm
+from collect import CREATOR_CATEGORY, GROUP_ORDER, creator_focus, member_terms, norm, reviewed_title_matches
 
 REVIEW_WINDOW = dt.timedelta(hours=72)
 TOPIC = re.compile(
@@ -295,7 +295,7 @@ REASONS = {
 def apply(record, eligibility, editorial, previous, now, *, body='', tags=(), warning=None):
     """Apply precedence consistently to a new feed item or a stored retry."""
     status = editorial.get('status')
-    title_matches = editorial.get('reviewed_title', record['title']) == record['title']
+    title_matches = reviewed_title_matches(editorial.get('reviewed_title', record['title']), record['title'])
     if status == 'excluded' or retained_hold(editorial):
         record.update(status=status, reason=editorial.get('reason', '管理者による記事単位の判定'))
         record.pop('retry_until', None)

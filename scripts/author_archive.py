@@ -17,7 +17,7 @@ from archive_pages import Fc2Archive, PublicPages, publisher
 from archive_routes import article_key, listing, name_key, owns, recognizable, seeds, same_site
 from article_page import Page
 from backfill import FAILURES, error_label, load_checkpoint
-from collect import ROOT, UTC, classify, feed_record, fiction_guard, norm, read, retry_deadline, write
+from collect import ROOT, UTC, classify, feed_record, fiction_guard, norm, read, retry_deadline, write, reviewed_title_matches
 from eligibility import Eligibility, NOTICE, retained_hold, instant
 
 HISTORY_AGE = dt.timedelta(days=7)
@@ -459,7 +459,7 @@ def integrate(root, path, *, dry_run=False):
                 or editorial.get('manual_catalog')):
             continue
         if row['status'] == 'pending' and editorial.get('status') == 'published' and (
-                editorial.get('reviewed_title', row['title']) == row['title']):
+                reviewed_title_matches(editorial.get('reviewed_title', row['title']), row['title'])):
             row = row | {'status': 'published', 'reason': '管理者が元記事を確認して承認'}
             row.pop('archive_review', None)
         if row['status'] == 'pending' and old.get('status') != 'pending':

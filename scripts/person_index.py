@@ -2,7 +2,7 @@
 from collections import defaultdict
 import re
 
-from collect import member_terms, norm
+from collect import member_terms, norm, reviewed_title_matches
 from eligibility import ACTIVITY, TOPIC, PERSON_TOPIC, words
 from person_pages import digest, title_subjects, NON_EDITORIAL
 
@@ -75,7 +75,7 @@ def attach_subjects(articles, people, by_name, rules, overrides):
     pattern = words(terms)
     for article in articles:
         override = overrides.get(article['url'], {})
-        if override.get('reviewed_title') == article['title'] and 'members' in override:
+        if reviewed_title_matches(override.get('reviewed_title'), article['title']) and 'members' in override:
             names = override['members']
         elif 'person_subjects' in article:
             names = article['person_subjects']

@@ -6,6 +6,14 @@ import collect,build
 RULES=collect.read(collect.ROOT/'config/rules.json',{})
 RSS=b'''<rss version="2.0"><channel><title>Test</title><item><title>\xe6\xab\xbb\xe5\x9d\x8246 MV</title><link>https://note.com/test/n/abc?utm_source=x</link><pubDate>Thu, 01 Jan 2026 09:00:00 +0900</pubDate><description>Test body</description></item></channel></rss>'''
 class Rules(unittest.TestCase):
+ def test_reviewed_title_html_references_only(self):
+  self.assertTrue(collect.reviewed_title_matches('2025年の振り返り&amp; 2026年の抱負','2025年の振り返り& 2026年の抱負'))
+  self.assertTrue(collect.reviewed_title_matches('A&#38;B','A&#x26;B'))
+  self.assertTrue(collect.reviewed_title_matches('A &quot;B&quot;','A "B"'))
+  for old,new in [('A&amp;B','A&B revised'),('A&amp;B','a&b'),('A&amp;B','A & B'),
+                  ('A&amp;B','A＆B'),('A&amp;B','A&amp;amp;B'),('A&ampx;B','A&x;B'),
+                  ('A&#0;B','A�B'),('A&#xD800;B','A�B'),(None,'A')]:
+   self.assertFalse(collect.reviewed_title_matches(old,new),(old,new))
  def test_rss_dates(self):self.assertEqual(list(collect.parse(RSS))[0]['published_at'],'2026-01-01T00:00:00+00:00')
  def test_atom_original_not_updated(self):
   x=b'<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>A</title><link href="https://example.org/a"/><published>2020-01-01T00:00:00Z</published><updated>2026-01-01T00:00:00Z</updated></entry></feed>'
@@ -322,6 +330,21 @@ class Integration(unittest.TestCase):
   sources=collect.read(self.root/'config/sources.json',[])
   sources[0]['article_policy']='review_required'
   collect.write(self.root/'config/sources.json',sources)
+ def test_editorial_approval_survives_html_title_encoding_not_real_edit(self):
+  self.require_review_for_test_author()
+  url='https://note.com/test/n/abc'
+  title='2025年の振り返り& 2026年の抱負'
+  self.write_rss('2025年の振り返り&amp; 2026年の抱負','一日の暮らしを記録しただけです。')
+  collect.write(self.root/'config/overrides.json',{'articles':{url:{
+   'status':'published','verified_nonfiction':True,'reviewed_title':'2025年の振り返り&amp; 2026年の抱負',
+   'groups':['乃木坂46','日向坂46'],'categories':['その他の感想・批評']}}})
+  collect.run(self.cache)
+  row=self.rows()[0]
+  self.assertEqual((row['title'],row['status'],row['decision_code'],row['groups']),
+                   (title,'published','editorial',['乃木坂46','日向坂46']))
+  self.write_rss('今日のお昼ご飯','カレーを食べた。')
+  collect.run(self.cache)
+  self.assertEqual(self.rows()[0]['status'],'excluded')
  def test_deleted_blog_retains_articles_while_other_feeds_continue(self):
   collect.run(self.cache)
   before=self.rows()[0]

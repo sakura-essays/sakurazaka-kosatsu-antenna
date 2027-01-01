@@ -6,7 +6,7 @@ import json
 import re
 import unicodedata
 
-from collect import ROOT, read
+from collect import ROOT, read, reviewed_title_matches
 from person_pages import title_subjects
 
 # Evidence sources are retained independently of the strength of the association.
@@ -301,7 +301,7 @@ def build_index(articles, people, rules, historic, root, overrides=None):
         previous_subjects = set(article['person_ids'])
         subject_names = {names[ident]['name'] for ident in previous_subjects}
         editorial = overrides.get(article['url'], {})
-        confirmed_subjects = 'members' in editorial and editorial.get('reviewed_title') == article['title']
+        confirmed_subjects = 'members' in editorial and reviewed_title_matches(editorial.get('reviewed_title'), article['title'])
         if confirmed_subjects:
             for name, info in matches.items():
                 if name not in subject_names and info[0] == SUBJECT:

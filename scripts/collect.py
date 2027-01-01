@@ -62,6 +62,28 @@ class Text(HTMLParser):
 def plain(s):
     p=Text();p.feed(s or '');return ' '.join(p.parts).strip()
 
+def reviewed_title_matches(reviewed, current):
+    """Match exact titles or a single layer of valid HTML character references.
+
+    Do not normalize spacing, punctuation, case or Unicode: a real title edit
+    still invalidates the prior editorial decision.
+    """
+    if not isinstance(reviewed, str) or not isinstance(current, str):
+        return False
+    if reviewed == current:
+        return True
+
+    def decode(text):
+        def reference(match):
+            token = match.group()
+            if token.startswith('&#'):
+                value = html.unescape(token)
+                return value if value and '\ufffd' not in value else token
+            return html.entities.html5.get(token[1:], token)
+        return re.sub(r'&(?:#[0-9]+|#[xX][0-9a-fA-F]+|[A-Za-z][A-Za-z0-9]*);', reference, text)
+
+    return decode(reviewed) == decode(current)
+
 def norm(s):return re.sub(r'\s+','',unicodedata.normalize('NFKC',s)).casefold().replace('山崎天','山﨑天')
 
 def member_terms(rules):
@@ -743,7 +765,7 @@ def run(cache_dir=None, source_ids=None, *, fresh_only=False):
         ):
             previous=dict(a)
             apply(a,eligibility,o,previous,now,warning=a.get('content_warning') or fiction_guard(a['title'],''))
-        editor_title_matches=o.get('reviewed_title',a['title'])==a['title']
+        editor_title_matches=reviewed_title_matches(o.get('reviewed_title',a['title']),a['title'])
         if editor_title_matches:
             if 'groups' in o:a['groups']=o['groups']
             if 'categories' in o:a['categories']=normalize_categories(o['categories'])
