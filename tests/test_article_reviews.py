@@ -20,6 +20,11 @@ class Gate(unittest.TestCase):
  def test_short_excerpt_with_clear_subject(self):
   self.assertEqual(self.verdict('藤吉夏鈴の表現について','良かった')['status'],'published')
   self.assertEqual(self.verdict('夏のこと','良かった')['status'],'retry')
+ def test_music_television_titles_with_explicit_group(self):
+  for title in ('堺雅人が「シンクロニシティ」を踊る紅白と、そこにいない櫻坂46','乃木坂46とFNS歌謡祭','日向坂46の歌番組'):
+   with self.subTest(title=title): self.assertEqual(self.verdict(title)['status'],'published')
+  self.assertNotEqual(self.verdict('紅白歌合戦')['status'],'published')
+  self.assertNotEqual(self.verdict('櫻坂46と紅白歌合戦【妄ツイ】')['status'],'published')
  def test_previous_publication_survives_missing_evidence(self):
   title='少し遠い夜'
   self.assertEqual(self.verdict(title)['status'],'retry')
