@@ -18,14 +18,19 @@
           "limited": false,
           "failures": 0
         },
-        "https://ameblo.jp/0908ellie/page-2.html": {},
+        "https://ameblo.jp/0908ellie/page-2.html": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://ameblo.jp/0908ellie/entrylist-3.html": {},
         "https://ameblo.jp/0908ellie/archive-202612.html": {},
-        "https://ameblo.jp/0908ellie/theme-10073256515.html": {}
+        "https://ameblo.jp/0908ellie/theme-10073256515.html": {},
+        "https://ameblo.jp/0908ellie/page-3.html": {}
       },
       "status": "in_progress",
-      "last": "2026-12-25T08:08:13.368116+00:00",
-      "last_success": "2026-12-25T08:08:13.368116+00:00",
+      "last": "2027-01-01T21:01:25.405884+00:00",
+      "last_success": "2027-01-01T21:01:25.405884+00:00",
       "seeded": true,
       "next": ""
     },
@@ -47,7 +52,11 @@
           "limited": false,
           "failures": 0
         },
-        "https://blueroll.jp/page/2": {},
+        "https://blueroll.jp/page/2": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://blueroll.jp/category/%e4%b9%83%e6%9c%a8%e5%9d%8246": {},
         "https://blueroll.jp/category/%e6%ab%bb%e5%9d%8246": {},
         "https://blueroll.jp/category/hinatazaka46": {},
@@ -63,11 +72,12 @@
         "https://blueroll.jp/post-sitemap8.xml": {},
         "https://blueroll.jp/post-sitemap9.xml": {},
         "https://blueroll.jp/post-sitemap10.xml": {},
-        "https://blueroll.jp/page-sitemap.xml": {}
+        "https://blueroll.jp/page-sitemap.xml": {},
+        "https://blueroll.jp/page/3": {}
       },
       "status": "in_progress",
-      "last": "2026-12-25T08:08:13.368116+00:00",
-      "last_success": "2026-12-25T08:08:13.368116+00:00",
+      "last": "2027-01-01T21:01:25.405884+00:00",
+      "last_success": "2027-01-01T21:01:25.405884+00:00",
       "seeded": true,
       "next": ""
     },
@@ -85,9 +95,9 @@
           "failures": 0
         },
         "https://hitbit2009.blog.fc2.com/sitemap.xml": {
-          "failures": 1,
+          "failures": 2,
           "error": "別のホストへの転送先は未確認",
-          "next": "2026-12-25T14:08:13.368116+00:00"
+          "next": "2027-01-02T09:01:25.405884+00:00"
         },
         "https://hitbit2009.blog.fc2.com/blog-category-14-1.html": {},
         "https://hitbit2009.blog.fc2.com/blog-date-202611.html": {},
@@ -113,7 +123,7 @@
         "https://hitbit2009.blog.fc2.com/page-1.html": {}
       },
       "status": "in_progress",
-      "last": "2026-12-25T08:08:13.368116+00:00",
+      "last": "2027-01-01T21:01:25.405884+00:00",
       "last_success": "2026-12-18T04:20:37.952794+00:00",
       "seeded": true,
       "next": ""
@@ -164,7 +174,11 @@
           "limited": false,
           "failures": 0
         },
-        "https://rush283.hatenablog.com/archive/2023/04/06": {},
+        "https://rush283.hatenablog.com/archive/2023/04/06": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://rush283.hatenablog.com/archive/2023/03/13": {},
         "https://rush283.hatenablog.com/archive/2023/03/03": {},
         "https://rush283.hatenablog.com/archive/category/%E3%83%A9%E3%82%A4%E3%83%96%E3%83%AC%E3%83%9D": {},
@@ -320,8 +334,8 @@
         "https://rush283.hatenablog.com/archive/2020/11/19": {}
       },
       "status": "in_progress",
-      "last": "2026-12-25T08:08:13.368116+00:00",
-      "last_success": "2026-12-25T08:08:13.368116+00:00",
+      "last": "2027-01-01T21:01:25.405884+00:00",
+      "last_success": "2027-01-01T21:01:25.405884+00:00",
       "seeded": true,
       "next": ""
     },
@@ -359,7 +373,11 @@
           "limited": false,
           "failures": 0
         },
-        "https://akabaneouji.blogspot.com/search?updated-max=2026-11-20T12%3A00%3A00%2B09%3A00&max-results=12": {},
+        "https://akabaneouji.blogspot.com/search?updated-max=2026-11-20T12%3A00%3A00%2B09%3A00&max-results=12": {
+          "failures": 1,
+          "error": "別のホストへの転送先は未確認",
+          "next": "2027-01-02T03:01:25.405884+00:00"
+        },
         "https://akabaneouji.blogspot.com/sitemap.xml?page=1": {},
         "https://akabaneouji.blogspot.com/sitemap.xml?page=2": {},
         "https://akabaneouji.blogspot.com/sitemap.xml?page=3": {},
@@ -370,7 +388,7 @@
         "https://akabaneouji.blogspot.com/sitemap.xml?page=8": {}
       },
       "status": "in_progress",
-      "last": "2026-12-25T19:28:19.494065+00:00",
+      "last": "2027-01-01T21:01:25.405884+00:00",
       "last_success": "2026-12-25T19:28:19.494065+00:00",
       "seeded": true,
       "next": ""
@@ -388,14 +406,20 @@
           "limited": false,
           "failures": 0
         },
-        "https://ameblo.jp/1012a5/entrylist-2.html": {},
+        "https://ameblo.jp/1012a5/entrylist-2.html": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://ameblo.jp/1012a5/archive-202612.html": {},
         "https://ameblo.jp/1012a5/theme-10083710027.html": {},
-        "https://ameblo.jp/1012a5/page-2.html": {}
+        "https://ameblo.jp/1012a5/page-2.html": {},
+        "https://ameblo.jp/1012a5/entrylist-3.html": {},
+        "https://ameblo.jp/1012a5/archive-202701.html": {}
       },
       "status": "in_progress",
-      "last": "2026-12-25T19:28:19.494065+00:00",
-      "last_success": "2026-12-25T19:28:19.494065+00:00",
+      "last": "2027-01-01T21:01:25.405884+00:00",
+      "last_success": "2027-01-01T21:01:25.405884+00:00",
       "seeded": true,
       "next": ""
     },
@@ -412,14 +436,20 @@
           "limited": false,
           "failures": 0
         },
-        "https://ameblo.jp/5151-555666/entrylist-2.html": {},
+        "https://ameblo.jp/5151-555666/entrylist-2.html": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://ameblo.jp/5151-555666/archive-202612.html": {},
         "https://ameblo.jp/5151-555666/theme-10105713301.html": {},
-        "https://ameblo.jp/5151-555666/page-2.html": {}
+        "https://ameblo.jp/5151-555666/page-2.html": {},
+        "https://ameblo.jp/5151-555666/entrylist-3.html": {},
+        "https://ameblo.jp/5151-555666/archive-202701.html": {}
       },
       "status": "in_progress",
-      "last": "2026-12-25T19:28:19.494065+00:00",
-      "last_success": "2026-12-25T19:28:19.494065+00:00",
+      "last": "2027-01-01T21:01:25.405884+00:00",
+      "last_success": "2027-01-01T21:01:25.405884+00:00",
       "seeded": true,
       "next": ""
     },
@@ -516,18 +546,23 @@
           "limited": false,
           "failures": 0
         },
-        "https://ameblo.jp/collection-moto-0717/entrylist-2.html": {},
+        "https://ameblo.jp/collection-moto-0717/entrylist-2.html": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://ameblo.jp/collection-moto-0717/archive-202612.html": {},
         "https://ameblo.jp/collection-moto-0717/theme-10099701656.html": {},
         "https://ameblo.jp/collection-moto-0717/entrylist-3.html": {},
         "https://ameblo.jp/collection-moto-0717/entrylist-4.html": {},
         "https://ameblo.jp/collection-moto-0717/entrylist-5.html": {},
         "https://ameblo.jp/collection-moto-0717/entrylist-100.html": {},
-        "https://ameblo.jp/collection-moto-0717/page-2.html": {}
+        "https://ameblo.jp/collection-moto-0717/page-2.html": {},
+        "https://ameblo.jp/collection-moto-0717/archive-202701.html": {}
       },
       "status": "in_progress",
-      "last": "2026-12-25T19:28:19.494065+00:00",
-      "last_success": "2026-12-25T19:28:19.494065+00:00",
+      "last": "2027-01-01T21:01:25.405884+00:00",
+      "last_success": "2027-01-01T21:01:25.405884+00:00",
       "seeded": true,
       "next": ""
     },
@@ -544,17 +579,22 @@
           "limited": false,
           "failures": 0
         },
-        "https://ameblo.jp/eg98/entrylist-2.html": {},
+        "https://ameblo.jp/eg98/entrylist-2.html": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://ameblo.jp/eg98/archive-202612.html": {},
         "https://ameblo.jp/eg98/theme-10110622717.html": {},
         "https://ameblo.jp/eg98/entrylist-3.html": {},
         "https://ameblo.jp/eg98/entrylist-4.html": {},
         "https://ameblo.jp/eg98/entrylist-5.html": {},
-        "https://ameblo.jp/eg98/page-2.html": {}
+        "https://ameblo.jp/eg98/page-2.html": {},
+        "https://ameblo.jp/eg98/archive-202701.html": {}
       },
       "status": "in_progress",
-      "last": "2026-12-25T23:34:28.570510+00:00",
-      "last_success": "2026-12-25T23:34:28.570510+00:00",
+      "last": "2027-01-01T21:01:25.405884+00:00",
+      "last_success": "2027-01-01T21:01:25.405884+00:00",
       "seeded": true,
       "next": ""
     },
@@ -798,7 +838,11 @@
           "limited": false,
           "failures": 0
         },
-        "https://burning.doorblog.jp/?p=2": {},
+        "https://burning.doorblog.jp/?p=2": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://burning.doorblog.jp/?p=3": {},
         "https://burning.doorblog.jp/?p=4": {},
         "https://burning.doorblog.jp/?p=5": {},
@@ -949,8 +993,8 @@
         "https://burning.doorblog.jp/archives/sitemap_articles_2013-09.xml": {}
       },
       "status": "in_progress",
-      "last": "2026-12-25T19:28:19.494065+00:00",
-      "last_success": "2026-12-25T19:28:19.494065+00:00",
+      "last": "2027-01-01T21:01:25.405884+00:00",
+      "last_success": "2027-01-01T21:01:25.405884+00:00",
       "seeded": true,
       "next": ""
     },
@@ -17690,15 +17734,19 @@
           "limited": true,
           "failures": 0
         },
-        "https://note.com/novel_oxalis6466/m/mf17a98db502d": {},
+        "https://note.com/novel_oxalis6466/m/mf17a98db502d": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://note.com/novel_oxalis6466/m/m92d516169702": {},
         "https://note.com/novel_oxalis6466/m/m1a25af2836dd": {},
         "https://note.com/novel_oxalis6466/m/m3c2bf7bbe0a5": {},
         "https://note.com/novel_oxalis6466/m/m8aa0612464e2": {}
       },
       "status": "in_progress",
-      "last": "2026-12-25T08:08:13.368116+00:00",
-      "last_success": "2026-12-25T08:08:13.368116+00:00",
+      "last": "2027-01-01T21:01:25.405884+00:00",
+      "last_success": "2027-01-01T21:01:25.405884+00:00",
       "seeded": true,
       "next": ""
     },
@@ -17726,13 +17774,17 @@
           "limited": true,
           "failures": 0
         },
-        "https://note.com/ohichantik/m/m3e3c084857fb": {},
+        "https://note.com/ohichantik/m/m3e3c084857fb": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        },
         "https://note.com/ohichantik/m/m4f7014124800": {},
         "https://note.com/ohichantik/m/m049ce87a0c38": {}
       },
       "status": "in_progress",
-      "last": "2026-12-25T08:08:13.368116+00:00",
-      "last_success": "2026-12-25T08:08:13.368116+00:00",
+      "last": "2027-01-01T21:01:25.405884+00:00",
+      "last_success": "2027-01-01T21:01:25.405884+00:00",
       "seeded": true,
       "next": ""
     },
@@ -17775,14 +17827,18 @@
           "limited": true,
           "failures": 0
         },
-        "https://note.com/ontaikun/m/me39bca7b5287": {},
+        "https://note.com/ontaikun/m/me39bca7b5287": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        },
         "https://note.com/ontaikun/m/m0226b19dc94b": {},
         "https://note.com/ontaikun/m/m0b19eb3f4433": {},
         "https://note.com/ontaikun/m/m74aeaa8f3151": {}
       },
       "status": "in_progress",
-      "last": "2026-12-25T08:08:13.368116+00:00",
-      "last_success": "2026-12-25T08:08:13.368116+00:00",
+      "last": "2027-01-01T21:01:25.405884+00:00",
+      "last_success": "2027-01-01T21:01:25.405884+00:00",
       "seeded": true,
       "next": ""
     },
@@ -17809,15 +17865,19 @@
           "limited": true,
           "failures": 0
         },
-        "https://note.com/oozonomomoko/m/mfc516eae2316": {},
+        "https://note.com/oozonomomoko/m/mfc516eae2316": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://note.com/oozonomomoko/m/m28d839b69151": {},
         "https://note.com/oozonomomoko/m/m8ea86112948f": {},
         "https://note.com/oozonomomoko/m/m1231b938ab13": {},
         "https://note.com/oozonomomoko/m/me7363e6d65da": {}
       },
       "status": "in_progress",
-      "last": "2026-12-25T08:08:13.368116+00:00",
-      "last_success": "2026-12-25T08:08:13.368116+00:00",
+      "last": "2027-01-01T21:01:25.405884+00:00",
+      "last_success": "2027-01-01T21:01:25.405884+00:00",
       "seeded": true,
       "next": ""
     },
@@ -17844,15 +17904,19 @@
           "limited": true,
           "failures": 0
         },
-        "https://note.com/pata_gent46/m/m5b4e88898798": {},
+        "https://note.com/pata_gent46/m/m5b4e88898798": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://note.com/pata_gent46/m/mbc9a5413e9e2": {},
         "https://note.com/pata_gent46/m/m16c3277703b1": {},
         "https://note.com/pata_gent46/m/m287eef5edb80": {},
         "https://note.com/pata_gent46/m/m90bb2e031ad1": {}
       },
       "status": "in_progress",
-      "last": "2026-12-25T08:08:13.368116+00:00",
-      "last_success": "2026-12-25T08:08:13.368116+00:00",
+      "last": "2027-01-01T21:01:25.405884+00:00",
+      "last_success": "2027-01-01T21:01:25.405884+00:00",
       "seeded": true,
       "next": ""
     },
@@ -17910,7 +17974,11 @@
           "limited": false,
           "failures": 0
         },
-        "https://zanzowdays.hatenablog.jp/sitemap.xml": {},
+        "https://zanzowdays.hatenablog.jp/sitemap.xml": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://zanzowdays.hatenablog.jp/archive?page=2": {},
         "https://zanzowdays.hatenablog.jp/archive/2026/11/27": {},
         "https://zanzowdays.hatenablog.jp/archive/2026/11/18": {},
@@ -18045,11 +18113,89 @@
         "https://zanzowdays.hatenablog.jp/archive/2019/08": {},
         "https://zanzowdays.hatenablog.jp/archive/2019/07": {},
         "https://zanzowdays.hatenablog.jp/archive/2019/05": {},
-        "https://zanzowdays.hatenablog.jp/archive/2019/04": {}
+        "https://zanzowdays.hatenablog.jp/archive/2019/04": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_common.xml": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2026&month=12": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2026&month=11": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2026&month=10": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2026&month=9": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2026&month=8": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2026&month=7": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2026&month=6": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2026&month=5": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2026&month=4": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2026&month=3": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2026&month=2": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2025&month=9": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2025&month=8": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2025&month=7": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2025&month=6": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2025&month=5": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2024&month=12": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2024&month=10": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2024&month=9": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2024&month=8": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2024&month=7": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2024&month=6": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2024&month=4": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2024&month=3": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2024&month=2": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2024&month=1": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2023&month=12": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2023&month=11": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2023&month=10": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2023&month=9": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2023&month=8": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2023&month=7": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2023&month=6": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2023&month=4": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2023&month=3": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2023&month=1": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2022&month=11": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2022&month=10": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2022&month=9": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2022&month=8": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2022&month=7": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2022&month=6": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2022&month=5": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2022&month=4": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2022&month=3": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2022&month=2": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2022&month=1": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2021&month=12": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2021&month=11": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2021&month=10": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2021&month=9": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2021&month=8": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2021&month=7": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2021&month=5": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2021&month=4": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2021&month=3": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2021&month=2": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2021&month=1": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2020&month=12": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2020&month=11": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2020&month=10": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2020&month=9": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2020&month=8": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2020&month=7": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2020&month=6": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2020&month=4": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2020&month=3": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2020&month=2": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2020&month=1": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2019&month=12": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2019&month=11": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2019&month=10": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2019&month=9": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2019&month=8": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2019&month=7": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2019&month=5": {},
+        "https://zanzowdays.hatenablog.jp/sitemap_periodical.xml?year=2019&month=4": {}
       },
       "status": "in_progress",
-      "last": "2026-12-25T08:08:13.368116+00:00",
-      "last_success": "2026-12-25T08:08:13.368116+00:00",
+      "last": "2027-01-01T21:01:25.405884+00:00",
+      "last_success": "2027-01-01T21:01:25.405884+00:00",
       "seeded": true,
       "next": ""
     },
@@ -18230,13 +18376,18 @@
           "limited": true,
           "failures": 0
         },
-        "https://note.com/rich_echium506/m/m75bf43b8033a": {}
+        "https://note.com/rich_echium506/m/m75bf43b8033a": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        }
       },
-      "status": "in_progress",
-      "last": "2026-12-25T19:28:19.494065+00:00",
-      "last_success": "2026-12-25T19:28:19.494065+00:00",
+      "status": "limited",
+      "last": "2027-01-01T21:01:25.405884+00:00",
+      "last_success": "2027-01-01T21:01:25.405884+00:00",
       "seeded": true,
-      "next": ""
+      "next": "2027-03-02T21:01:25.405884+00:00",
+      "reason": "公開一覧の終端を確認できない。公開経路の再確認を待つ"
     },
     "richnoise": {
       "home": "https://note.com/richnoise",
@@ -18262,12 +18413,16 @@
           "limited": true,
           "failures": 0
         },
-        "https://note.com/rivzerooooo/m/mfa1887c6b4b5": {},
+        "https://note.com/rivzerooooo/m/mfa1887c6b4b5": {
+          "done": true,
+          "limited": false,
+          "failures": 0
+        },
         "https://note.com/rivzerooooo/m/m7f62a45c3499": {}
       },
       "status": "in_progress",
-      "last": "2026-12-25T19:28:19.494065+00:00",
-      "last_success": "2026-12-25T19:28:19.494065+00:00",
+      "last": "2027-01-01T21:01:25.405884+00:00",
+      "last_success": "2027-01-01T21:01:25.405884+00:00",
       "seeded": true,
       "next": ""
     },
@@ -18394,13 +18549,17 @@
           "limited": true,
           "failures": 0
         },
-        "https://note.com/sakura_hinata46/m/mfc7728978657": {},
+        "https://note.com/sakura_hinata46/m/mfc7728978657": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        },
         "https://note.com/sakura_hinata46/m/m4e2f3485b7ea": {},
         "https://note.com/sakura_hinata46/m/m2dab52a0855c": {}
       },
       "status": "in_progress",
-      "last": "2026-12-25T23:34:28.570510+00:00",
-      "last_success": "2026-12-25T23:34:28.570510+00:00",
+      "last": "2027-01-01T21:01:25.405884+00:00",
+      "last_success": "2027-01-01T21:01:25.405884+00:00",
       "seeded": true,
       "next": ""
     },
@@ -18448,14 +18607,18 @@
           "limited": true,
           "failures": 0
         },
-        "https://note.com/sama_migirou/m/m335e2238399d": {},
+        "https://note.com/sama_migirou/m/m335e2238399d": {
+          "done": true,
+          "limited": true,
+          "failures": 0
+        },
         "https://note.com/sama_migirou/m/mc23c7dd78ff9": {},
         "https://note.com/sama_migirou/m/m92fc4902c5d8": {},
         "https://note.com/sama_migirou/m/mf0cbc3f11452": {}
       },
       "status": "in_progress",
-      "last": "2026-12-25T23:34:28.570510+00:00",
-      "last_success": "2026-12-25T23:34:28.570510+00:00",
+      "last": "2027-01-01T21:01:25.405884+00:00",
+      "last_success": "2027-01-01T21:01:25.405884+00:00",
       "seeded": true,
       "next": ""
     },
