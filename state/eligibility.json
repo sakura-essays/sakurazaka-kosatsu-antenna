@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-01T16:47:30.366407+00:00",
-  "collected_unique": 9417,
+  "updated_at": "2027-01-01T23:13:40.433923+00:00",
+  "collected_unique": 9410,
   "new_auto_published": 3,
   "new_auto_excluded": 2,
   "rechecked_and_published": 0,
-  "retry_count": 12,
+  "retry_count": 13,
   "unresolved_count": 1038,
   "manual_exceptions": 6,
   "member_without_group_count": 150,
@@ -29,16 +29,14 @@
     "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 5311,
+    "excluded -> excluded": 5312,
     "new -> excluded": 2,
     "new -> published": 3,
     "new -> retry": 1,
     "pending -> pending": 6,
-    "published -> excluded": 1,
-    "published -> published": 11042,
-    "retry -> retry": 11,
-    "retry -> unresolved": 1,
-    "unresolved -> unresolved": 1037
+    "published -> published": 11050,
+    "retry -> retry": 12,
+    "unresolved -> unresolved": 1038
   },
   "decision_reasons": {
     "excluded: feed": 20,
@@ -54,14 +52,14 @@
     "published: alias": 3,
     "published: author_context": 13,
     "published: creator": 19,
-    "published: editorial": 2562,
-    "published: feed": 1309,
-    "published: member": 182,
+    "published: editorial": 2563,
+    "published: feed": 1312,
+    "published: member": 184,
     "published: tag": 256,
-    "published: title": 4891,
+    "published: title": 4893,
     "published: work": 168,
     "retry: fiction": 1,
-    "retry: insufficient": 11,
+    "retry: insufficient": 12,
     "unresolved: fiction": 46,
     "unresolved: insufficient": 989,
     "unresolved: notice": 1,
@@ -318,9 +316,11 @@
     },
     "ameblo-motokar": {
       "collected": 10,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 3,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 10.0
     },
     "ameblo-n110justice": {
       "collected": 10,
@@ -539,10 +539,9 @@
       "retry_rate_percent": 0.0
     },
     "blueroll.jp": {
-      "collected": 7,
       "unresolved": 1,
       "tier": "A",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": null
     },
     "bluesuikun": {
       "collected": 25,
