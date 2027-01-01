@@ -1,24 +1,24 @@
 {
-  "run_id": "53052638860",
+  "run_id": "53085277727",
   "run_attempt": "1",
   "trigger": "external_recovery",
   "mode": "collect",
   "planned_rss_at_estimate": null,
   "scheduled_trigger_at_estimate": null,
   "schedule_expression": null,
-  "workflow_created_at": "2026-12-31T23:04:07.412121+00:00",
-  "processing_started_at": "2026-12-31T23:04:07.412121+00:00",
-  "next_scheduled_rss_at": "2027-01-01T00:17:00+00:00",
+  "workflow_created_at": "2027-01-01T03:57:49.624183+00:00",
+  "processing_started_at": "2027-01-01T03:57:49.624183+00:00",
+  "next_scheduled_rss_at": "2027-01-01T04:17:00+00:00",
   "last_maintenance_at": "2026-12-30T20:49:00.571709+00:00",
   "phase_seconds": {
-    "tests": 3.57,
-    "rss": 571.09,
-    "release_guard": 0.62,
-    "generation": 6.3
+    "tests": 2.56,
+    "rss": 585.44,
+    "release_guard": 0.63,
+    "generation": 6.28
   },
-  "last_site_publication_success_at": "2026-12-31T20:45:15Z",
+  "last_site_publication_success_at": "2026-12-31T23:14:20Z",
   "last_site_publication_verified_run": {
-    "run_id": "53035455455",
+    "run_id": "53052638860",
     "run_attempt": "1"
   },
   "last_rss_failure_at": null,
@@ -30,10 +30,10 @@
     "result": "failure"
   },
   "schema_version": 2,
-  "last_rss_success_at": "2026-12-31T23:13:43.459350+00:00",
-  "last_rss_started_at": "2026-12-31T23:04:12.661729+00:00",
-  "last_site_generation_success_at": "2026-12-31T23:13:53.012919+00:00",
-  "publication_verification_jobs_url": "https://api.github.com/repos/sakura-essays/sakurazaka-kosatsu-antenna/actions/runs/53052638860/attempts/1/jobs",
+  "last_rss_success_at": "2027-01-01T04:07:39.604748+00:00",
+  "last_rss_started_at": "2027-01-01T03:57:54.457897+00:00",
+  "last_site_generation_success_at": "2027-01-01T04:07:49.076439+00:00",
+  "publication_verification_jobs_url": "https://api.github.com/repos/sakura-essays/sakurazaka-kosatsu-antenna/actions/runs/53085277727/attempts/1/jobs",
   "feed_counts": {
     "ok": 496,
     "paused": 3,
@@ -45,9 +45,9 @@
   "failed_feeds": 2,
   "unavailable_feeds": 3,
   "deferred_feeds": 0,
-  "new_rss_articles": 9,
-  "new_public_articles_from_rss": 2,
-  "rss_duration_seconds": 570.8,
-  "generation_elapsed_seconds": 585.6,
+  "new_rss_articles": 7,
+  "new_public_articles_from_rss": 1,
+  "rss_duration_seconds": 585.15,
+  "generation_elapsed_seconds": 599.45,
   "rss_status": "degraded"
 }
