@@ -82,7 +82,7 @@
 ["https://osakaalpina.hatenablog.com/entry/2024/10/26/133423",{"author":"osakaalpina","found":"2026-12-23T19:42:51.758766+00:00","stage":"queued","published_at":"2024-10-26"}]
 ["https://pastabolognese.hatenablog.com/entry/2022/04/16/153710",{"author":"pastabolognese","found":"2026-12-23T19:42:51.758766+00:00","stage":"queued","published_at":"2022-04-16"}]
 ["https://press.moviewalker.jp/news/article/1427760/",{"author":"writer-af392a9e877315a3","found":"2026-12-19T13:36:59.733832+00:00","stage":"queued"}]
-["https://realsound.jp/book/2026/05/post-2384814.html",{"author":"writer-67ea8f60f9f019b8","found":"2026-12-19T13:36:59.733832+00:00","stage":"retry","failures":1,"error":"'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte","next":"2026-12-31T02:37:39.024186+00:00","checked":"2026-12-30T20:37:39.024186+00:00","version":"1c8c12cb212ea6be"}]
+["https://realsound.jp/book/2026/05/post-2384814.html",{"author":"writer-67ea8f60f9f019b8","found":"2026-12-19T13:36:59.733832+00:00","stage":"retry","failures":2,"error":"'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte","next":"2027-01-01T20:55:06.127299+00:00","checked":"2027-01-01T08:55:06.127299+00:00","version":"e1056b6ee2016cc8"}]
 ["https://realsound.jp/book/2026/11/post-2581627.html",{"author":"writer-67ea8f60f9f019b8","found":"2026-12-19T13:36:59.733832+00:00","stage":"queued"}]
 ["https://ryo-kng.hatenablog.com/entry/2014/01/29/214623",{"author":"ryo-kng","found":"2026-12-23T23:52:47.921003+00:00","stage":"queued","published_at":"2014-01-29"}]
 ["https://ryo-kng.hatenablog.com/entry/2015/12/27/213303",{"author":"ryo-kng","found":"2026-12-23T23:52:47.921003+00:00","stage":"queued","published_at":"2015-12-27"}]
