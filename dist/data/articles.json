@@ -4972,6 +4972,43 @@
     ]
   },
   {
+    "id": "9c28e686f55e8dd0f819",
+    "url": "https://note.com/bluesuikun/n/ncd760a74dcd3",
+    "title": "2026年を振り返る",
+    "author_id": "bluesuikun",
+    "published_at": "2026-12-11T15:33:15+00:00",
+    "first_seen_at": "2026-12-11T16:01:12.487257+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "ダンス・パフォーマンス考察",
+      "ライブ・コンサート",
+      "グループ運営・アイドル論"
+    ],
+    "members": [
+      "影山優佳",
+      "高瀬愛奈",
+      "東村芽依",
+      "金村美玖",
+      "宮田愛萌",
+      "森本茉莉",
+      "石塚瑶季",
+      "正源司陽子",
+      "下田衣珠季"
+    ],
+    "songs": [
+      "UDAGAWA GENERATION",
+      "Unhappy birthday構文",
+      "イチャイチャ虫"
+    ],
+    "groups": [
+      "櫻坂46",
+      "日向坂46"
+    ],
+    "archive_origin": "author_archive",
+    "archived_at": "2027-01-01T21:10:37.282215+00:00",
+    "person_ids": []
+  },
+  {
     "id": "2ecb920b9ed855520429",
     "url": "https://note.com/hiragana1/n/nfa5185af57b9",
     "title": "天才の選曲・演出！ 森本茉莉の卒業セレモニー",
@@ -168421,6 +168458,34 @@
     "person_ids": []
   },
   {
+    "id": "46e17b1d0fe97d9181bc",
+    "url": "https://hinatazaka46pr.hatenablog.com/entry/2020/10/14/213803",
+    "title": "【もっと日向坂】上村ひなのの変化球で打線組んでみた",
+    "author_id": "hinatazaka46pr",
+    "published_at": "2020-10-14T12:38:03+00:00",
+    "first_seen_at": "2027-01-01T21:01:25.405884+00:00",
+    "categories": [
+      "メンバー考察・人物論",
+      "楽曲・歌詞考察",
+      "日向坂で会いましょう"
+    ],
+    "members": [
+      "小坂菜緒",
+      "上村ひなの"
+    ],
+    "songs": [
+      "アザトカワイイ"
+    ],
+    "groups": [
+      "日向坂46"
+    ],
+    "archive_origin": "author_archive",
+    "archived_at": "2027-01-01T21:10:37.282215+00:00",
+    "person_ids": [
+      "p-7680ef159f7cec65e6"
+    ]
+  },
+  {
     "id": "edb163009303f53ca348",
     "url": "https://mdai.jp/keyaki-sakura/718.html",
     "title": "【櫻坂46】1stシングル「Nobody's fault」の選抜メンバーとフォーメーション",
@@ -171870,6 +171935,29 @@
     ],
     "archive_origin": "author_archive",
     "archived_at": "2026-12-19T13:39:16.472413+00:00",
+    "person_ids": []
+  },
+  {
+    "id": "4f66c13b78ce655d06d9",
+    "url": "https://hi0220.hatenablog.com/entry/2020/05/25/190002",
+    "title": "てんさいのwikipedia(小学生編)",
+    "author_id": "hi0220",
+    "published_at": "2020-05-25T10:00:02+00:00",
+    "first_seen_at": "2027-01-01T21:01:25.405884+00:00",
+    "categories": [
+      "ファンダム・ファン文化",
+      "日向坂で会いましょう"
+    ],
+    "members": [
+      "加藤史帆",
+      "宮田愛萌"
+    ],
+    "songs": [],
+    "groups": [
+      "日向坂46"
+    ],
+    "archive_origin": "author_archive",
+    "archived_at": "2027-01-01T21:10:37.282215+00:00",
     "person_ids": []
   },
   {
@@ -185283,6 +185371,27 @@
     "groups": [
       "吉本坂46"
     ],
+    "person_ids": []
+  },
+  {
+    "id": "9434b272a0704557c7e8",
+    "url": "https://hide-b247.hatenablog.com/entry/2019/02/09/182540",
+    "title": "光の射す方へ",
+    "author_id": "hide-b247",
+    "published_at": "2019-02-09T09:25:40+00:00",
+    "first_seen_at": "2027-01-01T21:01:25.405884+00:00",
+    "categories": [
+      "楽曲・歌詞考察"
+    ],
+    "members": [
+      "西野七瀬"
+    ],
+    "songs": [],
+    "groups": [
+      "乃木坂46"
+    ],
+    "archive_origin": "author_archive",
+    "archived_at": "2027-01-01T21:10:37.282215+00:00",
     "person_ids": []
   },
   {
