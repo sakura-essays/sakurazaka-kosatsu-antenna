@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-01T04:36:01.625815+00:00",
-  "collected_unique": 9415,
-  "new_auto_published": 0,
-  "new_auto_excluded": 0,
-  "rechecked_and_published": 54,
-  "retry_count": 7,
+  "updated_at": "2027-01-01T07:11:38.577751+00:00",
+  "collected_unique": 9440,
+  "new_auto_published": 1,
+  "new_auto_excluded": 2,
+  "rechecked_and_published": 0,
+  "retry_count": 9,
   "unresolved_count": 1037,
   "manual_exceptions": 5,
   "member_without_group_count": 150,
@@ -20,27 +20,23 @@
     "unresolved: sensitive": 2
   },
   "overdue_in_retry": 0,
-  "fetch_failures": 6,
+  "fetch_failures": 2,
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 54,
-    "p50": 3029.5,
-    "max": 77776.8
+    "count": 1,
+    "p50": 0.0,
+    "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 5282,
-    "excluded -> retry": 3,
-    "excluded -> unresolved": 18,
-    "pending -> excluded": 7,
+    "excluded -> excluded": 5307,
+    "new -> excluded": 2,
+    "new -> published": 1,
+    "new -> retry": 2,
     "pending -> pending": 5,
-    "pending -> published": 23,
-    "published -> published": 10982,
-    "retry -> excluded": 18,
-    "retry -> published": 29,
-    "retry -> retry": 4,
-    "unresolved -> published": 2,
-    "unresolved -> unresolved": 1019
+    "published -> published": 11036,
+    "retry -> retry": 7,
+    "unresolved -> unresolved": 1037
   },
   "decision_reasons": {
     "excluded: feed": 20,
@@ -48,7 +44,7 @@
     "excluded: insufficient": 272,
     "excluded: member": 1,
     "excluded: notice": 12,
-    "excluded: other_topic": 4497,
+    "excluded: other_topic": 4499,
     "excluded: title": 4,
     "pending: member": 1,
     "pending: title": 1,
@@ -59,9 +55,9 @@
     "published: feed": 1307,
     "published: member": 181,
     "published: tag": 256,
-    "published: title": 4886,
+    "published: title": 4887,
     "published: work": 167,
-    "retry: insufficient": 7,
+    "retry: insufficient": 9,
     "unresolved: fiction": 46,
     "unresolved: insufficient": 988,
     "unresolved: notice": 1,
@@ -144,9 +140,11 @@
     },
     "8823film": {
       "collected": 25,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 14,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 4.0
     },
     "_kk1127_": {
       "collected": 1,
@@ -822,7 +820,7 @@
     "forest_bulky": {
       "collected": 25,
       "unresolved": 1,
-      "tier": "B",
+      "tier": "A",
       "retry_rate_percent": 0.0
     },
     "fukurou_city": {
@@ -1029,8 +1027,9 @@
       "retry_rate_percent": 0.0
     },
     "hitbit2009": {
+      "collected": 5,
       "tier": "B",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "hiyo_parumi": {
       "collected": 9,
@@ -1438,9 +1437,11 @@
     },
     "legit_hare5977": {
       "collected": 25,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 8,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 4.0
     },
     "leoc": {
       "collected": 23,
@@ -1718,9 +1719,10 @@
       "retry_rate_percent": 0.0
     },
     "mosmome": {
+      "collected": 10,
       "unresolved": 1,
       "tier": "B",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "motomoto_kz": {
       "collected": 25,
@@ -2180,8 +2182,9 @@
       "retry_rate_percent": 0.0
     },
     "sakagumi46": {
+      "collected": 5,
       "tier": "C",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "sakamichi_lover": {
       "collected": 25,
@@ -2263,7 +2266,7 @@
     "senkan_sakablog": {
       "collected": 15,
       "unresolved": 1,
-      "tier": "B",
+      "tier": "A",
       "retry_rate_percent": 0.0
     },
     "serene_shark4853": {
@@ -2562,9 +2565,10 @@
       "retry_rate_percent": 0.0
     },
     "tieckp": {
+      "collected": 5,
       "unresolved": 1,
       "tier": "C",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "tizy": {
       "collected": 3,
