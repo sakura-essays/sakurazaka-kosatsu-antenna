@@ -90,7 +90,7 @@
 ["https://osakaalpina.hatenablog.com/entry/2024/05/13/232229",{"author":"osakaalpina","found":"2026-12-23T19:42:51.758766+00:00","stage":"queued","published_at":"2024-05-13"}]
 ["https://osakaalpina.hatenablog.com/entry/2024/05/17/085451",{"author":"osakaalpina","found":"2026-12-23T19:42:51.758766+00:00","stage":"queued","published_at":"2024-05-17"}]
 ["https://osakaalpina.hatenablog.com/entry/2024/09/17/004756",{"author":"osakaalpina","found":"2026-12-23T19:42:51.758766+00:00","stage":"queued","published_at":"2024-09-17"}]
-["https://realsound.jp/2025/04/post-1987299.html",{"author":"writer-5a37d16f2a4f6f94","found":"2026-12-19T13:36:59.733832+00:00","stage":"queued"}]
+["https://realsound.jp/2025/04/post-1987299.html",{"author":"writer-5a37d16f2a4f6f94","found":"2026-12-19T13:36:59.733832+00:00","stage":"retry","failures":1,"error":"'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte","next":"2027-01-02T14:31:40.069465+00:00","checked":"2027-01-02T08:31:40.069465+00:00","version":"76565249430d8c45"}]
 ["https://realsound.jp/2026/10/post-2565286.html",{"author":"writer-ca2407cea94062c9","found":"2026-12-19T13:36:59.733832+00:00","stage":"queued"}]
 ["https://rush283.hatenablog.com/entry/2019/07/22/114147",{"author":"rush283","found":"2026-12-18T04:08:37.641411+00:00","stage":"published","title":"アイマスにはまって気付いたら坂道登ってた人","published_at":"2019-07-22","checked":"2026-12-18T04:20:37.952794+00:00","version":"1c8c12cb212ea6be","reason":"公開RSSで確認できる坂道の対象と論評・活動","failures":0}]
 ["https://ryo-kng.hatenablog.com/entry/2017/03/04/223222",{"author":"ryo-kng","found":"2026-12-23T23:52:47.921003+00:00","stage":"queued","title":"握手会に行く 7 ＊若月","published_at":"2017-03-04"}]
