@@ -1,20 +1,20 @@
 {
-  "updated_at": "2027-01-02T11:06:02.783307+00:00",
-  "collected_unique": 9410,
-  "new_auto_published": 4,
-  "new_auto_excluded": 1,
+  "updated_at": "2027-01-02T15:27:56.762196+00:00",
+  "collected_unique": 9420,
+  "new_auto_published": 2,
+  "new_auto_excluded": 7,
   "rechecked_and_published": 0,
-  "retry_count": 27,
-  "unresolved_count": 1039,
+  "retry_count": 32,
+  "unresolved_count": 1040,
   "manual_exceptions": 6,
-  "member_without_group_count": 154,
+  "member_without_group_count": 155,
   "member_without_group_by_decision": {
     "excluded: fiction": 2,
     "excluded: insufficient": 17,
     "excluded: manual": 1,
     "excluded: notice": 1,
     "excluded: other_topic": 66,
-    "retry: insufficient": 5,
+    "retry: insufficient": 6,
     "unresolved: fiction": 3,
     "unresolved: insufficient": 57,
     "unresolved: sensitive": 2
@@ -24,21 +24,20 @@
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 4,
+    "count": 2,
     "p50": 0.0,
     "max": 0.0
   },
   "transitions": {
-    "excluded -> excluded": 5322,
-    "excluded -> retry": 2,
-    "new -> excluded": 1,
-    "new -> published": 4,
-    "new -> retry": 10,
+    "excluded -> excluded": 5323,
+    "new -> excluded": 7,
+    "new -> published": 2,
+    "new -> retry": 6,
     "pending -> pending": 6,
-    "published -> published": 11058,
-    "retry -> retry": 15,
+    "published -> published": 11062,
+    "retry -> retry": 26,
     "retry -> unresolved": 1,
-    "unresolved -> unresolved": 1038
+    "unresolved -> unresolved": 1039
   },
   "decision_reasons": {
     "excluded: feed": 20,
@@ -46,7 +45,7 @@
     "excluded: insufficient": 272,
     "excluded: member": 1,
     "excluded: notice": 12,
-    "excluded: other_topic": 4511,
+    "excluded: other_topic": 4518,
     "excluded: title": 4,
     "pending: feed": 1,
     "pending: member": 1,
@@ -55,15 +54,15 @@
     "published: author_context": 13,
     "published: creator": 19,
     "published: editorial": 2563,
-    "published: feed": 1313,
+    "published: feed": 1314,
     "published: member": 184,
     "published: tag": 256,
-    "published: title": 4901,
+    "published: title": 4902,
     "published: work": 168,
     "retry: fiction": 2,
-    "retry: insufficient": 25,
+    "retry: insufficient": 30,
     "unresolved: fiction": 46,
-    "unresolved: insufficient": 990,
+    "unresolved: insufficient": 991,
     "unresolved: notice": 1,
     "unresolved: sensitive": 2
   },
@@ -144,11 +143,11 @@
     },
     "8823film": {
       "collected": 25,
-      "collected_retry": 2,
-      "retry": 2,
+      "collected_retry": 3,
+      "retry": 3,
       "unresolved": 14,
       "tier": "B",
-      "retry_rate_percent": 8.0
+      "retry_rate_percent": 12.0
     },
     "_kk1127_": {
       "collected": 1,
@@ -578,11 +577,9 @@
     },
     "bunko_x": {
       "collected": 25,
-      "collected_retry": 1,
-      "retry": 1,
-      "unresolved": 5,
+      "unresolved": 6,
       "tier": "B",
-      "retry_rate_percent": 4.0
+      "retry_rate_percent": 0.0
     },
     "buridaikon": {
       "collected": 30,
@@ -638,9 +635,11 @@
     },
     "chugakujukentk": {
       "collected": 25,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 11,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 4.0
     },
     "cinema_universe": {
       "collected": 21,
@@ -949,9 +948,11 @@
     },
     "hattori823": {
       "collected": 25,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 11,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 4.0
     },
     "hayashi10": {
       "collected": 25,
@@ -1238,9 +1239,10 @@
       "retry_rate_percent": 0.0
     },
     "kazeno-yukue.com": {
+      "collected": 9,
       "unresolved": 3,
       "tier": "B",
-      "retry_rate_percent": null
+      "retry_rate_percent": 0.0
     },
     "kazuhito_hinata": {
       "collected": 21,
@@ -1473,11 +1475,11 @@
     },
     "light_clover2567": {
       "collected": 36,
-      "collected_retry": 5,
-      "retry": 5,
+      "collected_retry": 6,
+      "retry": 6,
       "unresolved": 39,
       "tier": "B",
-      "retry_rate_percent": 13.89
+      "retry_rate_percent": 16.67
     },
     "lightningrod46": {
       "collected": 30,
@@ -2071,7 +2073,7 @@
       "retry_rate_percent": 0.0
     },
     "ponoponono": {
-      "collected": 17,
+      "collected": 18,
       "tier": "A",
       "retry_rate_percent": 0.0
     },
@@ -2093,9 +2095,11 @@
     },
     "qururi_46": {
       "collected": 25,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 6,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 4.0
     },
     "r1242": {
       "collected": 11,
@@ -2758,9 +2762,11 @@
     },
     "witty_yarrow2667": {
       "collected": 25,
+      "collected_retry": 1,
+      "retry": 1,
       "unresolved": 1,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": 4.0
     },
     "witty_zuuki": {
       "collected": 23,
