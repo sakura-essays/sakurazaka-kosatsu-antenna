@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-01T23:13:40.433923+00:00",
-  "collected_unique": 9410,
-  "new_auto_published": 3,
-  "new_auto_excluded": 2,
+  "updated_at": "2027-01-02T04:00:02.798462+00:00",
+  "collected_unique": 9385,
+  "new_auto_published": 0,
+  "new_auto_excluded": 7,
   "rechecked_and_published": 0,
-  "retry_count": 13,
+  "retry_count": 14,
   "unresolved_count": 1038,
   "manual_exceptions": 6,
   "member_without_group_count": 150,
@@ -24,18 +24,17 @@
   "missing_feeds": 0,
   "paused_feeds": 3,
   "minutes_from_first_seen_to_eligibility": {
-    "count": 3,
-    "p50": 0.0,
-    "max": 0.0
+    "count": 0,
+    "p50": null,
+    "max": null
   },
   "transitions": {
-    "excluded -> excluded": 5312,
-    "new -> excluded": 2,
-    "new -> published": 3,
+    "excluded -> excluded": 5314,
+    "new -> excluded": 7,
     "new -> retry": 1,
     "pending -> pending": 6,
-    "published -> published": 11050,
-    "retry -> retry": 12,
+    "published -> published": 11053,
+    "retry -> retry": 13,
     "unresolved -> unresolved": 1038
   },
   "decision_reasons": {
@@ -44,7 +43,7 @@
     "excluded: insufficient": 272,
     "excluded: member": 1,
     "excluded: notice": 12,
-    "excluded: other_topic": 4503,
+    "excluded: other_topic": 4510,
     "excluded: title": 4,
     "pending: feed": 1,
     "pending: member": 1,
@@ -59,7 +58,7 @@
     "published: title": 4893,
     "published: work": 168,
     "retry: fiction": 1,
-    "retry: insufficient": 12,
+    "retry: insufficient": 13,
     "unresolved: fiction": 46,
     "unresolved: insufficient": 989,
     "unresolved: notice": 1,
@@ -171,10 +170,9 @@
       "retry_rate_percent": 0.0
     },
     "akabaneouji.blogspot.com": {
-      "collected": 25,
       "unresolved": 11,
       "tier": "B",
-      "retry_rate_percent": 0.0
+      "retry_rate_percent": null
     },
     "akaineko": {
       "collected": 25,
@@ -1469,11 +1467,11 @@
     },
     "light_clover2567": {
       "collected": 35,
-      "collected_retry": 2,
-      "retry": 2,
+      "collected_retry": 3,
+      "retry": 3,
       "unresolved": 39,
       "tier": "B",
-      "retry_rate_percent": 5.71
+      "retry_rate_percent": 8.57
     },
     "lightningrod46": {
       "collected": 30,
